@@ -2,8 +2,8 @@
  "meta": {
   "project": "SCENTCHAJA(센차자) 향수 아카이브",
   "version": "3.0",
-  "builtAt": "2026-12-17 (KST)",
-  "count": 106,
+  "builtAt": "2026-12-18 (KST)",
+  "count": 112,
   "sources": [
    "projects/sayu/perfumes-detail-data.json (14종)",
    "projects/sayu/perfumes-detail-extra.json (30종)",
@@ -12,9 +12,10 @@
   "tagBasis": "moods·weight·occ·budget은 수집 데이터 그대로, 나이대(ageGroups)·직업군(occupations)은 향조·무게감·가격대·상황을 규칙으로 파생.",
   "ratingPolicy": "overall.score는 확인된 출처 평점의 단순 평균. 순위는 취향 적합도 기준이며 평점은 구매 참고 지표.",
   "imageAudit": {
-   "checkedAt": "2026-12-17",
-   "mismatchedPlaceholders": 31,
-   "note": "보틀 이미지 전수 대조 결과 31종이 타 브랜드 제품 이미지로 확인되어 imagePlaceholder 처리"
+   "checkedAt": "2026-12-18",
+   "mismatchedPlaceholders": 0,
+   "fixedPlaceholders": 31,
+   "note": "보틀 이미지 오매칭 31종을 공식몰·Parfumo·Fragrantica 실물 컷으로 전량 교체하고 콘택트시트 육안 검수 후 imagePlaceholder를 해제. 2026-12-18 SPA 브랜드(MUSINSA STANDARD 3종·ZARA 3종) 6종 신규 추가."
   }
  },
  "perfumes": [
@@ -9520,7 +9521,7 @@
    "launched": 2024,
    "perfumer": null,
    "image": "assets/perfumes/tamburins-eveningglow.jpg",
-   "imageSource": "브랜드·유통사 제품컷(Parfumo·글로우픽·브랜드 공식몰)",
+   "imageSource": "Parfumo 공식 보틀 이미지(TAMBURINS Evening Glow 퍼퓸, parfumo.com · 2026-12-17 확인)",
    "imageWidth": 720,
    "imageHeight": 720,
    "sizes": [
@@ -9635,7 +9636,6 @@
    ],
    "styleText": "로맨틱 · 니트 · 저녁 약속",
    "overallScore": 4.92,
-   "imagePlaceholder": true,
    "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
@@ -9917,7 +9917,7 @@
    "launched": 2012,
    "perfumer": null,
    "image": "assets/perfumes/jomalone-blackberrybay.jpg",
-   "imageSource": "브랜드·유통사 제품컷(Parfumo·글로우픽·브랜드 공식몰)",
+   "imageSource": "Parfumo 공식 보틀 이미지(Jo Malone Blackberry & Bay Cologne, parfumo.com · 2026-12-17 확인)",
    "imageWidth": 798,
    "imageHeight": 798,
    "sizes": [
@@ -10036,7 +10036,6 @@
    ],
    "styleText": "셔츠 · 오피스 · 캐주얼",
    "overallScore": 4.08,
-   "imagePlaceholder": true,
    "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
@@ -10051,7 +10050,7 @@
    "launched": 1991,
    "perfumer": null,
    "image": "assets/perfumes/jomalone-limebasil.jpg",
-   "imageSource": "브랜드·유통사 제품컷(Parfumo·글로우픽·브랜드 공식몰)",
+   "imageSource": "Parfumo 공식 보틀 이미지(Jo Malone Lime Basil & Mandarin Cologne, parfumo.com · 2026-12-17 확인)",
    "imageWidth": 480,
    "imageHeight": 480,
    "sizes": [
@@ -10173,7 +10172,6 @@
    ],
    "styleText": "셔츠 · 오피스 · 남성적 데일리",
    "overallScore": 3.79,
-   "imagePlaceholder": true,
    "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
@@ -10450,7 +10448,7 @@
    "launched": 2015,
    "perfumer": null,
    "image": "assets/perfumes/mmm-bythefireplace.jpg",
-   "imageSource": "브랜드·유통사 제품컷(Parfumo·글로우픽·브랜드 공식몰)",
+   "imageSource": "Parfumo 공식 보틀 이미지(Maison Margiela REPLICA By the Fireplace, parfumo.com · 2026-12-17 확인)",
    "imageWidth": 720,
    "imageHeight": 720,
    "sizes": [
@@ -10569,7 +10567,6 @@
    ],
    "styleText": "니트 · 크리스마스 · 실내 모임",
    "overallScore": 4.18,
-   "imagePlaceholder": true,
    "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
@@ -10584,7 +10581,7 @@
    "launched": 2020,
    "perfumer": null,
    "image": "assets/perfumes/mmm-bubblebath.jpg",
-   "imageSource": "브랜드·유통사 제품컷(Parfumo·글로우픽·브랜드 공식몰)",
+   "imageSource": "Parfumo 공식 보틀 이미지(Maison Margiela REPLICA Bubble Bath, parfumo.com · 2026-12-17 확인)",
    "imageWidth": 720,
    "imageHeight": 720,
    "sizes": [
@@ -10707,7 +10704,6 @@
    ],
    "styleText": "흰 셔츠 · 깨끗한 데일리 · 집에서",
    "overallScore": 3.5,
-   "imagePlaceholder": true,
    "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
@@ -10722,7 +10718,7 @@
    "launched": 2017,
    "perfumer": null,
    "image": "assets/perfumes/mmm-sailingday.jpg",
-   "imageSource": "브랜드·유통사 제품컷(Parfumo·글로우픽·브랜드 공식몰)",
+   "imageSource": "Parfumo 공식 보틀 이미지(Maison Margiela REPLICA Sailing Day, parfumo.com · 2026-12-17 확인)",
    "imageWidth": 720,
    "imageHeight": 720,
    "sizes": [
@@ -10842,7 +10838,6 @@
    ],
    "styleText": "린넨 · 리조트 · 캐주얼",
    "overallScore": 3.77,
-   "imagePlaceholder": true,
    "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
@@ -10989,7 +10984,7 @@
    "launched": 2018,
    "perfumer": null,
    "image": "assets/perfumes/tf-lostcherry.jpg",
-   "imageSource": "브랜드·유통사 제품컷(Parfumo·글로우픽·브랜드 공식몰)",
+   "imageSource": "Parfumo 공식 보틀 이미지(Tom Ford Lost Cherry EDP 50ml, parfumo.com · 2026-12-17 확인)",
    "imageWidth": 800,
    "imageHeight": 800,
    "sizes": [
@@ -11107,7 +11102,6 @@
    ],
    "styleText": "시크 · 레드립 · 저녁 약속",
    "overallScore": 4.1,
-   "imagePlaceholder": true,
    "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
@@ -11122,7 +11116,7 @@
    "launched": 2006,
    "perfumer": null,
    "image": "assets/perfumes/tf-blackorchid.jpg",
-   "imageSource": "브랜드·유통사 제품컷(Parfumo·글로우픽·브랜드 공식몰)",
+   "imageSource": "Parfumo 공식 보틀 이미지(Tom Ford Black Orchid EDP, parfumo.com · 2026-12-17 확인)",
    "imageWidth": 720,
    "imageHeight": 720,
    "sizes": [
@@ -11249,7 +11243,6 @@
    ],
    "styleText": "블랙 · 가죽 · 저녁",
    "overallScore": 4.11,
-   "imagePlaceholder": true,
    "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
@@ -11264,7 +11257,7 @@
    "launched": 2009,
    "perfumer": null,
    "image": "assets/perfumes/tf-whitesuede.jpg",
-   "imageSource": "브랜드·유통사 제품컷(Parfumo·글로우픽·브랜드 공식몰)",
+   "imageSource": "Parfumo 공식 보틀 이미지(Tom Ford White Suede EDP 50ml, parfumo.com · 2026-12-17 확인)",
    "imageWidth": 800,
    "imageHeight": 800,
    "sizes": [
@@ -11381,7 +11374,6 @@
    ],
    "styleText": "울코트 · 오피스 · 미니멀",
    "overallScore": 4.0,
-   "imagePlaceholder": true,
    "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
@@ -11396,7 +11388,7 @@
    "launched": 2007,
    "perfumer": null,
    "image": "assets/perfumes/tf-neroliportofino.jpg",
-   "imageSource": "브랜드·유통사 제품컷(Parfumo·글로우픽·브랜드 공식몰)",
+   "imageSource": "Parfumo 공식 보틀 이미지(Tom Ford Neroli Portofino EDP 50ml, parfumo.com · 2026-12-17 확인)",
    "imageWidth": 800,
    "imageHeight": 800,
    "sizes": [
@@ -11515,7 +11507,6 @@
    ],
    "styleText": "리조트 · 화이트 · 휴양지",
    "overallScore": 3.7,
-   "imagePlaceholder": true,
    "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
@@ -12071,7 +12062,7 @@
    "launched": 1999,
    "perfumer": null,
    "image": "assets/perfumes/dior-jadore.jpg",
-   "imageSource": "브랜드·유통사 제품컷(Parfumo·글로우픽·브랜드 공식몰)",
+   "imageSource": "Parfumo 공식 보틀 이미지(Dior J'adore EDP, parfumo.com · 2026-12-17 확인)",
    "imageWidth": 480,
    "imageHeight": 480,
    "sizes": [
@@ -12201,7 +12192,6 @@
    ],
    "styleText": "원피스 · 격식 · 기념일",
    "overallScore": 3.66,
-   "imagePlaceholder": true,
    "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
@@ -12371,7 +12361,7 @@
    "launched": 2016,
    "perfumer": null,
    "image": "assets/perfumes/ysl-monparis.jpg",
-   "imageSource": "브랜드·유통사 제품컷(Parfumo·글로우픽·브랜드 공식몰)",
+   "imageSource": "Parfumo 공식 보틀 이미지(YSL Mon Paris EDP, parfumo.com · 2026-12-17 확인)",
    "imageWidth": 800,
    "imageHeight": 800,
    "sizes": [
@@ -12500,7 +12490,6 @@
    ],
    "styleText": "캐주얼 · 데이트 · 산뜻한 데일리",
    "overallScore": 3.95,
-   "imagePlaceholder": true,
    "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
@@ -12515,7 +12504,7 @@
    "launched": 2014,
    "perfumer": null,
    "image": "assets/perfumes/ysl-blackopium.jpg",
-   "imageSource": "브랜드·유통사 제품컷(Parfumo·글로우픽·브랜드 공식몰)",
+   "imageSource": "Parfumo 공식 보틀 이미지(YSL Black Opium EDP, parfumo.com · 2026-12-17 확인)",
    "imageWidth": 800,
    "imageHeight": 800,
    "sizes": [
@@ -12635,7 +12624,6 @@
    ],
    "styleText": "블랙 · 시크 · 저녁 모임",
    "overallScore": 3.88,
-   "imagePlaceholder": true,
    "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
@@ -12650,7 +12638,7 @@
    "launched": 2007,
    "perfumer": null,
    "image": "assets/perfumes/bvlgari-omniaamethyste.jpg",
-   "imageSource": "브랜드·유통사 제품컷(Parfumo·글로우픽·브랜드 공식몰)",
+   "imageSource": "Parfumo 공식 보틀 이미지(Bvlgari Omnia Amethyste EDT, parfumo.com · 2026-12-17 확인)",
    "imageWidth": 748,
    "imageHeight": 748,
    "sizes": [
@@ -12761,7 +12749,6 @@
    ],
    "styleText": "원피스 · 데일리 · 선물",
    "overallScore": 3.6,
-   "imagePlaceholder": true,
    "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
@@ -12776,7 +12763,7 @@
    "launched": 2006,
    "perfumer": null,
    "image": "assets/perfumes/versace-brightcrystal.jpg",
-   "imageSource": "브랜드·유통사 제품컷(Parfumo·글로우픽·브랜드 공식몰)",
+   "imageSource": "Fragrantica 공식 보틀 이미지(Versace Bright Crystal EDT, fragrantica.com · 2026-12-17 확인)",
    "imageWidth": 720,
    "imageHeight": 720,
    "sizes": [
@@ -12884,7 +12871,6 @@
    ],
    "styleText": "캐주얼 · 휴양지 · 가벼운 외출",
    "overallScore": 3.3,
-   "imagePlaceholder": true,
    "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
@@ -12899,7 +12885,7 @@
    "launched": 2012,
    "perfumer": null,
    "image": "assets/perfumes/versace-eros.jpg",
-   "imageSource": "브랜드·유통사 제품컷(Parfumo·글로우픽·브랜드 공식몰)",
+   "imageSource": "Parfumo 공식 보틀 이미지(Versace Eros EDT, parfumo.com · 2026-12-17 확인)",
    "imageWidth": 720,
    "imageHeight": 720,
    "sizes": [
@@ -13015,7 +13001,6 @@
    ],
    "styleText": "캐주얼 · 청바지 · 남성 데일리",
    "overallScore": 3.75,
-   "imagePlaceholder": true,
    "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
@@ -13030,7 +13015,7 @@
    "launched": 2015,
    "perfumer": null,
    "image": "assets/perfumes/jimmychoo-blossom.jpg",
-   "imageSource": "브랜드·유통사 제품컷(Parfumo·글로우픽·브랜드 공식몰)",
+   "imageSource": "Parfumo 공식 보틀 이미지(Jimmy Choo Blossom EDP, parfumo.com · 2026-12-17 확인)",
    "imageWidth": 480,
    "imageHeight": 480,
    "sizes": [
@@ -13149,7 +13134,6 @@
    ],
    "styleText": "원피스 · 데이트 · 발랄한 데일리",
    "overallScore": 4.15,
-   "imagePlaceholder": true,
    "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
@@ -13164,7 +13148,7 @@
    "launched": 2006,
    "perfumer": null,
    "image": "assets/perfumes/ferragamo-incantocharms.jpg",
-   "imageSource": "브랜드·유통사 제품컷(Parfumo·글로우픽·브랜드 공식몰)",
+   "imageSource": "Parfumo 공식 보틀 이미지(Salvatore Ferragamo Incanto Charms, parfumo.com · 2026-12-17 확인)",
    "imageWidth": 800,
    "imageHeight": 800,
    "sizes": [
@@ -13278,7 +13262,6 @@
    ],
    "styleText": "캐주얼 · 휴가 · 가벼운 외출",
    "overallScore": 3.91,
-   "imagePlaceholder": true,
    "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
@@ -13433,7 +13416,7 @@
    "launched": 2012,
    "perfumer": null,
    "image": "assets/perfumes/lutens-lafilledeberlin.jpg",
-   "imageSource": "브랜드·유통사 제품컷(Parfumo·글로우픽·브랜드 공식몰)",
+   "imageSource": "Parfumo 공식 보틀 이미지(Serge Lutens La Fille de Berlin, parfumo.com · 2026-12-17 확인)",
    "imageWidth": 800,
    "imageHeight": 800,
    "sizes": [
@@ -13542,7 +13525,6 @@
    ],
    "styleText": "다크 로맨틱 · 블랙 · 전시·공연",
    "overallScore": 3.8,
-   "imagePlaceholder": true,
    "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
@@ -13557,7 +13539,7 @@
    "launched": 2016,
    "perfumer": null,
    "image": "assets/perfumes/atelier-clementine.jpg",
-   "imageSource": "브랜드·유통사 제품컷(Parfumo·글로우픽·브랜드 공식몰)",
+   "imageSource": "Parfumo 공식 보틀 이미지(Atelier Cologne Clémentine California, parfumo.com · 2026-12-17 확인)",
    "imageWidth": 720,
    "imageHeight": 720,
    "sizes": [
@@ -13666,7 +13648,6 @@
    ],
    "styleText": "리넨 · 오피스 · 산뜻한 데일리",
    "overallScore": 3.65,
-   "imagePlaceholder": true,
    "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
@@ -13681,7 +13662,7 @@
    "launched": null,
    "perfumer": null,
    "image": "assets/perfumes/smn-freesia.jpg",
-   "imageSource": "브랜드·유통사 제품컷(Parfumo·글로우픽·브랜드 공식몰)",
+   "imageSource": "Santa Maria Novella 공식몰 제품컷(Fresia EDC 100ml, smnovella.jp · 2026-12-17 확인)",
    "imageWidth": 720,
    "imageHeight": 720,
    "sizes": [
@@ -13810,7 +13791,6 @@
    ],
    "styleText": "흰 셔츠 · 깔끔한 데일리 · 선물",
    "overallScore": 4.33,
-   "imagePlaceholder": true,
    "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
@@ -13825,7 +13805,7 @@
    "launched": 2017,
    "perfumer": null,
    "image": "assets/perfumes/nishane-hacivat.jpg",
-   "imageSource": "브랜드·유통사 제품컷(Parfumo·글로우픽·브랜드 공식몰)",
+   "imageSource": "Parfumo 공식 보틀 이미지(Nishane Hacivat Extrait de Parfum, parfumo.com · 2026-12-17 확인)",
    "imageWidth": 720,
    "imageHeight": 720,
    "sizes": [
@@ -13936,7 +13916,6 @@
    ],
    "styleText": "캐주얼 · 시크 · 남녀공용",
    "overallScore": 4.05,
-   "imagePlaceholder": true,
    "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
@@ -14076,7 +14055,7 @@
    "launched": 2006,
    "perfumer": null,
    "image": "assets/perfumes/lelabo-rose31.jpg",
-   "imageSource": "브랜드·유통사 제품컷(Parfumo·글로우픽·브랜드 공식몰)",
+   "imageSource": "Parfumo 공식 보틀 이미지(Le Labo Rose 31 EDP, parfumo.com · 2026-12-17 확인)",
    "imageWidth": 480,
    "imageHeight": 480,
    "sizes": [
@@ -14205,7 +14184,6 @@
    ],
    "styleText": "미니멀 · 무채색 · 데일리",
    "overallScore": 3.77,
-   "imagePlaceholder": true,
    "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
@@ -14220,7 +14198,7 @@
    "launched": 2012,
    "perfumer": null,
    "image": "assets/perfumes/diptyque-philosykos.jpg",
-   "imageSource": "브랜드·유통사 제품컷(Parfumo·글로우픽·브랜드 공식몰)",
+   "imageSource": "Parfumo 공식 보틀 이미지(Diptyque Philosykos EDT, parfumo.com · 2026-12-17 확인)",
    "imageWidth": 720,
    "imageHeight": 720,
    "sizes": [
@@ -14333,7 +14311,6 @@
    ],
    "styleText": "린넨 · 리조트 · 내추럴",
    "overallScore": 4.1,
-   "imagePlaceholder": true,
    "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
@@ -14348,7 +14325,7 @@
    "launched": 2015,
    "perfumer": null,
    "image": "assets/perfumes/byredo-roseofnoman.jpg",
-   "imageSource": "브랜드·유통사 제품컷(Parfumo·글로우픽·브랜드 공식몰)",
+   "imageSource": "Byredo 공식몰 제품컷(Rose of No Man's Land EDP, byredo.com · 2026-12-17 확인)",
    "imageWidth": 480,
    "imageHeight": 480,
    "sizes": [
@@ -14466,7 +14443,6 @@
    ],
    "styleText": "미니멀 · 셔츠 · 데일리",
    "overallScore": 3.85,
-   "imagePlaceholder": true,
    "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
@@ -14481,7 +14457,7 @@
    "launched": 2016,
    "perfumer": null,
    "image": "assets/perfumes/byredo-supercedar.jpg",
-   "imageSource": "브랜드·유통사 제품컷(Parfumo·글로우픽·브랜드 공식몰)",
+   "imageSource": "Byredo 공식몰 제품컷(Super Cedar EDP, byredo.com · 2026-12-17 확인)",
    "imageWidth": 800,
    "imageHeight": 800,
    "sizes": [
@@ -14597,7 +14573,6 @@
    ],
    "styleText": "미니멀 · 무채색 · 오피스",
    "overallScore": 3.55,
-   "imagePlaceholder": true,
    "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
@@ -14612,7 +14587,7 @@
    "launched": 2011,
    "perfumer": null,
    "image": "assets/perfumes/lelabo-santal33.jpg",
-   "imageSource": "브랜드·유통사 제품컷(Parfumo·글로우픽·브랜드 공식몰)",
+   "imageSource": "Parfumo 공식 보틀 이미지(Le Labo Santal 33 EDP, parfumo.com · 2026-12-17 확인)",
    "imageWidth": 800,
    "imageHeight": 800,
    "sizes": [
@@ -14755,7 +14730,6 @@
    ],
    "styleText": "미니멀 · 블랙 · 니치 데일리",
    "overallScore": 3.44,
-   "imagePlaceholder": true,
    "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
@@ -14770,7 +14744,7 @@
    "launched": 2007,
    "perfumer": null,
    "image": "assets/perfumes/tf-tobaccovanille.jpg",
-   "imageSource": "브랜드·유통사 제품컷(Parfumo·글로우픽·브랜드 공식몰)",
+   "imageSource": "Parfumo 공식 보틀 이미지(Tom Ford Tobacco Vanille EDP 50ml, parfumo.com · 2026-12-17 확인)",
    "imageWidth": 720,
    "imageHeight": 720,
    "sizes": [
@@ -14900,7 +14874,6 @@
    ],
    "styleText": "울코트 · 시가 · 저녁 모임",
    "overallScore": 4.3,
-   "imagePlaceholder": true,
    "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
@@ -15066,7 +15039,7 @@
    "launched": 2009,
    "perfumer": null,
    "image": "assets/perfumes/byredo-blanche.jpg",
-   "imageSource": "브랜드·유통사 제품컷(Parfumo·글로우픽·브랜드 공식몰)",
+   "imageSource": "Byredo 공식몰 제품컷(Blanche EDP, byredo.com · 2026-12-17 확인)",
    "imageWidth": 800,
    "imageHeight": 800,
    "sizes": [
@@ -15193,7 +15166,6 @@
    ],
    "styleText": "화이트 셔츠 · 미니멀 · 오피스",
    "overallScore": 3.88,
-   "imagePlaceholder": true,
    "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
@@ -15208,7 +15180,7 @@
    "launched": 2006,
    "perfumer": null,
    "image": "assets/perfumes/smn-angelidifirenze.jpg",
-   "imageSource": "브랜드·유통사 제품컷(Parfumo·글로우픽·브랜드 공식몰)",
+   "imageSource": "Parfumo 공식 보틀 이미지(Santa Maria Novella Angeli di Firenze, parfumo.com · 2026-12-17 확인)",
    "imageWidth": 720,
    "imageHeight": 720,
    "sizes": [
@@ -15325,7 +15297,6 @@
    ],
    "styleText": "원피스 · 리조트 · 산뜻한 데일리",
    "overallScore": 3.65,
-   "imagePlaceholder": true,
    "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
@@ -15340,7 +15311,7 @@
    "launched": 2010,
    "perfumer": null,
    "image": "assets/perfumes/atelier-oolang.jpg",
-   "imageSource": "브랜드·유통사 제품컷(Parfumo·글로우픽·브랜드 공식몰)",
+   "imageSource": "Parfumo 공식 보틀 이미지(Atelier Cologne Oolang Infini, parfumo.com · 2026-12-17 확인)",
    "imageWidth": 720,
    "imageHeight": 720,
    "sizes": [
@@ -15452,7 +15423,6 @@
    ],
    "styleText": "셔츠 · 오피스 · 조용한 데일리",
    "overallScore": 3.55,
-   "imagePlaceholder": true,
    "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
@@ -15593,6 +15563,838 @@
    ],
    "styleText": "린넨 · 가든 · 내추럴",
    "overallScore": 4.42
+  },
+  {
+   "id": "musinsa-smokeoud",
+   "brand": "MUSINSA STANDARD",
+   "name": "SMOKE OUD",
+   "nameKo": "무신사 스탠다드 스모크 오우드",
+   "alias": "THE SMOKY WOOD",
+   "concentration": "오 드 퍼퓸(EDP)",
+   "gender": "unisex",
+   "family": "우디 스파이시 · 스모키",
+   "launched": 2024,
+   "image": "assets/perfumes/musinsa-smokeoud.jpg",
+   "imageSource": "무신사 공식 상품 이미지(MUSINSA STANDARD BEAUTY 스모크 오우드 EDP 50ml, musinsa.com · 2026-12-17 확인)",
+   "sizes": [
+    "50ml"
+   ],
+   "priceLines": [
+    "50ml · 정가 49,900원 / 무신사단독 20% 39,900원 (무신사, 2026-12-17 확인)"
+   ],
+   "price": "3만~5만 원대",
+   "priceKrw": "50ml 39,900원(정가 49,900원)",
+   "priceNote": "무신사단독 20% 할인가 기준. 할인은 행사에 따라 달라집니다.",
+   "longevity": "5~7시간 — 무신사 구매자 설문에서 '지속력 보통'이 다수, '하루 이상 유지' 35%",
+   "longevityBasis": "무신사 후기 만족도 집계(지속력 보통·높음 의견 다수, '하루 이상' 35%)와 후기 텍스트('살짝만 뿌려도 지속력 좋다'·'발향은 오래가지 않는다')를 종합. 브랜드 표기 아님, 개인차 큼.",
+   "sillage": "중간 — 뿌린 직후 1~2시간은 팔 길이 바깥까지, 이후 피부에 붙는 정도",
+   "notes": "베르가못 · 로즈 · 라즈베리 / 클로브 · 시나몬 · 핑크페퍼 / 우드(오우드) · 패출리 · 샌달우드",
+   "notesPyramid": {
+    "top": "베르가못 · 로즈 · 라즈베리",
+    "middle": "클로브 · 시나몬 · 핑크페퍼",
+    "base": "우드(오우드) · 패출리 · 샌달우드"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 베르가못의 시트러스에 로즈·라즈베리의 붉은 과즙이 겹칩니다.",
+    "30분 뒤: 클로브·시나몬의 향신료와 스모키한 나무 결이 올라옵니다.",
+    "남는 잔향(3시간~): 오우드와 패출리의 마른 연기, 샌달우드의 부드러운 나무가 남습니다."
+   ],
+   "season": "가을 · 겨울 중심",
+   "dayNight": "밤 위주 · 저녁 약속과 겨울 외출",
+   "style": "블랙 코트 · 레더 재킷 · 무채색 니트",
+   "likes": [
+    "스모키한 나무 향과 가죽 느낌을 4만 원 안쪽으로 쓰고 싶은 분",
+    "무신사 프레그런스 남성 랭킹 2위(2026년 1월)일 만큼 대중적으로 검증된 향을 원하는 분"
+   ],
+   "cautions": [
+    "'재떨이·아궁이 냄새'라고 느끼는 후기도 있습니다. 연기 계열을 싫어하면 피하는 게 좋습니다.",
+    "달콤한 향이나 가벼운 데일리 향을 기대하면 무겁게 느껴질 수 있습니다."
+   ],
+   "ratings": [
+    {
+     "site": "무신사",
+     "score": 4.7,
+     "count": 2621,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://www.musinsa.com/products/4388018",
+     "verified": true,
+     "note": "2026-12-17 확인. 후기 2,621건 · 2026년 1월 프레그런스 남성 2위 · 누적판매 1.5만 개 이상."
+    }
+   ],
+   "reviewSummary": [
+    "'가격 대비 스모키 우디가 제대로 난다'는 평가가 중심입니다. 향 만족도 '매우 좋음' 응답이 50%.",
+    "레더·연기 느낌이 강해 '절단향·재떨이'라며 호불호가 갈린다는 후기도 반복됩니다.",
+    "지속력은 보통이지만 '살짝만 뿌려도 하루 종일 간다'는 의견과 '발향이 오래가지 않는다'는 의견이 함께 있습니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "무신사",
+     "url": "https://www.musinsa.com/products/4388018",
+     "type": "store",
+     "verified": true,
+     "note": "50ml 39,900원(정가 49,900원). 2026-12-17 확인."
+    },
+    {
+     "label": "쿠팡",
+     "url": "https://www.coupang.com/np/search?q=%EB%AC%B4%EC%8B%A0%EC%82%AC%20%EC%8A%A4%ED%83%A0%EB%8B%A4%EB%93%9C%20%EC%8A%A4%EB%AA%A8%ED%81%AC%20%EC%98%A4%EC%9A%B0%EB%93%9C",
+     "type": "search",
+     "verified": false,
+     "note": "검색 주소만 구성(가격·평점 미확인)"
+    }
+   ],
+   "overall": {
+    "score": 4.7,
+    "scale": 5,
+    "basis": "확인된 출처 평점 단순 평균(무신사 구매 후기)",
+    "sourcesUsed": [
+     "무신사"
+    ],
+    "totalCount": 2621
+   },
+   "budget": 1,
+   "priceBand": "3만~5만 원대(50ml)",
+   "moods": [
+    "warm",
+    "intense"
+   ],
+   "weight": "heavy",
+   "occ": [
+    "daily",
+    "date",
+    "special"
+   ],
+   "avoid": [],
+   "feeling": "연기와 향신료가 스치는 검은 나무 향. 겨울 저녁 코트 안쪽에서 올라오는 온도가 분명한 향입니다.",
+   "moment": "겨울 저녁, 단단하게 남고 싶은 날",
+   "longNote": "은은하게 오래 남아요 — 뿌린 뒤 5~6시간",
+   "q": "무신사 스탠다드 스모크 오우드",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "woody",
+    "strong"
+   ],
+   "ageGroups": [
+    "20대 후반~30대",
+    "40대+"
+   ],
+   "occupations": [
+    "오피스·직장인",
+    "크리에이티브·자유직"
+   ],
+   "seasonTags": [
+    "fall",
+    "winter"
+   ],
+   "seasonText": "가을 · 겨울 중심",
+   "dayNightTags": [
+    "night"
+   ],
+   "styleText": "블랙 코트 · 레더 재킷 · 무채색 니트",
+   "overallScore": 4.7,
+   "imageWidth": 900,
+   "imageHeight": 900
+  },
+  {
+   "id": "musinsa-aftershower",
+   "brand": "MUSINSA STANDARD",
+   "name": "AFTER SHOWER",
+   "nameKo": "무신사 스탠다드 애프터 샤워",
+   "alias": "THE WARM STEAM",
+   "concentration": "오 드 퍼퓸(EDP)",
+   "gender": "unisex",
+   "family": "아로마틱 우디 · 머스크",
+   "launched": 2024,
+   "image": "assets/perfumes/musinsa-aftershower.jpg",
+   "imageSource": "무신사 공식 상품 이미지(MUSINSA STANDARD BEAUTY 애프터 샤워 EDP 50ml, musinsa.com · 2026-12-17 확인)",
+   "sizes": [
+    "50ml"
+   ],
+   "priceLines": [
+    "50ml · 정가 49,900원 / 무신사단독 20% 39,900원 (무신사, 2026-12-17 확인)"
+   ],
+   "price": "3만~5만 원대",
+   "priceKrw": "50ml 39,900원(정가 49,900원)",
+   "priceNote": "무신사단독 20% 할인가 기준.",
+   "longevity": "4~6시간 — 무신사 스탠다드 라인 안에서는 긴 편이라는 평이 많음",
+   "longevityBasis": "무신사 후기(지속력 '보통' 다수)와 향 리뷰 블로그(미르 중심의 아로마 향, '무신사 스탠다드 중 괜찮은 편')를 종합. 개인차 큼.",
+   "sillage": "은은함 — 몸 가까이에서 수증기처럼 퍼지는 정도",
+   "notes": "베르가못 · 레몬 · 만다린 / 워터리 · 오리스 · 헤디온 · 미르 / 벤조인 · 시더우드 · 과이악우드 · 화이트머스크",
+   "notesPyramid": {
+    "top": "베르가못 · 레몬 · 만다린",
+    "middle": "워터리 · 오리스 · 헤디온 · 미르",
+    "base": "벤조인 · 시더우드 · 과이악우드 · 화이트머스크"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 베르가못·레몬의 밝은 시트러스가 물기를 머금은 채 올라옵니다.",
+    "30분 뒤: 미르(몰약)의 짙은 꽃·허브 향이 중심을 잡고, 오리스가 부드러운 파우더리를 더합니다.",
+    "남는 잔향(3시간~): 벤조인과 시더우드, 화이트머스크가 비누처럼 깨끗하게 남습니다."
+   ],
+   "season": "봄 · 여름 · 초가을, 사계절 무난",
+   "dayNight": "낮 위주",
+   "style": "셔츠 · 코튼 티 · 갓 샤워한 듯한 무향 룩",
+   "likes": [
+    "비누처럼 깨끗하면서도 따뜻한 수증기 느낌의 향을 찾는 분",
+    "향이 세게 튀지 않아 사무실·학교에서도 부담 없는 향이 필요한 분"
+   ],
+   "cautions": [
+    "'샤워 직후의 청량함'을 기대하면 다릅니다. 실제로는 따뜻한 목욕 뒤의 수증기·미르 계열입니다.",
+    "무신사 스탠다드 라인 중에서는 오래 가는 편이지만, 니치 향수 기준으로는 은은하고 짧습니다."
+   ],
+   "ratings": [
+    {
+     "site": "무신사",
+     "score": 4.8,
+     "count": 3256,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://www.musinsa.com/products/4388016",
+     "verified": true,
+     "note": "2026-12-17 확인. 후기 3,256건."
+    }
+   ],
+   "reviewSummary": [
+    "'샤워하고 나온 듯 깨끗하다'는 평가가 가장 많고, 무신사 스탠다드 향수 중 지속력이 괜찮다는 후기가 반복됩니다.",
+    "은은해서 세일이나 선물용으로 무난하다는 반응이 많습니다.",
+    "강한 존재감을 원하면 아쉽다는 의견도 있습니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "무신사",
+     "url": "https://www.musinsa.com/products/4388016",
+     "type": "store",
+     "verified": true,
+     "note": "50ml 39,900원(정가 49,900원). 2026-12-17 확인."
+    },
+    {
+     "label": "쿠팡",
+     "url": "https://www.coupang.com/np/search?q=%EB%AC%B4%EC%8B%A0%EC%82%AC%20%EC%95%A0%ED%94%84%ED%84%B0%20%EC%83%A4%EC%9B%8C%20%ED%96%A5%EC%88%98",
+     "type": "search",
+     "verified": false,
+     "note": "검색 주소만 구성(가격·평점 미확인)"
+    }
+   ],
+   "overall": {
+    "score": 4.8,
+    "scale": 5,
+    "basis": "확인된 출처 평점 단순 평균(무신사 구매 후기)",
+    "sourcesUsed": [
+     "무신사"
+    ],
+    "totalCount": 3256
+   },
+   "budget": 1,
+   "priceBand": "3만~5만 원대(50ml)",
+   "moods": [
+    "clean",
+    "calm"
+   ],
+   "weight": "light",
+   "occ": [
+    "daily",
+    "work"
+   ],
+   "avoid": [],
+   "feeling": "따뜻한 물로 목욕한 뒤 수건에 남은 수증기. 비누처럼 깨끗한데 온기가 있는 향입니다.",
+   "moment": "매일, 학교와 사무실",
+   "longNote": "은은하게 4~6시간",
+   "q": "무신사 스탠다드 애프터 샤워",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "fresh"
+   ],
+   "ageGroups": [
+    "20대 초반",
+    "20대 후반~30대"
+   ],
+   "occupations": [
+    "오피스·직장인",
+    "학생·캠퍼스"
+   ],
+   "seasonTags": [
+    "spring",
+    "summer",
+    "all"
+   ],
+   "seasonText": "봄 · 여름 · 초가을, 사계절 무난",
+   "dayNightTags": [
+    "day"
+   ],
+   "styleText": "셔츠 · 코튼 티 · 갓 샤워한 듯한 무향 룩",
+   "overallScore": 4.8,
+   "imageWidth": 900,
+   "imageHeight": 900
+  },
+  {
+   "id": "musinsa-cocomo",
+   "brand": "MUSINSA STANDARD",
+   "name": "KOKOMO",
+   "nameKo": "무신사 스탠다드 코코모",
+   "alias": "THE CREAMY FIG",
+   "concentration": "오 드 퍼퓸(EDP)",
+   "gender": "unisex",
+   "family": "오리엔탈 플로럴",
+   "launched": 2025,
+   "image": "assets/perfumes/musinsa-cocomo.jpg",
+   "imageSource": "무신사 공식 상품 이미지(MUSINSA STANDARD BEAUTY 코코모 EDP 50ml, musinsa.com · 2026-12-17 확인)",
+   "sizes": [
+    "50ml"
+   ],
+   "priceLines": [
+    "50ml · 정가 49,900원 / 무신사단독 20% 39,900원 (무신사, 2026-12-17 확인)"
+   ],
+   "price": "3만~5만 원대",
+   "priceKrw": "50ml 39,900원(정가 49,900원)",
+   "priceNote": "무신사단독 20% 할인가 기준.",
+   "longevity": "4~6시간 — 코코넛·통카의 달콤한 잔향이 남는 편",
+   "longevityBasis": "무신사 후기(지속력 '보통' 다수, '잔향 오래 간다'는 의견 일부)와 향 리뷰 블로그(발향은 얌전, 지속력은 아쉬워 자주 뿌리게 된다)를 종합.",
+   "sillage": "은은함 — 뿌린 주위에 머무는 정도",
+   "notes": "베르가못 · 올리바넘 · 네롤리 / 아몬드 · 코코넛 워터 · 워터리 · 오렌지 블라썸 · 헬리오트로프 / 미르 · 샌달우드 · 라브다넘 · 통카빈 · 머스크",
+   "notesPyramid": {
+    "top": "베르가못 · 올리바넘 · 네롤리",
+    "middle": "아몬드 · 코코넛 워터 · 워터리 · 오렌지 블라썸 · 헬리오트로프",
+    "base": "미르 · 샌달우드 · 라브다넘 · 통카빈 · 머스크"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 스카치 캔디처럼 캐러멜·버터가 섞인 달콤함이 먼저 옵니다.",
+    "30분 뒤: 코코넛 워터와 오렌지 블라썸, 헬리오트로프의 파우더리한 꽃이 겹칩니다.",
+    "남는 잔향(3시간~): 통카빈·샌달우드의 달콤한 나무와 머스크가 포근하게 남습니다."
+   ],
+   "season": "봄 · 가을 · 초겨울",
+   "dayNight": "낮·밤 모두",
+   "style": "니트 · 베이지 팬츠 · 부드러운 톤",
+   "likes": [
+    "'도손' 같은 무화과·코코넛 계열의 크리미한 향을 4만 원 안쪽으로 찾는 분",
+    "달콤하지만 파우더리하게 정리되는 포근한 향을 좋아하는 분"
+   ],
+   "cautions": [
+    "한여름에는 무겁게 느껴질 수 있습니다.",
+    "지속력이 짧다는 후기가 있어 자주 덧뿌려야 합니다. 직사광선·고온에 두면 향이 변한다는 후기도 있습니다."
+   ],
+   "ratings": [
+    {
+     "site": "무신사",
+     "score": 4.8,
+     "count": 1196,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://www.musinsa.com/products/4388017",
+     "verified": true,
+     "note": "2026-12-17 확인. 후기 1,196건."
+    },
+    {
+     "site": "Fragrantica(한국판)",
+     "score": 3.83,
+     "count": 6,
+     "unit": "표",
+     "scale": 5,
+     "url": "https://www.fragrantica.kr/perfumes/Musinsa-Standard/Kokomo-138962.html",
+     "verified": true,
+     "note": "2026-12-17 확인. 표본 6개로 적음."
+    }
+   ],
+   "reviewSummary": [
+    "'이 가격에 코코넛·무화과 계열이 이 정도면 만족'이라는 평가가 중심입니다.",
+    "달콤함이 진하고 잔향이 오래 간다는 후기와, 지속력이 짧아 아쉽다는 후기가 함께 있습니다.",
+    "향수 색이 변하거나 햇빛·온도에 민감하다는 주의 후기가 있습니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "무신사",
+     "url": "https://www.musinsa.com/products/4388017",
+     "type": "store",
+     "verified": true,
+     "note": "50ml 39,900원(정가 49,900원). 2026-12-17 확인."
+    },
+    {
+     "label": "쿠팡",
+     "url": "https://www.coupang.com/np/search?q=%EB%AC%B4%EC%8B%A0%EC%82%AC%20%EC%BD%94%EC%BD%94%EB%AA%A8%20%ED%96%A5%EC%88%98",
+     "type": "search",
+     "verified": false,
+     "note": "검색 주소만 구성(가격·평점 미확인)"
+    }
+   ],
+   "overall": {
+    "score": 4.32,
+    "scale": 5,
+    "basis": "확인된 출처 평점 단순 평균(무신사·Fragrantica 한국판)",
+    "sourcesUsed": [
+     "무신사",
+     "Fragrantica(한국판)"
+    ],
+    "totalCount": 1202
+   },
+   "budget": 1,
+   "priceBand": "3만~5만 원대(50ml)",
+   "moods": [
+    "romantic",
+    "warm"
+   ],
+   "weight": "balanced",
+   "occ": [
+    "daily",
+    "date"
+   ],
+   "avoid": [],
+   "feeling": "캐러멜과 코코넛이 녹은 크림 같은 달콤함. 파우더리하게 정리되어 포근함이 오래 남습니다.",
+   "moment": "봄·가을 외출, 다정한 저녁",
+   "longNote": "은은하게 4~6시간",
+   "q": "무신사 스탠다드 코코모",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "sweet",
+    "powdery"
+   ],
+   "ageGroups": [
+    "20대 초반",
+    "20대 후반~30대"
+   ],
+   "occupations": [
+    "학생·캠퍼스",
+    "크리에이티브·자유직"
+   ],
+   "seasonTags": [
+    "spring",
+    "fall",
+    "winter"
+   ],
+   "seasonText": "봄 · 가을 · 초겨울",
+   "dayNightTags": [
+    "day",
+    "night"
+   ],
+   "styleText": "니트 · 베이지 팬츠 · 부드러운 톤",
+   "overallScore": 4.32,
+   "imageWidth": 900,
+   "imageHeight": 900
+  },
+  {
+   "id": "zara-seoul",
+   "brand": "ZARA",
+   "name": "SEOUL 532-8 SINSA DONG GANGNAM-GU",
+   "nameKo": "자라 서울 532-8 신사동 강남구",
+   "alias": "THE CITY FRESHIE",
+   "concentration": "오 드 뚜왈렛(EDT)",
+   "gender": "unisex",
+   "family": "아로마틱 시트러스 · 아쿠아틱",
+   "launched": 2015,
+   "image": "assets/perfumes/zara-seoul.jpg",
+   "imageSource": "Fragrantica 공식 보틀 이미지(fimgs.net 375x500 · 2026-12-17 확인)",
+   "sizes": [
+    "100ml"
+   ],
+   "priceLines": [
+    "100ml · 병당 18,950원 (2병 세트 37,900원, 자라 코리아 2026-06 기준)",
+    "100ml · 37,100원 (G마켓 리셀러, 2026-12-17 확인)"
+   ],
+   "price": "2만 원대",
+   "priceKrw": "100ml 병당 18,950~37,100원",
+   "priceNote": "자라는 가격·구성이 자주 바뀌고 '서울+서울 썸머' 같은 2병 세트로만 파는 경우가 있습니다. 구매 전 공식몰·매장 확인 필요.",
+   "longevity": "3~5시간 — EDT답게 짧은 편, 덧뿌리면 6시간 안팎",
+   "longevityBasis": "Fragrantica 리뷰에서 '1~2시간 발향 후 스킨 센트', '덧뿌리면 5시간' 등 체감 시간대를 범위로 정리(개인차 큼).",
+   "sillage": "중간 — 처음 30분~1시간은 또렷하게, 이후 은은하게",
+   "notes": "탠저린 · 넛멕 / 씨 노트 · 라벤더 / 앰버",
+   "notesPyramid": {
+    "top": "탠저린 · 넛멕",
+    "middle": "씨 노트 · 라벤더",
+    "base": "앰버"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 탠저린의 달콤한 시트러스와 넛멕의 알싸함이 함께 터집니다.",
+    "30분 뒤: 바다 소금기 같은 씨 노트와 라벤더가 깨끗하게 정리됩니다.",
+    "남는 잔향(2시간~): 앰버의 부드러운 단내가 피부에 붙습니다."
+   ],
+   "season": "봄 · 여름",
+   "dayNight": "낮 위주 · 운동·출퇴근",
+   "style": "반팔 티 · 데님 · 운동복",
+   "likes": [
+    "'파코라반 인빅투스' 계열의 달콤한 아쿠아틱을 2만 원대로 쓰고 싶은 분",
+    "향은 좋지만 비싼 향수를 아끼고 싶어 막 뿌릴 데일리 향이 필요한 분"
+   ],
+   "cautions": [
+    "지속력이 짧아 하루에 여러 번 덧뿌려야 합니다.",
+    "달콤한 합성 느낌이 강해, 자연스러운 향을 원하면 다르게 느껴질 수 있습니다."
+   ],
+   "ratings": [
+    {
+     "site": "Fragrantica",
+     "score": 4.0,
+     "count": 1063,
+     "unit": "표",
+     "scale": 5,
+     "url": "https://www.fragrantica.com/perfume/Zara/Zara-Seoul-532-8-Sinsa-Dong-Gangnam-Gu-39163.html",
+     "verified": true,
+     "note": "2026-12-17 확인. 리뷰 94건."
+    }
+   ],
+   "reviewSummary": [
+    "'가격 대비 최고'라는 평이 다수. 인빅투스와 비슷하지만 더 산뜻하고 덜 달다는 의견이 많습니다.",
+    "지속력·발향이 약해 10번 이상 덧뿌린다는 후기가 반복됩니다.",
+    "사무실·운동·장보기 같은 가벼운 자리에 적합하다는 평가가 중심입니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "자라 공식몰",
+     "url": "https://www.zara.com/kr/",
+     "type": "store",
+     "verified": false,
+     "note": "공식몰에서 '서울' 검색. 재고·가격은 수시 변동(미확인)."
+    },
+    {
+     "label": "G마켓",
+     "url": "https://item.gmarket.co.kr/Item?goodsCode=4902319609",
+     "type": "store",
+     "verified": true,
+     "note": "100ml 37,100원(리셀러). 2026-12-17 확인."
+    }
+   ],
+   "overall": {
+    "score": 4.0,
+    "scale": 5,
+    "basis": "확인된 출처 평점 단순 평균(Fragrantica)",
+    "sourcesUsed": [
+     "Fragrantica"
+    ],
+    "totalCount": 1063
+   },
+   "budget": 1,
+   "priceBand": "2만 원대(100ml)",
+   "moods": [
+    "fresh",
+    "clean"
+   ],
+   "weight": "light",
+   "occ": [
+    "daily",
+    "work"
+   ],
+   "avoid": [],
+   "feeling": "탠저린과 바다 소금기가 섞인 가벼운 아쿠아틱. 여름 아침에 막 뿌리기 좋은 향입니다.",
+   "moment": "여름 낮, 운동과 출퇴근",
+   "longNote": "짧게 3~5시간 — 덧뿌리기 전제",
+   "q": "자라 서울 향수",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "fresh",
+    "common"
+   ],
+   "ageGroups": [
+    "20대 초반",
+    "20대 후반~30대"
+   ],
+   "occupations": [
+    "학생·캠퍼스",
+    "오피스·직장인"
+   ],
+   "seasonTags": [
+    "spring",
+    "summer"
+   ],
+   "seasonText": "봄 · 여름",
+   "dayNightTags": [
+    "day"
+   ],
+   "styleText": "반팔 티 · 데님 · 운동복",
+   "overallScore": 4.0,
+   "imageWidth": 375,
+   "imageHeight": 500
+  },
+  {
+   "id": "zara-lisboa",
+   "brand": "ZARA",
+   "name": "LISBOA COLOMBO AVENIDA DO COLEGIO MILITAR",
+   "nameKo": "자라 리스보아 콜롬보 아베니다 두 콜레지우 밀리타르",
+   "alias": "THE CALM CITRUS",
+   "concentration": "오 드 뚜왈렛(EDT)",
+   "gender": "unisex",
+   "family": "우디 아로마틱 · 시트러스",
+   "launched": 2015,
+   "image": "assets/perfumes/zara-lisboa.jpg",
+   "imageSource": "Fragrantica 공식 보틀 이미지(fimgs.net 375x500 · 2026-12-17 확인)",
+   "sizes": [
+    "75ml",
+    "100ml"
+   ],
+   "priceLines": [
+    "100ml · 정가 22,000원 (자라 코리아 등록가, 2026-09 확인)",
+    "100ml · 서울과 2병 세트 37,900원 (자라 코리아, 2026-06 기준)"
+   ],
+   "price": "2만 원대",
+   "priceKrw": "100ml 22,000원 전후",
+   "priceNote": "자라는 가격·구성이 자주 바뀌고 2병 세트로만 파는 경우가 있습니다. 구매 전 공식몰·매장 확인 필요.",
+   "longevity": "3~5시간 — 시트러스가 먼저 사라지고 우디 잔향이 남음",
+   "longevityBasis": "Fragrantica 리뷰에서 '30분~1시간 발향, 3시간 이후 스킨 센트'가 반복. 제품 박스·병 표기에 따라 체감 차이가 크다는 후기도 있음.",
+   "sillage": "중간 — 처음 1시간 또렷하고 이후 은은하게",
+   "notes": "레몬 · 그레이프프루트 · 오렌지 / 자스민 / 우디 노트",
+   "notesPyramid": {
+    "top": "레몬 · 그레이프프루트 · 오렌지",
+    "middle": "자스민",
+    "base": "우디 노트"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 레몬·자몽·오렌지가 한꺼번에 터지는 밝은 시트러스.",
+    "30분 뒤: 자스민의 꽃 향이 시트러스 사이로 올라옵니다.",
+    "남는 잔향(2시간~): 마른 우디와 옅은 머스크가 깨끗하게 남습니다."
+   ],
+   "season": "늦봄 · 여름 · 초가을",
+   "dayNight": "낮 위주",
+   "style": "셔츠 · 치노 · 깔끔한 여름 옷",
+   "likes": [
+    "'아쿠아 디 지오' 계열의 깨끗한 시트러스를 2만 원대로 쓰고 싶은 분",
+    "호불호가 적은 무난한 데일리 향이 필요한 분"
+   ],
+   "cautions": [
+    "지속력이 짧아 덧뿌리가 필요합니다. 겨울에는 거의 남지 않습니다.",
+    "자스민이 강해 여성스럽게 느껴질 수 있다는 후기가 있습니다."
+   ],
+   "ratings": [
+    {
+     "site": "Fragrantica",
+     "score": 4.08,
+     "count": 653,
+     "unit": "표",
+     "scale": 5,
+     "url": "https://www.fragrantica.com/perfume/Zara/Zara-Lisboa-Colombo-Avenida-do-Colegio-Militar-39162.html",
+     "verified": true,
+     "note": "2026-12-17 확인. 리뷰 63건."
+    },
+    {
+     "site": "파르푸모",
+     "score": 3.65,
+     "count": 148,
+     "unit": "표",
+     "scale": 5,
+     "url": "https://www.parfumo.com/Perfumes/Zara/Lisboa",
+     "verified": true,
+     "note": "7.3/10을 5점 환산. 2026-12-17 확인."
+    }
+   ],
+   "reviewSummary": [
+    "아쿠아 디 지오·베르사체 뿌르 옴므와 비슷한 깨끗한 시트러스라는 평가가 많습니다.",
+    "가격 대비 만족도가 높고, 차에 두고 쓰는 데일리로 좋다는 후기가 반복됩니다.",
+    "지속력이 약하고 첫 30분이 합성처럼 느껴질 수 있다는 지적이 있습니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "자라 공식몰",
+     "url": "https://www.zara.com/kr/",
+     "type": "store",
+     "verified": false,
+     "note": "공식몰에서 '리스보아' 검색. 재고·가격은 수시 변동(미확인)."
+    },
+    {
+     "label": "언니의파우치",
+     "url": "https://unpa.me/products/333139-lisboa-eau-de-toilette",
+     "type": "info",
+     "verified": true,
+     "note": "100ml 정가 22,000원·평점 4.0(리뷰 2). 2026-09 확인."
+    }
+   ],
+   "overall": {
+    "score": 3.87,
+    "scale": 5,
+    "basis": "확인된 출처 평점 단순 평균(Fragrantica·파르푸모)",
+    "sourcesUsed": [
+     "Fragrantica",
+     "파르푸모"
+    ],
+    "totalCount": 801
+   },
+   "budget": 1,
+   "priceBand": "2만 원대(100ml)",
+   "moods": [
+    "fresh",
+    "clean"
+   ],
+   "weight": "light",
+   "occ": [
+    "daily",
+    "work"
+   ],
+   "avoid": [],
+   "feeling": "레몬과 자스민이 섞인 깨끗한 시트러스. 여름 셔츠 칼라에 남는 마른 나무 향입니다.",
+   "moment": "여름 낮, 매일의 외출",
+   "longNote": "짧게 3~5시간 — 덧뿌리기 전제",
+   "q": "자라 리스보아 향수",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "fresh",
+    "common"
+   ],
+   "ageGroups": [
+    "20대 초반",
+    "20대 후반~30대"
+   ],
+   "occupations": [
+    "오피스·직장인",
+    "학생·캠퍼스"
+   ],
+   "seasonTags": [
+    "spring",
+    "summer"
+   ],
+   "seasonText": "늦봄 · 여름 · 초가을",
+   "dayNightTags": [
+    "day"
+   ],
+   "styleText": "셔츠 · 치노 · 깔끔한 여름 옷",
+   "overallScore": 3.87,
+   "imageWidth": 375,
+   "imageHeight": 500
+  },
+  {
+   "id": "zara-richwarm",
+   "brand": "ZARA",
+   "name": "TOBACCO COLLECTION RICH WARM ADDICTIVE",
+   "nameKo": "자라 토바코 컬렉션 리치 웜 어딕티브",
+   "alias": "THE WARM HONEY",
+   "concentration": "오 드 뚜왈렛(EDT)",
+   "gender": "unisex",
+   "family": "구르망 · 우디",
+   "launched": 2016,
+   "image": "assets/perfumes/zara-richwarm.jpg",
+   "imageSource": "Fragrantica 공식 보틀 이미지(fimgs.net 375x500 · 2026-12-17 확인)",
+   "sizes": [
+    "100ml"
+   ],
+   "priceLines": [
+    "100ml · 토바코 인텐스 다크 익스클루시브와 2병 세트 45,900원 (자라 공식몰, 2026-11-02 기준)",
+    "100ml · 43,400원 (크로켓, 해외배송가)"
+   ],
+   "price": "2만~4만 원대",
+   "priceKrw": "100ml 43,400~45,900원(2병 세트 기준 병당 2만 원대)",
+   "priceNote": "국내 공식몰에서는 단품 없이 2병 세트로만 판매되는 경우가 있습니다.",
+   "longevity": "5~7시간 — 꿀·통카의 달콤한 잔향이 길게 남음",
+   "longevityBasis": "Fragrantica 리뷰에서 '6~8시간', '2시간 만에 사라진다'가 갈리지만 '오래 간다'는 쪽이 다수. EDT 중에서는 긴 편.",
+   "sillage": "중간 — 반경 한 걸음까지, 달콤한 잔향이 옷에 남음",
+   "notes": "꿀 · 코코넛 · 토바코 · 샌달우드 · 시더우드",
+   "notesPyramid": {
+    "top": "꿀 · 코코넛",
+    "middle": "토바코 · 샌달우드",
+    "base": "시더우드 · 바닐라 계열 단내"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 꿀과 코코넛이 섞인 달콤한 단내가 먼저 옵니다.",
+    "30분 뒤: 담뱃잎의 마른 향과 샌달우드가 달콤함을 받쳐줍니다.",
+    "남는 잔향(3시간~): 시더우드와 통카의 포근한 단내가 옷에 남습니다."
+   ],
+   "season": "가을 · 겨울",
+   "dayNight": "밤 위주 · 겨울 데이트",
+   "style": "코트 · 목도리 · 다크 톤 니트",
+   "likes": [
+    "'톰포드 토바코 바닐' 계열의 달콤한 담배 향을 2만~4만 원대로 맛보고 싶은 분",
+    "겨울 저녁에 포근하게 남는 향을 원하는 분"
+   ],
+   "cautions": [
+    "달콤함이 강해 사무실·여름에는 과하게 느껴질 수 있습니다.",
+    "2025년 리뉴얼 판은 꿀 노트가 빠졌다는 후기가 있어, 예전 병과 향이 다를 수 있습니다."
+   ],
+   "ratings": [
+    {
+     "site": "Fragrantica",
+     "score": 4.25,
+     "count": 3199,
+     "unit": "표",
+     "scale": 5,
+     "url": "https://www.fragrantica.com/perfume/Zara/Tobacco-Collection-Rich-Warm-Addictive-40449.html",
+     "verified": true,
+     "note": "2026-12-17 확인. 리뷰 370건."
+    }
+   ],
+   "reviewSummary": [
+    "'이 가격에 이 정도 구르망은 없다'는 평가가 중심. 토바코 바닐·히어로와 비교되며 가성비가 강조됩니다.",
+    "꿀·코코넛의 달콤함이 주인공이고 담배 향은 배경이라는 의견이 많습니다.",
+    "지속력이 짧다(2시간)는 후기와 6~8시간 간다는 후기가 갈립니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "자라 공식몰",
+     "url": "https://www.zara.com/kr/",
+     "type": "store",
+     "verified": false,
+     "note": "공식몰에서 '리치 웜 어딕티브' 검색. 단품 재고는 수시 변동(미확인)."
+    },
+    {
+     "label": "크로켓",
+     "url": "https://web.croket.co.kr/seller/product/673741f25373b3d22386a059",
+     "type": "store",
+     "verified": true,
+     "note": "100ml 43,400원(해외배송). 2026-12-17 확인."
+    }
+   ],
+   "overall": {
+    "score": 4.25,
+    "scale": 5,
+    "basis": "확인된 출처 평점 단순 평균(Fragrantica)",
+    "sourcesUsed": [
+     "Fragrantica"
+    ],
+    "totalCount": 3199
+   },
+   "budget": 1,
+   "priceBand": "2만~4만 원대(100ml)",
+   "moods": [
+    "warm",
+    "intense"
+   ],
+   "weight": "heavy",
+   "occ": [
+    "date",
+    "special"
+   ],
+   "avoid": [],
+   "feeling": "꿀과 코코넛을 적신 담뱃잎. 겨울 코트 안쪽에서 달콤하게 올라오는 온기입니다.",
+   "moment": "겨울 저녁, 가까이 앉는 자리",
+   "longNote": "달콤하게 오래 5~7시간",
+   "q": "자라 리치 웜 어딕티브",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "sweet"
+   ],
+   "ageGroups": [
+    "20대 후반~30대",
+    "40대+"
+   ],
+   "occupations": [
+    "오피스·직장인",
+    "미팅·영업"
+   ],
+   "seasonTags": [
+    "fall",
+    "winter"
+   ],
+   "seasonText": "가을 · 겨울",
+   "dayNightTags": [
+    "night"
+   ],
+   "styleText": "코트 · 목도리 · 다크 톤 니트",
+   "overallScore": 4.25,
+   "imageWidth": 375,
+   "imageHeight": 500
   }
  ]
 }
