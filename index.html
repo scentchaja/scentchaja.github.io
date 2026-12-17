@@ -9,6 +9,8 @@
 <meta property="og:description" content="향수 이름 없이, 분위기로 향을 찾는 30초. 106종의 실측 데이터에서 나의 향수를 찾아보세요." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://scentchaja.github.io/" />
+<meta property="og:image" content="https://scentchaja.github.io/assets/hero.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -778,7 +780,7 @@
       if (state.job && p.occupations.indexOf(state.job) < 0) misses++;
       if (p.traits.some(function(t){ return state.traits.indexOf(t) >= 0; })) misses++;
 
-      return {p:p, raw:s, bad:misses, score:s - misses * 400, fit:pct((s + 46) / 206 * 100)};
+      return {p:p, raw:s, bad:misses, score:s - misses * 400, fit:pct((s - misses * 70 + 46) / 206 * 100)};
     });
 
     scored.sort(function(a, b){
@@ -1116,6 +1118,8 @@
     closeModal();
     if (modalSource === 'archive') {
       document.getElementById('archive').scrollIntoView({behavior:'smooth'});
+    } else if (modalSource === 'journal') {
+      document.getElementById('journal').scrollIntoView({behavior:'smooth'});
     } else {
       document.getElementById('result').scrollIntoView({behavior:'smooth'});
     }
@@ -1298,8 +1302,8 @@
     btn.addEventListener('click', function(){
       var a = ARTICLES[Number(btn.dataset.article)];
       if (!a) return;
-      modalSource = 'result';
-      modalBack.textContent = document.querySelector('.modal').hidden ? '추천 결과로 돌아가기' : '추천 결과로 돌아가기';
+      modalSource = 'journal';
+      modalBack.textContent = '읽던 자리로 돌아가기';
       modalBody.innerHTML = '<article class="m-article">'
         + '<p class="eyebrow">JOURNAL · ' + a.num + '</p>'
         + '<h3 id="modalTitle">' + a.title + '</h3>'
@@ -1329,6 +1333,9 @@
         + '</button>';
     }).join('');
     $('archiveCount').textContent = list.length + ' BOTTLES' + (q ? ' · SEARCH “' + filter + '”' : '');
+    if (!list.length) {
+      grid.innerHTML = '<p class="archive-sub" style="grid-column:1/-1;padding:40px 0">해당하는 향수가 없습니다. 브랜드 이름이나 영문 향수명으로 다시 찾아보세요.</p>';
+    }
   }
 
   document.getElementById('archiveGrid').addEventListener('click', function(e){
