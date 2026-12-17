@@ -549,6 +549,7 @@
   'use strict';
 
   /* ---------------- 상태 ---------------- */
+  var ASSET_V = '?v=20261217b';   /* 보틀 이미지 교체 시 올리면 캐시가 갱신됩니다 */
   var PERFUMES = [];
   var READY = false;
   var state = {
@@ -868,7 +869,7 @@
     if (!p.image) {
       return '<span class="bottle__empty">Bottle<br>image<br>preparing</span>';
     }
-    return '<img src="' + esc(p.image) + '" alt="' + esc(p.brand + ' ' + p.name) + ' 보틀 이미지"' + (lazy ? ' loading="lazy"' : '') + ' />';
+    return '<img src="' + esc(p.image) + ASSET_V + '" alt="' + esc(p.brand + ' ' + p.name) + ' 보틀 이미지"' + (lazy ? ' loading="lazy"' : '') + ' />';
   }
 
   /* ---------------- 추천 로직 ---------------- */
