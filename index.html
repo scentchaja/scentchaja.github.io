@@ -1,0 +1,1378 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>SCENTCHAJA · 센차자 — 나의 향수 찾기</title>
+<meta name="description" content="SCENTCHAJA(센차자) — 향수 이름을 몰라도 괜찮아요. 네 가지 질문으로 106종의 향수 중 당신의 분위기에 맞는 향을 찾아드립니다. 실측 평점·지속력·호불호까지." />
+<meta property="og:title" content="SCENTCHAJA · 센차자 — 나의 향수 찾기" />
+<meta property="og:description" content="향수 이름 없이, 분위기로 향을 찾는 30초. 106종의 실측 데이터에서 나의 향수를 찾아보세요." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://scentchaja.github.io/" />
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Cormorant+Garamond:wght@300;400;500&family=Noto+Serif+KR:wght@300;400;500&family=Inter:wght@300;400;700&family=Noto+Sans+KR:wght@300;400;700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#FFFFFF;
+    --ink:#000000;
+    --muted:#777777;
+    --paper:#F7F5F0;
+    --line:#E5E5E5;
+    --line-strong:#111111;
+    --alert:#B00000;
+    --serif:'Bodoni Moda','Noto Serif KR',Georgia,serif;
+    --display:'Cormorant Garamond','Noto Serif KR',Georgia,serif;
+    --sans:'Inter','Noto Sans KR',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+    --pad:clamp(20px,3vw,40px);
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth; scroll-padding-top:70px; -webkit-text-size-adjust:100%;}
+  body{background:var(--bg); color:var(--ink); font-family:var(--sans); font-weight:300; font-size:14px; line-height:1.7; letter-spacing:.01em; -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility; overflow-x:hidden;}
+  img{display:block; max-width:100%;}
+  a{color:inherit; text-decoration:none;}
+  button{font:inherit; color:inherit; background:none; border:0; cursor:pointer; text-align:left;}
+  [hidden]{display:none !important;}
+  :focus-visible{outline:1px solid #000; outline-offset:4px;}
+  ::selection{background:#000; color:#fff;}
+  .wrap{max-width:1495px; margin:0 auto; padding-left:var(--pad); padding-right:var(--pad);}
+  .eyebrow{font-size:11px; font-weight:700; letter-spacing:4px; text-transform:uppercase; line-height:1.5;}
+  .hair{border:0; border-top:1px solid var(--line); margin:22px 0;}
+
+  /* ============ HEADER ============ */
+  .site-head{position:fixed; top:0; left:0; right:0; z-index:60; background:rgba(255,255,255,.93); -webkit-backdrop-filter:saturate(180%) blur(12px); backdrop-filter:saturate(180%) blur(12px); color:#000; border-bottom:1px solid var(--line);}
+  .head-inner{max-width:1495px; margin:0 auto; padding:0 var(--pad); height:68px; display:flex; align-items:center; justify-content:space-between; gap:16px;}
+  .brand{display:inline-flex; align-items:baseline; gap:9px; font-family:var(--serif); font-size:21px; font-weight:500; letter-spacing:4px; text-transform:uppercase; line-height:1;}
+  .brand__ko{font-family:var(--sans); font-size:11px; font-weight:400; letter-spacing:.2em; color:#6B655C;}
+  .nav{display:flex; align-items:center; gap:clamp(14px,2.2vw,32px);}
+  .nav a{font-size:12px; font-weight:300; letter-spacing:.1em; color:#111; padding:6px 0; border-bottom:1px solid transparent; transition:border-color .2s ease;}
+  .nav a:hover{border-bottom-color:currentColor;}
+  @media (max-width:720px){
+    .head-inner{height:58px;}
+    .brand{font-size:14px; letter-spacing:2px; gap:5px;}
+    .brand__ko{font-size:10px;}
+    .nav{gap:12px;}
+    .nav a{font-size:11px; letter-spacing:.04em;}
+    .nav a[href="#journal"]{display:none;}
+  }
+
+  /* ============ HERO ============ */
+  .hero{position:relative; display:flex; flex-direction:column; justify-content:center; min-height:100svh; padding:108px 0 96px; background:var(--paper); overflow:hidden;}
+  .hero__media{position:absolute; inset:0; z-index:0;}
+  .hero__media img{width:100%; height:100%; object-fit:cover; object-position:68% center;}
+  .hero__veil{position:absolute; inset:0; z-index:1; background:linear-gradient(96deg,#FFFFFF 3%,rgba(255,255,255,.94) 24%,rgba(255,255,255,.66) 42%,rgba(255,255,255,.16) 58%,rgba(255,255,255,0) 68%);}
+  .hero__inner{position:relative; z-index:2; width:100%;}
+  .hero__sub{font-size:11px; letter-spacing:.34em; color:#7A7369;}
+  .hero__title{font-family:var(--serif); font-weight:400; font-size:clamp(2.6rem,6.2vw,5.2rem); line-height:1.1; letter-spacing:-.02em; margin:20px 0 22px; color:#000; word-break:keep-all;}
+  .hero__lede{font-size:14px; font-weight:300; color:#3C3C3C; max-width:400px; line-height:1.95; margin-bottom:36px; letter-spacing:.01em; word-break:keep-all;}
+  .btn-line{display:inline-flex; align-items:center; justify-content:center; gap:10px; height:52px; padding:0 38px; border:1px solid #000; background:#fff; color:#000; font-size:12px; font-weight:400; letter-spacing:.14em; transition:background-color .25s ease, color .25s ease;}
+  .btn-line:hover{background:#000; color:#fff;}
+  .hero__note{margin-top:16px; font-size:11px; letter-spacing:.1em; color:#7A7369;}
+  .hero__foot{position:absolute; left:0; right:0; bottom:26px; z-index:2; display:flex; align-items:center; justify-content:center; gap:12px; pointer-events:none;}
+  .hero__rule{width:36px; height:1px; background:rgba(0,0,0,.3);}
+  .hero__cap{font-size:10px; letter-spacing:.22em; color:#7A7369; text-align:center; padding:0 16px;}
+  @media (max-width:620px){ .hero__foot{display:none;} }
+
+  /* ============ STATEMENT ============ */
+  .statement{padding:clamp(80px,10vw,140px) 0; border-bottom:1px solid var(--line);}
+  .statement__h{font-family:var(--serif); font-weight:400; font-size:clamp(26px,3vw,40px); line-height:1.42; margin:22px 0 24px; max-width:900px; letter-spacing:-.01em; word-break:keep-all;}
+  .statement__p{max-width:600px; font-size:13px; line-height:1.95;}
+  .statement__meta{margin-top:40px; font-size:11px; letter-spacing:3px; color:var(--muted); text-transform:uppercase;}
+
+  /* ============ SCENT TEST ============ */
+  .test-section{padding:clamp(80px,9vw,130px) 0;}
+  .test-head{max-width:640px; margin:0 auto;}
+  .test-title{font-family:var(--serif); font-weight:400; font-size:clamp(30px,4vw,46px); letter-spacing:.03em; margin:16px 0 12px; text-transform:uppercase;}
+  .test-sub{font-size:13px; color:var(--muted);}
+  .quiz{max-width:640px; margin:56px auto 0;}
+  .quiz__progress{position:relative; height:1px; background:var(--line); margin-bottom:20px;}
+  .quiz__progress span{position:absolute; left:0; top:0; bottom:0; width:25%; background:#000; transition:width .35s ease;}
+  .quiz__meta{display:flex; align-items:baseline; gap:6px; font-size:12px; letter-spacing:2px; color:var(--muted); text-transform:uppercase;}
+  #stepNum{color:#000;}
+  .quiz__tag{margin-left:auto; font-size:10px; letter-spacing:3px;}
+  .quiz.is-avoid .quiz__tag{color:var(--alert);}
+  .quiz__body{animation:stepIn .32s ease both;}
+  @keyframes stepIn{from{opacity:0; transform:translateY(8px);} to{opacity:1; transform:none;}}
+  .qtitle{font-family:var(--serif); font-weight:400; font-size:clamp(26px,3.1vw,34px); line-height:1.3; letter-spacing:-.01em; margin:26px 0 10px; word-break:keep-all;}
+  .qhint{font-size:12px; color:var(--muted); letter-spacing:.02em; margin-bottom:34px;}
+  .opts{border-top:1px solid var(--line);}
+  .opt{position:relative; display:flex; width:100%; align-items:center; justify-content:space-between; gap:16px; min-height:58px; padding:11px 4px 11px 18px; border-bottom:1px solid var(--line); transition:border-color .25s ease, background-color .25s ease;}
+  .opt::before{content:""; position:absolute; left:0; top:0; bottom:0; width:1px; background:#000; opacity:0; transition:opacity .25s ease;}
+  .opt:hover{background:#FAFAFA;}
+  .opt.selected{border-bottom-color:#000;}
+  .opt.selected::before{opacity:1;}
+  .opt__main{display:flex; flex-direction:column; gap:1px; min-width:0;}
+  .opt__row{display:flex; align-items:baseline; gap:10px;}
+  .dot{display:inline-block; width:10px; flex:none; opacity:0; transform:translateX(-4px); transition:opacity .25s ease, transform .25s ease; line-height:1;}
+  .opt.selected .dot{opacity:1; transform:translateX(0);}
+  .opt__t{font-size:15px; font-weight:300; letter-spacing:.02em;}
+  .opt.selected .opt__t{font-weight:400;}
+  .opt__s{font-size:11px; color:var(--muted); padding-left:20px; letter-spacing:.01em;}
+  .opt__arrow{font-size:14px; color:var(--muted); flex:none; transition:transform .25s ease, color .25s ease;}
+  .opt.selected .opt__arrow{color:#000; transform:translateX(3px);}
+  .aux{margin-top:40px; display:grid; gap:20px;}
+  .aux__grp{display:flex; flex-wrap:wrap; align-items:baseline; gap:8px 18px;}
+  .aux__label{width:100%; font-size:10px; letter-spacing:2.6px; color:var(--muted); text-transform:uppercase;}
+  .aux__opt{font-size:12px; color:var(--muted); padding:2px 0; border-bottom:1px solid transparent; transition:color .2s ease, border-color .2s ease;}
+  .aux__opt:hover{color:#000;}
+  .aux__opt.selected{color:#000; border-bottom-color:#000;}
+  .step-nav{display:flex; justify-content:space-between; align-items:center; margin-top:44px;}
+  .text-btn{font-size:12px; letter-spacing:.1em; color:var(--muted); padding:10px 0; border-bottom:1px solid transparent; transition:color .2s ease, border-color .2s ease;}
+  .text-btn:hover{color:#000; border-bottom-color:#000;}
+  .text-btn:disabled{opacity:.25; cursor:default;}
+  .text-btn:disabled:hover{color:var(--muted); border-bottom-color:transparent;}
+  .quiz__err{margin-top:18px; font-size:12px; color:var(--alert);}
+
+  /* ============ RESULT ============ */
+  .result{padding:clamp(80px,9vw,130px) 0 0;}
+  .result-head{max-width:900px;}
+  .result-title{font-family:var(--serif); font-weight:400; font-size:clamp(28px,3.6vw,44px); line-height:1.32; letter-spacing:-.01em; margin:18px 0 16px; word-break:keep-all;}
+  .result-sub{font-size:13px; line-height:1.95; color:#333; max-width:600px;}
+  .keywords{margin-top:20px; font-size:10px; letter-spacing:2.6px; color:var(--muted); text-transform:uppercase;}
+
+  /* 필터 */
+  .filters{margin:44px 0 0; padding:26px 0 22px; border-top:1px solid #000; border-bottom:1px solid var(--line);}
+  .filters__row{display:flex; flex-wrap:wrap; align-items:center; gap:10px 18px; padding:8px 0;}
+  .filters__label{width:100%; font-size:10px; letter-spacing:2.6px; color:var(--muted); text-transform:uppercase;}
+  @media(min-width:900px){
+    .filters__row{flex-wrap:nowrap;}
+    .filters__label{width:180px; flex:none;}
+  }
+  .chips{display:flex; flex-wrap:wrap; gap:8px;}
+  .chip{display:inline-flex; align-items:center; justify-content:center; height:38px; padding:0 15px; border:1px solid var(--line); background:#fff; color:#333; font-size:12px; letter-spacing:.03em; transition:background-color .18s ease, color .18s ease, border-color .18s ease; white-space:nowrap;}
+  .chip:hover{border-color:#000; color:#000;}
+  .chip[aria-pressed="true"]{background:#000; border-color:#000; color:#fff;}
+  .chip--alert[aria-pressed="true"]{background:var(--alert); border-color:var(--alert);}
+  @media(max-width:720px){ .chip{height:44px; padding:0 14px; font-size:12.5px;} }
+  .filters__status{margin-top:14px; font-size:11.5px; color:var(--muted); letter-spacing:.02em;}
+  .filters__status b{color:#000; font-weight:400;}
+  .owned-wrap{margin-top:6px; width:100%;}
+  .link-btn{display:inline-flex; align-items:center; gap:8px; font-size:12px; letter-spacing:.06em; padding:8px 0; border-bottom:1px solid #000; transition:opacity .2s ease;}
+  .link-btn:hover{opacity:.6;}
+  .owned-panel{display:flex; flex-wrap:wrap; gap:10px; margin-top:14px; padding:16px; background:var(--paper); border:1px solid var(--line);}
+  .owned-panel select{height:44px; min-width:220px; max-width:100%; flex:1 1 260px; border:1px solid #000; background:#fff; font:inherit; font-size:12px; padding:0 10px;}
+  .owned-chip{display:inline-flex; align-items:center; gap:8px; height:32px; padding:0 10px 0 12px; border:1px solid #000; font-size:11.5px; background:#fff;}
+  .owned-chip button{font-size:13px; line-height:1; padding:4px;}
+
+  /* 추천 카드 */
+  .picks{margin-top:clamp(44px,5vw,70px);}
+  .best{display:grid; grid-template-columns:1fr; gap:clamp(20px,3vw,48px); border-top:1px solid #000; padding-top:clamp(26px,3vw,40px);}
+  @media(min-width:900px){ .best{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr); gap:clamp(32px,4.4vw,72px);} }
+  .bottle{position:relative; background:#FFFFFF; border:1px solid var(--line); aspect-ratio:4/5; display:flex; align-items:center; justify-content:center; padding:clamp(16px,3vw,34px);}
+  .bottle img{width:100%; height:100%; object-fit:contain; object-position:center;}
+  .bottle__tag{position:absolute; top:0; left:0; background:#000; color:#fff; font-size:10px; letter-spacing:2.6px; padding:7px 12px;}
+  .best__col{display:flex; flex-direction:column; align-items:flex-start; padding-top:2px;}
+  .alias{font-family:var(--display); font-size:clamp(22px,2.4vw,30px); font-weight:400; letter-spacing:.02em; margin:14px 0 4px; line-height:1.2;}
+  .pbrand{font-size:11px; letter-spacing:3px; color:var(--muted); text-transform:uppercase;}
+  .pname{font-family:var(--serif); font-size:clamp(22px,2.6vw,34px); font-weight:400; line-height:1.2; letter-spacing:-.01em; word-break:break-word;}
+  .pname--ko{font-family:var(--sans); font-size:12.5px; color:#555; font-weight:300; margin-top:8px; letter-spacing:.01em; word-break:keep-all;}
+  .badges{display:flex; flex-wrap:wrap; gap:6px; margin:18px 0 0;}
+  .badge{display:inline-flex; align-items:center; height:26px; padding:0 9px; border:1px solid var(--line); font-size:11px; letter-spacing:.02em; color:#333; background:#fff;}
+  .badge--age{border-color:#000; color:#000;}
+  .feeling{font-size:13.5px; line-height:1.9; color:#222; margin-top:18px; word-break:keep-all;}
+  .spec-row{display:flex; flex-wrap:wrap; gap:6px 14px; margin-top:16px; font-size:12px; color:#444;}
+  .spec-row span{color:var(--muted); letter-spacing:.02em;}
+  .spec-row b{font-weight:400; color:#000;}
+  .fit{margin-top:18px; width:100%; max-width:340px;}
+  .fit__bar{height:2px; background:var(--line); position:relative; overflow:hidden;}
+  .fit__bar i{position:absolute; left:0; top:0; bottom:0; background:#000; display:block;}
+  .fit__cap{display:flex; justify-content:space-between; font-size:10px; letter-spacing:2px; color:var(--muted); margin-top:7px; text-transform:uppercase;}
+  .price-lines{margin-top:20px; width:100%; border-top:1px solid var(--line); padding-top:12px;}
+  .price-lines p{font-size:12.5px; color:#333; padding:3px 0; line-height:1.6;}
+  .price-note{font-size:11px; color:var(--muted); margin-top:8px; line-height:1.7;}
+  .btn-detail{display:inline-flex; align-items:center; justify-content:center; gap:10px; min-height:52px; padding:0 30px; margin-top:24px; border:1px solid #000; background:#000; color:#fff; font-size:12px; letter-spacing:.12em; transition:background-color .22s ease, color .22s ease;}
+  .btn-detail:hover{background:#fff; color:#000;}
+  .btn-detail--ghost{background:#fff; color:#000;}
+  .btn-detail--ghost:hover{background:#000; color:#fff;}
+  .btn-detail--block{width:100%;}
+
+  .also{margin-top:clamp(48px,6vw,84px);}
+  .also__grid{display:grid; grid-template-columns:1fr; gap:clamp(24px,3vw,40px); margin-top:20px;}
+  @media(min-width:760px){ .also__grid{grid-template-columns:1fr 1fr;} }
+  .card{display:flex; flex-direction:column; border-top:1px solid var(--line); padding-top:18px;}
+  .card .bottle{aspect-ratio:4/5; margin-bottom:18px;}
+  .card__num{font-size:10px; letter-spacing:2.6px; color:var(--muted);}
+  .card .alias{font-size:clamp(19px,2vw,24px); margin:8px 0 3px;}
+  .card .pname{font-size:clamp(19px,2.1vw,26px);}
+  .card .feeling{font-size:12.5px; margin-top:14px;}
+  .card .rating{display:flex; align-items:baseline; gap:8px; margin-top:14px; font-size:12px; color:#333;}
+  .card .rating b{font-family:var(--serif); font-size:17px; font-weight:400; color:#000;}
+  .card .rating span{color:var(--muted); font-size:11px;}
+  .card .btn-detail{margin-top:18px; width:100%;}
+  .card__foot{display:flex; flex-wrap:wrap; align-items:center; gap:10px 16px; margin-top:14px;}
+  .card__owned{font-size:11px; color:var(--muted); border-bottom:1px solid transparent;}
+  .card__owned:hover{color:#000; border-bottom-color:#000;}
+
+  /* 오답 노트 */
+  .avoid-box{margin-top:clamp(48px,6vw,80px); padding:26px 0 4px; border-top:1px solid #000;}
+  .avoid-head{display:flex; align-items:baseline; gap:12px; flex-wrap:wrap;}
+  .avoid-state{margin-left:auto; font-size:10px; letter-spacing:2.4px; color:var(--muted);}
+  .avoid-state.is-active{color:var(--alert);}
+  .avoid-desc{font-size:12px; color:var(--muted); margin:10px 0 18px; line-height:1.8;}
+  .avoid-status{margin-top:16px; font-size:12px; color:#333; line-height:1.8;}
+  .avoid-status .alert{color:var(--alert);}
+  .avoid-excluded{margin-top:8px; font-size:11.5px; color:var(--muted); line-height:1.8;}
+  .result-actions{display:flex; flex-wrap:wrap; gap:18px 28px; margin-top:clamp(44px,5vw,64px);}
+  .affiliate{margin:34px 0 0; font-size:11px; color:#767676; line-height:1.9; max-width:760px;}
+  .affiliate--foot{margin-top:26px;}
+
+  /* ============ ARCHIVE ============ */
+  .archive{padding:clamp(80px,9vw,120px) 0; border-top:1px solid var(--line); background:#fff;}
+  .archive-head{display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:18px;}
+  .archive-title{font-family:var(--serif); font-weight:400; font-size:clamp(26px,3.4vw,40px); letter-spacing:.02em; margin:14px 0 6px;}
+  .archive-sub{font-size:12.5px; color:var(--muted);}
+  .archive-search{display:flex; align-items:center; gap:10px; border-bottom:1px solid #000; padding-bottom:8px; min-width:min(340px,100%);}
+  .archive-search input{flex:1; border:0; outline:0; font:inherit; font-size:13px; background:transparent; height:36px;}
+  .archive-search span{font-size:11px; letter-spacing:2px; color:var(--muted);}
+  .archive-grid{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(18px,2.4vw,34px) clamp(14px,2vw,28px); margin-top:38px;}
+  @media(min-width:640px){ .archive-grid{grid-template-columns:repeat(3,minmax(0,1fr));} }
+  @media(min-width:1024px){ .archive-grid{grid-template-columns:repeat(4,minmax(0,1fr));} }
+  @media(min-width:1360px){ .archive-grid{grid-template-columns:repeat(5,minmax(0,1fr));} }
+  .acard{display:flex; flex-direction:column; border-top:1px solid var(--line); padding-top:12px; cursor:pointer; text-align:left;}
+  .acard .bottle{aspect-ratio:1/1; border:0; background:var(--paper); padding:12px;}
+  .acard__brand{font-size:9.5px; letter-spacing:2px; color:var(--muted); text-transform:uppercase; margin-top:12px;}
+  .acard__name{font-size:13px; font-weight:400; margin-top:4px; line-height:1.4; word-break:break-word;}
+  .acard__meta{display:flex; align-items:baseline; gap:6px; margin-top:6px; font-size:11px; color:var(--muted);}
+  .acard__meta b{color:#000; font-weight:400;}
+  .acard:hover .acard__name{border-bottom:1px solid #000;}
+  .archive-more{display:flex; justify-content:center; margin-top:44px;}
+  .archive-count{margin-top:16px; font-size:11px; letter-spacing:2px; color:var(--muted); text-transform:uppercase;}
+
+  /* ============ ABOUT ============ */
+  .about{padding:clamp(80px,9vw,130px) 0; border-top:1px solid var(--line);}
+  .about__grid{display:grid; grid-template-columns:1fr; gap:clamp(28px,4vw,64px); align-items:center;}
+  @media(min-width:900px){ .about__grid{grid-template-columns:1fr 1fr;} }
+  .about__img{margin:0;}
+  .about__img img{width:100%; height:auto; object-fit:cover;}
+  .about__title{font-family:var(--serif); font-weight:400; font-size:clamp(24px,2.8vw,36px); line-height:1.42; letter-spacing:-.01em; margin:18px 0 22px; word-break:keep-all;}
+  .about__col p{font-size:13px; line-height:1.95; margin-bottom:16px; word-break:keep-all; max-width:520px;}
+  .about__sign{font-size:10.5px; letter-spacing:2.6px; color:var(--muted); text-transform:uppercase; margin-top:26px;}
+
+  /* ============ JOURNAL ============ */
+  .journal{padding:clamp(80px,9vw,130px) 0; border-top:1px solid var(--line);}
+  .journal__title{font-family:var(--serif); font-weight:400; font-size:clamp(26px,3.2vw,40px); margin:16px 0 34px;}
+  .journal__list{list-style:none; border-top:1px solid var(--line);}
+  .journal__row{display:flex; align-items:center; gap:clamp(14px,2vw,32px); width:100%; padding:24px 2px; border-bottom:1px solid var(--line); transition:background-color .2s ease;}
+  .journal__row:hover{background:#FAFAFA;}
+  .jnum{font-size:10px; letter-spacing:2px; color:var(--muted); width:24px; flex:none;}
+  .jmeta{display:flex; flex-direction:column; gap:4px; min-width:0;}
+  .jdate{font-size:10px; letter-spacing:2px; color:var(--muted);}
+  .jtitle{font-size:14px; line-height:1.5; word-break:keep-all;}
+  .jarrow{margin-left:auto; font-size:14px; color:var(--muted); flex:none;}
+
+  /* ============ FOOTER ============ */
+  .site-foot{border-top:1px solid #000; padding:clamp(48px,6vw,80px) 0 40px;}
+  .foot__brand{font-family:var(--serif); font-size:clamp(28px,4vw,48px); letter-spacing:6px; text-transform:uppercase; line-height:1;}
+  .foot__tag{font-size:12px; color:var(--muted); margin-top:12px; letter-spacing:.06em;}
+  .foot__mid{display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px; margin-top:34px; padding-top:20px; border-top:1px solid var(--line); font-size:11.5px; color:#333;}
+  .foot__mid nav{display:flex; gap:18px; flex-wrap:wrap;}
+  .foot__mid nav a:hover{border-bottom:1px solid #000;}
+  .foot__note{margin-top:24px; font-size:11px; color:#767676; line-height:1.9; max-width:820px;}
+  .foot__copy{margin-top:20px; font-size:10px; letter-spacing:2px; color:var(--muted);}
+
+  /* ============ MODAL ============ */
+  .modal{position:fixed; inset:0; z-index:120; display:flex; align-items:flex-end; justify-content:center; background:rgba(0,0,0,.42);}
+  @media(min-width:760px){ .modal{align-items:center; padding:32px;} }
+  .modal__panel{position:relative; width:100%; max-width:1000px; max-height:94vh; background:#fff; display:flex; flex-direction:column; border:0;}
+  @media(min-width:760px){ .modal__panel{max-height:90vh; border:1px solid #000;} }
+  .modal__scroll{overflow-y:auto; -webkit-overflow-scrolling:touch; overscroll-behavior:contain;}
+  .modal__close{position:absolute; top:0; right:0; z-index:3; height:44px; padding:0 16px; background:#fff; border-left:1px solid var(--line); border-bottom:1px solid var(--line); font-size:11px; letter-spacing:2px;}
+  .modal__foot{flex:none; border-top:1px solid #000; padding:12px clamp(16px,3vw,32px); background:#fff; display:flex; gap:10px;}
+  .modal__foot .btn-detail{margin-top:0; flex:1; min-height:52px;}
+  .m-body{padding:clamp(20px,3.4vw,44px) clamp(18px,3.4vw,44px) 34px;}
+  .m-top{display:grid; grid-template-columns:1fr; gap:clamp(18px,2.6vw,36px);}
+  @media(min-width:760px){ .m-top{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);} }
+  .m-img{background:#fff; border:1px solid var(--line); aspect-ratio:4/5; display:flex; align-items:center; justify-content:center; padding:18px;}
+  .m-img img{width:100%; height:100%; object-fit:contain;}
+  .m-sect{margin-top:clamp(28px,3.6vw,46px); padding-top:clamp(22px,3vw,34px); border-top:1px solid var(--line);}
+  .m-sect__title{font-size:10px; font-weight:700; letter-spacing:3px; color:#000; text-transform:uppercase; margin-bottom:16px;}
+  .m-title{font-family:var(--serif); font-weight:400; font-size:clamp(22px,2.6vw,32px); line-height:1.25; letter-spacing:-.01em; word-break:break-word;}
+  .m-title-ko{font-size:12.5px; color:#555; margin-top:8px; word-break:keep-all;}
+  .m-score{display:flex; align-items:baseline; gap:10px; margin-top:6px;}
+  .m-score b{font-family:var(--serif); font-size:clamp(34px,4.6vw,52px); font-weight:400; line-height:1;}
+  .m-score span{font-size:12px; color:var(--muted);}
+  .m-score-note{font-size:11px; color:var(--muted); margin-top:6px; line-height:1.7;}
+  table.rates{width:100%; border-collapse:collapse; font-size:12.5px;}
+  table.rates th{font-size:9.5px; letter-spacing:2px; color:var(--muted); font-weight:400; text-align:left; padding:0 8px 8px 0; border-bottom:1px solid var(--line); text-transform:uppercase;}
+  table.rates td{padding:9px 8px 9px 0; border-bottom:1px solid #F0F0F0; vertical-align:top;}
+  table.rates td b{font-weight:400;}
+  table.rates td.num{white-space:nowrap;}
+  table.rates a{color:#000; text-decoration:underline; text-underline-offset:3px;}
+  .rates-cap{font-size:11px; color:var(--muted); margin-top:10px; line-height:1.7;}
+  .review-q{list-style:none;}
+  .review-q li{position:relative; padding-left:18px; font-size:12.5px; line-height:1.85; margin-bottom:10px; color:#222; word-break:keep-all;}
+  .review-q li::before{content:"—"; position:absolute; left:0; color:var(--muted);}
+  .kv{display:grid; grid-template-columns:100px 1fr; gap:2px 14px; font-size:12.5px; line-height:1.8;}
+  .kv dt{color:var(--muted); letter-spacing:.02em;}
+  .kv dd{color:#222; word-break:keep-all;}
+  @media(max-width:520px){ .kv{grid-template-columns:82px 1fr;} }
+  .flow{list-style:none; counter-reset:f;}
+  .flow li{counter-increment:f; position:relative; padding-left:38px; padding-bottom:16px; font-size:12.5px; line-height:1.85; color:#222; word-break:keep-all;}
+  .flow li::before{content:counter(f,decimal-leading-zero); position:absolute; left:0; top:1px; font-family:var(--serif); font-size:13px; color:#000;}
+  .flow li b{font-weight:400; color:#000;}
+  .two-col{display:grid; grid-template-columns:1fr; gap:24px;}
+  @media(min-width:700px){ .two-col{grid-template-columns:1fr 1fr; gap:32px;} }
+  .list-title{font-size:11px; letter-spacing:2px; color:#000; text-transform:uppercase; margin-bottom:10px;}
+  .list-title--warn{color:var(--alert);}
+  ul.bullets{list-style:none;}
+  ul.bullets li{position:relative; padding-left:14px; font-size:12.5px; line-height:1.85; margin-bottom:8px; color:#222; word-break:keep-all;}
+  ul.bullets li::before{content:"·"; position:absolute; left:2px; color:var(--muted);}
+  .buys{display:flex; flex-wrap:wrap; gap:9px;}
+  .buy{display:inline-flex; align-items:center; gap:8px; min-height:44px; padding:0 16px; border:1px solid var(--line); font-size:12px; transition:border-color .2s ease, background-color .2s ease, color .2s ease;}
+  .buy:hover{border-color:#000; background:#000; color:#fff;}
+  .buy small{font-size:10px; letter-spacing:1.6px; color:var(--muted);}
+  .buy:hover small{color:#aaa;}
+  .m-warn{margin-top:18px; padding:16px; background:var(--paper); border:1px solid var(--line);}
+  .m-warn p{font-size:12px; line-height:1.8; color:#333;}
+  .m-actions{display:flex; flex-direction:column; gap:10px; margin-top:26px;}
+  .btn-notm{display:flex; align-items:center; justify-content:center; width:100%; min-height:54px; border:1px solid var(--alert); color:var(--alert); background:#fff; font-size:12.5px; letter-spacing:.06em; transition:background-color .2s ease, color .2s ease;}
+  .btn-notm:hover{background:var(--alert); color:#fff;}
+  .btn-owned{display:flex; align-items:center; justify-content:center; width:100%; min-height:48px; border:1px solid var(--line); background:#fff; font-size:12px; letter-spacing:.04em;}
+  .btn-owned[aria-pressed="true"]{border-color:#000; background:#000; color:#fff;}
+  .m-footnote{font-size:11px; color:#999; margin-top:22px; line-height:1.8;}
+  .m-article .m-date{font-size:11px; color:var(--muted); letter-spacing:1.6px; margin-top:10px;}
+  .m-article h3{font-family:var(--serif); font-weight:400; font-size:clamp(22px,2.6vw,30px); line-height:1.35; margin-top:16px;}
+  .body-p{font-size:13px; line-height:1.95; margin-top:16px; color:#222; word-break:keep-all;}
+
+  .toast{position:fixed; left:50%; bottom:96px; transform:translateX(-50%) translateY(10px); background:#000; color:#fff; font-size:12px; padding:13px 18px; z-index:200; opacity:0; pointer-events:none; transition:opacity .25s ease, transform .25s ease; max-width:min(92vw,460px); text-align:center; line-height:1.6;}
+  .toast.show{opacity:1; transform:translateX(-50%) translateY(0);}
+</style>
+</head>
+<body>
+
+<header class="site-head" id="siteHead">
+  <div class="head-inner">
+    <a class="brand" href="#top" aria-label="SCENTCHAJA 홈">SCENTCHAJA <span class="brand__ko">센차자</span></a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="#test">향수 찾기</a>
+      <a href="#archive">아카이브</a>
+      <a href="#about">소개</a>
+      <a href="#journal">저널</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top" aria-label="SCENTCHAJA 소개">
+    <div class="hero__media">
+      <img src="assets/hero.jpg" alt="밝은 스톤과 리넨 위에 놓인 투명한 향수 보틀 — SCENTCHAJA 캠페인 이미지" fetchpriority="high" />
+    </div>
+    <div class="hero__veil" aria-hidden="true"></div>
+    <div class="hero__inner">
+      <div class="wrap">
+        <p class="hero__sub">센차자 · SCENT ARCHIVE · 106</p>
+        <h1 class="hero__title">나의 향수 찾기</h1>
+        <p class="hero__lede">향수 이름을 몰라도 괜찮아요.</p>
+        <a class="btn-line" href="#test">나의 향수 찾기 →</a>
+        <p class="hero__note">30초 · 네 가지 질문 · 106종의 실측 데이터 · 가입 없이</p>
+      </div>
+    </div>
+    <div class="hero__foot" aria-hidden="true">
+      <span class="hero__rule"></span>
+      <span class="hero__cap">SCENTCHAJA — ARCHIVE OF PERSONAL SCENT · VOL. 03 · 106 BOTTLES</span>
+    </div>
+  </section>
+
+  <!-- ============ STATEMENT ============ -->
+  <section class="statement" aria-label="SCENTCHAJA 선언">
+    <div class="wrap">
+      <p class="eyebrow">SCENTCHAJA · SCENT ARCHIVE</p>
+      <h2 class="statement__h">향수 이름을 몰라도 괜찮습니다.<br />느낌은 당신이 이미 알고 있으니까요.</h2>
+      <p class="statement__p">네 가지 질문, 30초. 분위기와 무게감, 상황, 그리고 피하고 싶은 느낌만 알려주시면 106종의 향수 중 어울리는 세 가지를 조용히 골라드립니다. 고른 향은 나이대와 직업군으로 한 번 더 좁힐 수 있습니다.</p>
+      <p class="statement__meta">01 — MOOD · 02 — WEIGHT · 03 — OCCASION · 04 — AVOID · 106 SCENTS</p>
+    </div>
+  </section>
+
+  <!-- ============ SCENT TEST ============ -->
+  <section class="test-section" id="test" aria-label="향 찾기 질문">
+    <div class="wrap">
+      <div class="test-head">
+        <p class="eyebrow">01 — SCENT TEST</p>
+        <h2 class="test-title">나의 향수 찾기</h2>
+        <p class="test-sub">네 가지 질문, 약 30초. 향수 이름은 하나도 몰라도 됩니다.</p>
+      </div>
+      <div class="quiz" id="quiz">
+        <div class="quiz__progress" aria-hidden="true"><span id="progressBar"></span></div>
+        <div class="quiz__meta"><span id="stepNum">01</span><span>/ 04</span><span class="quiz__tag" id="stepTag">MOOD</span></div>
+        <div class="quiz__body" id="stepBody"></div>
+        <div class="step-nav">
+          <button type="button" class="text-btn" id="prevBtn">← 이전</button>
+          <button type="button" class="text-btn" id="nextBtn">다음 →</button>
+        </div>
+        <p class="quiz__err" id="quizErr" hidden></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RESULT ============ -->
+  <section class="result" id="result" hidden aria-label="추천 결과">
+    <div class="wrap" id="resultBody"></div>
+  </section>
+
+  <!-- ============ ARCHIVE ============ -->
+  <section class="archive" id="archive" aria-label="106종 아카이브">
+    <div class="wrap">
+      <div class="archive-head">
+        <div>
+          <p class="eyebrow">02 — THE ARCHIVE</p>
+          <h2 class="archive-title">106 SCENTS</h2>
+          <p class="archive-sub">실제 보틀 이미지와 확인된 평점·지속력·호불호를 함께 정리한 아카이브.</p>
+        </div>
+        <label class="archive-search">
+          <span>SEARCH</span>
+          <input type="search" id="archiveSearch" placeholder="브랜드 · 향수 이름으로 찾기" aria-label="아카이브 검색" />
+        </label>
+      </div>
+      <div class="archive-grid" id="archiveGrid"></div>
+      <p class="archive-count" id="archiveCount">106 BOTTLES</p>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="about" id="about" aria-label="SCENTCHAJA 소개">
+    <div class="wrap about__grid">
+      <figure class="about__img">
+        <img src="assets/about.jpg" alt="밝은 대리석 위에 놓인 향수 병들과 리넨 — SCENTCHAJA 아틀리에 이미지" loading="lazy" />
+      </figure>
+      <div class="about__col">
+        <p class="eyebrow">ABOUT SCENTCHAJA</p>
+        <h2 class="about__title">향수의 이름보다,<br />당신이라는 사람을 먼저 묻습니다.</h2>
+        <p>SCENTCHAJA(센차자)는 어렵게만 느껴지던 향의 세계에서, 온전히 자신만의 향을 찾을 수 있도록 조용히 돕습니다. 복잡한 노트나 브랜드의 이름 대신, 지금 머물고 싶은 분위기와 계절, 피하고 싶은 느낌을 따라가다 보면 비로소 어울리는 한 병과 마주하게 됩니다.</p>
+        <p>향은 보이지 않지만 가장 선명한 언어입니다. 스쳐 지나가는 잔향 하나가 말보다 먼저 당신이 어떤 사람인지, 어떤 결을 가진 존재인지를 조용히 들려줍니다. SCENTCHAJA는 그 첫 번째 문장을 함께 찾습니다.</p>
+        <p>106종의 향수를 실제 보틀 이미지와 확인된 평점, 지속력, 호불호 기록과 함께 모았습니다. 나이대와 직업군은 그 기록을 바탕으로 붙인 안내일 뿐, 마지막 선택은 언제나 당신의 피부 위에서 결정됩니다.</p>
+        <p>당신만의 향으로, 당신을 닮은 향을.</p>
+        <p class="about__sign">SCENTCHAJA — 센차자 · A SCENT OF YOUR OWN</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ JOURNAL ============ -->
+  <section class="journal" id="journal" aria-label="저널">
+    <div class="wrap">
+      <p class="eyebrow">JOURNAL</p>
+      <h2 class="journal__title">읽을거리</h2>
+      <ul class="journal__list">
+        <li>
+          <button type="button" class="journal__row" data-article="0">
+            <span class="jnum">01</span>
+            <span class="jmeta"><span class="jdate">2026.12.17</span><span class="jtitle">왜 우리는 향수의 이름을 먼저 말하지 않는가</span></span>
+            <span class="jarrow" aria-hidden="true">→</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="journal__row" data-article="1">
+            <span class="jnum">02</span>
+            <span class="jmeta"><span class="jdate">2026.12.17</span><span class="jtitle">흔한 향을 피한다는 것 — 좋은 향과 다른 향의 차이</span></span>
+            <span class="jarrow" aria-hidden="true">→</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="journal__row" data-article="2">
+            <span class="jnum">03</span>
+            <span class="jmeta"><span class="jdate">2026.12.17</span><span class="jtitle">106종의 기록을 읽는 법 — 평점보다 먼저 볼 것</span></span>
+            <span class="jarrow" aria-hidden="true">→</span>
+          </button>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <p class="foot__brand">SCENTCHAJA</p>
+    <p class="foot__tag">정보는 줄이고, 느낌은 더합니다.</p>
+    <div class="foot__mid">
+      <span>센차자 · 나의 향수 찾기 · 106 SCENTS</span>
+      <nav aria-label="푸터 메뉴">
+        <a href="#test">향수 찾기</a>
+        <a href="#archive">아카이브</a>
+        <a href="#journal">저널</a>
+        <a href="#about">소개</a>
+      </nav>
+    </div>
+    <p class="foot__note">이 아카이브는 에디토리얼 큐레이션으로 운영되며, 연결된 외부 스토어를 통해 구매가 이루어질 경우 제휴 수수료를 제공받을 수 있습니다. 가격과 평점은 2026-12-17 조회 기준이며 판매처·프로모션에 따라 달라질 수 있습니다.</p>
+    <p class="foot__copy">© 2026 SCENTCHAJA ARCHIVE. ALL RIGHTS RESERVED.</p>
+  </div>
+</footer>
+
+<!-- ============ MODAL ============ -->
+<div class="modal" id="modal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal__panel" role="document">
+    <button type="button" class="modal__close" id="modalClose" aria-label="닫기">CLOSE ×</button>
+    <div class="modal__scroll" id="modalScroll">
+      <div class="m-body" id="modalBody"></div>
+    </div>
+    <div class="modal__foot">
+      <button type="button" class="btn-detail" id="modalBack">추천 결과로 돌아가기</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<noscript><p style="padding:120px 24px; text-align:center;">SCENTCHAJA는 자바스크립트가 필요합니다.</p></noscript>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ---------------- 상태 ---------------- */
+  var PERFUMES = [];
+  var READY = false;
+  var state = {
+    step:0, moods:[], weight:null, occ:[], traits:[],
+    budget:null, season:null, age:null, job:null,
+    owned:new Set(), notForMe:new Set(), lastNote:''
+  };
+  var lastResult = null;
+  var modalSource = 'result';
+
+  var W_IX = {light:0, balanced:1, heavy:2};
+  var MOOD_KO = {clean:'깨끗한', warm:'따뜻한', calm:'차분한', fresh:'산뜻한', intense:'강렬한', romantic:'로맨틱한'};
+  var MOOD_EN = {clean:'CLEAN', warm:'WARM', calm:'CALM', fresh:'FRESH', intense:'INTENSE', romantic:'ROMANTIC'};
+  var WEIGHT_EN = {light:'LIGHT', balanced:'BALANCED', heavy:'DEEP'};
+  var WEIGHT_SENT = {light:'공기처럼 가볍게 스치는', balanced:'과하지 않게 균형 잡힌', heavy:'깊고 오래 남는'};
+  var OCC_EN = {daily:'DAILY', work:'WORK', date:'DATE', special:'SPECIAL'};
+  var OCC_KO = {daily:'매일의 공기', work:'학교와 직장의 하루', date:'가까이 마주하는 순간', special:'기억하고 싶은 날'};
+  var TRAIT_LABEL = {
+    strong:'머리 아픈 강한 향', common:'길에서 흔한 향', woody:'답답한 무거운 나무',
+    sweet:'달콤한 단 향', powdery:'파우더리한 향', floral:'꽃 향이 강한 향', fresh:'산뜻한 시트러스·허브'
+  };
+  var TRAIT_ORDER = ['strong','common','woody','sweet','powdery','floral','fresh'];
+  var AGE_CHIPS = [['','전체'],['20대 초반','20대 초반'],['20대 후반~30대','20대 후반~30대'],['40대+','40대+']];
+  var JOB_CHIPS = [['','전체'],['학생·캠퍼스','캠퍼스'],['오피스·직장인','오피스'],['크리에이티브·자유직','프리랜서'],['미팅·영업','미팅·영업']];
+
+  /* ---------------- 질문 ---------------- */
+  var STEPS = [
+    {
+      key:'moods', num:'01', tag:'MOOD', title:'어떤 분위기에 끌리나요?',
+      hint:'끌리는 분위기를 최대 2개까지 골라주세요.', max:2, required:true,
+      options:[
+        {v:'clean', t:'깨끗한', s:'갓 세탁한 옷처럼 맑은'},
+        {v:'warm', t:'따뜻한', s:'포근하게 감싸는 온기'},
+        {v:'calm', t:'차분한', s:'조용히 가라앉는 여운'},
+        {v:'fresh', t:'산뜻한', s:'숨이 트이는 상쾌함'},
+        {v:'intense', t:'강렬한', s:'한 번에 존재감을 남기는'},
+        {v:'romantic', t:'사랑스러운', s:'꽃과 과일처럼 다정한'}
+      ]
+    },
+    {
+      key:'weight', num:'02', tag:'WEIGHT', title:'어떤 무게가 좋나요?',
+      hint:'하나만 골라주세요.', max:1, required:true,
+      options:[
+        {v:'light', t:'가볍게', s:'공기처럼 얇고 산뜻하게'},
+        {v:'balanced', t:'균형 있게', s:'과하지 않게, 적당히'},
+        {v:'heavy', t:'묵직하게', s:'깊고 오래 남도록'}
+      ]
+    },
+    {
+      key:'occ', num:'03', tag:'OCCASION', title:'언제 사용하고 싶나요?',
+      hint:'최대 2개까지 고를 수 있어요.', max:2, required:true,
+      options:[
+        {v:'daily', t:'매일', s:'손이 가는 데일리'},
+        {v:'work', t:'학교·직장', s:'실내에서 부담 없이'},
+        {v:'date', t:'데이트', s:'가까이서 매력 있게'},
+        {v:'special', t:'특별한 날', s:'기억에 남을 존재감'}
+      ]
+    },
+    {
+      key:'traits', num:'04', tag:'AVOID FILTER', title:'어떤 느낌은 피하고 싶나요?',
+      hint:'여러 개 골라도 되고, 원하지 않으면 건너뛰어도 괜찮아요.', max:99, required:false, aux:true,
+      options:[
+        {v:'strong', t:'머리 아픈 강한 향', s:'뿌리자마자 확 번지는'},
+        {v:'common', t:'길에서 너무 흔한 향', s:'어디서나 마주치는 대중적인'},
+        {v:'woody', t:'지나치게 무겁고 답답한 향', s:'숨 쉬기 어려울 만큼 짙은'}
+      ]
+    }
+  ];
+  var BUDGETS = [{v:1,t:'5만 이하'},{v:2,t:'5~10만'},{v:3,t:'10~20만'},{v:4,t:'20만 이상'}];
+  var SEASONS = [{v:'spring',t:'봄'},{v:'summer',t:'여름'},{v:'fw',t:'가을·겨울'},{v:'all',t:'사계절'}];
+
+  var ARTICLES = [
+    {
+      num:'01', date:'2026.12.17', title:'왜 우리는 향수의 이름을 먼저 말하지 않는가',
+      body:[
+        '향수를 처음 고르는 사람 앞에는 늘 낯선 이름의 벽이 서 있습니다. 우디, 머스크, 앰버 같은 단어들은 향을 설명하기보다, 아직 맡아보지 못한 것을 먼저 재단합니다.',
+        'SCENTCHAJA는 순서를 바꿔 보았습니다. 이름 대신 ‘깨끗한’, ‘따뜻한’, ‘차분한’처럼 이미 알고 있는 감각을 먼저 묻습니다. 향은 결국 설명보다 먼저 느껴지는 것이니까요.',
+        '그래서 질문에도, 추천 이유에도 브랜드나 제품 이름은 등장하지 않습니다. 대신 어떤 공기인지, 얼마나 오래 곁에 남는지를 일상의 언어로 적었습니다.',
+        '정보는 줄이고, 느낌은 더합니다. LESS INFORMATION. MORE FEELING.'
+      ]
+    },
+    {
+      num:'02', date:'2026.12.17', title:'흔한 향을 피한다는 것 — 좋은 향과 다른 향의 차이',
+      body:[
+        '좋은 향은 많지만, 나만의 향은 적습니다. 길을 걷다 세 번쯤 스치고 지나가는 향은 분명 호감을 얻었지만, 동시에 누군가의 이름이 되지 못한 향이기도 합니다.',
+        'SCENTCHAJA의 네 번째 질문은 그래서 ‘피하고 싶은 느낌’을 묻습니다. 머리 아픈 강한 향, 길에서 너무 흔한 향, 지나치게 무겁고 답답한 향 — 이 세 가지를 고르면, 해당되는 향은 106종의 후보에서 조용히 빠집니다.',
+        '결과 화면에서는 마음에 들지 않은 향의 ‘자세히 보기’에서 <b>이 향은 내 취향 아님</b>을 누를 수 있습니다. 그 향의 기피 특성이 오답 노트에 쌓이고, 다시 추천이 시작됩니다.',
+        '필터는 부정이 아니라 선택의 폭을 좁히는 일입니다. 무엇을 원하지 않는지 알면, 남은 향이 훨씬 선명해집니다.'
+      ]
+    },
+    {
+      num:'03', date:'2026.12.17', title:'106종의 기록을 읽는 법 — 평점보다 먼저 볼 것',
+      body:[
+        '이 아카이브의 순위는 평점이 아니라 취향 적합도로 정합니다. 평점이 높은 향이 당신에게 맞는 향이라는 보장은 없기 때문입니다. 평점은 구매를 참고하는 지표로만 함께 표시합니다.',
+        '평점은 확인된 출처만 적습니다. 프래그런티카·파르푸모 같은 해외 커뮤니티와 네이버 쇼핑·무신사·글로우픽 같은 국내 판매처의 별점을 모아 단순 평균을 내고, 출처와 건수를 함께 보여줍니다. 확인하지 못한 판매처는 표에 넣지 않습니다.',
+        '<b>지속력</b>은 브랜드 표기가 아니라 실제 사용 후기에 반복해서 등장하는 체감 시간을 범위로 적었습니다. <b>확산력</b>과 <b>호불호</b>도 같은 방식입니다. 개인차가 크니, 마지막에는 꼭 시향지나 피부에 한 번 뿌려보세요.',
+        '나이대와 직업군은 향조·무게감·가격대·상황을 바탕으로 붙인 안내입니다. 결과 화면 위의 칩으로 한 번 더 좁혀 보세요.'
+      ]
+    }
+  ];
+
+  /* ---------------- DOM ---------------- */
+  function $(id){ return document.getElementById(id); }
+  var quizEl = $('quiz'), stepBody = $('stepBody'), stepNum = $('stepNum'), stepTag = $('stepTag'),
+      progressBar = $('progressBar'), prevBtn = $('prevBtn'), nextBtn = $('nextBtn'), quizErr = $('quizErr'),
+      testSection = $('test'), resultSection = $('result'), resultBody = $('resultBody'),
+      modal = $('modal'), modalBody = $('modalBody'), modalClose = $('modalClose'),
+      modalBack = $('modalBack'), modalScroll = $('modalScroll'), toastEl = $('toast');
+
+  function esc(s){
+    return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+  }
+  function byId(id){ for (var i=0;i<PERFUMES.length;i++){ if (PERFUMES[i].id === id) return PERFUMES[i]; } return null; }
+  function pct(n){ return Math.max(6, Math.min(99, Math.round(n))); }
+
+  /* ---------------- 질문 렌더 ---------------- */
+  function selectionArray(key){
+    if (key === 'weight') return state.weight ? [state.weight] : [];
+    return state[key];
+  }
+
+  function renderStep(){
+    var s = STEPS[state.step];
+    quizEl.classList.toggle('is-avoid', s.key === 'traits');
+    stepNum.textContent = s.num;
+    stepTag.textContent = s.tag;
+    progressBar.style.width = (((state.step + 1) / STEPS.length) * 100) + '%';
+
+    var sel = selectionArray(s.key);
+    var html = '<h3 class="qtitle" id="qTitle">' + s.title + '</h3>';
+    html += '<p class="qhint">' + s.hint + '</p>';
+    html += '<div class="opts" role="group" aria-labelledby="qTitle">';
+    s.options.forEach(function(o){
+      var on = sel.indexOf(o.v) >= 0;
+      html += '<button type="button" class="opt' + (on ? ' selected' : '') + '" data-key="' + s.key + '" data-val="' + o.v + '" aria-pressed="' + on + '">'
+        + '<span class="opt__main">'
+        + '<span class="opt__row"><span class="dot" aria-hidden="true">·</span><span class="opt__t">' + o.t + '</span></span>'
+        + '<span class="opt__s">' + o.s + '</span>'
+        + '</span>'
+        + '<span class="opt__arrow" aria-hidden="true">→</span>'
+        + '</button>';
+    });
+    html += '</div>';
+
+    if (s.aux) {
+      html += '<div class="aux">';
+      html += '<div class="aux__grp" role="group" aria-label="예산 구간"><span class="aux__label">BUDGET — 예산 구간 (선택)</span>';
+      BUDGETS.forEach(function(b){
+        var on = state.budget === b.v;
+        html += '<button type="button" class="aux__opt' + (on ? ' selected' : '') + '" data-aux="budget" data-val="' + b.v + '" aria-pressed="' + on + '">' + b.t + '</button>';
+      });
+      html += '</div>';
+      html += '<div class="aux__grp" role="group" aria-label="계절감"><span class="aux__label">SEASON — 계절감 (선택)</span>';
+      SEASONS.forEach(function(x){
+        var on = state.season === x.v;
+        html += '<button type="button" class="aux__opt' + (on ? ' selected' : '') + '" data-aux="season" data-val="' + x.v + '" aria-pressed="' + on + '">' + x.t + '</button>';
+      });
+      html += '</div>';
+      html += '</div>';
+    }
+
+    stepBody.innerHTML = html;
+    stepBody.style.animation = 'none';
+    void stepBody.offsetWidth;
+    stepBody.style.animation = '';
+
+    prevBtn.disabled = state.step === 0;
+    nextBtn.disabled = s.required && sel.length === 0;
+    prevBtn.textContent = '← 이전';
+    nextBtn.textContent = state.step === STEPS.length - 1 ? '향 찾기 →' : '다음 →';
+  }
+
+  function toggleOption(key, val){
+    var s = STEPS[state.step];
+    if (key === 'weight') {
+      state.weight = (state.weight === val) ? null : val;
+    } else {
+      var arr = state[key];
+      var i = arr.indexOf(val);
+      if (i >= 0) { arr.splice(i, 1); }
+      else { arr.push(val); if (arr.length > s.max) arr.shift(); }
+    }
+    renderStep();
+  }
+
+  function toggleAux(kind, val){
+    if (kind === 'budget') {
+      var v = Number(val);
+      state.budget = (state.budget === v) ? null : v;
+    } else {
+      state.season = (state.season === val) ? null : val;
+    }
+    renderStep();
+  }
+
+  stepBody.addEventListener('click', function(e){
+    var opt = e.target.closest('.opt');
+    if (opt) { toggleOption(opt.dataset.key, opt.dataset.val); return; }
+    var aux = e.target.closest('.aux__opt');
+    if (aux) { toggleAux(aux.dataset.aux, aux.dataset.val); }
+  });
+
+  prevBtn.addEventListener('click', function(){
+    if (state.step > 0) { state.step--; renderStep(); }
+  });
+
+  nextBtn.addEventListener('click', function(){
+    var s = STEPS[state.step];
+    if (s.required && selectionArray(s.key).length === 0) return;
+    if (state.step < STEPS.length - 1) {
+      state.step++;
+      renderStep();
+    } else {
+      if (!READY) { quizErr.hidden = false; quizErr.textContent = '향수 데이터를 아직 불러오지 못했어요. 잠시 후 다시 시도해 주세요.'; return; }
+      quizErr.hidden = true;
+      showResult();
+    }
+  });
+
+  /* ---------------- 추천 로직 ---------------- */
+  function seasonMatch(p, season){
+    if (season === 'all') return p.seasonTags.indexOf('all') >= 0 || p.seasonTags.length >= 3;
+    if (season === 'fw') return p.seasonTags.indexOf('fall') >= 0 || p.seasonTags.indexOf('winter') >= 0 || p.seasonTags.indexOf('all') >= 0;
+    return p.seasonTags.indexOf(season) >= 0 || p.seasonTags.indexOf('all') >= 0;
+  }
+
+  function computeResults(){
+    var pool = PERFUMES.filter(function(p){
+      return !state.owned.has(p.id) && !state.notForMe.has(p.id);
+    });
+
+    var scored = pool.map(function(p){
+      var s = 0;
+      var moodHits = p.moods.filter(function(m){ return state.moods.indexOf(m) >= 0; }).length;
+      s += moodHits * 26;
+      if (state.moods.length === 2 && moodHits === 2) s += 12;
+      if (moodHits === 0) s -= 22;
+
+      var wd = Math.abs(W_IX[p.weight] - W_IX[state.weight]);
+      s += wd === 0 ? 34 : (wd === 1 ? 10 : -30);
+
+      var occHits = p.occ.filter(function(o){ return state.occ.indexOf(o) >= 0; }).length;
+      s += occHits * 16;
+      if (occHits === 0) s -= 8;
+
+      if (state.budget) {
+        var bd = Math.abs(p.budget - state.budget);
+        s += bd === 0 ? 26 : (bd === 1 ? 8 : -14);
+      }
+      if (state.season) s += seasonMatch(p, state.season) ? 10 : -6;
+
+      var misses = 0;
+      if (state.age && p.ageGroups.indexOf(state.age) < 0) misses++;
+      if (state.job && p.occupations.indexOf(state.job) < 0) misses++;
+      if (p.traits.some(function(t){ return state.traits.indexOf(t) >= 0; })) misses++;
+
+      return {p:p, raw:s, bad:misses, score:s - misses * 400, fit:pct((s + 46) / 206 * 100)};
+    });
+
+    scored.sort(function(a, b){
+      if (b.score !== a.score) return b.score - a.score;
+      return (b.p.overallScore || 0) - (a.p.overallScore || 0);
+    });
+
+    var ok = scored.filter(function(x){ return x.bad === 0; });
+    var picks = scored.slice(0, 3);
+    return {scored:scored, picks:picks, okCount:ok.length, poolSize:pool.length, relaxed:picks.some(function(x){ return x.bad > 0; })};
+  }
+
+  function summaryHeadline(moods){
+    var has = function(m){ return moods.indexOf(m) >= 0; };
+    if (has('intense') && (has('warm') || has('calm'))) return '당신의 취향은 조용히, 그러나 강렬합니다.';
+    if (has('intense')) return '당신의 취향은 한 번에 분위기를 바꿉니다.';
+    if (has('romantic') && (has('warm') || has('clean'))) return '당신의 취향은 다정하게 오래 남습니다.';
+    if (has('warm') && has('calm')) return '당신의 취향은 조용하지만 온기가 있습니다.';
+    if (has('fresh') && has('clean')) return '당신의 취향은 가볍고 맑게 스며듭니다.';
+    if (has('warm') && has('clean')) return '당신의 취향은 깨끗하지만 포근합니다.';
+    if (has('calm') && has('clean')) return '당신의 취향은 조용하지만 선명합니다.';
+    if (has('romantic')) return '당신의 취향은 꽃과 과일처럼 다정합니다.';
+    if (has('warm')) return '당신의 취향은 포근하게 오래 남습니다.';
+    if (has('fresh')) return '당신의 취향은 산뜻하게 스쳐 갑니다.';
+    if (has('calm')) return '당신의 취향은 담담하게 가라앉습니다.';
+    if (has('clean')) return '당신의 취향은 맑고 깨끗하게 빛납니다.';
+    return '당신의 취향은 담백하게 빛납니다.';
+  }
+
+  function summaryBody(){
+    var moodTxt = state.moods.map(function(m){ return MOOD_KO[m]; }).join('·');
+    var occTxt = state.occ.map(function(o){ return OCC_KO[o]; }).join(', ');
+    return moodTxt + ' 분위기를 먼저 느끼고, ' + WEIGHT_SENT[state.weight] + ' 향을 좋아합니다. ' + occTxt + '에 어울리는 향을 찾고 있네요.';
+  }
+
+  function keywords(){
+    return state.moods.map(function(m){ return MOOD_EN[m]; })
+      .concat([WEIGHT_EN[state.weight]])
+      .concat(state.occ.map(function(o){ return OCC_EN[o]; })).join(' · ');
+  }
+
+  function badgeHtml(p){
+    var out = p.ageGroups.map(function(a){ return '<span class="badge badge--age">' + esc(a) + '</span>'; });
+    out = out.concat(p.occupations.map(function(o){ return '<span class="badge">' + esc(o) + '</span>'; }));
+    return out.join('');
+  }
+
+  function ratingBadge(p){
+    if (!p.overallScore) return '';
+    return '<p class="rating"><b>' + p.overallScore.toFixed(2) + '</b><span>/ 5.0 · 출처 ' + ((p.overall && p.overall.sourcesUsed) ? p.overall.sourcesUsed.length : 0) + '곳</span></p>';
+  }
+
+  function bestCard(x){
+    var p = x.p;
+    return '<article class="best">'
+      + '<figure class="bottle"><span class="bottle__tag">01 — BEST MATCH</span>'
+      + '<img src="' + esc(p.image) + '" alt="' + esc(p.brand + ' ' + p.name) + ' 보틀 이미지" />'
+      + '</figure>'
+      + '<div class="best__col">'
+      + '<p class="eyebrow">01 BEST MATCH · 추천 나이대·직업</p>'
+      + '<p class="alias">' + esc(p.alias) + '</p>'
+      + '<p class="pbrand">' + esc(p.brand) + ' · ' + esc(p.concentration || '') + '</p>'
+      + '<h3 class="pname">' + esc(p.name) + '</h3>'
+      + '<p class="pname--ko">' + esc(p.nameKo) + '</p>'
+      + '<div class="badges">' + badgeHtml(p) + '</div>'
+      + '<p class="feeling">' + esc(p.feeling) + '</p>'
+      + '<div class="spec-row"><span>어울리는 순간</span><b>' + esc(p.moment) + '</b></div>'
+      + '<div class="spec-row"><span>가격대</span><b>' + esc(p.price) + '</b></div>'
+      + ratingBadge(p)
+      + '<div class="fit" aria-label="취향 적합도 ' + x.fit + '점"><div class="fit__bar"><i style="width:' + x.fit + '%"></i></div>'
+      + '<div class="fit__cap"><span>취향 적합도 ' + x.fit + '</span><span>MATCH</span></div></div>'
+      + '<div class="price-lines">' + (p.priceLines || []).slice(0, 2).map(function(l){ return '<p>' + esc(l) + '</p>'; }).join('') + '</div>'
+      + '<button type="button" class="btn-detail" data-detail="' + esc(p.id) + '">자세히 보기 →</button>'
+      + '<button type="button" class="link-btn card__owned" data-owned="' + esc(p.id) + '" style="margin-top:16px">이미 가진 향수로 표시</button>'
+      + '</div></article>';
+  }
+
+  function alsoCard(x, num){
+    var p = x.p;
+    return '<article class="card">'
+      + '<figure class="bottle"><img src="' + esc(p.image) + '" alt="' + esc(p.brand + ' ' + p.name) + ' 보틀 이미지" loading="lazy" /></figure>'
+      + '<p class="card__num">' + num + ' — ALSO FOR YOU</p>'
+      + '<p class="alias">' + esc(p.alias) + '</p>'
+      + '<p class="pbrand">' + esc(p.brand) + '</p>'
+      + '<h3 class="pname">' + esc(p.name) + '</h3>'
+      + '<p class="pname--ko">' + esc(p.nameKo) + '</p>'
+      + '<div class="badges">' + badgeHtml(p) + '</div>'
+      + '<p class="feeling">' + esc(p.feeling) + '</p>'
+      + ratingBadge(p)
+      + '<button type="button" class="btn-detail" data-detail="' + esc(p.id) + '">자세히 보기 →</button>'
+      + '<div class="card__foot"><button type="button" class="link-btn card__owned" data-owned="' + esc(p.id) + '">이미 가진 향수로 표시</button></div>'
+      + '</article>';
+  }
+
+  /* ---------------- 결과 셸 ---------------- */
+  function resultShell(){
+    var html = '';
+    html += '<div class="result-head">'
+      + '<p class="eyebrow">YOUR PERSONAL SCENT PROFILE</p>'
+      + '<h2 class="result-title" id="resultTitle">' + summaryHeadline(state.moods) + '</h2>'
+      + '<p class="result-sub">' + summaryBody() + '</p>'
+      + '<p class="keywords">' + keywords() + '</p>'
+      + '</div>';
+
+    html += '<div class="filters" id="filters">';
+    html += '<div class="filters__row"><span class="filters__label">AGE — 나이대</span><div class="chips" role="group" aria-label="나이대">';
+    AGE_CHIPS.forEach(function(c){
+      html += '<button type="button" class="chip" data-age="' + c[0] + '" aria-pressed="' + (state.age === c[0] ? 'true' : 'false') + '">' + c[1] + '</button>';
+    });
+    html += '</div></div>';
+    html += '<div class="filters__row"><span class="filters__label">JOB — 직업군</span><div class="chips" role="group" aria-label="직업군">';
+    JOB_CHIPS.forEach(function(c){
+      html += '<button type="button" class="chip" data-job="' + c[0] + '" aria-pressed="' + (state.job === c[0] ? 'true' : 'false') + '">' + c[1] + '</button>';
+    });
+    html += '</div></div>';
+    html += '<div class="filters__row"><span class="filters__label">OWNED — 이미 가진 향수</span>'
+      + '<div class="owned-wrap"><button type="button" class="link-btn" id="ownedToggle" aria-expanded="false">이미 가진 향수 제외 <span id="ownedCount">' + state.owned.size + '</span></button>'
+      + '<div class="owned-panel" id="ownedPanel" hidden>'
+      + '<select id="ownedSelect" aria-label="가진 향수 선택"><option value="">향수를 선택하세요 (106종)</option>'
+      + PERFUMES.slice().sort(function(a,b){ return a.brand.localeCompare(b.brand); }).map(function(p){
+          return '<option value="' + esc(p.id) + '">' + esc(p.brand + ' — ' + p.name) + '</option>';
+        }).join('')
+      + '</select><button type="button" class="chip chip--sm" id="ownedAdd">추가</button>'
+      + '<div class="chips" id="ownedChips"></div>'
+      + '</div></div></div>';
+    html += '<p class="filters__status" id="poolStatus"></p>';
+    html += '</div>';
+
+    html += '<div class="picks" id="picks"></div>';
+
+    html += '<section class="avoid-box" aria-label="오답 노트"><div class="avoid-head">'
+      + '<span class="avoid-mark" aria-hidden="true"></span><span class="eyebrow">AVOID FILTER — 오답 노트</span><span class="avoid-state" id="avoidState">NONE</span></div>'
+      + '<p class="avoid-desc">누르면 해당 특성을 가진 향을 106종에서 빼고 다시 고릅니다. 마음에 들지 않은 향의 상세 화면에서 ‘이 향은 내 취향 아님’을 눌러도 여기에 쌓입니다.</p>'
+      + '<div class="chips" id="avoidChips" role="group" aria-label="기피 특성"></div>'
+      + '<div id="avoidStatus"></div>'
+      + '</section>';
+
+    html += '<div class="result-actions"><button type="button" class="text-btn" id="retryBtn">다시 찾기 ↺</button>'
+      + '<button type="button" class="text-btn" id="archiveJump">106종 전체 보기 →</button></div>';
+    html += '<p class="affiliate">이 아카이브는 에디토리얼 큐레이션으로 운영되며, 연결된 외부 스토어를 통해 구매가 이루어질 경우 제휴 수수료를 제공받을 수 있습니다.</p>';
+
+    resultBody.innerHTML = html;
+    renderAvoid();
+    renderOwnedChips();
+    updateFilters();
+  }
+
+  function updateFilters(){
+    var chips = resultBody.querySelectorAll('[data-age]');
+    for (var i=0;i<chips.length;i++) chips[i].setAttribute('aria-pressed', chips[i].dataset.age === (state.age || '') ? 'true' : 'false');
+    var jchips = resultBody.querySelectorAll('[data-job]');
+    for (var j=0;j<jchips.length;j++) jchips[j].setAttribute('aria-pressed', jchips[j].dataset.job === (state.job || '') ? 'true' : 'false');
+    var cnt = $('ownedCount');
+    if (cnt) cnt.textContent = state.owned.size;
+  }
+
+  function renderPicks(){
+    lastResult = computeResults();
+    var picksEl = $('picks');
+    if (!picksEl) return;
+
+    var status = $('poolStatus');
+    if (status) {
+      var bits = [];
+      bits.push('106종 중 <b>' + lastResult.poolSize + '종</b> 검토');
+      bits.push('조건에 맞는 <b>' + lastResult.okCount + '종</b>');
+      bits.push('취향 적합도 순 · 평점은 구매 참고');
+      status.innerHTML = bits.join(' · ');
+      if (lastResult.relaxed) status.innerHTML += '<br>조건에 맞는 향이 3종보다 적어 가까운 향으로 채웠습니다.';
+    }
+
+    var html = '';
+    if (!lastResult.picks.length) {
+      html = '<p class="feeling">조건에 맞는 향이 없습니다. 오답 노트나 나이대·직업군을 조금 풀어 주세요.</p>';
+    } else {
+      html += bestCard(lastResult.picks[0]);
+      var rest = lastResult.picks.slice(1);
+      if (rest.length) {
+        html += '<div class="also"><p class="eyebrow">02 · 03 — ALSO FOR YOU</p><div class="also__grid">';
+        rest.forEach(function(x, i){ html += alsoCard(x, i === 0 ? '02' : '03'); });
+        html += '</div></div>';
+      }
+    }
+    picksEl.innerHTML = html;
+    renderAvoid();
+  }
+
+  function renderAvoid(){
+    var box = $('avoidChips');
+    if (!box) return;
+    box.innerHTML = TRAIT_ORDER.map(function(t){
+      var on = state.traits.indexOf(t) >= 0;
+      return '<button type="button" class="chip chip--alert" data-trait="' + t + '" aria-pressed="' + on + '">' + TRAIT_LABEL[t] + '</button>';
+    }).join('');
+    var st = $('avoidState');
+    if (st) { st.textContent = state.traits.length ? 'ACTIVE · ' + state.traits.length : 'NONE'; st.classList.toggle('is-active', state.traits.length > 0); }
+
+    var statusEl = $('avoidStatus');
+    if (!statusEl) return;
+    var html = '';
+    if (state.lastNote) html += '<p class="avoid-status">' + esc(state.lastNote) + '</p>';
+    if (state.traits.length) {
+      var excluded = lastResult ? lastResult.scored.filter(function(x){ return x.bad > 0; }).length : 0;
+      html += '<p class="avoid-excluded">이번 조건에서 제외·후순위로 밀린 향: ' + excluded + '종'
+        + (state.notForMe.size ? ' · 내 취향 아님으로 표시한 향 ' + state.notForMe.size + '종' : '') + '</p>';
+      html += '<p class="avoid-excluded"><button type="button" class="link-btn" id="avoidClear">오답 노트 비우기</button></p>';
+    } else if (state.notForMe.size) {
+      html += '<p class="avoid-excluded">내 취향 아님으로 표시한 향 ' + state.notForMe.size + '종이 제외되어 있습니다. <button type="button" class="link-btn" id="avoidClear">초기화</button></p>';
+    } else {
+      html += '<p class="avoid-excluded">아직 쌓인 오답이 없습니다 — 모든 향을 열어두었습니다.</p>';
+    }
+    statusEl.innerHTML = html;
+  }
+
+  function renderOwnedChips(){
+    var wrap = $('ownedChips');
+    if (!wrap) return;
+    var ids = Array.from(state.owned);
+    wrap.innerHTML = ids.map(function(id){
+      var p = byId(id);
+      if (!p) return '';
+      return '<span class="owned-chip">' + esc(p.brand + ' ' + p.name) + '<button type="button" data-owned-remove="' + esc(id) + '" aria-label="제외 해제">×</button></span>';
+    }).join('');
+  }
+
+  /* ---------------- 결과 표시 ---------------- */
+  function showResult(){
+    if (!state.weight || !state.moods.length || !state.occ.length) return;
+    state.lastNote = '';
+    resultShell();
+    renderPicks();
+    resultSection.hidden = false;
+    testSection.hidden = true;
+    window.scrollTo({top: Math.max(0, resultSection.getBoundingClientRect().top + window.scrollY - 68), behavior:'smooth'});
+  }
+
+  function resetQuiz(){
+    state.step = 0; state.moods = []; state.weight = null; state.occ = [];
+    state.traits = []; state.budget = null; state.season = null;
+    state.age = null; state.job = null; state.notForMe = new Set(); state.lastNote = '';
+    resultSection.hidden = true;
+    testSection.hidden = false;
+    renderStep();
+    window.scrollTo({top: Math.max(0, testSection.getBoundingClientRect().top + window.scrollY - 68), behavior:'smooth'});
+  }
+
+  resultBody.addEventListener('click', function(e){
+    var ageBtn = e.target.closest('[data-age]');
+    if (ageBtn) {
+      var v = ageBtn.dataset.age;
+      state.age = (state.age === v) ? null : (v || null);
+      updateFilters(); renderPicks(); renderAvoid();
+      return;
+    }
+    var jobBtn = e.target.closest('[data-job]');
+    if (jobBtn) {
+      var jv = jobBtn.dataset.job;
+      state.job = (state.job === jv) ? null : (jv || null);
+      updateFilters(); renderPicks(); renderAvoid();
+      return;
+    }
+    var tr = e.target.closest('[data-trait]');
+    if (tr) {
+      var t = tr.dataset.trait;
+      var i = state.traits.indexOf(t);
+      if (i >= 0) state.traits.splice(i, 1); else state.traits.push(t);
+      state.lastNote = '';
+      renderAvoid(); renderPicks();
+      return;
+    }
+    var det = e.target.closest('[data-detail]');
+    if (det) { openDetail(det.dataset.detail); return; }
+    var ow = e.target.closest('[data-owned]');
+    if (ow) {
+      state.owned.add(ow.dataset.owned);
+      state.notForMe.delete(ow.dataset.owned);
+      updateFilters(); renderOwnedChips(); renderPicks(); renderAvoid();
+      showToast('이미 가진 향수로 표시했습니다 — 추천에서 제외됩니다.');
+      return;
+    }
+    var owr = e.target.closest('[data-owned-remove]');
+    if (owr) {
+      state.owned.delete(owr.dataset.ownedRemove);
+      updateFilters(); renderOwnedChips(); renderPicks(); renderAvoid();
+      return;
+    }
+    if (e.target.closest('#ownedToggle')) {
+      var panel = $('ownedPanel'), btn = $('ownedToggle');
+      var open = panel.hidden;
+      panel.hidden = !open;
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      return;
+    }
+    if (e.target.closest('#ownedAdd')) {
+      var sel = $('ownedSelect');
+      if (sel && sel.value) {
+        state.owned.add(sel.value);
+        state.notForMe.delete(sel.value);
+        sel.value = '';
+        updateFilters(); renderOwnedChips(); renderPicks(); renderAvoid();
+      }
+      return;
+    }
+    if (e.target.closest('#avoidClear')) {
+      state.traits = []; state.notForMe = new Set(); state.lastNote = '';
+      renderAvoid(); renderPicks();
+      return;
+    }
+    if (e.target.closest('#retryBtn')) { resetQuiz(); return; }
+    if (e.target.closest('#archiveJump')) {
+      document.getElementById('archive').scrollIntoView({behavior:'smooth'});
+      return;
+    }
+  });
+
+  /* ---------------- 모달 ---------------- */
+  var lastFocus = null;
+
+  function openModal(){
+    lastFocus = document.activeElement;
+    modal.hidden = false;
+    document.body.style.overflow = 'hidden';
+    modalScroll.scrollTop = 0;
+    modalClose.focus();
+  }
+  function closeModal(){
+    modal.hidden = true;
+    document.body.style.overflow = '';
+    if (lastFocus && typeof lastFocus.focus === 'function') lastFocus.focus();
+  }
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if (e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && !modal.hidden) closeModal(); });
+  modalBack.addEventListener('click', function(){
+    closeModal();
+    if (modalSource === 'archive') {
+      document.getElementById('archive').scrollIntoView({behavior:'smooth'});
+    } else {
+      document.getElementById('result').scrollIntoView({behavior:'smooth'});
+    }
+  });
+
+  var SITE_KO = {'Fragrantica':'프래그런티카', 'Parfumo':'파르푸모'};
+
+  function ratingRows(p){
+    var list = (p.ratings || []).filter(function(r){ return r.verified && r.score != null; });
+    var seen = {};
+    var out = [];
+    list.sort(function(a,b){ return (b.count || 0) - (a.count || 0); });
+    list.forEach(function(r){
+      var key = r.site + '|' + r.score + '|' + r.count;
+      if (seen[key]) return;
+      seen[key] = 1;
+      out.push(r);
+    });
+    return out;
+  }
+
+  function detailHtml(p){
+    var rows = ratingRows(p);
+    var html = '';
+
+    html += '<div class="m-top">';
+    html += '<figure class="m-img"><img src="' + esc(p.image) + '" alt="' + esc(p.brand + ' ' + p.name) + ' 보틀 이미지" /></figure>';
+    html += '<div>';
+    html += '<p class="eyebrow">' + esc(p.alias) + ' · ' + esc(p.brand) + '</p>';
+    html += '<h3 class="m-title" id="modalTitle">' + esc(p.name) + '</h3>';
+    html += '<p class="m-title-ko">' + esc(p.nameKo) + ' · ' + esc(p.concentration || '') + (p.launched ? ' · ' + p.launched : '') + '</p>';
+    html += '<div class="badges">' + badgeHtml(p) + '</div>';
+    if (p.overallScore) {
+      html += '<div class="m-score"><b>' + p.overallScore.toFixed(2) + '</b><span>/ 5.0</span></div>';
+      html += '<p class="m-score-note">' + esc((p.overall && p.overall.basis) || '확인된 출처 평점의 단순 평균')
+        + (p.overall && p.overall.totalCount ? ' · 총 ' + Number(p.overall.totalCount).toLocaleString('ko-KR') + '건' : '') + '</p>';
+    }
+    html += '<hr class="hair" />';
+    html += '<p class="feeling">' + esc(p.feeling) + '</p>';
+    html += '<div class="price-lines">';
+    (p.priceLines || []).forEach(function(l){ html += '<p>' + esc(l) + '</p>'; });
+    html += '</div>';
+    if (p.priceNote) html += '<p class="price-note">' + esc(p.priceNote) + '</p>';
+    html += '</div></div>';
+
+    /* 평점 표 */
+    html += '<section class="m-sect"><h4 class="m-sect__title">종합 평점 · 사이트별 실측</h4>';
+    if (rows.length) {
+      html += '<table class="rates"><thead><tr><th>사이트</th><th class="num">평점</th><th class="num">평가 수</th></tr></thead><tbody>';
+      rows.forEach(function(r){
+        var site = SITE_KO[r.site] || r.site;
+        html += '<tr><td>' + (r.url ? '<a href="' + esc(r.url) + '" target="_blank" rel="noopener noreferrer">' + esc(site) + '</a>' : esc(site))
+          + (r.note ? '<br><span style="font-size:11px;color:#888">' + esc(r.note) + '</span>' : '')
+          + '</td><td class="num"><b>' + Number(r.score).toFixed(2) + '</b> / ' + (r.scale || 5) + '</td><td class="num">' + (r.count ? Number(r.count).toLocaleString('ko-KR') + ' ' + (r.unit || '건') : '—') + '</td></tr>';
+      });
+      html += '</tbody></table>';
+      html += '<p class="rates-cap">확인된 출처만 표기했습니다. 확인되지 않은 판매처는 표에서 제외했으며, 평점은 순위가 아니라 구매 참고 지표입니다.</p>';
+    } else {
+      html += '<p class="rates-cap">확인된 평점이 없습니다. 가격과 리뷰 요약만 참고해 주세요.</p>';
+    }
+    html += '</section>';
+
+    /* 리뷰 요약 */
+    if ((p.reviewSummary || []).length) {
+      html += '<section class="m-sect"><h4 class="m-sect__title">실제 리뷰 요약</h4><ul class="review-q">';
+      p.reviewSummary.slice(0, 3).forEach(function(r){ html += '<li>' + esc(r) + '</li>'; });
+      html += '</ul></section>';
+    }
+
+    /* 퍼포먼스 */
+    html += '<section class="m-sect"><h4 class="m-sect__title">퍼포먼스 &amp; 특징</h4><dl class="kv">';
+    html += '<dt>지속력</dt><dd>' + esc(p.longevity) + '</dd>';
+    if (p.longevityBasis) html += '<dt>지속력 근거</dt><dd>' + esc(p.longevityBasis) + '</dd>';
+    html += '<dt>확산력</dt><dd>' + esc(p.sillage) + '</dd>';
+    html += '<dt>계절</dt><dd>' + esc(p.seasonText) + '</dd>';
+    html += '<dt>낮·밤</dt><dd>' + esc(p.dayNight) + '</dd>';
+    html += '<dt>어울리는 스타일</dt><dd>' + esc(p.styleText) + '</dd>';
+    html += '<dt>향조</dt><dd>' + esc(p.family || '—') + ' · ' + esc(p.notes) + '</dd>';
+    html += '</dl></section>';
+
+    /* 향의 흐름 */
+    if ((p.scentFlow || []).length) {
+      html += '<section class="m-sect"><h4 class="m-sect__title">향의 3단계 흐름</h4><ol class="flow">';
+      p.scentFlow.forEach(function(f){
+        var idx = f.indexOf(':');
+        if (idx > 0) {
+          html += '<li><b>' + esc(f.slice(0, idx)) + '</b>' + esc(f.slice(idx + 1)) + '</li>';
+        } else {
+          html += '<li>' + esc(f) + '</li>';
+        }
+      });
+      html += '</ol></section>';
+    }
+
+    /* 호불호 */
+    html += '<section class="m-sect"><h4 class="m-sect__title">호불호 포인트</h4><div class="two-col">';
+    html += '<div><p class="list-title">이런 분께 추천</p><ul class="bullets">';
+    (p.likes || []).forEach(function(l){ html += '<li>' + esc(l) + '</li>'; });
+    html += '</ul></div>';
+    html += '<div><p class="list-title list-title--warn">이런 분은 주의</p><ul class="bullets">';
+    (p.cautions || []).forEach(function(l){ html += '<li>' + esc(l) + '</li>'; });
+    html += '</ul></div></div></section>';
+
+    /* 구매처 */
+    var buys = [];
+    var seenUrl = {};
+    (p.buyLinks || []).forEach(function(b){
+      if (!b.url || seenUrl[b.url]) return;
+      seenUrl[b.url] = 1;
+      buys.push(b);
+    });
+    if (buys.length) {
+      html += '<section class="m-sect"><h4 class="m-sect__title">구매처 보기</h4><div class="buys">';
+      buys.slice(0, 6).forEach(function(b){
+        html += '<a class="buy" href="' + esc(b.url) + '" target="_blank" rel="noopener noreferrer">' + esc(b.label)
+          + (b.verified === false ? ' <small>SEARCH</small>' : ' <small>↗</small>') + '</a>';
+      });
+      html += '</div><p class="rates-cap">가격·재고는 판매처와 시점에 따라 달라집니다. 2026-12-17 조회 기준으로 확인된 링크입니다.</p></section>';
+    }
+
+    /* 오답 / 보유 */
+    html += '<section class="m-sect"><h4 class="m-sect__title">이 향이 맞지 않았다면</h4>';
+    html += '<div class="m-warn"><p>이 향의 대표 기피 특성(<b>' + esc(p.traits.map(function(t){ return TRAIT_LABEL[t]; }).join(' · ')) + '</b>)을 오답 노트에 추가하고, 106종에서 다시 추천합니다.</p></div>';
+    html += '<div class="m-actions">';
+    html += '<button type="button" class="btn-notm" data-notm="' + esc(p.id) + '">이 향은 내 취향 아님 — 다시 추천</button>';
+    html += '<button type="button" class="btn-owned" data-modal-owned="' + esc(p.id) + '" aria-pressed="' + (state.owned.has(p.id) ? 'true' : 'false') + '">'
+      + (state.owned.has(p.id) ? '이미 가진 향수 — 제외 중' : '이미 가진 향수로 표시 (추천에서 제외)') + '</button>';
+    html += '</div></section>';
+
+    html += '<p class="m-footnote">이미지: ' + esc(p.imageSource || '공식 보틀 상품컷') + ' · 기록 확인일 ' + esc(p.verified && typeof p.verified === 'string' ? p.verified : '2026-12-17') + '. 지속력·확산력은 사용 후기 기반 체감치로 개인차가 큽니다.</p>';
+
+    return html;
+  }
+
+  function openDetail(id){
+    var p = byId(id);
+    if (!p) return;
+    modalSource = resultSection.hidden ? 'archive' : 'result';
+    modalBack.textContent = modalSource === 'archive' ? '아카이브로 돌아가기' : '추천 결과로 돌아가기';
+    modalBody.innerHTML = detailHtml(p);
+    openModal();
+  }
+
+  modalBody.addEventListener('click', function(e){
+    var notm = e.target.closest('[data-notm]');
+    if (notm) {
+      var p = byId(notm.dataset.notm);
+      if (!p) return;
+      state.notForMe.add(p.id);
+      var added = [];
+      p.traits.forEach(function(t){
+        if (state.traits.indexOf(t) < 0 && added.length < 1) { state.traits.push(t); added.push(t); }
+      });
+      state.lastNote = '‘' + p.brand + ' ' + p.name + '’의 기피 특성' + (added.length ? ' ‘' + TRAIT_LABEL[added[0]] + '’' : '') + '을 오답 노트에 추가했습니다.';
+      closeModal();
+      if (resultSection.hidden) {
+        showToast('오답 노트에 저장했습니다. 향수 찾기를 마치면 반영됩니다.');
+      } else {
+        renderAvoid(); renderPicks();
+        document.getElementById('result').scrollIntoView({behavior:'smooth'});
+        showToast('오답 노트에 추가하고 다시 추천했습니다.');
+      }
+      return;
+    }
+    var mo = e.target.closest('[data-modal-owned]');
+    if (mo) {
+      var id = mo.dataset.modalOwned;
+      if (state.owned.has(id)) state.owned.delete(id);
+      else { state.owned.add(id); state.notForMe.delete(id); }
+      mo.setAttribute('aria-pressed', state.owned.has(id) ? 'true' : 'false');
+      mo.textContent = state.owned.has(id) ? '이미 가진 향수 — 제외 중' : '이미 가진 향수로 표시 (추천에서 제외)';
+      updateFilters(); renderOwnedChips();
+      if (!resultSection.hidden) { renderPicks(); renderAvoid(); }
+      showToast(state.owned.has(id) ? '이미 가진 향수로 표시했습니다.' : '제외를 해제했습니다.');
+    }
+  });
+
+  /* ---------------- 저널 ---------------- */
+  document.querySelectorAll('.journal__row').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var a = ARTICLES[Number(btn.dataset.article)];
+      if (!a) return;
+      modalSource = 'result';
+      modalBack.textContent = document.querySelector('.modal').hidden ? '추천 결과로 돌아가기' : '추천 결과로 돌아가기';
+      modalBody.innerHTML = '<article class="m-article">'
+        + '<p class="eyebrow">JOURNAL · ' + a.num + '</p>'
+        + '<h3 id="modalTitle">' + a.title + '</h3>'
+        + '<p class="m-date">' + a.date + ' — SCENTCHAJA ARCHIVE</p>'
+        + '<hr class="hair" />'
+        + a.body.map(function(t){ return '<p class="body-p">' + t + '</p>'; }).join('')
+        + '</article>';
+      openModal();
+    });
+  });
+
+  /* ---------------- 아카이브 ---------------- */
+  function renderArchive(filter){
+    var grid = $('archiveGrid');
+    if (!grid) return;
+    var q = (filter || '').trim().toLowerCase();
+    var list = PERFUMES.filter(function(p){
+      if (!q) return true;
+      return (p.brand + ' ' + p.name + ' ' + p.nameKo + ' ' + (p.alias || '')).toLowerCase().indexOf(q) >= 0;
+    });
+    grid.innerHTML = list.map(function(p){
+      return '<button type="button" class="acard" data-archive-detail="' + esc(p.id) + '">'
+        + '<span class="bottle" style="display:flex"><img src="' + esc(p.image) + '" alt="' + esc(p.brand + ' ' + p.name) + ' 보틀 이미지" loading="lazy" /></span>'
+        + '<span class="acard__brand">' + esc(p.brand) + '</span>'
+        + '<span class="acard__name">' + esc(p.name) + '</span>'
+        + '<span class="acard__meta">' + (p.overallScore ? '<b>' + p.overallScore.toFixed(2) + '</b> / 5.0' : '평점 미확인') + ' · ' + esc(p.price || '') + '</span>'
+        + '</button>';
+    }).join('');
+    $('archiveCount').textContent = list.length + ' BOTTLES' + (q ? ' · SEARCH “' + filter + '”' : '');
+  }
+
+  document.getElementById('archiveGrid').addEventListener('click', function(e){
+    var card = e.target.closest('[data-archive-detail]');
+    if (card) openDetail(card.dataset.archiveDetail);
+  });
+  var searchTimer = null;
+  document.getElementById('archiveSearch').addEventListener('input', function(e){
+    var v = e.target.value;
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(function(){ renderArchive(v); }, 120);
+  });
+
+  /* ---------------- 토스트 ---------------- */
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2600);
+  }
+
+  /* ---------------- 내비 ---------------- */
+  document.querySelectorAll('a[href="#test"]').forEach(function(a){
+    a.addEventListener('click', function(){ if (testSection.hidden) testSection.hidden = false; });
+  });
+
+  /* ---------------- 데이터 로드 ---------------- */
+  function boot(data){
+    PERFUMES = data.perfumes || [];
+    READY = true;
+    renderArchive('');
+  }
+
+  fetch('data/perfumes.json', {cache:'no-cache'})
+    .then(function(r){ if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then(boot)
+    .catch(function(err){
+      quizErr.hidden = false;
+      quizErr.textContent = '향수 데이터를 불러오지 못했습니다. 새로고침해 주세요. (' + err.message + ')';
+    });
+
+  renderStep();
+})();
+</script>
+</body>
+</html>
