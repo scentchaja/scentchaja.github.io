@@ -162,6 +162,7 @@
   @media(min-width:900px){ .best{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr); gap:clamp(32px,4.4vw,72px);} }
   .bottle{position:relative; background:#FAF8F5; border:1px solid var(--line); aspect-ratio:3/4; display:flex; align-items:center; justify-content:center; padding:clamp(18px,3vw,38px); overflow:hidden;}
   .bottle img{width:100%; height:100%; object-fit:contain; object-position:center; max-height:100%;}
+  .bottle__empty{display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px; width:100%; height:100%; min-height:120px; border:1px dashed #DAD4C9; color:#9C958A; text-align:center; font-size:9px; letter-spacing:2.4px; line-height:1.9; text-transform:uppercase;}
   .bottle__tag{position:absolute; top:0; left:0; background:#000; color:#fff; font-size:10px; letter-spacing:2.6px; padding:7px 12px;}
   .best__col{display:flex; flex-direction:column; align-items:flex-start; padding-top:2px;}
   .alias{font-family:var(--display); font-size:clamp(22px,2.4vw,30px); font-weight:400; letter-spacing:.02em; margin:14px 0 4px; line-height:1.2;}
@@ -859,7 +860,15 @@
     if (typeof p.reviewSummary === 'string') {
       p.reviewSummary = splitSentences(p.reviewSummary);
     } else if (!Array.isArray(p.reviewSummary)) { p.reviewSummary = []; }
+    if (p.imagePlaceholder || !p.image) { p.imagePlaceholder = true; p.image = null; }
     return p;
+  }
+
+  function bottleMedia(p, lazy){
+    if (!p.image) {
+      return '<span class="bottle__empty">Bottle<br>image<br>preparing</span>';
+    }
+    return '<img src="' + esc(p.image) + '" alt="' + esc(p.brand + ' ' + p.name) + ' 보틀 이미지"' + (lazy ? ' loading="lazy"' : '') + ' />';
   }
 
   /* ---------------- 추천 로직 ---------------- */
@@ -956,7 +965,7 @@
     var p = x.p;
     return '<article class="best">'
       + '<figure class="bottle"><span class="bottle__tag">01 — BEST MATCH</span>'
-      + '<img src="' + esc(p.image) + '" alt="' + esc(p.brand + ' ' + p.name) + ' 보틀 이미지" />'
+      + bottleMedia(p, false)
       + '</figure>'
       + '<div class="best__col">'
       + '<p class="eyebrow">01 BEST MATCH · 추천 나이대·직업</p>'
@@ -980,7 +989,7 @@
   function alsoCard(x, num){
     var p = x.p;
     return '<article class="card">'
-      + '<figure class="bottle"><img src="' + esc(p.image) + '" alt="' + esc(p.brand + ' ' + p.name) + ' 보틀 이미지" loading="lazy" /></figure>'
+      + '<figure class="bottle">' + bottleMedia(p, true) + '</figure>'
       + '<p class="card__num">' + num + ' — ALSO FOR YOU</p>'
       + '<p class="alias">' + esc(p.alias) + '</p>'
       + '<p class="pbrand">' + esc(p.brand) + '</p>'
@@ -1268,7 +1277,7 @@
     var html = '';
 
     html += '<div class="m-top">';
-    html += '<figure class="m-img"><img src="' + esc(p.image) + '" alt="' + esc(p.brand + ' ' + p.name) + ' 보틀 이미지" /></figure>';
+    html += '<figure class="m-img">' + bottleMedia(p, false) + '</figure>';
     html += '<div>';
     html += '<p class="eyebrow">' + esc(p.alias) + ' · ' + esc(p.brand) + '</p>';
     html += '<h3 class="m-title" id="modalTitle">' + esc(p.name) + '</h3>';
@@ -1373,7 +1382,7 @@
       + (state.owned.has(p.id) ? '이미 가진 향수 — 제외 중' : '이미 가진 향수로 표시 (추천에서 제외)') + '</button>';
     html += '</div></section>';
 
-    html += '<p class="m-footnote">이미지: ' + esc(p.imageSource || '공식 보틀 상품컷') + ' · 기록 확인일 ' + esc(p.verified && typeof p.verified === 'string' ? p.verified : '2026-12-17') + '. 지속력·확산력은 사용 후기 기반 체감치로 개인차가 큽니다. 브랜드명·제품명의 상표권은 각 권리자에게 있습니다.</p>';
+    html += '<p class="m-footnote">이미지: ' + esc(p.imagePlaceholder ? '보틀 이미지 준비 중 — 실물 확인 후 교체 예정' : (p.imageSource || '공식 보틀 상품컷')) + ' · 기록 확인일 ' + esc(p.verified && typeof p.verified === 'string' ? p.verified : '2026-12-17') + '. 지속력·확산력은 사용 후기 기반 체감치로 개인차가 큽니다. 브랜드명·제품명의 상표권은 각 권리자에게 있습니다.</p>';
 
     return html;
   }
@@ -1469,7 +1478,7 @@
     });
     grid.innerHTML = list.map(function(p){
       return '<button type="button" class="acard" data-archive-detail="' + esc(p.id) + '">'
-        + '<span class="bottle" style="display:flex"><img src="' + esc(p.image) + '" alt="' + esc(p.brand + ' ' + p.name) + ' 보틀 이미지" loading="lazy" /></span>'
+        + '<span class="bottle" style="display:flex">' + bottleMedia(p, true) + '</span>'
         + '<span class="acard__brand">' + esc(p.brand) + '</span>'
         + '<span class="acard__name">' + esc(p.name) + '</span>'
         + '<span class="acard__meta">' + (p.overallScore ? '<b>' + p.overallScore.toFixed(2) + '</b> / 5.0' : '평점 미확인') + ' · ' + esc(p.price || '') + '</span>'

@@ -10,7 +10,12 @@
    "projects/sayu/perfumes-detail-extra2.json (62종)"
   ],
   "tagBasis": "moods·weight·occ·budget은 수집 데이터 그대로, 나이대(ageGroups)·직업군(occupations)은 향조·무게감·가격대·상황을 규칙으로 파생.",
-  "ratingPolicy": "overall.score는 확인된 출처 평점의 단순 평균. 순위는 취향 적합도 기준이며 평점은 구매 참고 지표."
+  "ratingPolicy": "overall.score는 확인된 출처 평점의 단순 평균. 순위는 취향 적합도 기준이며 평점은 구매 참고 지표.",
+  "imageAudit": {
+   "checkedAt": "2026-12-17",
+   "mismatchedPlaceholders": 31,
+   "note": "보틀 이미지 전수 대조 결과 31종이 타 브랜드 제품 이미지로 확인되어 imagePlaceholder 처리"
+  }
  },
  "perfumes": [
   {
@@ -9629,7 +9634,9 @@
     "night"
    ],
    "styleText": "로맨틱 · 니트 · 저녁 약속",
-   "overallScore": 4.92
+   "overallScore": 4.92,
+   "imagePlaceholder": true,
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
    "id": "jomalone-englishpear",
@@ -10028,7 +10035,9 @@
     "day"
    ],
    "styleText": "셔츠 · 오피스 · 캐주얼",
-   "overallScore": 4.08
+   "overallScore": 4.08,
+   "imagePlaceholder": true,
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
    "id": "jomalone-limebasil",
@@ -10163,7 +10172,9 @@
     "day"
    ],
    "styleText": "셔츠 · 오피스 · 남성적 데일리",
-   "overallScore": 3.79
+   "overallScore": 3.79,
+   "imagePlaceholder": true,
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
    "id": "jomalone-myrrhtonka",
@@ -10557,7 +10568,9 @@
     "night"
    ],
    "styleText": "니트 · 크리스마스 · 실내 모임",
-   "overallScore": 4.18
+   "overallScore": 4.18,
+   "imagePlaceholder": true,
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
    "id": "mmm-bubblebath",
@@ -10693,7 +10706,9 @@
     "night"
    ],
    "styleText": "흰 셔츠 · 깨끗한 데일리 · 집에서",
-   "overallScore": 3.5
+   "overallScore": 3.5,
+   "imagePlaceholder": true,
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
    "id": "mmm-sailingday",
@@ -10826,7 +10841,9 @@
     "day"
    ],
    "styleText": "린넨 · 리조트 · 캐주얼",
-   "overallScore": 3.77
+   "overallScore": 3.77,
+   "imagePlaceholder": true,
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
    "id": "mmm-coffeebreak",
@@ -11089,7 +11106,9 @@
     "night"
    ],
    "styleText": "시크 · 레드립 · 저녁 약속",
-   "overallScore": 4.1
+   "overallScore": 4.1,
+   "imagePlaceholder": true,
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
    "id": "tf-blackorchid",
@@ -11229,7 +11248,9 @@
     "night"
    ],
    "styleText": "블랙 · 가죽 · 저녁",
-   "overallScore": 4.11
+   "overallScore": 4.11,
+   "imagePlaceholder": true,
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
    "id": "tf-whitesuede",
@@ -11359,7 +11380,9 @@
     "night"
    ],
    "styleText": "울코트 · 오피스 · 미니멀",
-   "overallScore": 4.0
+   "overallScore": 4.0,
+   "imagePlaceholder": true,
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
    "id": "tf-neroliportofino",
@@ -11491,7 +11514,9 @@
     "day"
    ],
    "styleText": "리조트 · 화이트 · 휴양지",
-   "overallScore": 3.7
+   "overallScore": 3.7,
+   "imagePlaceholder": true,
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
    "id": "tf-bitterpeach",
@@ -12175,7 +12200,9 @@
     "night"
    ],
    "styleText": "원피스 · 격식 · 기념일",
-   "overallScore": 3.66
+   "overallScore": 3.66,
+   "imagePlaceholder": true,
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
    "id": "dior-hommeintense",
@@ -12472,7 +12499,9 @@
     "day"
    ],
    "styleText": "캐주얼 · 데이트 · 산뜻한 데일리",
-   "overallScore": 3.95
+   "overallScore": 3.95,
+   "imagePlaceholder": true,
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
    "id": "ysl-blackopium",
@@ -12605,7 +12634,9 @@
     "night"
    ],
    "styleText": "블랙 · 시크 · 저녁 모임",
-   "overallScore": 3.88
+   "overallScore": 3.88,
+   "imagePlaceholder": true,
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
    "id": "bvlgari-omniaamethyste",
@@ -12729,7 +12760,9 @@
     "day"
    ],
    "styleText": "원피스 · 데일리 · 선물",
-   "overallScore": 3.6
+   "overallScore": 3.6,
+   "imagePlaceholder": true,
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
    "id": "versace-brightcrystal",
@@ -12850,7 +12883,9 @@
     "day"
    ],
    "styleText": "캐주얼 · 휴양지 · 가벼운 외출",
-   "overallScore": 3.3
+   "overallScore": 3.3,
+   "imagePlaceholder": true,
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
    "id": "versace-eros",
@@ -12979,7 +13014,9 @@
     "night"
    ],
    "styleText": "캐주얼 · 청바지 · 남성 데일리",
-   "overallScore": 3.75
+   "overallScore": 3.75,
+   "imagePlaceholder": true,
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
    "id": "jimmychoo-blossom",
@@ -13111,7 +13148,9 @@
     "day"
    ],
    "styleText": "원피스 · 데이트 · 발랄한 데일리",
-   "overallScore": 4.15
+   "overallScore": 4.15,
+   "imagePlaceholder": true,
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
    "id": "ferragamo-incantocharms",
@@ -13238,7 +13277,9 @@
     "day"
    ],
    "styleText": "캐주얼 · 휴가 · 가벼운 외출",
-   "overallScore": 3.91
+   "overallScore": 3.91,
+   "imagePlaceholder": true,
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
    "id": "fm-portraitofalady",
@@ -13500,7 +13541,9 @@
     "night"
    ],
    "styleText": "다크 로맨틱 · 블랙 · 전시·공연",
-   "overallScore": 3.8
+   "overallScore": 3.8,
+   "imagePlaceholder": true,
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
    "id": "atelier-clementine",
@@ -13622,7 +13665,9 @@
     "day"
    ],
    "styleText": "리넨 · 오피스 · 산뜻한 데일리",
-   "overallScore": 3.65
+   "overallScore": 3.65,
+   "imagePlaceholder": true,
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
    "id": "smn-freesia",
@@ -13764,7 +13809,9 @@
     "day"
    ],
    "styleText": "흰 셔츠 · 깔끔한 데일리 · 선물",
-   "overallScore": 4.33
+   "overallScore": 4.33,
+   "imagePlaceholder": true,
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
    "id": "nishane-hacivat",
@@ -13888,7 +13935,9 @@
     "night"
    ],
    "styleText": "캐주얼 · 시크 · 남녀공용",
-   "overallScore": 4.05
+   "overallScore": 4.05,
+   "imagePlaceholder": true,
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
    "id": "xerjoff-naxos",
@@ -14155,7 +14204,9 @@
     "night"
    ],
    "styleText": "미니멀 · 무채색 · 데일리",
-   "overallScore": 3.77
+   "overallScore": 3.77,
+   "imagePlaceholder": true,
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
    "id": "diptyque-philosykos",
@@ -14281,7 +14332,9 @@
     "day"
    ],
    "styleText": "린넨 · 리조트 · 내추럴",
-   "overallScore": 4.1
+   "overallScore": 4.1,
+   "imagePlaceholder": true,
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
    "id": "byredo-roseofnoman",
@@ -14412,7 +14465,9 @@
     "night"
    ],
    "styleText": "미니멀 · 셔츠 · 데일리",
-   "overallScore": 3.85
+   "overallScore": 3.85,
+   "imagePlaceholder": true,
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
    "id": "byredo-supercedar",
@@ -14541,7 +14596,9 @@
     "day"
    ],
    "styleText": "미니멀 · 무채색 · 오피스",
-   "overallScore": 3.55
+   "overallScore": 3.55,
+   "imagePlaceholder": true,
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
    "id": "lelabo-santal33",
@@ -14697,7 +14754,9 @@
     "night"
    ],
    "styleText": "미니멀 · 블랙 · 니치 데일리",
-   "overallScore": 3.44
+   "overallScore": 3.44,
+   "imagePlaceholder": true,
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
    "id": "tf-tobaccovanille",
@@ -14840,7 +14899,9 @@
     "night"
    ],
    "styleText": "울코트 · 시가 · 저녁 모임",
-   "overallScore": 4.3
+   "overallScore": 4.3,
+   "imagePlaceholder": true,
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
    "id": "jomalone-orangeblossom",
@@ -15131,7 +15192,9 @@
     "day"
    ],
    "styleText": "화이트 셔츠 · 미니멀 · 오피스",
-   "overallScore": 3.88
+   "overallScore": 3.88,
+   "imagePlaceholder": true,
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
    "id": "smn-angelidifirenze",
@@ -15261,7 +15324,9 @@
     "day"
    ],
    "styleText": "원피스 · 리조트 · 산뜻한 데일리",
-   "overallScore": 3.65
+   "overallScore": 3.65,
+   "imagePlaceholder": true,
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
    "id": "atelier-oolang",
@@ -15386,7 +15451,9 @@
     "day"
    ],
    "styleText": "셔츠 · 오피스 · 조용한 데일리",
-   "overallScore": 3.55
+   "overallScore": 3.55,
+   "imagePlaceholder": true,
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
   },
   {
    "id": "diptyque-ombre",
