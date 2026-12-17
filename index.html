@@ -845,6 +845,23 @@
     }
   });
 
+  /* ---------------- 데이터 정규화 ---------------- */
+  function splitSentences(text){
+    return String(text).replace(/([.!?])\s+/g, '$1\u0001').split('\u0001')
+      .map(function(s){ return s.trim(); }).filter(function(s){ return s.length > 0; });
+  }
+  function normalizePerfume(p){
+    ['moods','occ','traits','ageGroups','occupations','seasonTags','priceLines','likes','cautions','buyLinks','ratings']
+      .forEach(function(k){ if (!Array.isArray(p[k])) p[k] = []; });
+    if (typeof p.scentFlow === 'string') {
+      p.scentFlow = p.scentFlow.split('→').map(function(s){ return s.trim(); }).filter(Boolean);
+    } else if (!Array.isArray(p.scentFlow)) { p.scentFlow = []; }
+    if (typeof p.reviewSummary === 'string') {
+      p.reviewSummary = splitSentences(p.reviewSummary);
+    } else if (!Array.isArray(p.reviewSummary)) { p.reviewSummary = []; }
+    return p;
+  }
+
   /* ---------------- 추천 로직 ---------------- */
   function seasonMatch(p, season){
     if (season === 'all') return p.seasonTags.indexOf('all') >= 0 || p.seasonTags.length >= 3;
@@ -1507,7 +1524,7 @@
 
   /* ---------------- 데이터 로드 ---------------- */
   function boot(data){
-    PERFUMES = data.perfumes || [];
+    PERFUMES = (data.perfumes || []).map(normalizePerfume);
     READY = true;
     renderArchive('');
   }
