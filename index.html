@@ -1538,6 +1538,13 @@
     });
 
   /* ---------------- 시작 뷰 ---------------- */
+  window.addEventListener('hashchange', function(){
+    var h = (location.hash || '').replace('#','');
+    if (h === 'home') setView('home');
+    else if (h === 'archive') setView('home', {scroll:'archive'});
+    else setView('finder');
+  });
+
   var hash = (location.hash || '').replace('#','');
   if (hash === 'home') setView('home');
   else if (hash === 'archive') setView('home', {scroll:'archive'});
