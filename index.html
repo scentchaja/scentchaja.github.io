@@ -381,14 +381,15 @@
   .pitem__no{font-family:var(--serif); font-size:clamp(20px,2.4vw,26px); line-height:1;}
   .pitem__spot{display:inline-flex; align-items:center; min-height:32px; padding:0 12px; border:1px solid #000; font-size:11.5px; letter-spacing:.06em;}
   .pitem__weight{margin-left:auto; font-size:10px; letter-spacing:2.2px; color:var(--muted); text-transform:uppercase;}
-  .pitem__grid{display:grid; grid-template-columns:1fr; gap:16px; margin-top:18px;}
-  @media(min-width:760px){ .pitem__grid{grid-template-columns:minmax(0,132px) minmax(0,1fr); gap:clamp(20px,3vw,34px); align-items:start;} }
-  .pitem__bottle{background:#FAF8F5; border:1px solid var(--line); aspect-ratio:3/4; display:flex; align-items:center; justify-content:center; padding:12px; overflow:hidden; max-width:132px; width:100%;}
-  @media(max-width:759px){ .pitem__bottle{max-width:112px;} }
+  .pitem__main{display:grid; grid-template-columns:92px minmax(0,1fr); gap:14px; align-items:center; margin-top:18px;}
+  @media(min-width:760px){ .pitem__main{grid-template-columns:minmax(0,132px) minmax(0,1fr); gap:clamp(20px,3vw,32px);} }
+  .pitem__bottle{background:#FAF8F5; border:1px solid var(--line); aspect-ratio:3/4; display:flex; align-items:center; justify-content:center; padding:10px; overflow:hidden; width:100%;}
+  @media(min-width:760px){ .pitem__bottle{padding:12px;} }
   .pitem__bottle img{width:100%; height:100%; object-fit:contain; object-position:center; max-height:100%;}
-  .pitem__body{min-width:0;}
+  .pitem__id{min-width:0;}
   .pitem__name{font-family:var(--serif); font-weight:400; font-size:clamp(19px,2.2vw,25px); line-height:1.26; letter-spacing:-.005em; margin-top:4px; word-break:break-word;}
   .pitem__name-ko{font-size:12px; color:#555; margin-top:5px; word-break:keep-all;}
+  .pitem__price{font-size:11px; color:var(--muted); letter-spacing:.02em; margin-top:10px;}
   .checks{list-style:none; margin-top:16px; border-top:1px solid var(--line);}
   .checks li{display:grid; grid-template-columns:1fr; gap:2px; padding:11px 0; border-bottom:1px solid #F1F1F1; font-size:12.5px; line-height:1.8; color:#222; word-break:keep-all;}
   @media(min-width:560px){ .checks li{grid-template-columns:112px minmax(0,1fr); gap:14px;} }
@@ -1730,7 +1731,10 @@
     return moodTxt + ' 걸 찾는데, 이 중에서 먼저 보여주세요.';
   }
 
-  function planBaseUrl(){ return location.origin + location.pathname; }
+  function planBaseUrl(){
+    var p = location.pathname.replace(/\/index\.html?$/i, '/');
+    return location.origin + p;
+  }
   function planUrl(){ return planBaseUrl() + (plan.ids.length ? '?plan=' + plan.ids.join(',') : ''); }
   function updatePlanUrl(){
     try {
@@ -1824,12 +1828,14 @@
       + '<span class="pitem__spot">' + esc(PLAN_SPOTS[i] || '시향지') + '</span>'
       + '<span class="pitem__weight">' + esc(WEIGHT_EN[p.weight] || '') + ' · 확산 ' + esc(sillageHead(p.sillage)) + '</span>'
       + '</div>';
-    html += '<div class="pitem__grid">';
+    html += '<div class="pitem__main">';
     html += '<figure class="pitem__bottle">' + bottleMedia(p, true) + '</figure>';
-    html += '<div class="pitem__body">';
+    html += '<div class="pitem__id">';
     html += '<p class="pbrand">' + esc(p.brand) + '</p>';
     html += '<h3 class="pitem__name">' + esc(p.name) + '</h3>';
     html += '<p class="pitem__name-ko">' + esc(p.nameKo) + '</p>';
+    html += '<p class="pitem__price">' + esc(p.price || '') + '</p>';
+    html += '</div></div>';
     html += '<ul class="checks">';
     lines.forEach(function(l){
       html += '<li><b>' + esc(l.k) + '</b><span>' + esc(l.v) + (l.note ? '<em>' + esc(l.note) + '</em>' : '') + '</span></li>';
@@ -1845,7 +1851,7 @@
     });
     html += '</div>';
     html += '<button type="button" class="pitem__remove" data-plan-remove="' + esc(p.id) + '">목록에서 빼기</button>';
-    html += '</div></div></div></li>';
+    html += '</div></li>';
     return html;
   }
 
