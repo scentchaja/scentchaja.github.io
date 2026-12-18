@@ -354,6 +354,97 @@
   .legal-list li{position:relative; padding-left:12px; font-size:12.5px; line-height:1.9; color:#222; margin-bottom:8px; word-break:keep-all;}
   .legal-list li::before{content:"·"; position:absolute; left:2px; color:var(--muted);}
 
+  /* ============ RESULT — TASTING PLAN CTA ============ */
+  .plan-cta{display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:18px 28px; margin-top:clamp(44px,5vw,70px); padding:clamp(22px,3vw,34px); border:1px solid #000; background:var(--paper);}
+  .plan-cta__txt{max-width:640px;}
+  .plan-cta__title{font-family:var(--serif); font-weight:400; font-size:clamp(20px,2.3vw,27px); line-height:1.38; letter-spacing:-.005em; margin:8px 0; word-break:keep-all;}
+  .plan-cta__sub{font-size:12px; line-height:1.9; color:#444; word-break:keep-all;}
+  .plan-cta .btn-plan{flex:none;}
+  @media(max-width:720px){ .plan-cta .btn-plan{width:100%;} }
+
+  /* ============ TASTING PLAN ============ */
+  .plan{padding:calc(var(--head) + clamp(24px,4vw,52px)) 0 clamp(72px,9vw,110px);}
+  .plan-head{max-width:960px;}
+  .plan-title{font-family:var(--serif); font-weight:400; font-size:clamp(27px,3.4vw,42px); line-height:1.3; letter-spacing:-.01em; margin:16px 0 14px; word-break:keep-all;}
+  .plan-sub{font-size:13px; line-height:1.95; color:#333; max-width:640px; word-break:keep-all;}
+  .plan-meta{margin-top:18px; font-size:10px; letter-spacing:2.6px; color:var(--muted); text-transform:uppercase; line-height:1.8;}
+  .plan-tools{display:flex; flex-wrap:wrap; align-items:center; gap:10px 16px; margin-top:22px;}
+  .btn-plan{display:inline-flex; align-items:center; justify-content:center; gap:10px; min-height:52px; padding:0 26px; border:1px solid #000; background:#000; color:#fff; font-size:12px; letter-spacing:.12em; text-align:center; transition:background-color .22s ease, color .22s ease;}
+  .btn-plan:hover{background:#fff; color:#000;}
+  .btn-plan--line{background:#fff; color:#000;}
+  .btn-plan--line:hover{background:#000; color:#fff;}
+  .plan-empty{margin-top:clamp(30px,4vw,52px); padding:clamp(22px,3vw,32px); border:1px solid var(--line); background:var(--paper);}
+  .plan-list{list-style:none; margin:clamp(30px,4vw,52px) 0 0; border-top:1px solid #000;}
+  .pitem{padding:clamp(22px,3vw,34px) 0 clamp(24px,3.2vw,36px); border-bottom:1px solid var(--line);}
+  .pitem__top{display:flex; flex-wrap:wrap; align-items:center; gap:10px 12px;}
+  .pitem__no{font-family:var(--serif); font-size:clamp(20px,2.4vw,26px); line-height:1;}
+  .pitem__spot{display:inline-flex; align-items:center; min-height:32px; padding:0 12px; border:1px solid #000; font-size:11.5px; letter-spacing:.06em;}
+  .pitem__weight{margin-left:auto; font-size:10px; letter-spacing:2.2px; color:var(--muted); text-transform:uppercase;}
+  .pitem__grid{display:grid; grid-template-columns:1fr; gap:16px; margin-top:18px;}
+  @media(min-width:760px){ .pitem__grid{grid-template-columns:minmax(0,132px) minmax(0,1fr); gap:clamp(20px,3vw,34px); align-items:start;} }
+  .pitem__bottle{background:#FAF8F5; border:1px solid var(--line); aspect-ratio:3/4; display:flex; align-items:center; justify-content:center; padding:12px; overflow:hidden; max-width:132px; width:100%;}
+  @media(max-width:759px){ .pitem__bottle{max-width:112px;} }
+  .pitem__bottle img{width:100%; height:100%; object-fit:contain; object-position:center; max-height:100%;}
+  .pitem__body{min-width:0;}
+  .pitem__name{font-family:var(--serif); font-weight:400; font-size:clamp(19px,2.2vw,25px); line-height:1.26; letter-spacing:-.005em; margin-top:4px; word-break:break-word;}
+  .pitem__name-ko{font-size:12px; color:#555; margin-top:5px; word-break:keep-all;}
+  .checks{list-style:none; margin-top:16px; border-top:1px solid var(--line);}
+  .checks li{display:grid; grid-template-columns:1fr; gap:2px; padding:11px 0; border-bottom:1px solid #F1F1F1; font-size:12.5px; line-height:1.8; color:#222; word-break:keep-all;}
+  @media(min-width:560px){ .checks li{grid-template-columns:112px minmax(0,1fr); gap:14px;} }
+  .checks b{font-size:10px; font-weight:700; letter-spacing:2.2px; color:#000; text-transform:uppercase; padding-top:3px;}
+  .checks em{font-style:normal; display:block; margin-top:3px; font-size:11px; color:var(--muted); letter-spacing:.02em;}
+  .pitem__caution{display:flex; gap:10px; margin-top:12px; padding:12px 14px; background:var(--paper); border-left:1px solid #000; font-size:11.5px; line-height:1.75; color:#444; word-break:keep-all;}
+  .pitem__caution b{flex:none; font-size:10px; letter-spacing:2px; color:var(--alert); padding-top:2px; text-transform:uppercase;}
+  .pitem__acts{display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin-top:16px;}
+  .verdict-btns{display:flex; flex-wrap:wrap; gap:8px;}
+  .vb{min-height:44px; padding:0 14px; border:1px solid var(--line); background:#fff; font-size:12px; letter-spacing:.02em; color:#222; text-align:center; transition:background-color .18s ease, color .18s ease, border-color .18s ease;}
+  .vb:hover{border-color:#000;}
+  .vb[aria-pressed="true"]{background:#000; border-color:#000; color:#fff;}
+  .vb--hold[aria-pressed="true"]{background:var(--alert); border-color:var(--alert);}
+  .btn-rest{display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:44px; padding:0 16px; border:1px solid #000; background:#fff; font-size:12px; letter-spacing:.06em;}
+  .btn-rest:hover{background:#000; color:#fff;}
+  .pitem__remove{font-size:11.5px; color:var(--muted); min-height:44px; padding:10px 0; border-bottom:1px solid transparent;}
+  .pitem__remove:hover{color:#000; border-bottom-color:#000;}
+
+  .plan-staff{margin-top:clamp(38px,5vw,64px); padding-top:clamp(26px,3.4vw,40px); border-top:1px solid #000;}
+  .plan-sect-title{font-family:var(--serif); font-weight:400; font-size:clamp(20px,2.4vw,27px); line-height:1.36; letter-spacing:-.005em; margin:10px 0 6px; word-break:keep-all;}
+  .say-box{margin-top:16px; padding:clamp(18px,2.6vw,26px); border:1px solid #000; background:#fff; font-size:14px; line-height:1.95; color:#000; word-break:keep-all;}
+  .say-note{font-size:11px; color:var(--muted); margin-top:10px; line-height:1.8; word-break:keep-all;}
+  .copy-fallback{width:100%; margin-top:12px; border:1px solid #000; padding:12px; font:inherit; font-size:12.5px; line-height:1.75; min-height:96px; resize:vertical; background:#FCFBF8;}
+
+  .plan-verdict{margin-top:clamp(38px,5vw,64px); padding-top:clamp(26px,3.4vw,40px); border-top:1px solid #000;}
+  .verdict-list{list-style:none; margin-top:14px; border-top:1px solid var(--line);}
+  .verdict-list li{display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 12px; padding:10px 0; border-bottom:1px solid #F1F1F1; font-size:12.5px; line-height:1.7;}
+  .verdict-list b{font-weight:400; word-break:break-word;}
+  .verdict-list span{margin-left:auto; font-size:11px; letter-spacing:.06em; color:var(--muted); white-space:nowrap;}
+  .verdict-pick{margin-top:18px; border:1px solid #000; padding:clamp(18px,2.6vw,26px);}
+  .verdict-pick__k{font-size:10px; letter-spacing:2.6px; color:var(--muted); text-transform:uppercase;}
+  .verdict-pick__t{font-family:var(--serif); font-size:clamp(21px,2.6vw,29px); line-height:1.32; margin:8px 0 6px; word-break:keep-all;}
+  .verdict-pick__r{font-size:12.5px; line-height:1.85; color:#333; word-break:keep-all;}
+  .verdict-pick__c{font-size:11.5px; line-height:1.8; color:#666; margin-top:8px; word-break:keep-all;}
+  .verdict-wait{font-size:12.5px; color:var(--muted); line-height:1.85; margin-top:14px; word-break:keep-all;}
+
+  .plan-share{margin-top:clamp(34px,4.6vw,58px); padding-top:clamp(24px,3.2vw,38px); border-top:1px solid var(--line);}
+  .url-box{display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin-top:14px;}
+  .url-box code{flex:1 1 280px; min-width:0; padding:12px 14px; border:1px solid var(--line); background:var(--paper); font-family:var(--sans); font-size:11.5px; line-height:1.6; word-break:break-all;}
+  .plan-foot{margin-top:clamp(30px,4vw,48px); font-size:11px; color:#767676; line-height:1.9; max-width:820px; word-break:keep-all;}
+
+  /* ============ REST TIMER ============ */
+  .timer{position:fixed; inset:0; z-index:150; display:flex; align-items:center; justify-content:center; padding:20px; background:rgba(0,0,0,.55);}
+  .timer__panel{width:100%; max-width:440px; background:#fff; border:1px solid #000; padding:clamp(24px,5vw,38px); text-align:center;}
+  .timer__num{font-family:var(--serif); font-weight:400; font-size:clamp(66px,19vw,104px); line-height:1.05; letter-spacing:-.02em; font-variant-numeric:tabular-nums; margin:12px 0 4px;}
+  .timer__bar{position:relative; height:2px; background:var(--line); margin:18px 0 16px; overflow:hidden;}
+  .timer__bar i{position:absolute; left:0; top:0; bottom:0; width:0; background:#000; display:block; transition:width .3s linear;}
+  .timer__guide{font-size:13px; line-height:1.9; color:#222; min-height:52px; word-break:keep-all;}
+  .timer__sub{font-size:11px; color:var(--muted); letter-spacing:.04em; margin-top:10px; line-height:1.8; word-break:keep-all;}
+  .timer__acts{display:flex; gap:10px; margin-top:22px;}
+  .timer__acts button{flex:1; display:inline-flex; align-items:center; justify-content:center; min-height:48px; border:1px solid #000; font-size:12px; letter-spacing:.08em; background:#fff;}
+  .timer__acts .t-close{background:#000; color:#fff;}
+
+  /* ============ MODAL — PLAN ROW ============ */
+  .m-plan__acts{display:flex; flex-wrap:wrap; gap:10px; margin-top:14px;}
+  .m-plan__acts .btn-plan, .m-plan__acts .btn-line{min-height:50px; flex:1 1 220px;}
+
   .toast{position:fixed; left:50%; bottom:96px; transform:translateX(-50%) translateY(10px); background:#000; color:#fff; font-size:12px; padding:13px 18px; z-index:200; opacity:0; pointer-events:none; transition:opacity .25s ease, transform .25s ease; max-width:min(92vw,460px); text-align:center; line-height:1.6;}
   .toast.show{opacity:1; transform:translateX(-50%) translateY(0);}
 </style>
@@ -414,6 +505,10 @@
 
   <section class="result" id="result" hidden aria-label="추천 결과">
     <div class="wrap" id="resultBody"></div>
+  </section>
+
+  <section class="plan" id="planSection" hidden aria-label="매장 시향 플랜">
+    <div class="wrap" id="planBody"></div>
   </section>
 
 </main>
@@ -542,6 +637,21 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
+<!-- ============ 2분 휴식 타이머 ============ -->
+<div class="timer" id="restTimer" hidden role="dialog" aria-modal="true" aria-label="2분 휴식 타이머">
+  <div class="timer__panel" role="document">
+    <p class="eyebrow">REST — 02:00</p>
+    <p class="timer__num" id="timerNum">02:00</p>
+    <div class="timer__bar"><i id="timerBar"></i></div>
+    <p class="timer__guide" id="timerGuide">바깥 공기 한 번 마시고, 내 팔 안쪽 냄새로 코를 돌리기.</p>
+    <p class="timer__sub" id="timerSub">그동안 코는 쉬게, 다음 향은 그다음에.</p>
+    <div class="timer__acts">
+      <button type="button" id="timerSkip">건너뛰기</button>
+      <button type="button" class="t-close" id="timerClose">닫기</button>
+    </div>
+  </div>
+</div>
+
 <noscript><p style="padding:120px 24px; text-align:center;">SCENTCHAJA는 자바스크립트가 필요합니다.</p></noscript>
 
 <script>
@@ -549,7 +659,7 @@
   'use strict';
 
   /* ---------------- 상태 ---------------- */
-  var ASSET_V = '?v=20261218a';   /* 보틀 이미지 교체 시 올리면 캐시가 갱신됩니다 */
+  var ASSET_V = '?v=20261218b';   /* 보틀 이미지 교체 시 올리면 캐시가 갱신됩니다 */
   var PERFUMES = [];
   var READY = false;
   var state = {
@@ -717,6 +827,7 @@
   /* ---------------- 뷰 전환 ---------------- */
   function setView(name, opts){
     currentView = name;
+    planSection.hidden = true;
     viewFinder.hidden = name !== 'finder';
     viewHome.hidden = name !== 'home';
     siteFoot.hidden = name !== 'home';
@@ -727,7 +838,7 @@
     document.title = name === 'home'
       ? 'SCENTCHAJA · 센차자 — 112 SCENTS 아카이브'
       : 'SCENTCHAJA · 센차자 — 나의 향수 찾기';
-    try { history.replaceState(null, '', name === 'home' ? '#home' : '#finder'); } catch(e){}
+    try { history.replaceState(null, '', location.pathname + (name === 'home' ? '#home' : '#finder')); } catch(e){}
     topScroll(false);
     if (opts && opts.scroll) setTimeout(function(){ scrollToId(opts.scroll); }, 60);
   }
@@ -983,7 +1094,8 @@
       + '<div class="fit__cap"><span>취향 적합도 ' + x.fit + '</span><span>MATCH</span></div></div>'
       + '<div class="price-lines">' + (p.priceLines || []).slice(0, 2).map(function(l){ return '<p>' + esc(l) + '</p>'; }).join('') + '</div>'
       + '<button type="button" class="btn-detail" data-detail="' + esc(p.id) + '">자세히 보기 →</button>'
-      + '<button type="button" class="link-btn card__owned" data-owned="' + esc(p.id) + '" style="margin-top:10px">이미 가진 향수로 표시</button>'
+      + '<button type="button" class="link-btn card__owned" data-plan-toggle="' + esc(p.id) + '" style="margin-top:10px">' + planToggleLabel(p.id) + '</button>'
+      + '<button type="button" class="link-btn card__owned" data-owned="' + esc(p.id) + '" style="margin-top:6px">이미 가진 향수로 표시</button>'
       + '</div></article>';
   }
 
@@ -1000,7 +1112,8 @@
       + '<p class="feeling">' + esc(p.feeling) + '</p>'
       + ratingBadge(p)
       + '<button type="button" class="btn-detail" data-detail="' + esc(p.id) + '">자세히 보기 →</button>'
-      + '<div class="card__foot"><button type="button" class="link-btn card__owned" data-owned="' + esc(p.id) + '">이미 가진 향수로 표시</button></div>'
+      + '<div class="card__foot"><button type="button" class="link-btn card__owned" data-plan-toggle="' + esc(p.id) + '">' + planToggleLabel(p.id) + '</button>'
+      + '<button type="button" class="link-btn card__owned" data-owned="' + esc(p.id) + '">이미 가진 향수로 표시</button></div>'
       + '</article>';
   }
 
@@ -1039,6 +1152,15 @@
     html += '</div>';
 
     html += '<div class="picks" id="picks"></div>';
+
+    html += '<section class="plan-cta" aria-label="매장 시향 플랜">'
+      + '<div class="plan-cta__txt">'
+      + '<p class="eyebrow">IN-STORE TASTING PLAN</p>'
+      + '<h3 class="plan-cta__title">매장에서 뭘 먼저 맡을지, 순서까지 정해 갈까요?</h3>'
+      + '<p class="plan-cta__sub">결과 3종에 아카이브에서 최대 1종을 더해 가벼운 향부터 1~4번 동선 · 확인할 3줄 · 2분 휴식 · 직원에게 할 말 한 줄 · 살지 말지 판정 · 매장에서 다시 열 주소까지 한 장으로 만듭니다.</p>'
+      + '</div>'
+      + '<button type="button" class="btn-plan" data-plan-start="result">매장에서 시향하기 · 시향 플랜 만들기 →</button>'
+      + '</section>';
 
     html += '<section class="avoid-box" aria-label="오답 노트"><div class="avoid-head">'
       + '<span class="eyebrow">AVOID FILTER — 오답 노트</span><span class="avoid-state" id="avoidState">NONE</span></div>'
@@ -1163,6 +1285,10 @@
 
   resultBody.addEventListener('click', function(e){
     if (e.target.closest('[data-view]')) return;
+    var planToggle = e.target.closest('[data-plan-toggle]');
+    if (planToggle) { togglePlan(planToggle.getAttribute('data-plan-toggle')); return; }
+    var planStart = e.target.closest('[data-plan-start]');
+    if (planStart) { startPlanFromResult(); return; }
     var ageBtn = e.target.closest('[data-age]');
     if (ageBtn) {
       var v = ageBtn.dataset.age;
@@ -1374,6 +1500,14 @@
       html += '<p class="rates-cap">가격·재고는 판매처와 시점에 따라 달라집니다. 2026-12-17 조회 기준으로 확인된 링크이며, 결제·배송·교환·환불·가품 여부에 대한 책임은 해당 판매처에 있습니다.</p></section>';
     }
 
+    /* 매장 시향 */
+    html += '<section class="m-sect"><h4 class="m-sect__title">매장에서 시향하기</h4>'
+      + '<p class="rates-cap">맡아볼 향을 최대 4종까지 담으면, 가벼운 향부터 순서·시향 위치·확인할 3줄·2분 휴식·직원에게 할 말까지 한 장으로 정리합니다. 새로 만드는 정보 없이 아래 기록만 씁니다.</p>'
+      + '<div class="m-plan__acts">'
+      + '<button type="button" class="btn-plan" data-plan-start="' + esc(p.id) + '">시향 플랜 만들기 →</button>'
+      + '<button type="button" class="btn-line" data-plan-toggle="' + esc(p.id) + '" aria-pressed="' + (inPlan(p.id) ? 'true' : 'false') + '">' + planToggleLabel(p.id) + '</button>'
+      + '</div></section>';
+
     /* 오답 / 보유 */
     html += '<section class="m-sect"><h4 class="m-sect__title">이 향이 맞지 않았다면</h4>';
     html += '<div class="m-warn"><p>이 향의 대표 기피 특성(<b>' + esc(p.traits.map(function(t){ return TRAIT_LABEL[t]; }).join(' · ')) + '</b>)을 오답 노트에 추가하고, 112종에서 다시 추천합니다.</p></div>';
@@ -1417,6 +1551,16 @@
   modalBody.addEventListener('click', function(e){
     var lg = e.target.closest('[data-legal]');
     if (lg) { openLegal(lg.dataset.legal); return; }
+    var mPlanToggle = e.target.closest('[data-plan-toggle]');
+    if (mPlanToggle) { togglePlan(mPlanToggle.getAttribute('data-plan-toggle')); return; }
+    var mPlanStart = e.target.closest('[data-plan-start]');
+    if (mPlanStart) {
+      addToPlan(mPlanStart.getAttribute('data-plan-start'), true);
+      planSource = (modalSource === 'archive') ? 'archive' : 'result';
+      closeModal();
+      showPlan();
+      return;
+    }
     var notm = e.target.closest('[data-notm]');
     if (notm) {
       var p = byId(notm.dataset.notm);
@@ -1449,6 +1593,469 @@
       showToast(state.owned.has(id) ? '이미 가진 향수로 표시했습니다.' : '제외를 해제했습니다.');
     }
   });
+
+  /* ============================================================
+     매장 시향 플랜 (IN-STORE TASTING PLAN)
+     - 새 데이터 없음: weight·sillage·scentFlow·cautions·longevity만 사용
+     - 판정·담은 목록은 브라우저 localStorage에만 저장 (개인정보 없음)
+     ============================================================ */
+  var PLAN_MAX = 4;
+  var PLAN_SPOTS = ['왼팔 안쪽', '오른팔 안쪽', '시향지 A', '시향지 B'];
+  var PLAN_KEY = 'scentchaja.plan.v1';
+  var VERDICTS = [{v:'buy', t:'사겠다'}, {v:'again', t:'한 번 더 맡고 싶다'}, {v:'hold', t:'보류'}];
+  var VERDICT_KO = {buy:'사겠다', again:'한 번 더 맡고 싶다', hold:'보류'};
+  var MOOD_STEM = {clean:'깨끗하', warm:'따뜻하', calm:'차분하', fresh:'산뜻하', intense:'강렬하', romantic:'로맨틱하'};
+  var WEIGHT_TALK = {light:'가볍게 스치는', balanced:'너무 무겁지 않은', heavy:'깊게 남는'};
+  var BUDGET_TALK = {1:'5만원 이하에서', 2:'5만~10만원대에서', 3:'10만~20만원대에서', 4:'20만원 이상에서'};
+  var PLAN_CNT = {1:'한', 2:'두', 3:'세', 4:'네'};
+  var plan = {ids:[], verdicts:{}};
+  var planSource = 'result';
+  var planSection = $('planSection'), planBodyEl = $('planBody');
+
+  function inPlan(id){ return plan.ids.indexOf(id) >= 0; }
+  function planToggleLabel(id){ return inPlan(id) ? '시향 후보에서 빼기' : '시향 후보에 담기'; }
+
+  function loadPlan(){
+    try {
+      var raw = localStorage.getItem(PLAN_KEY);
+      if (!raw) return;
+      var o = JSON.parse(raw);
+      if (o && Array.isArray(o.ids)) {
+        plan.ids = o.ids.filter(function(id){ return typeof id === 'string' && /^[a-z0-9-]+$/i.test(id); });
+        plan.ids = plan.ids.filter(function(id, i){ return plan.ids.indexOf(id) === i; }).slice(0, PLAN_MAX);
+      }
+      if (o && o.verdicts && typeof o.verdicts === 'object') {
+        Object.keys(o.verdicts).forEach(function(k){ if (VERDICT_KO[o.verdicts[k]]) plan.verdicts[k] = o.verdicts[k]; });
+      }
+    } catch(e){}
+  }
+  function savePlan(){
+    try { localStorage.setItem(PLAN_KEY, JSON.stringify({ids:plan.ids, verdicts:plan.verdicts, at:Date.now()})); } catch(e){}
+  }
+  function addToPlan(id, silent){
+    if (!byId(id) || inPlan(id)) return true;
+    if (plan.ids.length >= PLAN_MAX) {
+      if (!silent) showToast('시향 후보는 최대 4종까지 담을 수 있습니다 — 하나를 빼고 담아주세요.');
+      return false;
+    }
+    plan.ids.push(id);
+    savePlan();
+    if (!silent) showToast('시향 후보에 담았습니다 (' + plan.ids.length + '/' + PLAN_MAX + ')');
+    return true;
+  }
+  function removeFromPlan(id){
+    var i = plan.ids.indexOf(id);
+    if (i >= 0) plan.ids.splice(i, 1);
+    delete plan.verdicts[id];
+    savePlan();
+  }
+  function togglePlan(id){
+    if (inPlan(id)) { removeFromPlan(id); showToast('시향 후보에서 뺐습니다.'); }
+    else if (!addToPlan(id)) return;
+    syncPlanButtons();
+    if (!planSection.hidden) { renderPlan(); updatePlanUrl(); }
+  }
+  function syncPlanButtons(){
+    var btns = document.querySelectorAll('[data-plan-toggle]');
+    for (var i=0;i<btns.length;i++){
+      var id = btns[i].getAttribute('data-plan-toggle');
+      btns[i].setAttribute('aria-pressed', inPlan(id) ? 'true' : 'false');
+      btns[i].textContent = planToggleLabel(id);
+    }
+  }
+
+  /* 가벼운 향 → 무거운 향 정렬 (weight 1차, 확산력 2차) */
+  function sillageHead(t){
+    var s = String(t || '');
+    var head = s.split('—')[0].trim();
+    return head || s;
+  }
+  function sillageRank(t){
+    var h = sillageHead(t);
+    if (/매우\s*은은/.test(h)) return 0;
+    if (/은은[^—]{0,6}중간/.test(h)) return 2;
+    if (/은은|가까이서|약함|가벼움|가볍게/.test(h)) return 1;
+    if (/(중간|보통)\s*(이상|에서)|보통\s*[~～]\s*강/.test(h)) return 4;
+    if (/중간|보통/.test(h)) return 3;
+    if (/강/.test(h)) return 5;
+    return 3;
+  }
+  function planOrdered(){
+    var list = [];
+    plan.ids.forEach(function(id, i){
+      var p = byId(id);
+      if (p) list.push({p:p, i:i, k:(W_IX[p.weight] || 0) * 10 + sillageRank(p.sillage)});
+    });
+    list.sort(function(a, b){
+      if (a.k !== b.k) return a.k - b.k;
+      return a.i - b.i;
+    });
+    return list.map(function(x){ return x.p; });
+  }
+
+  function flowSplit(f){
+    var s = String(f || '');
+    var idx = s.indexOf(':');
+    if (idx > 0) return {label:s.slice(0, idx).trim(), body:s.slice(idx + 1).trim()};
+    return {label:'', body:s};
+  }
+  function longevityShort(t){
+    var head = String(t || '').split('—')[0].trim();
+    return head || String(t || '');
+  }
+  function checkLines(p){
+    var sf = p.scentFlow || [];
+    return [
+      {k:'첫 10분', v:flowSplit(sf[0]).body, note:''},
+      {k:'30분 뒤', v:flowSplit(sf[1]).body, note:''},
+      {k:'잔향 · 다시 맡을 때', v:flowSplit(sf[2]).body, note:p.longevity ? '지속력 ' + longevityShort(p.longevity) : ''}
+    ];
+  }
+
+  /* 직원에게 할 말 한 줄 — 지금까지 고른 취향으로만 조립 */
+  function staffLine(){
+    var n = plan.ids.length;
+    if (!(state.weight && state.moods.length)) {
+      return '이 ' + (PLAN_CNT[n] || n) + '개를 가벼운 것부터 하나씩만 뿌려보고 싶어요. 잔향까지 확인하고 싶으니 시간을 좀 주세요.';
+    }
+    var adj = state.moods.map(function(m){ return MOOD_KO[m]; }).filter(Boolean);
+    var moodTxt = adj.length > 1 ? (MOOD_STEM[state.moods[0]] || MOOD_KO[state.moods[0]]) + '고 ' + adj[1] : adj[0];
+    moodTxt = (WEIGHT_TALK[state.weight] || '') + ' ' + moodTxt;
+    var budgetTxt = state.budget ? BUDGET_TALK[state.budget] : '';
+    var traitTxt = state.traits.slice(0, 2).map(function(t){ return TRAIT_LABEL[t]; }).filter(Boolean).join(', ');
+    if (budgetTxt && traitTxt) return moodTxt + ' 걸 찾는데, ' + budgetTxt + ' ' + traitTxt + ' 말고 보여주세요.';
+    if (budgetTxt) return moodTxt + ' 걸 찾는데, ' + budgetTxt + ' 보여주세요.';
+    if (traitTxt) return moodTxt + ' 걸 찾는데, ' + traitTxt + ' 말고 보여주세요.';
+    return moodTxt + ' 걸 찾는데, 이 중에서 먼저 보여주세요.';
+  }
+
+  function planBaseUrl(){ return location.origin + location.pathname; }
+  function planUrl(){ return planBaseUrl() + (plan.ids.length ? '?plan=' + plan.ids.join(',') : ''); }
+  function updatePlanUrl(){
+    try {
+      if (!plan.ids.length) { history.replaceState(null, '', location.pathname + (location.hash || '#finder')); return; }
+      history.replaceState(null, '', '?plan=' + plan.ids.join(',') + (location.hash || '#finder'));
+    } catch(e){}
+  }
+
+  /* 복사 — clipboard 실패 시 선택 가능한 상자 폴백 */
+  function showCopyFallback(text){
+    var ta = $('copyFallback');
+    if (!ta) return;
+    ta.hidden = false;
+    ta.value = text;
+    try { ta.focus(); ta.select(); ta.setSelectionRange(0, text.length); } catch(e){}
+    showToast('자동 복사가 막혔습니다 — 아래 상자의 문장을 길게 눌러 복사하세요.');
+  }
+  function legacyCopy(text, done){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.top = '0';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    var ok = false;
+    try { ta.select(); ta.setSelectionRange(0, text.length); ok = !!(document.execCommand && document.execCommand('copy')); } catch(e){ ok = false; }
+    document.body.removeChild(ta);
+    done(!!ok);
+  }
+  function copyText(text){
+    var finish = function(ok){ if (ok) showToast('복사했습니다 — 붙여넣기 하세요.'); else showCopyFallback(text); };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function(){ finish(true); }, function(){ legacyCopy(text, finish); });
+    } else {
+      legacyCopy(text, finish);
+    }
+  }
+
+  /* 2분 휴식 타이머 */
+  var restTimerEl = $('restTimer'), timerNumEl = $('timerNum'), timerBarEl = $('timerBar'),
+      timerGuideEl = $('timerGuide'), timerSubEl = $('timerSub');
+  var timerTick = null, timerEnd = 0, timerTotal = 120, guideIdx = 0, tickCount = 0;
+  var REST_GUIDES = [
+    '바깥 공기 한 번 마시고, 내 팔 안쪽 냄새로 코를 돌리기.',
+    '코는 잠깐 쉬게 두기. 물 한 모금, 어깨 한 번 내리기.',
+    '방금 맡은 향을 한 문장으로 적어두기 — 첫 느낌, 30분 뒤, 잔향.'
+  ];
+  function pad2(n){ return (n < 10 ? '0' : '') + n; }
+  function stopTimerClock(){ if (timerTick) { clearInterval(timerTick); timerTick = null; } }
+  function tickTimer(){
+    var left = Math.max(0, Math.ceil((timerEnd - Date.now()) / 1000));
+    timerNumEl.textContent = pad2(Math.floor(left / 60)) + ':' + pad2(left % 60);
+    timerBarEl.style.width = (((timerTotal - left) / timerTotal) * 100) + '%';
+    tickCount++;
+    if (left > 0 && tickCount % 60 === 0) {
+      guideIdx = (guideIdx + 1) % REST_GUIDES.length;
+      timerGuideEl.textContent = REST_GUIDES[guideIdx];
+    }
+    if (left <= 0) {
+      stopTimerClock();
+      timerSubEl.textContent = '2분 지났습니다 — 다음 향으로 넘어가세요.';
+      timerGuideEl.textContent = '마지막으로 물 한 모금. 남은 향은 가벼운 순서 그대로.';
+    }
+  }
+  function startRest(){
+    timerTotal = 120;
+    timerEnd = Date.now() + timerTotal * 1000;
+    guideIdx = 0; tickCount = 0;
+    timerGuideEl.textContent = REST_GUIDES[0];
+    timerSubEl.textContent = '그동안 코는 쉬게, 다음 향은 그다음에.';
+    timerNumEl.textContent = '02:00';
+    timerBarEl.style.width = '0%';
+    restTimerEl.hidden = false;
+    document.body.style.overflow = 'hidden';
+    stopTimerClock();
+    timerTick = setInterval(tickTimer, 250);
+  }
+  function closeRest(){
+    stopTimerClock();
+    if (restTimerEl) restTimerEl.hidden = true;
+    document.body.style.overflow = '';
+  }
+
+  function planItemHtml(p, i){
+    var lines = checkLines(p);
+    var v = plan.verdicts[p.id] || '';
+    var html = '<li class="pitem">';
+    html += '<div class="pitem__top">'
+      + '<span class="pitem__no">0' + (i + 1) + '</span>'
+      + '<span class="pitem__spot">' + esc(PLAN_SPOTS[i] || '시향지') + '</span>'
+      + '<span class="pitem__weight">' + esc(WEIGHT_EN[p.weight] || '') + ' · 확산 ' + esc(sillageHead(p.sillage)) + '</span>'
+      + '</div>';
+    html += '<div class="pitem__grid">';
+    html += '<figure class="pitem__bottle">' + bottleMedia(p, true) + '</figure>';
+    html += '<div class="pitem__body">';
+    html += '<p class="pbrand">' + esc(p.brand) + '</p>';
+    html += '<h3 class="pitem__name">' + esc(p.name) + '</h3>';
+    html += '<p class="pitem__name-ko">' + esc(p.nameKo) + '</p>';
+    html += '<ul class="checks">';
+    lines.forEach(function(l){
+      html += '<li><b>' + esc(l.k) + '</b><span>' + esc(l.v) + (l.note ? '<em>' + esc(l.note) + '</em>' : '') + '</span></li>';
+    });
+    html += '</ul>';
+    var caution = (p.cautions || [])[0];
+    if (caution) html += '<p class="pitem__caution"><b>주의</b><span>' + esc(caution) + '</span></p>';
+    html += '<div class="pitem__acts">';
+    html += '<button type="button" class="btn-rest" data-rest="1">2분 쉬기</button>';
+    html += '<div class="verdict-btns" role="group" aria-label="' + esc(p.name) + ' 판정">';
+    VERDICTS.forEach(function(x){
+      html += '<button type="button" class="vb' + (x.v === 'hold' ? ' vb--hold' : '') + '" data-verdict="' + x.v + '" data-vid="' + esc(p.id) + '" aria-pressed="' + (v === x.v ? 'true' : 'false') + '">' + x.t + '</button>';
+    });
+    html += '</div>';
+    html += '<button type="button" class="pitem__remove" data-plan-remove="' + esc(p.id) + '">목록에서 빼기</button>';
+    html += '</div></div></div></li>';
+    return html;
+  }
+
+  function verdictHtml(){
+    var list = planOrdered();
+    var buys = [], agains = [], holds = [], done = 0;
+    list.forEach(function(p){
+      var v = plan.verdicts[p.id];
+      if (!v) return;
+      done++;
+      if (v === 'buy') buys.push(p);
+      else if (v === 'again') agains.push(p);
+      else holds.push(p);
+    });
+    var html = '<p class="eyebrow">VERDICT — 마지막 판정</p>'
+      + '<h3 class="plan-sect-title">맡아본 뒤 한 번씩만 눌러두세요.</h3>'
+      + '<p class="say-note">누른 판정은 이 브라우저에만 저장됩니다. 다시 누르면 취소됩니다.</p>';
+    html += '<ul class="verdict-list">';
+    list.forEach(function(p){
+      html += '<li><b>' + esc(p.brand + ' ' + p.name) + '</b><span>' + (plan.verdicts[p.id] ? esc(VERDICT_KO[plan.verdicts[p.id]]) : '미정') + '</span></li>';
+    });
+    html += '</ul>';
+    if (!done) {
+      return html + '<p class="verdict-wait">아직 판정이 없습니다. 각 향에서 「사겠다 · 한 번 더 맡고 싶다 · 보류」 중 하나를 누르면 여기에 정리됩니다.</p>';
+    }
+    var kind, picks, title, reason, caution = '';
+    if (buys.length) { kind = 'BUY NOW'; picks = buys; title = '지금 살 것 ' + picks.length + '개'; }
+    else if (agains.length) { kind = 'TRY AGAIN NEXT TIME'; picks = agains; title = '다음에 다시 맡을 ' + picks.length + '개'; }
+    else { kind = 'HOLD'; picks = holds; title = '오늘은 사지 않기 — ' + picks.length + '개 보류'; }
+    var names = picks.map(function(p){ return p.brand + ' ' + p.name; }).join(' · ');
+    if (buys.length) {
+      var b = buys[0];
+      reason = '지속력 ' + longevityShort(b.longevity) + ' · 확산 ' + sillageHead(b.sillage) + '. 「사겠다」로 기록한 향입니다.';
+      caution = (b.cautions || [])[0] || '';
+    } else if (agains.length) {
+      var a = agains[0];
+      reason = '「한 번 더 맡고 싶다」로 남긴 향입니다. 다음 방문 때는 30분 뒤 잔향부터 다시 확인해 보세요.';
+      caution = (a.cautions || [])[0] || '';
+    } else {
+      reason = '지금 바로 살 향은 없다고 정리했습니다. 판정이 바뀌면 위 버튼만 다시 누르면 됩니다.';
+    }
+    html += '<div class="verdict-pick">'
+      + '<p class="verdict-pick__k">' + kind + '</p>'
+      + '<p class="verdict-pick__t">' + esc(title) + ' — ' + esc(names) + '</p>'
+      + '<p class="verdict-pick__r">' + esc(reason) + '</p>'
+      + (caution ? '<p class="verdict-pick__c">구매 전 확인: ' + esc(caution) + '</p>' : '')
+      + '</div>';
+    return html;
+  }
+
+  function renderPlan(){
+    var list = planOrdered();
+    var backLabel = planSource === 'archive' ? '112종 아카이브로' : (planSource === 'url' ? '처음으로' : (lastResult ? '추천 결과로' : '처음으로'));
+    var html = '<div class="plan-head">'
+      + '<p class="eyebrow">IN-STORE TASTING PLAN</p>'
+      + '<h2 class="plan-title">가벼운 향부터, 이 순서로 맡으세요.</h2>'
+      + '<p class="plan-sub">담은 향을 무게·확산력 기준으로 가벼운 향 → 무거운 향 순서로 1~4번에 놓았습니다. 한 향을 맡고 나면 2분 쉬고, 각 향에서 확인할 3줄만 보면 됩니다.</p>'
+      + '<p class="plan-meta">' + list.length + ' SCENT' + (list.length === 1 ? '' : 'S') + ' · ' + (list.length ? '왼팔 → 오른팔 → 시향지' : 'NO SCENT YET') + ' · 2026.12.18</p>'
+      + '<div class="plan-tools"><button type="button" class="btn-plan btn-plan--line" data-plan-back="1">← ' + esc(backLabel) + '</button></div>'
+      + '</div>';
+
+    if (!list.length) {
+      html += '<div class="plan-empty"><p class="plan-sub">아직 담은 향이 없습니다. 추천 결과에서 「매장에서 시향하기 · 시향 플랜 만들기」를 누르면 결과 3종이 자동으로 담깁니다. 아카이브에서 향을 열어 「시향 후보에 담기」로 최대 4종까지 더할 수 있습니다.</p>'
+        + '<div class="plan-tools"><button type="button" class="btn-plan" data-plan-back="1">' + (lastResult ? '추천 결과로 가기' : '처음으로 가기') + '</button></div></div>';
+      planBodyEl.innerHTML = html;
+      syncPlanButtons();
+      return;
+    }
+
+    html += '<ol class="plan-list">';
+    list.forEach(function(p, i){ html += planItemHtml(p, i); });
+    html += '</ol>';
+
+    html += '<section class="plan-staff" aria-label="직원에게 할 말">'
+      + '<p class="eyebrow">SAY THIS — 직원에게 한 줄</p>'
+      + '<h3 class="plan-sect-title">이 문장만 그대로 읽으면 됩니다.</h3>'
+      + '<div class="say-box"><p id="sayText">' + esc(staffLine()) + '</p></div>'
+      + '<div class="plan-tools">'
+      + '<button type="button" class="btn-plan btn-plan--line" data-copy="say">문장 복사</button>'
+      + '<button type="button" class="btn-plan btn-plan--line" data-copy="url">플랜 주소 복사</button>'
+      + '</div>'
+      + '<textarea class="copy-fallback" id="copyFallback" readonly hidden aria-label="복사할 문장"></textarea>'
+      + '<p class="say-note">복사가 막히는 환경이면 위에 나타난 상자의 문장을 길게 눌러 직접 복사하세요. 이 문장은 지금까지 고른 취향(분위기·무게·기피·예산)만으로 조립했고, 새로 만든 정보는 없습니다.</p>'
+      + '</section>';
+
+    html += '<section class="plan-verdict" aria-label="마지막 판정"><div id="planVerdictBox">' + verdictHtml() + '</div></section>';
+
+    html += '<section class="plan-share" aria-label="플랜 공유">'
+      + '<p class="eyebrow">SHARE — 매장에서 다시 열기</p>'
+      + '<h3 class="plan-sect-title">이 주소를 카톡 「나에게 보내기」로 보내두세요.</h3>'
+      + '<p class="say-note">매장에서 열면 이 순서 그대로 다시 뜹니다. 주소에는 향수 ID만 담기고, 취향 답이나 판정은 담기지 않습니다.</p>'
+      + '<div class="url-box"><code id="planUrlText">' + esc(planUrl()) + '</code></div>'
+      + '<div class="plan-tools"><button type="button" class="btn-plan" data-copy="url">주소 복사</button>'
+      + (navigator.share ? '<button type="button" class="btn-plan btn-plan--line" data-share="1">공유하기</button>' : '')
+      + '</div></section>';
+
+    html += '<p class="plan-foot">담은 목록과 판정은 이 기기의 브라우저에만 저장되고 서버로 보내지 않습니다. 이름·연락처 같은 개인정보는 받지 않습니다. 향수 설명은 2026-12-17 확인 자료 기준이며, 두통·발진 등 몸의 반응이 있으면 바로 사용을 멈추고 환기하세요.</p>';
+
+    planBodyEl.innerHTML = html;
+    syncPlanButtons();
+  }
+
+  function showPlan(){
+    setView('finder');
+    fintro.hidden = true;
+    fquiz.hidden = true;
+    resultSection.hidden = true;
+    planSection.hidden = false;
+    renderPlan();
+    topScroll(false);
+    updatePlanUrl();
+  }
+
+  function leavePlan(){
+    closeRest();
+    planSection.hidden = true;
+    if (planSource === 'archive') {
+      setView('home');
+      setTimeout(function(){ scrollToId('archive'); }, 60);
+      return;
+    }
+    setView('finder');
+    if (lastResult) {
+      fintro.hidden = true; fquiz.hidden = true; resultSection.hidden = false;
+      topScroll(true);
+    } else {
+      showIntro();
+    }
+  }
+
+  function restoreAfterPlan(){
+    closeRest();
+    planSection.hidden = true;
+    if (lastResult) { fintro.hidden = true; fquiz.hidden = true; resultSection.hidden = false; }
+    else { fintro.hidden = false; fquiz.hidden = true; resultSection.hidden = true; }
+  }
+
+  function startPlanFromResult(){
+    if (lastResult && lastResult.picks) {
+      lastResult.picks.forEach(function(x){ addToPlan(x.p.id, true); });
+    }
+    planSource = 'result';
+    if (!plan.ids.length) { showToast('먼저 추천 결과에서 향을 담아주세요.'); return; }
+    if (!modal.hidden) closeModal();
+    showPlan();
+  }
+
+  function applyUrlPlan(){
+    var m = location.search.match(/[?&]plan=([^&]*)/);
+    if (!m) return;
+    var ids = [];
+    var raw = '';
+    try { raw = decodeURIComponent(m[1] || ''); } catch(e){ raw = m[1] || ''; }
+    raw.split(',').forEach(function(id){
+      id = id.trim();
+      if (!id || !byId(id) || ids.indexOf(id) >= 0 || ids.length >= PLAN_MAX) return;
+      ids.push(id);
+    });
+    if (!ids.length) return;
+    plan.ids = ids;
+    planSource = 'url';
+    showPlan();
+  }
+
+  loadPlan();
+
+  planBodyEl.addEventListener('click', function(e){
+    var back = e.target.closest('[data-plan-back]');
+    if (back) { leavePlan(); return; }
+    var rest = e.target.closest('[data-rest]');
+    if (rest) { startRest(); return; }
+    var vb = e.target.closest('[data-verdict]');
+    if (vb) {
+      var id = vb.getAttribute('data-vid');
+      var v = vb.getAttribute('data-verdict');
+      if (plan.verdicts[id] === v) delete plan.verdicts[id];
+      else plan.verdicts[id] = v;
+      savePlan();
+      var btns = planBodyEl.querySelectorAll('[data-verdict][data-vid="' + id + '"]');
+      for (var i=0;i<btns.length;i++) btns[i].setAttribute('aria-pressed', plan.verdicts[id] === btns[i].getAttribute('data-verdict') ? 'true' : 'false');
+      var box = $('planVerdictBox');
+      if (box) box.innerHTML = verdictHtml();
+      showToast(plan.verdicts[id] ? '‘' + VERDICT_KO[v] + '’로 기록했습니다.' : '판정을 지웠습니다.');
+      return;
+    }
+    var cp = e.target.closest('[data-copy]');
+    if (cp) {
+      if (cp.getAttribute('data-copy') === 'url') copyText(planUrl());
+      else { var say = $('sayText'); copyText(say ? say.textContent : staffLine()); }
+      return;
+    }
+    var sh = e.target.closest('[data-share]');
+    if (sh) {
+      var url = planUrl();
+      if (navigator.share) {
+        navigator.share({title:'SCENTCHAJA — 매장 시향 플랜', text:'매장에서 이 순서로 맡아보기', url:url}).catch(function(){});
+      } else { copyText(url); }
+      return;
+    }
+    var tg = e.target.closest('[data-plan-toggle]');
+    if (tg) { togglePlan(tg.getAttribute('data-plan-toggle')); return; }
+    var rm = e.target.closest('[data-plan-remove]');
+    if (rm) { togglePlan(rm.getAttribute('data-plan-remove')); return; }
+  });
+
+  if (restTimerEl) {
+    $('timerClose').addEventListener('click', closeRest);
+    $('timerSkip').addEventListener('click', closeRest);
+    restTimerEl.addEventListener('click', function(e){ if (e.target === restTimerEl) closeRest(); });
+    document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && !restTimerEl.hidden) closeRest(); });
+  }
 
   /* ---------------- 저널 ---------------- */
   document.querySelectorAll('.journal__row').forEach(function(btn){
@@ -1518,10 +2125,8 @@
     var v = e.target.closest('[data-view]');
     if (v) {
       e.preventDefault();
+      if (!planSection.hidden) restoreAfterPlan();
       setView(v.getAttribute('data-view'), { scroll: v.getAttribute('data-scroll') || null });
-      if (v.getAttribute('data-view') === 'finder') {
-        if (!fquiz.hidden) { /* 진행 중인 질문 유지 */ }
-      }
       return;
     }
   });
@@ -1536,7 +2141,9 @@
   function boot(data){
     PERFUMES = (data.perfumes || []).map(normalizePerfume);
     READY = true;
+    plan.ids = plan.ids.filter(function(id){ return !!byId(id); });
     renderArchive('');
+    applyUrlPlan();
   }
 
   fetch('data/perfumes.json', {cache:'no-cache'})
