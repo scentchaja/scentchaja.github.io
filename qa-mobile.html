@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="robots" content="noindex,nofollow" />
+<meta name="viewport" content="width=430, initial-scale=1.0" />
+<title>SCENTCHAJA QA harness</title>
+<style>
+  html,body{margin:0;padding:0;background:#2B2B2B;font-family:-apple-system,'Segoe UI',sans-serif;}
+  .bar{color:#fff;font-size:11px;letter-spacing:2px;text-align:center;padding:6px 0;text-transform:uppercase;}
+  #holder{margin:0 auto;}
+  iframe{display:block;border:0;background:#fff;margin:0 auto;}
+</style>
+</head>
+<body>
+<div class="bar" id="bar">QA</div>
+<div id="holder"></div>
+<script>
+(function(){
+  var p = new URLSearchParams(location.search);
+  var w = parseInt(p.get('w') || '390', 10);
+  var h = parseInt(p.get('h') || '844', 10);
+  var extra = p.get('plan') ? ('?plan=' + p.get('plan')) : '';
+  var mode = p.get('mode') || 'write'; // 'write' = hook installed before site scripts, 'src' = real URL load
+  document.getElementById('bar').textContent = 'QA ONLY · ' + w + '×' + h + ' · ' + mode + (extra ? ' · ' + extra.slice(0, 40) : '');
+
+  var hook = '<script>'
+    + 'window.__qa={errors:[],rejections:[],consoleErrors:[]};'
+    + '(function(){var o=console.error.bind(console);console.error=function(){window.__qa.consoleErrors.push([].slice.call(arguments).map(String).join(" "));o.apply(null,arguments);};})();'
+    + 'window.addEventListener("error",function(e){window.__qa.errors.push((e.message||"")+" @ "+(e.filename||"")+":"+e.lineno);});'
+    + 'window.addEventListener("unhandledrejection",function(e){window.__qa.rejections.push(String(e.reason));});'
+    + '<\/script>';
+
+  var f = document.createElement('iframe');
+  f.id = 'f';
+  f.title = 'SCENTCHAJA QA';
+  f.style.width = w + 'px';
+  f.style.height = h + 'px';
+  document.getElementById('holder').appendChild(f);
+
+  if (mode === 'src') {
+    f.src = 'index.html' + extra;
+  } else {
+    fetch('index.html', {cache:'no-store'}).then(function(r){ return r.text(); }).then(function(html){
+      html = html.replace('<head>', '<head>' + hook);
+      var d = f.contentDocument;
+      d.open(); d.write(html); d.close();
+    });
+  }
+})();
+</script>
+</body>
+</html>
