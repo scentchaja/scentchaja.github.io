@@ -2668,7 +2668,8 @@
   function renderGiftResult(){
     var rel = giftRelLabel(gift.r);
     var who = gift.n ? esc(gift.n) : rel;
-    var picks = giftRecommend(gans);
+    var gq = { moods:gans.moods, weight:gans.weight, occ:gans.occ, traits:gans.traits, budget:Number(gift.b) || 0 };
+    var picks = giftRecommend(gq);
     var moodTxt = gans.moods.map(function(m){ return MOOD_KO[m]; }).join(' · ') || '—';
     var occTxt = gans.occ.map(function(o){ return OCC_KO[o]; }).join(' · ') || '—';
     var traitTxt = gans.traits.length ? gans.traits.map(function(t){ return TRAIT_LABEL[t]; }).join(' · ') : '따로 없음';
@@ -2688,7 +2689,7 @@
         + '<h3 class="gcard__name">' + esc(p.name) + '</h3>'
         + '<p class="pname--ko">' + esc(p.nameKo) + '</p>'
         + '<div class="badges">' + badgeHtml(p) + '</div>'
-        + '<p class="gcard__why"><b>왜 이 향인지</b>' + esc(giftWhy(x, gans)) + '</p>'
+        + '<p class="gcard__why"><b>왜 이 향인지</b>' + esc(giftWhy(x, gq)) + '</p>'
         + '<p class="gcard__caution">조심할 점 — ' + esc((p.cautions || [])[0] || '아직 눈에 띄는 주의점은 없어요.') + '</p>'
         + '<p class="pitem__price">' + esc((p.priceLines && p.priceLines[0]) || p.price || '') + ' · ' + esc(longevityShort(p.longevity)) + ' · 확산 ' + esc(sillageHead(p.sillage)) + '</p>'
         + '<div class="gcard__buys">' + (buyHtml || '<span class="gcard__caution">확인된 구매처가 아직 없어요.</span>') + '<button type="button" class="gcard__more" data-detail="' + esc(p.id) + '">자세히 보기 →</button></div>'
