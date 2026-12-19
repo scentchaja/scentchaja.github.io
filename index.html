@@ -2604,14 +2604,15 @@
     });
     return min;
   }
+  function giftBudgetCap(b){
+    return b === 1 ? 50000 : (b === 2 ? 100000 : (b === 3 ? 200000 : null));
+  }
   function giftInBudget(p, b){
     if (!b) return true;
     var floor = giftPriceFloor(p);
-    if (floor === null) return p.budget === b;
-    if (b === 1) return floor <= 50000;
-    if (b === 2) return floor > 50000 && floor <= 100000;
-    if (b === 3) return floor > 100000 && floor <= 200000;
-    return floor > 200000;
+    if (floor === null) return false;
+    if (b === 4) return floor >= 150000;
+    return floor <= giftBudgetCap(b);
   }
   function giftRecommend(g){
     var list = PERFUMES.map(function(p){
@@ -2641,8 +2642,7 @@
     });
     var ok = list.filter(function(x){ return x.bad === 0; });
     var strict = g.budget ? ok.filter(function(x){ return giftInBudget(x.p, g.budget); }) : ok;
-    var exact = g.budget ? ok.filter(function(x){ return x.p.budget === g.budget; }) : ok;
-    var pool = strict.length >= 3 ? strict : (exact.length >= 3 ? exact : (ok.length >= 3 ? ok : list));
+    var pool = strict.length >= 3 ? strict : (ok.length >= 3 ? ok : list);
     return pool.slice(0, 3);
   }
 
