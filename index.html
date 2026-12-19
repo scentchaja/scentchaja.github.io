@@ -1360,7 +1360,7 @@
       + bottleMedia(p, false)
       + '</figure>'
       + '<div class="best__col">'
-      + '<p class="eyebrow eyebrow--bar">01 — BEST MATCH · 가장 잘 맞는 향</p>'
+      + '<p class="eyebrow eyebrow--bar">가장 잘 맞는 향</p>'
       + '<p class="alias">' + esc(p.alias) + '</p>'
       + '<p class="pbrand">' + esc(p.brand) + ' · ' + esc(p.concentration || '') + '</p>'
       + '<h3 class="pname">' + esc(p.name) + '</h3>'
@@ -1495,8 +1495,7 @@
     var status = $('poolStatus');
     if (status) {
       var bits = [];
-      bits.push('112종 중 <b>' + lastResult.poolSize + '종</b>을 봤어요');
-      bits.push('취향에 가까운 <b>' + lastResult.okCount + '종</b>');
+      bits.push('112종 중 <b>' + lastResult.okCount + '종</b>이 취향에 가까워요');
       bits.push('평점은 참고용');
       status.innerHTML = bits.join(' · ');
       if (lastResult.relaxed) status.innerHTML += '<br>딱 맞는 향이 세 개가 안 돼서, 결이 비슷한 향으로 채웠어요.';
@@ -2084,6 +2083,7 @@
   function staffLine(){
     var n = plan.ids.length;
     if (!(state.weight && state.moods.length)) {
+      if (n === 1) return '이 향을 하나만 맡아보고 싶어요. 잔향까지 확인하고 싶으니 시간을 좀 주세요.';
       return '이 ' + (PLAN_CNT[n] || n + '개') + '를 가벼운 것부터 하나씩만 맡아보고 싶어요. 잔향까지 확인하고 싶으니 시간을 좀 주세요.';
     }
     var adj = state.moods.map(function(m){ return MOOD_KO[m]; }).filter(Boolean);
