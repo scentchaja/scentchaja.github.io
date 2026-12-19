@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <title>SCENTCHAJA · 센차자 — 나의 향수 찾기</title>
-<meta name="description" content="SCENTCHAJA(센차자) — 향수 이름을 몰라도 괜찮아요. 네 가지 질문으로 112종의 향수 중 당신의 분위기에 맞는 향을 찾아드립니다. 확인된 평점·지속력·호불호까지." />
+<meta name="description" content="SCENTCHAJA(센차자) — 향수 이름은 몰라도 돼요. 여섯 가지 질문으로 112가지 향 중 나에게 맞는 향을 찾아드려요. 확인된 평점·지속력·호불호까지." />
 <meta property="og:title" content="SCENTCHAJA · 센차자 — 나의 향수 찾기" />
 <meta property="og:description" content="향수 이름 없이, 분위기로 향을 찾는 30초. 112종의 기록에서 나의 향수를 찾아보세요." />
 <meta property="og:type" content="website" />
@@ -509,6 +509,9 @@
   .plan-guide ol{list-style:none; display:grid; gap:8px;}
   .plan-guide li{display:grid; grid-template-columns:28px minmax(0,1fr); gap:10px; font-size:12.5px; line-height:1.75; color:#222; word-break:keep-all;}
   .plan-guide li b{font-family:var(--serif); font-weight:400; font-size:16px; line-height:1.5; color:#000;}
+  .plan-guide--row{display:flex; flex-wrap:wrap; align-items:center; gap:8px 22px; padding:14px clamp(14px,2vw,20px);}
+  .plan-guide--row span{display:inline-flex; align-items:baseline; gap:7px; font-size:12.5px; color:#222; white-space:nowrap;}
+  .plan-guide--row b{font-family:var(--serif); font-weight:400; font-size:15px; line-height:1.4; color:#000;}
   .plan-analysis{margin-top:clamp(26px,3.4vw,40px); padding-top:clamp(22px,2.8vw,32px); border-top:1px solid #000;}
   .plan-analysis__flow{display:flex; flex-wrap:wrap; align-items:center; gap:8px 10px; margin-top:14px; font-size:12px; letter-spacing:.02em;}
   .plan-analysis__flow span{display:inline-flex; align-items:center; min-height:32px; padding:0 12px; border:1px solid #000;}
@@ -641,15 +644,15 @@
       <div class="fintro__copy">
         <p class="eyebrow">SCENTCHAJA · SCENT ARCHIVE · 112</p>
         <h1 class="fintro__title">나의 향수 찾기</h1>
-        <p class="fintro__lede">향수 이름을 몰라도 괜찮아요.<br />느낌은 이미 알고 있으니까요.</p>
+        <p class="fintro__lede">향수 이름은 몰라도 돼요.</p>
         <button type="button" class="btn-start" id="startBtn">
-          <span>나의 향수 찾기 시작하기</span><span class="arw" aria-hidden="true">→</span>
+          <span>시작하기</span><span class="arw" aria-hidden="true">→</span>
         </button>
-        <p class="fintro__note">30초 · 네 가지 질문 · 112종의 기록 · 가입 없이</p>
+        <p class="fintro__note">30초 · 여섯 가지 질문 · 112가지 향</p>
         <div class="fintro__gift">
           <div>
             <p class="fintro__gift-k">GIFT MODE · 선물 모드</p>
-            <p class="fintro__gift-t">향수 선물, 서프라이즈는 지키고<br />상대 취향만 먼저 받아오세요.</p>
+            <p class="fintro__gift-t">향수 선물, 취향만 먼저 몰래 받아보세요.</p>
           </div>
           <button type="button" class="fintro__gift-go" data-view="gift">선물 고르기 →</button>
         </div>
@@ -661,7 +664,7 @@
     <div class="wrap">
       <div class="fquiz__head">
         <button type="button" class="fquiz__back" id="backIntro">← 처음으로</button>
-        <p class="eyebrow">SCENT TEST · 01 — 04</p>
+        <p class="eyebrow">SCENT TEST · 01 — 06</p>
         <h2 class="fquiz__title">나의 향수 찾기</h2>
       </div>
       <div class="quiz" id="quiz">
@@ -703,15 +706,15 @@
     <div class="home-hero__grid">
       <div>
         <p class="eyebrow">ABOUT SCENTCHAJA</p>
-        <h1 class="home-title">향수의 이름보다,<br />당신이라는 사람을 먼저 묻습니다.</h1>
-        <p class="home-body">SCENTCHAJA(센차자)는 어렵게만 느껴지던 향의 세계에서, 온전히 자신만의 향을 찾을 수 있도록 조용히 돕습니다. 복잡한 노트나 브랜드의 이름 대신, 지금 머물고 싶은 분위기와 상황, 피하고 싶은 느낌을 따라가다 보면 비로소 어울리는 한 병과 마주하게 됩니다.</p>
-        <p class="home-body">향은 보이지 않지만 가장 선명한 언어입니다. 스쳐 지나가는 잔향 하나가 말보다 먼저 당신이 어떤 사람인지 조용히 들려줍니다. SCENTCHAJA는 그 첫 번째 문장을 함께 찾습니다.</p>
+        <h1 class="home-title">향수의 이름보다,<br />당신을 먼저 묻습니다.</h1>
+        <p class="home-body">SCENTCHAJA(센차자)는 어렵게 느껴지던 향의 세계에서, 복잡한 노트나 브랜드 이름 대신 지금의 분위기와 상황, 피하고 싶은 느낌만 묻습니다. 답을 따라가다 보면 어울리는 한 병을 만나게 됩니다.</p>
+        <p class="home-body">스쳐 지나가는 잔향 하나가 말보다 먼저 당신이 어떤 사람인지 들려줍니다. 그 첫 문장을 함께 찾아요.</p>
         <div class="home-origin">
           <p class="eyebrow">THE NAME — 센차자</p>
           <p class="home-origin__lead">영어의 <em>scent</em>(향)와 한국어의 <em>찾아</em>가 만나 만들어진 이름입니다.</p>
-          <p class="home-body">어려운 향수 용어나 브랜드의 이름표가 아니라, 지금 당신이 끌리는 공기와 장면에서 출발해 당신다운 향을 찾아준다는 뜻을 담았습니다. 이름을 부르는 순간, 향을 고르는 일이 조금 가벼워지기를 바랍니다.</p>
+          <p class="home-body">어려운 향수 용어나 브랜드 이름표가 아니라, 지금 당신이 끌리는 공기와 장면에서 당신다운 향을 찾아준다는 뜻이에요.</p>
         </div>
-        <p class="home-body" style="margin-top:20px">112종의 향수를 실제 보틀 이미지와 확인된 평점, 지속력, 호불호 기록과 함께 모았습니다. 나이대와 직업군은 그 기록을 바탕으로 붙인 안내일 뿐, 마지막 선택은 언제나 당신의 피부 위에서 결정됩니다.</p>
+        <p class="home-body" style="margin-top:20px">112종의 실제 보틀 사진과 확인된 평점·지속력·호불호를 함께 모았어요. 마지막 선택은 언제나 당신의 피부 위에서 결정됩니다.</p>
         <div class="home-cta">
           <button type="button" class="btn-line" data-view="finder">나의 향수 찾기 →</button>
           <button type="button" class="btn-line" data-view="gift">선물 고르기 · 선물 모드 →</button>
@@ -730,7 +733,7 @@
         <div>
           <p class="eyebrow">THE ARCHIVE</p>
           <h2 class="archive-title">112 SCENTS</h2>
-          <p class="archive-sub">실제 보틀 이미지와 확인된 평점·지속력·호불호를 함께 정리한 아카이브.</p>
+          <p class="archive-sub">실물 보틀 사진과 확인된 평점·지속력·호불호를 정리한 아카이브.</p>
         </div>
         <label class="archive-search">
           <span>SEARCH</span>
@@ -852,7 +855,7 @@
   var PERFUMES = [];
   var READY = false;
   var state = {
-    step:0, moods:[], weight:null, occ:[], traits:[],
+    step:0, moods:[], weight:null, occ:[], traits:[], style:null, lasting:null,
     budget:null, season:null, age:null, job:null,
     owned:new Set(), notForMe:new Set(), lastNote:''
   };
@@ -866,6 +869,10 @@
   var WEIGHT_EN = {light:'LIGHT', balanced:'BALANCED', heavy:'DEEP'};
   var WEIGHT_SENT = {light:'공기처럼 가볍게 스치는', balanced:'과하지 않게 균형 잡힌', heavy:'깊고 오래 남는'};
   var OCC_EN = {daily:'DAILY', work:'WORK', date:'DATE', special:'SPECIAL'};
+  var STYLE_EN = {minimal:'MINIMAL', casual:'CASUAL', formal:'TAILORED', soft:'SOFT'};
+  var STYLE_KO = {minimal:'깔끔한 셔츠·니트', casual:'편한 데님·캐주얼', formal:'재킷·코트', soft:'부드러운 니트·가디건'};
+  var LASTING_EN = {short:'QUICK', mid:'HALF-DAY', long:'ALL-DAY'};
+  var SINGLE_KEYS = {weight:1, style:1, lasting:1};
   var OCC_KO = {daily:'매일의 공기', work:'학교와 직장의 하루', date:'가까이 마주하는 순간', special:'기억하고 싶은 날'};
   var TRAIT_LABEL = {
     strong:'머리 아픈 강한 향', common:'길에서 흔한 향', woody:'답답한 무거운 나무',
@@ -879,42 +886,61 @@
   var STEPS = [
     {
       key:'moods', num:'01', tag:'MOOD', title:'어떤 분위기에 끌리나요?',
-      hint:'끌리는 분위기를 최대 2개까지 골라주세요.', max:2, required:true,
+      hint:'최대 2개 골라요', max:2, required:true,
       options:[
-        {v:'clean', t:'깨끗한', s:'갓 세탁한 옷처럼 맑은'},
-        {v:'warm', t:'따뜻한', s:'포근하게 감싸는 온기'},
-        {v:'calm', t:'차분한', s:'조용히 가라앉는 여운'},
-        {v:'fresh', t:'산뜻한', s:'숨이 트이는 상쾌함'},
-        {v:'intense', t:'강렬한', s:'한 번에 존재감을 남기는'},
-        {v:'romantic', t:'사랑스러운', s:'꽃과 과일처럼 다정한'}
+        {v:'clean', t:'깨끗한'},
+        {v:'warm', t:'따뜻한'},
+        {v:'calm', t:'차분한'},
+        {v:'fresh', t:'산뜻한'},
+        {v:'intense', t:'강렬한'},
+        {v:'romantic', t:'사랑스러운'}
       ]
     },
     {
       key:'weight', num:'02', tag:'WEIGHT', title:'어떤 무게가 좋나요?',
-      hint:'하나만 골라주세요.', max:1, required:true,
+      hint:'하나만 골라요', max:1, required:true, auto:true,
       options:[
-        {v:'light', t:'가볍게', s:'공기처럼 얇고 산뜻하게'},
-        {v:'balanced', t:'균형 있게', s:'과하지 않게, 적당히'},
-        {v:'heavy', t:'묵직하게', s:'깊고 오래 남도록'}
+        {v:'light', t:'가볍게'},
+        {v:'balanced', t:'균형 있게'},
+        {v:'heavy', t:'묵직하게'}
       ]
     },
     {
       key:'occ', num:'03', tag:'OCCASION', title:'언제 사용하고 싶나요?',
-      hint:'최대 2개까지 고를 수 있어요.', max:2, required:true,
+      hint:'최대 2개 골라요', max:2, required:true,
       options:[
-        {v:'daily', t:'매일', s:'손이 가는 데일리'},
-        {v:'work', t:'학교·직장', s:'실내에서 부담 없이'},
-        {v:'date', t:'데이트', s:'가까이서 매력 있게'},
-        {v:'special', t:'특별한 날', s:'기억에 남을 존재감'}
+        {v:'daily', t:'매일'},
+        {v:'work', t:'학교·직장'},
+        {v:'date', t:'데이트'},
+        {v:'special', t:'특별한 날'}
       ]
     },
     {
-      key:'traits', num:'04', tag:'AVOID FILTER', title:'어떤 느낌은 피하고 싶나요?',
-      hint:'여러 개 골라도 되고, 원하지 않으면 건너뛰어도 괜찮아요.', max:99, required:false, aux:true,
+      key:'style', num:'04', tag:'STYLE', title:'평소 옷은 어떤 쪽인가요?',
+      hint:'하나만 골라요', max:1, required:true, auto:true,
       options:[
-        {v:'strong', t:'머리 아픈 강한 향', s:'뿌리자마자 확 번지는'},
-        {v:'common', t:'길에서 너무 흔한 향', s:'어디서나 마주치는 대중적인'},
-        {v:'woody', t:'지나치게 무겁고 답답한 향', s:'숨 쉬기 어려울 만큼 짙은'}
+        {v:'minimal', t:'깔끔한 셔츠·니트'},
+        {v:'casual', t:'편한 데님·캐주얼'},
+        {v:'formal', t:'재킷·코트로 단정하게'},
+        {v:'soft', t:'부드러운 니트·가디건'}
+      ]
+    },
+    {
+      key:'lasting', num:'05', tag:'LASTING', title:'향이 얼마나 남았으면 좋나요?',
+      hint:'하나만 골라요', max:1, required:true, auto:true,
+      options:[
+        {v:'short', t:'가볍게, 3~4시간'},
+        {v:'mid', t:'반나절, 5~8시간'},
+        {v:'long', t:'하루 종일, 9시간 이상'}
+      ]
+    },
+    {
+      key:'traits', num:'06', tag:'AVOID FILTER', title:'어떤 느낌은 피하고 싶나요?',
+      hint:'여러 개 골라도 돼요 · 없으면 건너뛰어요', max:99, required:false, aux:true,
+      options:[
+        {v:'strong', t:'머리 아픈 강한 향'},
+        {v:'common', t:'길에서 너무 흔한 향'},
+        {v:'woody', t:'지나치게 무겁고 답답한 향'}
       ]
     }
   ];
@@ -935,7 +961,7 @@
       num:'02', date:'2026.12.17', title:'흔한 향을 피한다는 것 — 좋은 향과 다른 향의 차이',
       body:[
         '좋은 향은 많지만, 나만의 향은 적습니다. 길을 걷다 세 번쯤 스치고 지나가는 향은 분명 호감을 얻었지만, 동시에 누군가의 이름이 되지 못한 향이기도 합니다.',
-        'SCENTCHAJA의 네 번째 질문은 그래서 ‘피하고 싶은 느낌’을 묻습니다. 머리 아픈 강한 향, 길에서 너무 흔한 향, 지나치게 무겁고 답답한 향 — 이 세 가지를 고르면, 해당되는 향은 112종의 후보에서 조용히 빠집니다.',
+        'SCENTCHAJA의 마지막 질문은 그래서 ‘피하고 싶은 느낌’을 묻습니다. 머리 아픈 강한 향, 길에서 너무 흔한 향, 지나치게 무겁고 답답한 향 — 이 세 가지를 고르면, 해당되는 향은 112종의 후보에서 조용히 빠집니다.',
         '결과 화면에서는 마음에 들지 않은 향의 ‘자세히 보기’에서 <b>이 향은 내 취향 아님</b>을 누를 수 있습니다. 그 향의 기피 특성이 오답 노트에 쌓이고, 다시 추천이 시작됩니다.',
         '필터는 부정이 아니라 선택의 폭을 좁히는 일입니다. 무엇을 원하지 않는지 알면, 남은 향이 훨씬 선명해집니다.'
       ]
@@ -967,7 +993,7 @@
       num:'TERMS OF USE', title:'이용약관',
       blocks:[
         { h:'제1조 목적', p:['이 약관은 SCENTCHAJA(이하 “사이트”)가 제공하는 향수 추천 및 향수 정보 열람 서비스의 이용 조건과 절차를 정합니다.'] },
-        { h:'제2조 서비스의 내용', p:['사이트는 네 가지 질문을 바탕으로 112종의 향수 중 참고 후보를 제시하고, 확인된 출처의 평점·지속력·호불호 정보를 함께 보여줍니다. 향수 추천 결과는 취향 참고용 정보이며, 구매를 대신하거나 보증하지 않습니다.'] },
+        { h:'제2조 서비스의 내용', p:['사이트는 여섯 가지 질문을 바탕으로 112종의 향수 중 참고 후보를 제시하고, 확인된 출처의 평점·지속력·호불호 정보를 함께 보여줍니다. 향수 추천 결과는 취향 참고용 정보이며, 구매를 대신하거나 보증하지 않습니다.'] },
         { h:'제3조 이용자의 의무', p:['이용자는 사이트의 콘텐츠를 무단으로 복제·배포·판매하거나, 자동화된 방식으로 대량 수집(크롤링)하여 재판매·재게시해서는 안 됩니다.','외부 구매처에서의 거래는 해당 판매처의 약관이 적용됩니다.'] },
         { h:'제4조 지식재산권', p:['사이트가 직접 작성한 큐레이션 문구, 질문 설계, 화면 구성에 대한 권리는 사이트 운영자에게 있습니다. 각 브랜드명·제품명·제품 이미지에 대한 권리는 해당 권리자에게 있습니다.'] },
         { h:'제5조 정보의 정확성과 책임의 한계', p:['사이트는 정보의 정확성을 위해 확인된 출처만 표기하지만, 가격·재고·평점·리뷰는 판매처와 시점에 따라 달라질 수 있으며 그 완전성이나 최신성을 보증하지 않습니다.','사이트는 이용자가 외부 판매처에서 진행한 거래, 향수 사용 후 발생한 피부 반응 등에 대해 책임을 지지 않습니다.'] },
@@ -1043,6 +1069,7 @@
     topScroll(false);
   }
   function showQuiz(){
+    clearAutoNext();
     fintro.hidden = true; fquiz.hidden = false; resultSection.hidden = true;
     renderStep();
     updateBasketFab();
@@ -1051,7 +1078,7 @@
 
   /* ---------------- 질문 렌더 ---------------- */
   function selectionArray(key){
-    if (key === 'weight') return state.weight ? [state.weight] : [];
+    if (SINGLE_KEYS[key]) return state[key] ? [state[key]] : [];
     return state[key];
   }
 
@@ -1071,7 +1098,7 @@
       html += '<button type="button" class="opt' + (on ? ' selected' : '') + '" data-key="' + s.key + '" data-val="' + o.v + '" aria-pressed="' + on + '">'
         + '<span class="opt__main">'
         + '<span class="opt__row"><span class="dot" aria-hidden="true">·</span><span class="opt__t">' + o.t + '</span></span>'
-        + '<span class="opt__s">' + o.s + '</span>'
+        + (o.s ? '<span class="opt__s">' + o.s + '</span>' : '')
         + '</span>'
         + '<span class="opt__arrow" aria-hidden="true">→</span>'
         + '</button>';
@@ -1080,13 +1107,13 @@
 
     if (s.aux) {
       html += '<div class="aux">';
-      html += '<div class="aux__grp" role="group" aria-label="예산 구간"><span class="aux__label">BUDGET — 예산 구간 (선택)</span>';
+      html += '<div class="aux__grp" role="group" aria-label="예산 구간"><span class="aux__label">예산 (선택)</span>';
       BUDGETS.forEach(function(b){
         var on = state.budget === b.v;
         html += '<button type="button" class="aux__opt' + (on ? ' selected' : '') + '" data-aux="budget" data-val="' + b.v + '" aria-pressed="' + on + '">' + b.t + '</button>';
       });
       html += '</div>';
-      html += '<div class="aux__grp" role="group" aria-label="계절감"><span class="aux__label">SEASON — 계절감 (선택)</span>';
+      html += '<div class="aux__grp" role="group" aria-label="계절감"><span class="aux__label">계절 (선택)</span>';
       SEASONS.forEach(function(x){
         var on = state.season === x.v;
         html += '<button type="button" class="aux__opt' + (on ? ' selected' : '') + '" data-aux="season" data-val="' + x.v + '" aria-pressed="' + on + '">' + x.t + '</button>';
@@ -1106,10 +1133,20 @@
     nextBtn.textContent = state.step === STEPS.length - 1 ? '향 찾기 →' : '다음 →';
   }
 
+  var autoTimer = null;
+  function clearAutoNext(){ if (autoTimer) { clearTimeout(autoTimer); autoTimer = null; } }
+  function scheduleAutoNext(key, stepIdx){
+    clearAutoNext();
+    autoTimer = setTimeout(function(){
+      autoTimer = null;
+      if (state.step !== stepIdx || !state[key]) return;
+      if (state.step < STEPS.length - 1) { state.step++; renderStep(); topScroll(true); }
+    }, 240);
+  }
   function toggleOption(key, val){
     var s = STEPS[state.step];
-    if (key === 'weight') {
-      state.weight = (state.weight === val) ? null : val;
+    if (SINGLE_KEYS[key]) {
+      state[key] = (state[key] === val) ? null : val;
     } else {
       var arr = state[key];
       var i = arr.indexOf(val);
@@ -1117,6 +1154,7 @@
       else { arr.push(val); if (arr.length > s.max) arr.shift(); }
     }
     renderStep();
+    if (s.auto && state[key]) scheduleAutoNext(key, state.step);
   }
 
   function toggleAux(kind, val){
@@ -1137,10 +1175,12 @@
   });
 
   prevBtn.addEventListener('click', function(){
+    clearAutoNext();
     if (state.step > 0) { state.step--; renderStep(); }
   });
 
   nextBtn.addEventListener('click', function(){
+    clearAutoNext();
     var s = STEPS[state.step];
     if (s.required && selectionArray(s.key).length === 0) return;
     if (state.step < STEPS.length - 1) {
@@ -1186,6 +1226,33 @@
     return p.seasonTags.indexOf(season) >= 0 || p.seasonTags.indexOf('all') >= 0;
   }
 
+  var STYLE_WORDS = {
+    minimal:['셔츠','린넨','니트','깔끔','미니멀','담백','화이트','흰','무채색'],
+    casual:['캐주얼','데님','티셔츠','맨투맨','반팔','파자마','교복','운동','샤워','청바지','치노'],
+    formal:['정장','재킷','슬랙스','비즈니스','테일러드','가죽','레더','수트','울코트','울 코트','블랙','시크','다크','코트'],
+    soft:['원피스','가디건','블라우스','러블리','플로럴','나들이','하객','부드러운','로맨틱','여성스러운','우아한','발랄']
+  };
+  function styleScore(p, style){
+    var txt = String(p.styleText || p.style || '');
+    var words = STYLE_WORDS[style] || [];
+    var hits = 0;
+    for (var i=0;i<words.length;i++){ if (txt.indexOf(words[i]) >= 0) hits++; }
+    var s = hits >= 1 ? 18 : -6;
+    if (hits >= 2) s += 6;
+    return s;
+  }
+  function lastingScore(p, lasting){
+    var h = parseHours(p);
+    var sil = sillageRank(p.sillage);
+    if (lasting === 'short') return h <= 4.5 ? 20 : (h <= 6 ? 8 : (h < 8 ? -8 : -20));
+    if (lasting === 'long') {
+      var sc = h >= 8 ? 24 : (h >= 7 ? 10 : (h <= 5 ? -16 : -4));
+      if (sil >= 4) sc += 4;
+      return sc;
+    }
+    return (h >= 5 && h < 8) ? 20 : ((h === 4 || h === 8) ? 8 : -8);
+  }
+
   function computeResults(){
     var pool = PERFUMES.filter(function(p){
       return !state.owned.has(p.id) && !state.notForMe.has(p.id);
@@ -1205,6 +1272,9 @@
       s += occHits * 16;
       if (occHits === 0) s -= 8;
 
+      if (state.style) s += styleScore(p, state.style);
+      if (state.lasting) s += lastingScore(p, state.lasting);
+
       if (state.budget) {
         var bd = Math.abs(p.budget - state.budget);
         s += bd === 0 ? 26 : (bd === 1 ? 8 : -14);
@@ -1216,7 +1286,7 @@
       if (state.job && p.occupations.indexOf(state.job) < 0) misses++;
       if (p.traits.some(function(t){ return state.traits.indexOf(t) >= 0; })) misses++;
 
-      return {p:p, raw:s, bad:misses, score:s - misses * 400, fit:pct((s - misses * 70 + 46) / 206 * 100)};
+      return {p:p, raw:s, bad:misses, score:s - misses * 400, fit:pct((s - misses * 70 + 46) / 250 * 100)};
     });
 
     scored.sort(function(a, b){
@@ -1249,13 +1319,17 @@
   function summaryBody(){
     var moodTxt = state.moods.map(function(m){ return MOOD_KO[m]; }).join('·');
     var occTxt = state.occ.map(function(o){ return OCC_KO[o]; }).join(', ');
-    return moodTxt + ' 분위기를 먼저 느끼고, ' + WEIGHT_SENT[state.weight] + ' 향을 좋아합니다. ' + occTxt + '에 어울리는 향을 찾고 있네요.';
+    var styleTxt = state.style ? STYLE_KO[state.style] : '';
+    return moodTxt + ' 분위기에 ' + WEIGHT_SENT[state.weight] + ' 향. ' + occTxt + '에 ' + (styleTxt ? styleTxt + ' 차림이면 잘 어울려요.' : '어울리는 결이에요.');
   }
 
   function keywords(){
-    return state.moods.map(function(m){ return MOOD_EN[m]; })
+    var out = state.moods.map(function(m){ return MOOD_EN[m]; })
       .concat([WEIGHT_EN[state.weight]])
-      .concat(state.occ.map(function(o){ return OCC_EN[o]; })).join(' · ');
+      .concat(state.occ.map(function(o){ return OCC_EN[o]; }));
+    if (state.style) out.push(STYLE_EN[state.style]);
+    if (state.lasting) out.push(LASTING_EN[state.lasting]);
+    return out.join(' · ');
   }
 
   function badgeHtml(p){
@@ -1310,7 +1384,7 @@
     var p = x.p;
     return '<article class="card">'
       + '<figure class="bottle">' + bottleMedia(p, true) + '</figure>'
-      + '<p class="card__num">' + num + ' — 함께 눈여겨볼 향</p>'
+      + '<p class="card__num">' + num + ' — 함께 볼 향</p>'
       + '<p class="alias">' + esc(p.alias) + '</p>'
       + '<p class="pbrand">' + esc(p.brand) + '</p>'
       + '<h3 class="pname">' + esc(p.name) + '</h3>'
@@ -1367,24 +1441,24 @@
     html += '<section class="plan-cta" aria-label="시향 바구니 · 매장 시향 순서">'
       + '<div class="plan-cta__txt">'
       + '<p class="eyebrow">IN-STORE TASTING · 올리브영·백화점 방문용</p>'
-      + '<h3 class="plan-cta__title">매장에 갈 때, 뭘 먼저 맡을지 순서까지 챙겨 갈까요?</h3>'
-      + '<p class="plan-cta__sub">결과 3종을 시향 바구니에 담으면 가벼운 향부터 01→02→03 순서와 이유를 짜드려요. 아카이브에서 더 담으면 순서도 다시 맞춰요. 2분 쉬기 · 직원에게 할 말 · 살 향 고르기 · 매장에서 볼 주소까지 한 장에 담겨요.</p>'
+      + '<h3 class="plan-cta__title">매장에서 맡을 순서, 미리 짜둘까요?</h3>'
+      + '<p class="plan-cta__sub">가벼운 향부터 01→02→03 순서와 이유를 짜드려요. 2분 쉬기·직원에게 할 말·살 향 고르기까지 한 장에.</p>'
       + '</div>'
-      + '<button type="button" class="btn-plan" data-plan-start="result">시향 바구니 담고 순서 짜기 →</button>'
+      + '<button type="button" class="btn-plan" data-plan-start="result">매장 시향 순서 짜기 →</button>'
       + '</section>';
 
     html += '<section class="gift-cta" aria-label="선물 모드">'
       + '<div class="gift-cta__txt">'
       + '<p class="eyebrow">GIFT MODE · 선물 모드</p>'
-      + '<h3 class="gift-cta__title">향수 선물, 서프라이즈는 지키고 취향만 먼저 알아올까요?</h3>'
-      + '<p class="gift-cta__sub">받는 분에겐 30초짜리 취향 질문 링크만 보내요. 돌아온 취향과 예산에 맞는 향수 세 가지를 사진과 구매처까지 골라 드려요.</p>'
+      + '<h3 class="gift-cta__title">향수 선물, 취향만 먼저 몰래 알아오세요.</h3>'
+      + '<p class="gift-cta__sub">받는 분에겐 30초 질문 링크만. 돌아온 취향과 예산에 맞는 향 세 가지를 골라 드려요.</p>'
       + '</div>'
-      + '<button type="button" class="btn-plan" data-view="gift">선물 모드 시작하기 →</button>'
+      + '<button type="button" class="btn-plan" data-view="gift">선물 취향 링크 만들기 →</button>'
       + '</section>';
 
     html += '<section class="avoid-box" aria-label="오답 노트"><div class="avoid-head">'
       + '<span class="eyebrow">AVOID FILTER — 오답 노트</span><span class="avoid-state" id="avoidState">NONE</span></div>'
-      + '<p class="avoid-desc">마음에 안 드는 느낌을 누르면, 그 느낌이 강한 향은 빼고 다시 골라드려요. 상세 화면에서 ‘이 향은 내 취향 아님’을 눌러도 여기에 쌓여요.</p>'
+      + '<p class="avoid-desc">마음에 안 드는 느낌을 누르면 그 향은 빼고 다시 골라드려요.</p>'
       + '<div class="chips" id="avoidChips" role="group" aria-label="기피 특성"></div>'
       + '<div id="avoidStatus"></div>'
       + '</section>';
@@ -1421,16 +1495,16 @@
     var status = $('poolStatus');
     if (status) {
       var bits = [];
-      bits.push('112종 가운데 <b>' + lastResult.poolSize + '종</b>을 살펴봤어요');
-      bits.push('지금 취향과 가까운 <b>' + lastResult.okCount + '종</b>');
-      bits.push('취향에 잘 맞는 순서 · 평점은 참고용');
+      bits.push('112종 중 <b>' + lastResult.poolSize + '종</b>을 봤어요');
+      bits.push('취향에 가까운 <b>' + lastResult.okCount + '종</b>');
+      bits.push('평점은 참고용');
       status.innerHTML = bits.join(' · ');
-      if (lastResult.relaxed) status.innerHTML += '<br>딱 맞는 향이 세 개가 되지 않아, 결이 비슷한 향으로 채웠어요.';
+      if (lastResult.relaxed) status.innerHTML += '<br>딱 맞는 향이 세 개가 안 돼서, 결이 비슷한 향으로 채웠어요.';
     }
 
     var html = '';
     if (!lastResult.picks.length) {
-      html = '<p class="feeling">조건이 너무 빡빡해서 남은 향이 없어요. 오답 노트나 나이대·직업군을 살짝 풀어 주세요.</p>';
+      html = '<p class="feeling">조건이 너무 빡빡해서 남은 향이 없어요. 오답 노트나 나이대·직업군을 조금 풀어 주세요.</p>';
     } else {
       html += bestCard(lastResult.picks[0]);
       var rest = lastResult.picks.slice(1);
@@ -1466,7 +1540,7 @@
     } else if (state.notForMe.size) {
       html += '<p class="avoid-excluded">내 취향 아님으로 남긴 향 ' + state.notForMe.size + '종은 빼고 골랐어요. <button type="button" class="link-btn" id="avoidClear">초기화</button></p>';
     } else {
-      html += '<p class="avoid-excluded">아직 걸러낸 향이 없어요 — 112종을 모두 열어두었어요.</p>';
+      html += '<p class="avoid-excluded">아직 거른 향이 없어요 — 112종 모두 열려 있어요.</p>';
     }
     statusEl.innerHTML = html;
   }
@@ -1484,7 +1558,7 @@
 
   /* ---------------- 결과 표시 ---------------- */
   function showResult(){
-    if (!state.weight || !state.moods.length || !state.occ.length) return;
+    if (!state.weight || !state.moods.length || !state.occ.length || !state.style || !state.lasting) return;
     state.lastNote = '';
     setView('finder');
     fintro.hidden = true;
@@ -1496,8 +1570,9 @@
   }
 
   function resetQuiz(){
+    clearAutoNext();
     state.step = 0; state.moods = []; state.weight = null; state.occ = [];
-    state.traits = []; state.budget = null; state.season = null;
+    state.traits = []; state.style = null; state.lasting = null; state.budget = null; state.season = null;
     state.age = null; state.job = null; state.notForMe = new Set(); state.lastNote = '';
     resultSection.hidden = true;
     showQuiz();
@@ -1978,16 +2053,16 @@
     var fam = String(p.family || '그 향').replace(/\s+/g, ' ').trim();
     var facts = fam + ' 계열에 확산 ‘' + sillageHead(p.sillage) + '’, 지속은 ' + longevityShort(p.longevity);
     if (n === 1) {
-      return '바구니에 이 향 하나만 담았어요. ' + facts + '. 첫인상부터 잔향까지 천천히 확인해 보세요.';
+      return '바구니에 이 향 하나만 담았어요. ' + facts + '. 첫인상부터 잔향까지 천천히 맡아보세요.';
     }
     if (idx === 0) {
-      return '바구니에서 가장 가벼운 결이라 01번이에요. ' + facts + ' — 코가 맑을 때 맡아 첫인상을 가장 정확하게 잡아요.';
+      return '바구니에서 가장 가벼운 결이라 01번이에요. ' + facts + ' — 코가 맑을 때 첫인상부터.';
     }
     if (idx === n - 1) {
-      return '바구니에서 가장 무거운 결이라 마지막이에요. ' + facts + ' — 코가 향에 익숙해진 뒤에 맡아 잔향까지 천천히 확인하고 마무리해요.';
+      return '바구니에서 가장 무거운 결이라 마지막이에요. ' + facts + ' — 잔향까지 확인하고 마무리해요.';
     }
     var extra = x.lean >= 1 ? ' 가벼운 노트가 먼저 올라오는 편이에요.' : (x.lean <= -1 ? ' 뒤에 무게감 있는 노트가 천천히 올라와요.' : '');
-    return '앞 향의 여운이 가신 2분 뒤에 맡기 좋은 자리예요. ' + facts + '.' + extra;
+    return '앞 향 여운이 가신 2분 뒤에 맡기 좋아요. ' + facts + '.' + extra;
   }
 
   function flowSplit(f){
@@ -2153,7 +2228,7 @@
     });
     html += '</div>';
     html += '<button type="button" class="pitem__remove" data-plan-remove="' + esc(p.id) + '">바구니에서 빼기</button>';
-    html += '<p class="vb-help">「이 향 살래요」는 지금 사고 싶은 향, 「다시 맡아볼래요」는 나중에 한 번 더, 「이번엔 넘어가요」는 별로였던 향이에요.</p>';
+    html += '<p class="vb-help">누르면 맨 아래에 오늘 살 향 하나로 정리돼요.</p>';
     html += '</div></li>';
     return html;
   }
@@ -2170,15 +2245,15 @@
       else holds.push(p);
     });
     var html = '<p class="eyebrow">VERDICT — 맡아본 느낌 정리</p>'
-      + '<h3 class="plan-sect-title">맡아본 향마다 느낌을 하나씩 눌러두세요.</h3>'
-      + '<p class="say-note">누른 느낌은 이 기기에만 살짝 저장돼요. 같은 버튼을 다시 누르면 지워져요.</p>';
+      + '<h3 class="plan-sect-title">맡아본 향의 느낌을 눌러두세요.</h3>'
+      + '<p class="say-note">이 기기에만 저장돼요. 다시 누르면 지워져요.</p>';
     html += '<ul class="verdict-list">';
     list.forEach(function(p){
       html += '<li><b>' + esc(p.brand + ' ' + p.name) + '</b><span>' + (plan.verdicts[p.id] ? esc(VERDICT_KO[plan.verdicts[p.id]]) : '아직 안 눌렀어요') + '</span></li>';
     });
     html += '</ul>';
     if (!done) {
-      return html + '<p class="verdict-wait">아직 누른 향이 없어요. 위에서 「이 향 살래요 · 다시 맡아볼래요 · 이번엔 넘어가요」 중 하나를 누르면 여기에 정리돼요.</p>';
+      return html + '<p class="verdict-wait">아직 누른 향이 없어요. 위 버튼을 누르면 여기에 정리돼요.</p>';
     }
     var kind, picks, title, reason, caution = '';
     if (buys.length) { kind = 'BUY NOW'; picks = buys; title = '지금 마음에 든 향 ' + picks.length + '개'; }
@@ -2212,11 +2287,11 @@
       return '<span>0' + (i + 1) + ' ' + esc(fam) + '</span>';
     }).join('<i>→</i>');
     var lead = list.length === 1
-      ? '바구니에 담은 향이 하나라 순서도 하나예요. 아래 확인 포인트만 보고 천천히 맡아보세요.'
-      : '가장 가벼운 결의 ' + esc(first.name) + '부터 시작해, 가장 무거운 결의 ' + esc(last.name) + '로 마무리하는 ' + list.length + '단계예요. 가벼운 결에서 무거운 결로 갈수록 향이 코에 오래 남아서, 뒤로 갈수록 앞 향에 묻히지 않고 차이를 또렷하게 느낄 수 있어요.';
+      ? '담은 향이 하나예요. 아래 포인트만 보고 천천히 맡아보세요.'
+      : '가벼운 향 ' + esc(first.name) + '부터 무거운 향 ' + esc(last.name) + '까지 ' + list.length + '단계. 갈수록 앞 향에 묻히지 않아 차이가 또렷해져요.';
     return '<div class="plan-analysis">'
       + '<p class="eyebrow">ORDER — 어떤 향부터 맡을까</p>'
-      + '<h3 class="plan-sect-title">가벼운 향부터, 이 순서로 맡으세요.</h3>'
+      + '<h3 class="plan-sect-title">가벼운 향부터, 이 순서로.</h3>'
       + '<div class="plan-analysis__flow" aria-label="시향 순서">' + flow + '</div>'
       + '<p class="plan-analysis__note">' + lead + '</p>'
       + '</div>';
@@ -2227,21 +2302,21 @@
     var backLabel = planSource === 'archive' ? '112종 아카이브로' : (planSource === 'gift' ? '선물 결과로' : (planSource === 'url' ? '처음으로' : (lastResult ? '추천 결과로' : '처음으로')));
     var html = '<div class="plan-banner">'
       + '<span class="plan-banner__stamp">올리브영 · 백화점 향수 코너 방문용</span>'
-      + '<h2 class="plan-banner__title">매장에서 이 순서로<br />맡아보세요.</h2>'
-      + '<p class="plan-banner__sub">센차자에는 매장이 없어요. 올리브영이나 백화점 향수 코너에 직접 갈 때 이 화면을 켜고, 시향 바구니에 담은 향을 01번부터 차례로 맡아보세요.</p>'
+      + '<h2 class="plan-banner__title">이 순서로<br />맡아보세요.</h2>'
+      + '<p class="plan-banner__sub">센차자는 매장이 없어요. 올리브영이나 백화점 향수 코너에서 이 화면대로 01번부터 차례로 맡아보세요.</p>'
       + '<div class="plan-tools"><button type="button" class="btn-plan btn-plan--line" data-plan-back="1">← ' + esc(backLabel) + '</button></div>'
       + '</div>';
 
-    html += '<div class="plan-guide"><p class="plan-guide__k">이 화면, 이렇게 쓰세요</p><ol>'
-      + '<li><b>01</b><span>01번부터 차례대로 — 왼팔 안쪽 → 오른팔 안쪽 → 시향지 순서로 뿌리고, 한 향을 30분쯤 지켜봐요.</span></li>'
-      + '<li><b>02</b><span>다음 향 전에는 꼭 「2분 쉬기」 — 바로 이어 맡으면 코가 지쳐서 어떤 향이든 비슷하게 느껴져요.</span></li>'
-      + '<li><b>03</b><span>느낌은 버튼 한 번으로 — 「이 향 살래요 / 다시 맡아볼래요 / 이번엔 넘어가요」 중 하나를 눌러두면 맨 아래에 오늘 살 향 하나를 정리해 드려요.</span></li>'
-      + '</ol></div>';
+    html += '<div class="plan-guide plan-guide--row">'
+      + '<span><b>01</b>순서대로 뿌리기</span>'
+      + '<span><b>02</b>다음 향 전 2분 쉬기</span>'
+      + '<span><b>03</b>느낌은 버튼 한 번</span>'
+      + '</div>';
 
     if (!list.length) {
       html += '<div class="plan-empty">'
         + '<h3 class="plan-sect-title">아직 시향 바구니가 비어 있어요.</h3>'
-        + '<p class="plan-sub">추천 결과 3종을 한 번에 담거나, 112종 아카이브에서 마음에 드는 향을 하나씩 담아보세요. 담은 향은 무게·확산력·노트·지속력을 함께 살펴 가벼운 향부터 순서를 짜드려요.</p>'
+        + '<p class="plan-sub">추천 결과 3종을 한 번에 담거나, 112종 아카이브에서 하나씩 담아보세요. 가벼운 향부터 순서를 짜드려요.</p>'
         + '<div class="plan-tools">'
         + (lastResult && lastResult.picks && lastResult.picks.length ? '<button type="button" class="btn-plan" data-plan-start="result">추천 3종 담고 순서 짜기 →</button>' : '')
         + '<button type="button" class="btn-plan btn-plan--line" data-plan-archive="1">112종 아카이브에서 고르기 →</button>'
@@ -2258,27 +2333,27 @@
 
     html += '<section class="plan-staff" aria-label="직원에게 할 말">'
       + '<p class="eyebrow">SAY THIS — 직원에게 한 줄</p>'
-      + '<h3 class="plan-sect-title">직원에게 이렇게 말해 보세요.</h3>'
+      + '<h3 class="plan-sect-title">직원에게는 이 한마디면 돼요.</h3>'
       + '<div class="say-box"><p id="sayText">' + esc(staffLine()) + '</p></div>'
       + '<div class="plan-tools">'
       + '<button type="button" class="btn-plan btn-plan--line" data-copy="say">문장 복사</button>'
       + '<button type="button" class="btn-plan btn-plan--line" data-copy="url">플랜 주소 복사</button>'
       + '</div>'
-      + '<p class="say-note">지금까지 고른 취향(분위기·무게·기피·예산)만으로 만든 한 문장이에요. 그대로 읽어도 돼요. 복사가 안 되면 아래 상자에 뜬 글을 길게 눌러 복사하세요.</p>'
+      + '<p class="say-note">그대로 읽으면 돼요. 복사가 안 되면 아래 글을 길게 눌러 복사하세요.</p>'
       + '</section>';
 
     html += '<section class="plan-verdict" aria-label="마지막 판정"><div id="planVerdictBox">' + verdictHtml() + '</div></section>';
 
     html += '<section class="plan-share" aria-label="플랜 공유">'
       + '<p class="eyebrow">SHARE — 매장에서 다시 열기</p>'
-      + '<h3 class="plan-sect-title">매장 가기 전에 카톡 「나에게 보내기」로 이 주소를 보내두세요.</h3>'
-      + '<p class="say-note">매장에서 열면 이 순서 그대로 다시 떠요. 주소에는 향수 이름만 담기고, 취향 답이나 판정은 담기지 않아요.</p>'
+      + '<h3 class="plan-sect-title">매장 가기 전, 카톡 「나에게 보내기」로 보내두세요.</h3>'
+      + '<p class="say-note">주소에는 향수 이름만 담겨요. 매장에서 열면 이 순서 그대로 다시 떠요.</p>'
       + '<div class="url-box"><code id="planUrlText">' + esc(planUrl()) + '</code></div>'
       + '<div class="plan-tools"><button type="button" class="btn-plan" data-copy="url">주소 복사</button>'
       + (navigator.share ? '<button type="button" class="btn-plan btn-plan--line" data-share="1">공유하기</button>' : '')
       + '</div></section>';
 
-    html += '<p class="plan-foot">담아둔 향과 판정은 이 기기에만 저장돼요. 이름·연락처 같은 건 받지 않아요. 향수 설명은 2026-12-17 확인 자료 기준이고, 두통이나 발진 같은 반응이 있으면 바로 사용을 멈추고 바깥 공기를 쐬어 주세요.</p>';
+    html += '<p class="plan-foot">담아둔 향과 판정은 이 기기에만 저장돼요. 향수 정보는 2026-12-17 확인 기준이고, 두통·발진 같은 반응이 있으면 바로 사용을 멈추고 바깥 공기를 쐬어 주세요.</p>';
 
     planBodyEl.innerHTML = html;
     syncPlanButtons();
@@ -2426,13 +2501,13 @@
   var GIFT_BUDGET_KO = {0:'예산 상관없이', 1:'5만 원 이하', 2:'5~10만 원', 3:'10~20만 원', 4:'20만 원 이상'};
   var GIFT_MODE_KO = {friend:'친구', lover:'연인', family:'가족', colleague:'직장동료', other:'소중한 분'};
   var GASK_STEPS = [
-    { key:'moods', num:'01', tag:'MOOD', title:'요즘 끌리는 분위기는 어떤 쪽인가요?', hint:'두 개까지 고를 수 있어요.', max:2, required:true,
+    { key:'moods', num:'01', tag:'MOOD', title:'요즘 끌리는 분위기는 어떤 쪽인가요?', hint:'최대 2개', max:2, required:true,
       options:[{v:'clean',t:'깨끗한'},{v:'warm',t:'따뜻한'},{v:'calm',t:'차분한'},{v:'fresh',t:'산뜻한'},{v:'intense',t:'강렬한'},{v:'romantic',t:'사랑스러운'}] },
-    { key:'weight', num:'02', tag:'WEIGHT', title:'어떤 무게의 향이 편해요?', hint:'하나만 골라주세요.', max:1, required:true,
+    { key:'weight', num:'02', tag:'WEIGHT', title:'어떤 무게의 향이 편해요?', hint:'하나만', max:1, required:true,
       options:[{v:'light',t:'가볍게'},{v:'balanced',t:'적당히 균형 있게'},{v:'heavy',t:'묵직하게'}] },
-    { key:'occ', num:'03', tag:'OCCASION', title:'주로 언제 쓰는 향을 좋아하나요?', hint:'두 개까지 고를 수 있어요.', max:2, required:true,
+    { key:'occ', num:'03', tag:'OCCASION', title:'주로 언제 쓰는 향을 좋아하나요?', hint:'최대 2개', max:2, required:true,
       options:[{v:'daily',t:'매일'},{v:'work',t:'학교·직장'},{v:'date',t:'데이트'},{v:'special',t:'특별한 날'}] },
-    { key:'traits', num:'04', tag:'AVOID', title:'이런 느낌은 피하고 싶어요?', hint:'여러 개 골라도 되고, 없으면 그냥 넘어가도 돼요.', max:99, required:false,
+    { key:'traits', num:'04', tag:'AVOID', title:'이런 느낌은 피하고 싶어요?', hint:'여러 개 골라도 돼요 · 없으면 건너뛰어요', max:99, required:false,
       options: TRAIT_ORDER.map(function(t){ return {v:t, t:TRAIT_LABEL[t]}; }) }
   ];
   var gift = { mode:'start', r:'friend', b:0, n:'', hasLink:false };
@@ -2521,25 +2596,25 @@
     }).join('');
     var html = '<div class="gift-head">'
       + '<p class="eyebrow eyebrow--bar">GIFT MODE · 선물 모드</p>'
-      + '<h2 class="gift-title">향수 선물, 서프라이즈는 지키고<br /><em>취향만 먼저</em> 알아올까요?</h2>'
-      + '<p class="gift-sub">받는 분에게는 30초짜리 취향 질문만 보내요. 고른 취향이 돌아오면, 그 취향과 예산에 딱 맞는 향수 세 가지를 사진과 구매처까지 골라 드려요.</p>'
+      + '<h2 class="gift-title">향수 선물, 서프라이즈는 지키고<br /><em>취향만 먼저</em> 몰래 받아봐요.</h2>'
+      + '<p class="gift-sub">받는 분에겐 30초 질문 링크만. 돌아온 취향과 예산에 맞는 향 세 가지를 골라 드려요.</p>'
       + '</div>'
       + '<ol class="gift-steps">'
-      + '<li><b>01</b><span>받는 분 호칭과 관계, 예산을 골라요.</span></li>'
-      + '<li><b>02</b><span>만들어진 링크를 카톡으로 보내요. 받는 분은 질문 네 개에 답하고, 향수 이름은 끝까지 보지 않아요.</span></li>'
-      + '<li><b>03</b><span>받는 분이 돌려준 취향 링크를 열면, 선물하기 좋은 향수 세 가지가 사진과 구매처와 함께 떠요.</span></li>'
+      + '<li><b>01</b><span>받는 분 호칭·관계·예산을 골라요.</span></li>'
+      + '<li><b>02</b><span>링크를 카톡으로 보내요. 받는 분은 질문 4개만 탭하고, 향수 이름은 못 봐요.</span></li>'
+      + '<li><b>03</b><span>돌아온 취향 링크를 열면, 향 세 가지가 사진·구매처와 함께 떠요.</span></li>'
       + '</ol>'
       + '<div class="gift-form">'
       + '<div class="gift-field"><label class="gift-field__k" for="giftName">받는 분 호칭 <span>· 선택</span></label>'
       + '<input class="gift-input" id="giftName" type="text" maxlength="16" placeholder="예: 민지, 엄마, 우리 팀장님" value="' + esc(gift.n) + '" autocomplete="off" /></div>'
       + '<div class="gift-field"><p class="gift-field__k">어떤 사이인가요?</p><div class="chips" role="group" aria-label="관계">' + relChips + '</div></div>'
-      + '<div class="gift-field"><p class="gift-field__k">예산은 어느 정도로 생각하나요?</p><div class="chips" role="group" aria-label="예산">' + budChips + '</div></div>'
+      + '<div class="gift-field"><p class="gift-field__k">예산은요?</p><div class="chips" role="group" aria-label="예산">' + budChips + '</div></div>'
       + '<div><button type="button" class="btn-plan gift-make" data-gift-make="1"><span>선물 취향 링크 만들기</span><span aria-hidden="true">→</span></button></div>'
       + '</div>';
     if (gift.hasLink) {
       html += '<div class="gift-linkbox">'
         + '<p class="eyebrow">STEP 02 — 링크 보내기</p>'
-        + '<h3 class="gift-linkbox__t">이 링크를 받는 분에게 보내세요.</h3>'
+        + '<h3 class="gift-linkbox__t">이 링크를 받는 분께 보내세요.</h3>'
         + '<div class="url-box"><code id="giftAskUrlText">' + esc(giftAskUrl(gift)) + '</code></div>'
         + '<div class="gift-msg"><p class="gift-msg__k">카톡에 붙여넣을 문구</p><p id="giftShareText">' + esc(giftShareText(gift)) + '</p></div>'
         + '<div class="plan-tools">'
@@ -2548,7 +2623,7 @@
         + (navigator.share ? '<button type="button" class="btn-plan btn-plan--line" data-gift-share="1">카톡으로 보내기</button>' : '')
         + '<button type="button" class="text-btn" data-gift-reset="1">설정 바꾸기</button>'
         + '</div>'
-        + '<p class="say-note">받는 분이 질문을 마치면 ‘취향 전달 링크’를 보내줘요. 그 주소를 열면 여기서 선물 추천 세 가지를 볼 수 있어요. 링크에는 관계·예산·호칭과 고른 취향만 담기고, 향수 이름은 담기지 않아요.</p>'
+        + '<p class="say-note">받는 분이 질문을 마치면 ‘취향 전달 링크’를 보내줘요. 그 주소를 열면 여기서 선물 추천 세 가지가 떠요. 링크엔 관계·예산·호칭과 취향만 담기고, 향수 이름은 없어요.</p>'
         + '</div>';
     } else {
       html += '<p class="say-note" style="margin-top:18px">링크에는 관계·예산·호칭만 담겨요. 이름·연락처 같은 개인정보는 받지 않아요.</p>';
@@ -2572,7 +2647,7 @@
       + '<div class="gask__head">'
       + '<p class="eyebrow eyebrow--bar">GIFT · 취향 질문 4개</p>'
       + '<h2 class="gift-title">' + who + ' 어울리는 향수를 선물하려고 해요.</h2>'
-      + '<p class="gift-sub">추천 결과는 비밀로 보내지고, 취향 질문 4개만 답하면 돼요. 향수 이름은 끝까지 보이지 않아요.</p>'
+      + '<p class="gift-sub">질문 4개만 탭하면 돼요. 답은 선물 주는 사람에게만 가고, 향수 이름은 안 보여요.</p>'
       + '</div>'
       + '<div class="quiz" id="gaskQuiz">'
       + '<div class="quiz__progress" aria-hidden="true"><span style="width:' + pctW + '%"></span></div>'
@@ -2630,8 +2705,8 @@
     var html = '<div class="gask">'
       + '<div class="gask__head">'
       + '<p class="eyebrow eyebrow--bar">GIFT · 답변 완료</p>'
-      + '<h2 class="gift-title">취향을 다 알려줬어요.</h2>'
-      + '<p class="gift-sub">' + who + ' 어울리는 향수를 선물하려고 해요. 이제 아래 링크를 보내는 분에게 돌려주기만 하면 돼요. 향수 이름은 하나도 담기지 않았어요.</p>'
+      + '<h2 class="gift-title">다 골랐어요.</h2>'
+      + '<p class="gift-sub">아래 링크를 선물하는 분께 보내면 돼요. 향수 이름은 하나도 담기지 않았어요.</p>'
       + '</div>'
       + '<div class="gask__done">'
       + '<p class="eyebrow">내가 고른 취향</p>'
@@ -2641,7 +2716,7 @@
       + '<button type="button" class="btn-plan" data-gift-return-copy="1">취향 전달 링크 복사하기</button>'
       + (navigator.share ? '<button type="button" class="btn-plan btn-plan--line" data-gift-return-share="1">카톡으로 보내기</button>' : '')
       + '</div>'
-      + '<p class="say-note">보내는 분이 이 링크를 열면, 어울리는 향수 세 가지를 골라 볼 수 있어요.</p>'
+      + '<p class="say-note">보내는 분이 이 링크를 열면 어울리는 향 세 가지가 떠요.</p>'
       + '</div></div>';
     giftBody.innerHTML = html;
     updateBasketFab();
@@ -2753,7 +2828,7 @@
       + '<div class="gres-head">'
       + '<p class="eyebrow eyebrow--bar">GIFT RESULT · 받은 취향</p>'
       + '<h2 class="gift-title">' + who + '에게 건넬 향수 세 가지</h2>'
-      + '<p class="gift-sub">받는 분이 골라 보낸 취향과 예산에 맞춰 고른 향이에요. 향수 이름은 받는 분에게 보이지 않았어요.</p>'
+      + '<p class="gift-sub">받은 취향과 예산에 맞춘 세 가지예요. 향수 이름은 받는 분이 못 봤어요.</p>'
       + '<div class="gres-taste">'
       + '<p><b>끌리는 분위기</b>' + esc(moodTxt) + '</p>'
       + '<p><b>편한 무게</b>' + esc(WEIGHT_KO[gans.weight] || '—') + '</p>'
@@ -2764,7 +2839,7 @@
       + '<ol class="gres-list">' + cards + '</ol>'
       + '<section class="gres-avoid">'
       + '<p class="list-title list-title--warn">이 향은 피하세요</p>'
-      + '<p>' + (gans.traits.length ? '받는 분이 ‘' + esc(traitTxt) + '’ 같은 느낌을 피하고 싶다고 해서, 그런 향은 후보에서 빼뒀어요.' : '받는 분이 따로 피하고 싶은 느낌은 없다고 했어요. 대신 각 향의 조심할 점을 함께 적어두었어요.') + '</p>'
+      + '<p>' + (gans.traits.length ? '‘' + esc(traitTxt) + '’ 느낌은 빼고 골랐어요.' : '따로 피하고 싶은 느낌은 없다고 해서, 각 향의 조심할 점만 함께 적었어요.') + '</p>'
       + '</section>'
       + '<div class="gres-foot">'
       + '<div class="plan-tools">'
