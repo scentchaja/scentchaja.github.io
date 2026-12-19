@@ -585,6 +585,32 @@
   .home-cta .btn-line{margin:0 10px 10px 0;}
   #copyFallback.is-fallback{position:fixed; left:50%; bottom:calc(96px + env(safe-area-inset-bottom)); transform:translateX(-50%); width:min(92vw,480px); z-index:210; background:#fff;}
 
+  /* 무신사 참고 — 한놈에 보이는 스펙·점수·가격·구매 강조 (품위 유지) */
+  .spec-chips{display:flex; flex-wrap:wrap; gap:6px; margin-top:14px;}
+  .spec-chips span{display:inline-flex; align-items:center; gap:6px; min-height:30px; padding:0 10px; border:1px solid var(--line); background:#fff; font-size:11px; color:#222; letter-spacing:.01em;}
+  .spec-chips b{font-weight:700; font-size:9.5px; letter-spacing:1.6px; color:var(--muted); text-transform:uppercase;}
+  .spec-chips span.is-key{border-color:#000; background:#000; color:#fff;}
+  .spec-chips span.is-key b{color:#BFBFBF;}
+  .fit__num{display:flex; align-items:baseline; gap:6px; margin-bottom:6px;}
+  .fit__num b{font-family:var(--sans); font-size:clamp(24px,2.6vw,34px); font-weight:300; line-height:1; letter-spacing:-.02em; color:#000; font-variant-numeric:tabular-nums;}
+  .fit__num span{font-size:10px; letter-spacing:2px; color:var(--muted); text-transform:uppercase;}
+  .card .fit{margin-top:14px; max-width:none;}
+  .card-price{margin-top:12px; font-size:12.5px; color:#000; line-height:1.65;}
+  .card-price b{font-weight:500;}
+  .card-price small{display:block; color:var(--muted); font-size:11px; margin-top:2px;}
+  .price-lines p:first-child{font-weight:500; color:#000;}
+  .m-spec{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1px; margin-top:16px; background:var(--line); border:1px solid var(--line);}
+  @media(min-width:560px){ .m-spec{grid-template-columns:repeat(4,minmax(0,1fr));} }
+  .m-spec div{background:#fff; padding:9px 11px; min-width:0;}
+  .m-spec dt{font-size:9px; font-weight:700; letter-spacing:2px; color:var(--muted); text-transform:uppercase;}
+  .m-spec dd{font-size:11.5px; color:#000; margin-top:2px; line-height:1.5; word-break:keep-all;}
+  .buys .buy--primary{background:#000; color:#fff; border-color:#000;}
+  .buys .buy--primary:hover{background:#fff; color:#000;}
+  .buys .buy--primary small{color:#aaa;}
+  .buys .buy--primary:hover small{color:var(--muted);}
+  .basket-fab.is-bump .basket-fab__n{animation:fabBump .35s ease;}
+  @keyframes fabBump{0%{transform:scale(1);} 45%{transform:scale(1.35);} 100%{transform:scale(1);}}
+
   .toast{position:fixed; left:50%; bottom:96px; transform:translateX(-50%) translateY(10px); background:#000; color:#fff; font-size:12px; padding:13px 18px; z-index:200; opacity:0; pointer-events:none; transition:opacity .25s ease, transform .25s ease; max-width:min(92vw,460px); text-align:center; line-height:1.6;}
   .toast.show{opacity:1; transform:translateX(-50%) translateY(0);}
 </style>
@@ -1243,6 +1269,16 @@
     return '<p class="rating"><b>' + p.overallScore.toFixed(2) + '</b><span>/ 5.0 · 출처 ' + ((p.overall && p.overall.sourcesUsed) ? p.overall.sourcesUsed.length : 0) + '곳</span></p>';
   }
 
+  function specChipsHtml(p){
+    var fam = String(p.family || '').split(' ')[0] || '향';
+    return '<div class="spec-chips" aria-label="한눈에 보는 특징">'
+      + '<span class="is-key"><b>지속</b>' + esc(longevityShort(p.longevity)) + '</span>'
+      + '<span><b>확산</b>' + esc(sillageHead(p.sillage)) + '</span>'
+      + '<span><b>무게</b>' + esc(WEIGHT_KO[p.weight] || '—') + '</span>'
+      + '<span><b>향조</b>' + esc(fam) + '</span>'
+      + '</div>';
+  }
+
   function bestCard(x){
     var p = x.p;
     return '<article class="best">'
@@ -1257,10 +1293,11 @@
       + '<p class="pname--ko">' + esc(p.nameKo) + '</p>'
       + '<div class="badges">' + badgeHtml(p) + '</div>'
       + '<div class="why-box"><p class="why-box__k">왜 이 향인지</p><p class="feeling">' + esc(p.feeling) + '</p></div>'
+      + specChipsHtml(p)
       + '<div class="spec-row"><span>어울리는 순간</span><b>' + esc(p.moment) + '</b></div>'
       + '<div class="spec-row"><span>가격대</span><b>' + esc(p.price) + '</b></div>'
       + ratingBadge(p)
-      + '<div class="fit" aria-label="취향 적합도 ' + x.fit + '점"><div class="fit__bar"><i style="width:' + x.fit + '%"></i></div>'
+      + '<div class="fit" aria-label="취향 적합도 ' + x.fit + '점"><div class="fit__num"><b>' + x.fit + '</b><span>/ 100 · 취향 적합도</span></div><div class="fit__bar"><i style="width:' + x.fit + '%"></i></div>'
       + '<div class="fit__cap"><span>취향 적합도 ' + x.fit + '</span><span>MATCH</span></div></div>'
       + '<div class="price-lines">' + (p.priceLines || []).slice(0, 2).map(function(l){ return '<p>' + esc(l) + '</p>'; }).join('') + '</div>'
       + '<button type="button" class="btn-detail" data-detail="' + esc(p.id) + '">자세히 보기 →</button>'
@@ -1280,6 +1317,10 @@
       + '<p class="pname--ko">' + esc(p.nameKo) + '</p>'
       + '<div class="badges">' + badgeHtml(p) + '</div>'
       + '<p class="feeling">' + esc(p.feeling) + '</p>'
+      + specChipsHtml(p)
+      + '<div class="fit" aria-label="취향 적합도 ' + x.fit + '점"><div class="fit__bar"><i style="width:' + x.fit + '%"></i></div>'
+      + '<div class="fit__cap"><span>취향 적합도 ' + x.fit + '</span><span>MATCH</span></div></div>'
+      + '<p class="card-price"><b>' + esc(p.price || '') + '</b>' + ((p.priceLines || [])[0] ? '<small>' + esc(p.priceLines[0]) + '</small>' : '') + '</p>'
       + ratingBadge(p)
       + '<button type="button" class="btn-detail" data-detail="' + esc(p.id) + '">자세히 보기 →</button>'
       + '<button type="button" class="basket-btn basket-btn--wide" data-plan-toggle="' + esc(p.id) + '" aria-pressed="' + (inPlan(p.id) ? 'true' : 'false') + '">' + planToggleLabel(p.id) + '</button>'
@@ -1589,6 +1630,12 @@
     html += '<h3 class="m-title" id="modalTitle">' + esc(p.name) + '</h3>';
     html += '<p class="m-title-ko">' + esc(p.nameKo) + ' · ' + esc(p.concentration || '') + (p.launched ? ' · ' + p.launched : '') + '</p>';
     html += '<div class="badges">' + badgeHtml(p) + '</div>';
+    html += '<dl class="m-spec">'
+      + '<div><dt>지속력</dt><dd>' + esc(longevityShort(p.longevity)) + '</dd></div>'
+      + '<div><dt>확산력</dt><dd>' + esc(sillageHead(p.sillage)) + '</dd></div>'
+      + '<div><dt>무게</dt><dd>' + esc(WEIGHT_KO[p.weight] || '—') + '</dd></div>'
+      + '<div><dt>향조</dt><dd>' + esc(p.family || '—') + '</dd></div>'
+      + '</dl>';
     if (p.overallScore) {
       html += '<div class="m-score"><b>' + p.overallScore.toFixed(2) + '</b><span>/ 5.0</span></div>';
       html += '<p class="m-score-note">' + esc((p.overall && p.overall.basis) || '확인된 출처 평점의 단순 평균')
@@ -1670,8 +1717,8 @@
     });
     if (buys.length) {
       html += '<section class="m-sect"><h4 class="m-sect__title">구매처</h4><div class="buys">';
-      buys.slice(0, 6).forEach(function(b){
-        html += '<a class="buy" href="' + esc(b.url) + '" target="_blank" rel="noopener noreferrer sponsored">' + esc(b.label)
+      buys.slice(0, 6).forEach(function(b, bi){
+        html += '<a class="buy' + (bi === 0 ? ' buy--primary' : '') + '" href="' + esc(b.url) + '" target="_blank" rel="noopener noreferrer sponsored">' + esc(b.label)
           + (b.verified === false ? ' <small>SEARCH</small>' : ' <small>↗</small>') + '</a>';
       });
       html += '</div>';
@@ -1810,6 +1857,12 @@
   function savePlan(){
     try { localStorage.setItem(PLAN_KEY, JSON.stringify({ids:plan.ids, verdicts:plan.verdicts, at:Date.now()})); } catch(e){}
   }
+  function bumpBasket(){
+    if (!basketFab) return;
+    basketFab.classList.remove('is-bump');
+    void basketFab.offsetWidth;
+    basketFab.classList.add('is-bump');
+  }
   function addToPlan(id, silent){
     if (!byId(id) || inPlan(id)) return true;
     if (plan.ids.length >= PLAN_MAX) {
@@ -1818,6 +1871,7 @@
     }
     plan.ids.push(id);
     savePlan();
+    bumpBasket();
     if (!silent) showToast('시향 바구니에 담았어요 (' + plan.ids.length + '/' + PLAN_MAX + ')');
     return true;
   }
