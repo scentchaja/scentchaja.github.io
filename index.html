@@ -540,7 +540,7 @@
   .gift-steps li:last-child{border-bottom:0;}
   .gift-steps b{font-family:var(--serif); font-weight:400; font-size:18px; line-height:1.4; color:#000;}
   .gift-form{margin-top:clamp(26px,3.4vw,40px); display:grid; gap:26px;}
-  .gift-field__k{font-size:11px; font-weight:700; letter-spacing:2.2px; text-transform:uppercase; margin-bottom:10px;}
+  .gift-field__k{display:block; font-size:11px; font-weight:700; letter-spacing:2.2px; text-transform:uppercase; margin-bottom:10px;}
   .gift-field__k span{font-weight:400; letter-spacing:1px; color:var(--muted);}
   .gift-input{width:100%; max-width:420px; min-height:52px; border:1px solid #000; background:#fff; padding:0 14px; font:inherit; font-size:14px;}
   .gift-field .chips{gap:8px;}
@@ -1927,10 +1927,10 @@
       return '바구니에 이 향 하나만 담았어요. ' + facts + '. 첫인상부터 잔향까지 천천히 확인해 보세요.';
     }
     if (idx === 0) {
-      return '바구니에서 가장 가벼운 쪽이라 01번이에요. ' + facts + ' — 코가 맑을 때 맡아 첫인상을 가장 정확하게 잡아요.';
+      return '바구니에서 가장 가벼운 결이라 01번이에요. ' + facts + ' — 코가 맑을 때 맡아 첫인상을 가장 정확하게 잡아요.';
     }
     if (idx === n - 1) {
-      return '바구니에서 가장 묵직한 쪽이라 마지막이에요. ' + facts + ' — 코가 향에 익숙해진 뒤에 맡아 잔향까지 천천히 확인하고 마무리해요.';
+      return '바구니에서 가장 무거운 결이라 마지막이에요. ' + facts + ' — 코가 향에 익숙해진 뒤에 맡아 잔향까지 천천히 확인하고 마무리해요.';
     }
     var extra = x.lean >= 1 ? ' 가벼운 노트가 먼저 올라오는 편이에요.' : (x.lean <= -1 ? ' 뒤에 무게감 있는 노트가 천천히 올라와요.' : '');
     return '앞 향의 여운이 가신 2분 뒤에 맡기 좋은 자리예요. ' + facts + '.' + extra;
@@ -2159,7 +2159,7 @@
     }).join('<i>→</i>');
     var lead = list.length === 1
       ? '바구니에 담은 향이 하나라 순서도 하나예요. 아래 확인 포인트만 보고 천천히 맡아보세요.'
-      : '가장 가벼운 ' + esc(first.name) + '부터 시작해, 가장 묵직한 ' + esc(last.name) + '으로 마무리하는 ' + list.length + '단계예요. 가벼운 결에서 무거운 결로 갈수록 향이 코에 오래 남아서, 뒤로 갈수록 앞 향에 묻히지 않고 차이를 또렷하게 느낄 수 있어요.';
+      : '가장 가벼운 결의 ' + esc(first.name) + '부터 시작해, 가장 무거운 결의 ' + esc(last.name) + '로 마무리하는 ' + list.length + '단계예요. 가벼운 결에서 무거운 결로 갈수록 향이 코에 오래 남아서, 뒤로 갈수록 앞 향에 묻히지 않고 차이를 또렷하게 느낄 수 있어요.';
     return '<div class="plan-analysis">'
       + '<p class="eyebrow">ORDER — 어떤 향부터 맡을까</p>'
       + '<h3 class="plan-sect-title">가벼운 향부터, 이 순서로 맡으세요.</h3>'
@@ -2620,7 +2620,9 @@
       return (b.p.overallScore || 0) - (a.p.overallScore || 0);
     });
     var ok = list.filter(function(x){ return x.bad === 0; });
-    return (ok.length >= 3 ? ok : list).slice(0, 3);
+    var exact = g.budget ? ok.filter(function(x){ return x.p.budget === g.budget; }) : ok;
+    var pool = exact.length >= 3 ? exact : (ok.length >= 3 ? ok : list);
+    return pool.slice(0, 3);
   }
 
   function giftWhy(x, g){
@@ -2629,7 +2631,7 @@
     var moodTxt = (hitMoods.length ? hitMoods : g.moods.map(function(m){ return MOOD_KO[m]; })).join('·');
     var wTxt = WEIGHT_SENT[g.weight] || '잘 어울리는';
     var occHit = p.occ.filter(function(o){ return g.occ.indexOf(o) >= 0; }).map(function(o){ return OCC_KO[o]; })[0] || OCC_KO[g.occ[0]] || '';
-    return '‘' + moodTxt + '’ 결에 ' + wTxt + ' 무게, 그리고 ‘' + occHit + '’ 순간이 잘 맞아요. ' + (p.feeling || '');
+    return '‘' + moodTxt + '’ 결에 ' + wTxt + ' 무게, 그리고 ‘' + occHit + '’에 잘 어울려요. ' + (p.feeling || '');
   }
 
   function renderGiftBad(){
@@ -2667,7 +2669,7 @@
         + '<div class="badges">' + badgeHtml(p) + '</div>'
         + '<p class="gcard__why"><b>왜 이 향인지</b>' + esc(giftWhy(x, gans)) + '</p>'
         + '<p class="gcard__caution">조심할 점 — ' + esc((p.cautions || [])[0] || '아직 눈에 띄는 주의점은 없어요.') + '</p>'
-        + '<p class="pitem__price">' + esc(p.price || '') + ' · ' + esc(longevityShort(p.longevity)) + ' · 확산 ' + esc(sillageHead(p.sillage)) + '</p>'
+        + '<p class="pitem__price">' + esc((p.priceLines && p.priceLines[0]) || p.price || '') + ' · ' + esc(longevityShort(p.longevity)) + ' · 확산 ' + esc(sillageHead(p.sillage)) + '</p>'
         + '<div class="gcard__buys">' + (buyHtml || '<span class="gcard__caution">확인된 구매처가 아직 없어요.</span>') + '<button type="button" class="gcard__more" data-detail="' + esc(p.id) + '">자세히 보기 →</button></div>'
         + '</div></li>';
     }).join('');
