@@ -249,7 +249,8 @@
   @media(min-width:640px){ .archive-grid{grid-template-columns:repeat(3,minmax(0,1fr));} }
   @media(min-width:1024px){ .archive-grid{grid-template-columns:repeat(4,minmax(0,1fr));} }
   @media(min-width:1360px){ .archive-grid{grid-template-columns:repeat(5,minmax(0,1fr));} }
-  .acard{display:flex; flex-direction:column; border-top:1px solid var(--line); padding-top:12px; cursor:pointer; text-align:left;}
+  .acard{display:flex; flex-direction:column; border-top:1px solid var(--line); padding-top:12px; cursor:default; text-align:left;}
+  .acard__open{display:flex; flex-direction:column; width:100%; text-align:left;}
   .acard .bottle{aspect-ratio:3/4; border:0; background:#FAF8F5; padding:clamp(12px,1.6vw,18px);}
   .acard__brand{font-size:9.5px; letter-spacing:2px; color:var(--muted); text-transform:uppercase; margin-top:12px;}
   .acard__name{font-size:13px; font-weight:400; margin-top:4px; line-height:1.4; word-break:break-word;}
@@ -447,6 +448,143 @@
   .m-plan__acts{display:flex; flex-wrap:wrap; gap:10px; margin-top:14px;}
   .m-plan__acts .btn-plan, .m-plan__acts .btn-line{min-height:50px; flex:1 1 220px;}
 
+  /* ============ 2026-12-19 — 강조성 · 시향 바구니 · 선물 모드 ============ */
+  .eyebrow--bar{display:inline-flex; align-items:center; gap:10px;}
+  .eyebrow--bar::before{content:""; width:28px; height:2px; background:#000; display:inline-block; flex:none;}
+  .btn-start{min-height:62px; font-size:14px; font-weight:500; letter-spacing:.12em;}
+  .btn-detail{min-height:56px; font-weight:500; letter-spacing:.14em; font-size:13px;}
+  .btn-plan{min-height:56px; font-weight:500; font-size:12.5px; letter-spacing:.1em;}
+  .btn-line{font-weight:500;}
+  .nav__btn[aria-current="page"]{border-bottom-width:2px; font-weight:500;}
+  .result-title{font-size:clamp(30px,4vw,52px);}
+  .best .alias{font-size:clamp(24px,2.6vw,32px);}
+  .best .pname{font-size:clamp(26px,3vw,40px);}
+  .best .bottle__tag{font-size:11px; font-weight:700; letter-spacing:2.4px; padding:9px 14px;}
+  .best .fit__bar{height:3px;}
+  .best .fit__cap span:first-child{color:#000; font-weight:700; letter-spacing:1.4px;}
+  .card__num{font-weight:700; color:#000;}
+  .why-box{margin-top:18px; width:100%; padding:16px 18px; border-left:4px solid #000; background:var(--paper);}
+  .why-box__k{font-size:10px; font-weight:700; letter-spacing:2.6px; text-transform:uppercase; color:#000; margin-bottom:6px;}
+  .why-box .feeling{margin-top:0; font-size:13.5px;}
+  .plan-cta{border-left:6px solid #000;}
+  .plan-cta__title{font-size:clamp(22px,2.6vw,31px);}
+  .gift-cta{display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:18px 28px; margin-top:clamp(22px,3vw,34px); padding:clamp(22px,3vw,34px); border:1px solid #000; border-left:6px solid #000; background:#fff;}
+  .gift-cta__txt{max-width:660px;}
+  .gift-cta__title{font-family:var(--serif); font-weight:400; font-size:clamp(22px,2.6vw,31px); line-height:1.36; letter-spacing:-.005em; margin:8px 0; word-break:keep-all;}
+  .gift-cta__sub{font-size:12.5px; line-height:1.9; color:#333; word-break:keep-all;}
+  .gift-cta .btn-plan{flex:none;}
+  @media(max-width:720px){ .gift-cta .btn-plan{width:100%;} }
+  .fintro__gift{display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px 18px; margin-top:24px; padding:16px 18px; border:1px solid #000; background:#fff; max-width:440px;}
+  .fintro__gift-k{font-size:10px; font-weight:700; letter-spacing:2.4px; color:#000; text-transform:uppercase;}
+  .fintro__gift-t{font-size:13px; line-height:1.65; color:#000; word-break:keep-all; margin-top:4px;}
+  .fintro__gift-go{flex:none; display:inline-flex; align-items:center; gap:8px; min-height:46px; padding:0 18px; background:#000; color:#fff; border:1px solid #000; font-size:12px; letter-spacing:.08em; font-weight:500; transition:background-color .2s ease, color .2s ease;}
+  .fintro__gift-go:hover{background:#fff; color:#000;}
+
+  /* 시향 바구니 버튼 · 플로팅 진입 */
+  .basket-btn{display:inline-flex; align-items:center; justify-content:center; gap:6px; min-height:46px; padding:0 16px; border:1px solid #000; background:#fff; color:#000; font-size:12px; letter-spacing:.05em; line-height:1.3; text-align:center; transition:background-color .18s ease, color .18s ease;}
+  .basket-btn:hover{background:#F1F1F1;}
+  .basket-btn[aria-pressed="true"]{background:#000; color:#fff;}
+  .basket-btn[aria-pressed="true"]:hover{background:#222;}
+  .basket-btn--wide{width:100%; margin-top:10px;}
+  .basket-btn--sm{width:100%; min-height:40px; margin-top:10px; font-size:11px; padding:0 8px;}
+  .m-plan__acts .basket-btn{flex:1 1 220px; min-height:50px;}
+  .basket-fab{position:fixed; right:clamp(14px,3vw,34px); bottom:calc(20px + env(safe-area-inset-bottom)); z-index:70; display:inline-flex; align-items:center; gap:10px; min-height:54px; padding:0 16px 0 20px; background:#000; color:#fff; border:1px solid #000; font-size:12.5px; font-weight:500; letter-spacing:.06em; transition:background-color .2s ease, color .2s ease;}
+  .basket-fab:hover{background:#fff; color:#000;}
+  .basket-fab__n{display:inline-flex; align-items:center; justify-content:center; min-width:26px; height:26px; padding:0 6px; background:#fff; color:#000; font-size:12.5px; font-weight:700; font-variant-numeric:tabular-nums;}
+  .basket-fab:hover .basket-fab__n{background:#000; color:#fff;}
+  @media(max-width:720px){
+    .basket-fab{right:12px; bottom:calc(14px + env(safe-area-inset-bottom)); min-height:50px; padding:0 14px 0 16px; font-size:12px;}
+    .basket-fab__n{min-width:24px; height:24px; font-size:12px;}
+  }
+
+  /* 시향 플랜 — 방문용 안내 · 종합 순서 */
+  .plan-banner{border:1px solid #000; background:#000; color:#fff; padding:clamp(20px,3vw,32px);}
+  .plan-banner__stamp{display:inline-flex; align-items:center; min-height:30px; padding:0 12px; background:#fff; color:#000; font-size:11px; font-weight:700; letter-spacing:.12em;}
+  .plan-banner__title{font-family:var(--serif); font-weight:400; font-size:clamp(26px,3.4vw,42px); line-height:1.28; letter-spacing:-.01em; margin:16px 0 10px; color:#fff; word-break:keep-all;}
+  .plan-banner__sub{font-size:13px; line-height:1.9; color:#D9D9D9; max-width:680px; word-break:keep-all;}
+  .plan-banner .btn-plan--line{background:#fff; color:#000; border-color:#fff;}
+  .plan-banner .btn-plan--line:hover{background:#000; color:#fff;}
+  .plan-guide{margin-top:clamp(20px,2.6vw,30px); border:1px solid var(--line); background:var(--paper); padding:clamp(18px,2.6vw,26px);}
+  .plan-guide__k{font-size:10px; font-weight:700; letter-spacing:2.6px; text-transform:uppercase; margin-bottom:10px;}
+  .plan-guide ol{list-style:none; display:grid; gap:8px;}
+  .plan-guide li{display:grid; grid-template-columns:28px minmax(0,1fr); gap:10px; font-size:12.5px; line-height:1.75; color:#222; word-break:keep-all;}
+  .plan-guide li b{font-family:var(--serif); font-weight:400; font-size:16px; line-height:1.5; color:#000;}
+  .plan-analysis{margin-top:clamp(26px,3.4vw,40px); padding-top:clamp(22px,2.8vw,32px); border-top:1px solid #000;}
+  .plan-analysis__flow{display:flex; flex-wrap:wrap; align-items:center; gap:8px 10px; margin-top:14px; font-size:12px; letter-spacing:.02em;}
+  .plan-analysis__flow span{display:inline-flex; align-items:center; min-height:32px; padding:0 12px; border:1px solid #000;}
+  .plan-analysis__flow span:first-child{background:#000; color:#fff;}
+  .plan-analysis__flow i{font-style:normal; color:var(--muted);}
+  .plan-analysis__note{font-size:12.5px; line-height:1.85; color:#333; margin-top:12px; max-width:760px; word-break:keep-all;}
+  .plan-list{margin-top:clamp(22px,3vw,34px);}
+  .pitem__no{display:inline-flex; align-items:center; justify-content:center; width:clamp(44px,5vw,54px); height:clamp(44px,5vw,54px); background:#000; color:#fff; font-family:var(--serif); font-size:clamp(20px,2.2vw,26px); line-height:1; flex:none;}
+  .pitem__spot{min-height:36px; padding:0 14px; font-size:12px; font-weight:500;}
+  .pfacts{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1px; margin-top:16px; background:var(--line); border:1px solid var(--line);}
+  @media(min-width:560px){ .pfacts{grid-template-columns:repeat(4,minmax(0,1fr));} }
+  .pfacts div{background:#fff; padding:10px 12px; min-width:0;}
+  .pfacts dt{font-size:9.5px; font-weight:700; letter-spacing:2.2px; color:var(--muted); text-transform:uppercase;}
+  .pfacts dd{font-size:12px; line-height:1.55; color:#000; margin-top:3px; word-break:keep-all;}
+  .pitem__why{margin-top:14px; padding:13px 16px; border-left:4px solid #000; background:var(--paper);}
+  .pitem__why b{display:block; font-size:10px; font-weight:700; letter-spacing:2.4px; text-transform:uppercase; color:#000; margin-bottom:4px;}
+  .pitem__why p{font-size:12.5px; line-height:1.8; color:#222; word-break:keep-all;}
+  .vb-help{font-size:11px; color:var(--muted); line-height:1.7; margin-top:8px; word-break:keep-all;}
+  .pitem__acts .vb-help{flex:1 1 100%; margin-top:2px;}
+
+  /* 선물 모드 */
+  .gift{padding:calc(var(--head) + clamp(24px,4vw,52px)) 0 clamp(72px,9vw,120px); background:#fff;}
+  .gift .wrap{max-width:980px;}
+  .gift-title{font-family:var(--serif); font-weight:400; font-size:clamp(28px,3.8vw,46px); line-height:1.26; letter-spacing:-.015em; margin:14px 0; word-break:keep-all;}
+  .gift-title em{font-style:normal; border-bottom:2px solid #000; padding-bottom:2px;}
+  .gift-sub{font-size:13.5px; line-height:1.95; color:#333; max-width:660px; word-break:keep-all;}
+  .gift-steps{list-style:none; margin-top:clamp(24px,3vw,36px); border-top:1px solid #000; border-bottom:1px solid var(--line);}
+  .gift-steps li{display:grid; grid-template-columns:40px minmax(0,1fr); gap:12px; padding:14px 2px; border-bottom:1px solid var(--line); font-size:13px; line-height:1.75; color:#222; word-break:keep-all;}
+  .gift-steps li:last-child{border-bottom:0;}
+  .gift-steps b{font-family:var(--serif); font-weight:400; font-size:18px; line-height:1.4; color:#000;}
+  .gift-form{margin-top:clamp(26px,3.4vw,40px); display:grid; gap:26px;}
+  .gift-field__k{font-size:11px; font-weight:700; letter-spacing:2.2px; text-transform:uppercase; margin-bottom:10px;}
+  .gift-field__k span{font-weight:400; letter-spacing:1px; color:var(--muted);}
+  .gift-input{width:100%; max-width:420px; min-height:52px; border:1px solid #000; background:#fff; padding:0 14px; font:inherit; font-size:14px;}
+  .gift-field .chips{gap:8px;}
+  .gift-field .chip{min-height:46px; padding:0 18px; font-size:13px;}
+  .gift-make{width:100%; max-width:420px; justify-content:space-between; min-height:60px; padding:0 24px; font-size:13.5px; letter-spacing:.08em;}
+  .gift-linkbox{margin-top:clamp(26px,3.4vw,40px); padding:clamp(20px,2.8vw,30px); border:1px solid #000; border-left:6px solid #000; background:var(--paper);}
+  .gift-linkbox__t{font-family:var(--serif); font-size:clamp(20px,2.4vw,28px); line-height:1.4; margin:8px 0 12px; word-break:keep-all;}
+  .gift-msg{margin-top:14px; padding:14px 16px; border:1px solid var(--line); background:#fff; font-size:12.5px; line-height:1.8; word-break:keep-all;}
+  .gift-msg__k{font-size:9.5px; font-weight:700; letter-spacing:2.4px; color:var(--muted); text-transform:uppercase; margin-bottom:4px;}
+  .gask{max-width:660px; margin:0 auto;}
+  .gask__head{margin-bottom:clamp(22px,3vw,34px);}
+  .gask .quiz{margin-top:clamp(20px,3vw,32px);}
+  .gask .opt{min-height:58px;}
+  .gask__done{margin-top:clamp(26px,3.4vw,44px); padding:clamp(22px,3vw,34px); border:1px solid #000; border-left:6px solid #000; background:var(--paper);}
+  .gask__done-t{font-family:var(--serif); font-size:clamp(22px,2.8vw,32px); line-height:1.35; margin:8px 0 10px; word-break:keep-all;}
+  .gask__chips{display:flex; flex-wrap:wrap; gap:6px; margin:12px 0 4px;}
+  .gask__chips span{display:inline-flex; align-items:center; min-height:30px; padding:0 10px; border:1px solid var(--line); background:#fff; font-size:11.5px;}
+  .gres-head{padding-bottom:clamp(22px,3vw,32px); border-bottom:1px solid #000;}
+  .gres-taste{margin-top:18px; display:grid; gap:6px; font-size:12.5px; line-height:1.75; color:#222;}
+  .gres-taste b{font-weight:700; color:#000; letter-spacing:.02em; margin-right:8px;}
+  .gres-list{list-style:none; margin-top:clamp(24px,3vw,36px); display:grid; gap:clamp(26px,3.4vw,40px);}
+  .gcard{display:grid; grid-template-columns:1fr; gap:16px; padding-top:22px; border-top:1px solid var(--line);}
+  @media(min-width:720px){ .gcard{grid-template-columns:minmax(0,220px) minmax(0,1fr); gap:clamp(22px,3vw,34px);} }
+  .gcard:first-child{border-top:2px solid #000;}
+  .gcard .bottle{aspect-ratio:3/4; width:100%;}
+  .gcard__no{font-family:var(--serif); font-size:clamp(24px,2.8vw,32px); line-height:1;}
+  .gcard__tag{display:inline-flex; align-items:center; min-height:28px; padding:0 10px; background:#000; color:#fff; font-size:10px; font-weight:700; letter-spacing:2.2px; margin-left:8px; vertical-align:middle;}
+  .gcard__name{font-family:var(--serif); font-weight:400; font-size:clamp(22px,2.6vw,32px); line-height:1.22; margin:8px 0 4px; word-break:break-word;}
+  .gcard__why{margin-top:12px; padding:12px 14px; border-left:4px solid #000; background:var(--paper); font-size:12.5px; line-height:1.8; color:#222; word-break:keep-all;}
+  .gcard__why b{display:block; font-size:10px; font-weight:700; letter-spacing:2.2px; margin-bottom:3px;}
+  .gcard__caution{margin-top:8px; font-size:11.5px; line-height:1.75; color:#555; word-break:keep-all;}
+  .gcard__buys{display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin-top:14px;}
+  .gcard__buys a{display:inline-flex; align-items:center; gap:8px; min-height:46px; padding:0 16px; border:1px solid #000; background:#000; color:#fff; font-size:12px; letter-spacing:.04em; transition:background-color .2s ease, color .2s ease;}
+  .gcard__buys a:hover{background:#fff; color:#000;}
+  .gcard__buys a small{font-size:10px; letter-spacing:1.4px; opacity:.7;}
+  .gcard__more{display:inline-flex; align-items:center; min-height:46px; padding:0 8px; font-size:12px; border-bottom:1px solid #000; margin-left:4px;}
+  .gres-avoid{margin-top:clamp(30px,4vw,48px); padding:clamp(18px,2.6vw,26px); border:1px solid var(--alert); background:#fff;}
+  .gres-avoid .list-title{color:var(--alert);}
+  .gres-avoid p{font-size:12.5px; line-height:1.8; color:#333; word-break:keep-all;}
+  .gres-foot{margin-top:clamp(30px,4vw,48px); padding-top:clamp(20px,2.6vw,30px); border-top:1px solid var(--line);}
+  .gres-foot__note{font-size:11.5px; line-height:1.85; color:#666; margin-top:14px; word-break:keep-all;}
+  .home-cta .btn-line{margin:0 10px 10px 0;}
+  #copyFallback.is-fallback{position:fixed; left:50%; bottom:calc(96px + env(safe-area-inset-bottom)); transform:translateX(-50%); width:min(92vw,480px); z-index:210; background:#fff;}
+
   .toast{position:fixed; left:50%; bottom:96px; transform:translateX(-50%) translateY(10px); background:#000; color:#fff; font-size:12px; padding:13px 18px; z-index:200; opacity:0; pointer-events:none; transition:opacity .25s ease, transform .25s ease; max-width:min(92vw,460px); text-align:center; line-height:1.6;}
   .toast.show{opacity:1; transform:translateX(-50%) translateY(0);}
 </style>
@@ -458,6 +596,7 @@
     <a class="brand" href="#finder" data-view="finder" aria-label="SCENTCHAJA 나의 향수 찾기">SCENTCHAJA <span class="brand__ko">센차자</span></a>
     <nav class="nav" aria-label="주요 메뉴">
       <button type="button" class="nav__btn" data-view="finder" aria-current="page">나의 향수 찾기</button>
+      <button type="button" class="nav__btn" data-view="gift">선물 모드</button>
       <button type="button" class="nav__btn" data-view="home">홈</button>
     </nav>
   </div>
@@ -481,6 +620,13 @@
           <span>나의 향수 찾기 시작하기</span><span class="arw" aria-hidden="true">→</span>
         </button>
         <p class="fintro__note">30초 · 네 가지 질문 · 112종의 기록 · 가입 없이</p>
+        <div class="fintro__gift">
+          <div>
+            <p class="fintro__gift-k">GIFT MODE · 선물 모드</p>
+            <p class="fintro__gift-t">향수 선물, 서프라이즈는 지키고<br />상대 취향만 먼저 받아오세요.</p>
+          </div>
+          <button type="button" class="fintro__gift-go" data-view="gift">선물 고르기 →</button>
+        </div>
       </div>
     </div>
   </section>
@@ -516,6 +662,13 @@
 </main>
 
 <!-- ============================================================
+     GIFT VIEW — 선물 모드 (보내는 사람 / 받는 사람 / 회신 결과)
+     ============================================================ -->
+<main id="viewGift" class="view gift" hidden>
+  <div class="wrap" id="giftBody"></div>
+</main>
+
+<!-- ============================================================
      HOME VIEW — 「홈」 버튼을 눌렀을 때만
      ============================================================ -->
 <main id="viewHome" class="view home" hidden>
@@ -535,6 +688,7 @@
         <p class="home-body" style="margin-top:20px">112종의 향수를 실제 보틀 이미지와 확인된 평점, 지속력, 호불호 기록과 함께 모았습니다. 나이대와 직업군은 그 기록을 바탕으로 붙인 안내일 뿐, 마지막 선택은 언제나 당신의 피부 위에서 결정됩니다.</p>
         <div class="home-cta">
           <button type="button" class="btn-line" data-view="finder">나의 향수 찾기 →</button>
+          <button type="button" class="btn-line" data-view="gift">선물 고르기 · 선물 모드 →</button>
         </div>
         <p class="home-sign">SCENTCHAJA — 센차자 · A SCENT OF YOUR OWN</p>
       </div>
@@ -604,6 +758,8 @@
         <button type="button" data-view="finder">나의 향수 찾기</button>
         <button type="button" data-view="home" data-scroll="archive">아카이브</button>
         <button type="button" data-view="home" data-scroll="journal">저널</button>
+        <button type="button" data-view="gift">선물 모드</button>
+        <button type="button" data-basket-open="1">시향 바구니</button>
         <button type="button" data-view="home">홈</button>
       </nav>
     </div>
@@ -638,6 +794,11 @@
 </div>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<button type="button" class="basket-fab" id="basketFab" aria-label="시향 바구니 열기">
+  <span>시향 바구니</span><span class="basket-fab__n" id="basketCount">0</span>
+</button>
+<textarea class="copy-fallback" id="copyFallback" readonly hidden aria-label="복사할 내용"></textarea>
 
 <!-- ============ 2분 휴식 타이머 ============ -->
 <div class="timer" id="restTimer" hidden role="dialog" aria-modal="true" aria-label="2분 휴식 타이머">
@@ -809,7 +970,8 @@
       fintro = $('fintro'), fquiz = $('fquiz'), startBtn = $('startBtn'), backIntro = $('backIntro'),
       resultSection = $('result'), resultBody = $('resultBody'),
       modal = $('modal'), modalBody = $('modalBody'), modalClose = $('modalClose'),
-      modalBack = $('modalBack'), modalScroll = $('modalScroll'), toastEl = $('toast');
+      modalBack = $('modalBack'), modalScroll = $('modalScroll'), toastEl = $('toast'),
+      giftView = $('viewGift'), giftBody = $('giftBody'), basketFab = $('basketFab'), basketCount = $('basketCount');
 
   function esc(s){
     return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
@@ -830,6 +992,7 @@
   function setView(name, opts){
     currentView = name;
     planSection.hidden = true;
+    giftView.hidden = name !== 'gift';
     viewFinder.hidden = name !== 'finder';
     viewHome.hidden = name !== 'home';
     siteFoot.hidden = name !== 'home';
@@ -839,19 +1002,24 @@
     }
     document.title = name === 'home'
       ? 'SCENTCHAJA · 센차자 — 112 SCENTS 아카이브'
-      : 'SCENTCHAJA · 센차자 — 나의 향수 찾기';
-    try { history.replaceState(null, '', location.pathname + (name === 'home' ? '#home' : '#finder')); } catch(e){}
+      : (name === 'gift' ? 'SCENTCHAJA · 센차자 — 선물 모드' : 'SCENTCHAJA · 센차자 — 나의 향수 찾기');
+    var vh = name === 'home' ? '#home' : (name === 'gift' ? '#gift' : '#finder');
+    try { history.replaceState(null, '', location.pathname + vh); } catch(e){}
+    if (name === 'gift') { gift.mode = 'start'; gift.hasLink = false; renderGiftStart(); }
+    updateBasketFab();
     topScroll(false);
     if (opts && opts.scroll) setTimeout(function(){ scrollToId(opts.scroll); }, 60);
   }
 
   function showIntro(){
     fintro.hidden = false; fquiz.hidden = true; resultSection.hidden = true;
+    updateBasketFab();
     topScroll(false);
   }
   function showQuiz(){
     fintro.hidden = true; fquiz.hidden = false; resultSection.hidden = true;
     renderStep();
+    updateBasketFab();
     topScroll(false);
   }
 
@@ -1082,13 +1250,13 @@
       + bottleMedia(p, false)
       + '</figure>'
       + '<div class="best__col">'
-      + '<p class="eyebrow">01 BEST MATCH · 추천 나이대·직업</p>'
+      + '<p class="eyebrow eyebrow--bar">01 — BEST MATCH · 가장 잘 맞는 향</p>'
       + '<p class="alias">' + esc(p.alias) + '</p>'
       + '<p class="pbrand">' + esc(p.brand) + ' · ' + esc(p.concentration || '') + '</p>'
       + '<h3 class="pname">' + esc(p.name) + '</h3>'
       + '<p class="pname--ko">' + esc(p.nameKo) + '</p>'
       + '<div class="badges">' + badgeHtml(p) + '</div>'
-      + '<p class="feeling">' + esc(p.feeling) + '</p>'
+      + '<div class="why-box"><p class="why-box__k">왜 이 향인지</p><p class="feeling">' + esc(p.feeling) + '</p></div>'
       + '<div class="spec-row"><span>어울리는 순간</span><b>' + esc(p.moment) + '</b></div>'
       + '<div class="spec-row"><span>가격대</span><b>' + esc(p.price) + '</b></div>'
       + ratingBadge(p)
@@ -1096,8 +1264,8 @@
       + '<div class="fit__cap"><span>취향 적합도 ' + x.fit + '</span><span>MATCH</span></div></div>'
       + '<div class="price-lines">' + (p.priceLines || []).slice(0, 2).map(function(l){ return '<p>' + esc(l) + '</p>'; }).join('') + '</div>'
       + '<button type="button" class="btn-detail" data-detail="' + esc(p.id) + '">자세히 보기 →</button>'
-      + '<button type="button" class="link-btn card__owned" data-plan-toggle="' + esc(p.id) + '" style="margin-top:10px">' + planToggleLabel(p.id) + '</button>'
-      + '<button type="button" class="link-btn card__owned" data-owned="' + esc(p.id) + '" style="margin-top:6px">이미 가진 향수로 표시</button>'
+      + '<button type="button" class="basket-btn basket-btn--wide" data-plan-toggle="' + esc(p.id) + '" aria-pressed="' + (inPlan(p.id) ? 'true' : 'false') + '">' + planToggleLabel(p.id) + '</button>'
+      + '<button type="button" class="link-btn card__owned" data-owned="' + esc(p.id) + '" style="margin-top:8px">이미 가진 향수예요</button>'
       + '</div></article>';
   }
 
@@ -1105,7 +1273,7 @@
     var p = x.p;
     return '<article class="card">'
       + '<figure class="bottle">' + bottleMedia(p, true) + '</figure>'
-      + '<p class="card__num">' + num + ' — ALSO FOR YOU</p>'
+      + '<p class="card__num">' + num + ' — 함께 눈여겨볼 향</p>'
       + '<p class="alias">' + esc(p.alias) + '</p>'
       + '<p class="pbrand">' + esc(p.brand) + '</p>'
       + '<h3 class="pname">' + esc(p.name) + '</h3>'
@@ -1114,8 +1282,8 @@
       + '<p class="feeling">' + esc(p.feeling) + '</p>'
       + ratingBadge(p)
       + '<button type="button" class="btn-detail" data-detail="' + esc(p.id) + '">자세히 보기 →</button>'
-      + '<div class="card__foot"><button type="button" class="link-btn card__owned" data-plan-toggle="' + esc(p.id) + '">' + planToggleLabel(p.id) + '</button>'
-      + '<button type="button" class="link-btn card__owned" data-owned="' + esc(p.id) + '">이미 가진 향수로 표시</button></div>'
+      + '<button type="button" class="basket-btn basket-btn--wide" data-plan-toggle="' + esc(p.id) + '" aria-pressed="' + (inPlan(p.id) ? 'true' : 'false') + '">' + planToggleLabel(p.id) + '</button>'
+      + '<div class="card__foot"><button type="button" class="link-btn card__owned" data-owned="' + esc(p.id) + '">이미 가진 향수예요</button></div>'
       + '</article>';
   }
 
@@ -1123,7 +1291,7 @@
   function resultShell(){
     var html = '';
     html += '<div class="result-head">'
-      + '<p class="eyebrow">YOUR PERSONAL SCENT PROFILE</p>'
+      + '<p class="eyebrow eyebrow--bar">YOUR PERSONAL SCENT PROFILE</p>'
       + '<h2 class="result-title" id="resultTitle">' + summaryHeadline(state.moods) + '</h2>'
       + '<p class="result-sub">' + summaryBody() + '</p>'
       + '<p class="keywords">' + keywords() + '</p>'
@@ -1155,18 +1323,27 @@
 
     html += '<div class="picks" id="picks"></div>';
 
-    html += '<section class="plan-cta" aria-label="매장 시향 플랜">'
+    html += '<section class="plan-cta" aria-label="시향 바구니 · 매장 시향 순서">'
       + '<div class="plan-cta__txt">'
-      + '<p class="eyebrow">IN-STORE TASTING PLAN</p>'
-      + '<h3 class="plan-cta__title">매장에서 뭘 먼저 맡을지, 순서까지 정해 갈까요?</h3>'
-      + '<p class="plan-cta__sub">결과 3종에 아카이브에서 최대 1종을 더해 가벼운 향부터 1~4번 동선 · 확인할 3줄 · 2분 휴식 · 직원에게 할 말 한 줄 · 살지 말지 판정 · 매장에서 다시 열 주소까지 한 장으로 만듭니다.</p>'
+      + '<p class="eyebrow">IN-STORE TASTING · 올리브영·백화점 방문용</p>'
+      + '<h3 class="plan-cta__title">매장에 갈 때, 뭘 먼저 맡을지 순서까지 챙겨 갈까요?</h3>'
+      + '<p class="plan-cta__sub">결과 3종을 시향 바구니에 담으면 가벼운 향부터 01→02→03 순서와 이유를 짜드려요. 아카이브에서 더 담으면 순서도 다시 맞춰요. 2분 쉬기 · 직원에게 할 말 · 살 향 고르기 · 매장에서 볼 주소까지 한 장에 담겨요.</p>'
       + '</div>'
-      + '<button type="button" class="btn-plan" data-plan-start="result">매장에서 시향하기 · 시향 플랜 만들기 →</button>'
+      + '<button type="button" class="btn-plan" data-plan-start="result">시향 바구니 담고 순서 짜기 →</button>'
+      + '</section>';
+
+    html += '<section class="gift-cta" aria-label="선물 모드">'
+      + '<div class="gift-cta__txt">'
+      + '<p class="eyebrow">GIFT MODE · 선물 모드</p>'
+      + '<h3 class="gift-cta__title">향수 선물, 서프라이즈는 지키고 취향만 먼저 알아올까요?</h3>'
+      + '<p class="gift-cta__sub">받는 분에겐 30초짜리 취향 질문 링크만 보내요. 돌아온 취향과 예산에 맞는 향수 세 가지를 사진과 구매처까지 골라 드려요.</p>'
+      + '</div>'
+      + '<button type="button" class="btn-plan" data-view="gift">선물 모드 시작하기 →</button>'
       + '</section>';
 
     html += '<section class="avoid-box" aria-label="오답 노트"><div class="avoid-head">'
       + '<span class="eyebrow">AVOID FILTER — 오답 노트</span><span class="avoid-state" id="avoidState">NONE</span></div>'
-      + '<p class="avoid-desc">누르면 해당 특성을 가진 향을 112종에서 빼고 다시 고릅니다. 마음에 들지 않은 향의 상세 화면에서 ‘이 향은 내 취향 아님’을 눌러도 여기에 쌓입니다.</p>'
+      + '<p class="avoid-desc">마음에 안 드는 느낌을 누르면, 그 느낌이 강한 향은 빼고 다시 골라드려요. 상세 화면에서 ‘이 향은 내 취향 아님’을 눌러도 여기에 쌓여요.</p>'
       + '<div class="chips" id="avoidChips" role="group" aria-label="기피 특성"></div>'
       + '<div id="avoidStatus"></div>'
       + '</section>';
@@ -1203,16 +1380,16 @@
     var status = $('poolStatus');
     if (status) {
       var bits = [];
-      bits.push('112종 중 <b>' + lastResult.poolSize + '종</b> 검토');
-      bits.push('조건에 맞는 <b>' + lastResult.okCount + '종</b>');
-      bits.push('취향 적합도 순 · 평점은 구매 참고');
+      bits.push('112종 가운데 <b>' + lastResult.poolSize + '종</b>을 살펴봤어요');
+      bits.push('지금 취향과 가까운 <b>' + lastResult.okCount + '종</b>');
+      bits.push('취향에 잘 맞는 순서 · 평점은 참고용');
       status.innerHTML = bits.join(' · ');
-      if (lastResult.relaxed) status.innerHTML += '<br>조건에 맞는 향이 3종보다 적어 가까운 향으로 채웠습니다.';
+      if (lastResult.relaxed) status.innerHTML += '<br>딱 맞는 향이 세 개가 되지 않아, 결이 비슷한 향으로 채웠어요.';
     }
 
     var html = '';
     if (!lastResult.picks.length) {
-      html = '<p class="feeling">조건에 맞는 향이 없습니다. 오답 노트나 나이대·직업군을 조금 풀어 주세요.</p>';
+      html = '<p class="feeling">조건이 너무 빡빡해서 남은 향이 없어요. 오답 노트나 나이대·직업군을 살짝 풀어 주세요.</p>';
     } else {
       html += bestCard(lastResult.picks[0]);
       var rest = lastResult.picks.slice(1);
@@ -1242,13 +1419,13 @@
     if (state.lastNote) html += '<p class="avoid-status">' + esc(state.lastNote) + '</p>';
     if (state.traits.length) {
       var excluded = lastResult ? lastResult.scored.filter(function(x){ return x.bad > 0; }).length : 0;
-      html += '<p class="avoid-excluded">이번 조건에서 제외·후순위로 밀린 향: ' + excluded + '종'
-        + (state.notForMe.size ? ' · 내 취향 아님으로 표시한 향 ' + state.notForMe.size + '종' : '') + '</p>';
+      html += '<p class="avoid-excluded">이번에 걸러낸 향 ' + excluded + '종'
+        + (state.notForMe.size ? ' · 내 취향 아님으로 남긴 향 ' + state.notForMe.size + '종' : '') + '</p>';
       html += '<p class="avoid-excluded"><button type="button" class="link-btn" id="avoidClear">오답 노트 비우기</button></p>';
     } else if (state.notForMe.size) {
-      html += '<p class="avoid-excluded">내 취향 아님으로 표시한 향 ' + state.notForMe.size + '종이 제외되어 있습니다. <button type="button" class="link-btn" id="avoidClear">초기화</button></p>';
+      html += '<p class="avoid-excluded">내 취향 아님으로 남긴 향 ' + state.notForMe.size + '종은 빼고 골랐어요. <button type="button" class="link-btn" id="avoidClear">초기화</button></p>';
     } else {
-      html += '<p class="avoid-excluded">아직 쌓인 오답이 없습니다 — 모든 향을 열어두었습니다.</p>';
+      html += '<p class="avoid-excluded">아직 걸러낸 향이 없어요 — 112종을 모두 열어두었어요.</p>';
     }
     statusEl.innerHTML = html;
   }
@@ -1287,8 +1464,6 @@
 
   resultBody.addEventListener('click', function(e){
     if (e.target.closest('[data-view]')) return;
-    var planToggle = e.target.closest('[data-plan-toggle]');
-    if (planToggle) { togglePlan(planToggle.getAttribute('data-plan-toggle')); return; }
     var planStart = e.target.closest('[data-plan-start]');
     if (planStart) { startPlanFromResult(); return; }
     var ageBtn = e.target.closest('[data-age]');
@@ -1321,7 +1496,7 @@
       state.owned.add(ow.dataset.owned);
       state.notForMe.delete(ow.dataset.owned);
       updateFilters(); renderOwnedChips(); renderPicks(); renderAvoid();
-      showToast('이미 가진 향수로 표시했습니다 — 추천에서 제외됩니다.');
+      showToast('이미 가진 향수예요 — 추천에서 빼뒀어요.');
       return;
     }
     var owr = e.target.closest('[data-owned-remove]');
@@ -1380,6 +1555,8 @@
       scrollToId('archive');
     } else if (modalSource === 'journal') {
       scrollToId('journal');
+    } else if (modalSource === 'gift') {
+      topScroll(false);
     } else if (modalSource === 'result') {
       topScroll(false);
     }
@@ -1426,7 +1603,7 @@
     html += '</div></div>';
 
     /* 평점 표 */
-    html += '<section class="m-sect"><h4 class="m-sect__title">종합 평점 · 사이트별 확인</h4>';
+    html += '<section class="m-sect"><h4 class="m-sect__title">종합 평점 · 확인된 곳</h4>';
     if (rows.length) {
       html += '<table class="rates"><thead><tr><th>사이트</th><th class="num">평점</th><th class="num">평가 수</th></tr></thead><tbody>';
       rows.forEach(function(r){
@@ -1436,21 +1613,21 @@
           + '</td><td class="num"><b>' + Number(r.score).toFixed(2) + '</b> / ' + (r.scale || 5) + '</td><td class="num">' + (r.count ? Number(r.count).toLocaleString('ko-KR') + ' ' + (r.unit || '건') : '—') + '</td></tr>';
       });
       html += '</tbody></table>';
-      html += '<p class="rates-cap">확인된 출처만 표기했습니다. 확인되지 않은 판매처는 표에서 제외했으며, 평점은 순위가 아니라 구매 참고 지표입니다.</p>';
+      html += '<p class="rates-cap">확인된 곳만 실었어요. 확인하지 못한 곳은 표에 넣지 않았고, 평점은 순위가 아니라 고를 때 참고하는 숫자예요.</p>';
     } else {
-      html += '<p class="rates-cap">확인된 평점이 없습니다. 가격과 리뷰 요약만 참고해 주세요.</p>';
+      html += '<p class="rates-cap">확인된 평점은 아직 없어요. 가격과 리뷰 요약으로만 참고해 주세요.</p>';
     }
     html += '</section>';
 
     /* 리뷰 요약 */
     if ((p.reviewSummary || []).length) {
-      html += '<section class="m-sect"><h4 class="m-sect__title">실제 리뷰 요약</h4><ul class="review-q">';
+      html += '<section class="m-sect"><h4 class="m-sect__title">리뷰에서 자주 보이는 이야기</h4><ul class="review-q">';
       p.reviewSummary.slice(0, 3).forEach(function(r){ html += '<li>' + esc(r) + '</li>'; });
-      html += '</ul><p class="rates-cap">개인의 사용 후기에서 반복되는 내용을 요약한 것으로, 느낌은 개인과 피부에 따라 달라집니다.</p></section>';
+      html += '</ul><p class="rates-cap">여러 후기에서 자주 보이는 이야기를 추려 쓴 거예요. 느낌은 사람과 피부에 따라 달라져요.</p></section>';
     }
 
     /* 퍼포먼스 */
-    html += '<section class="m-sect"><h4 class="m-sect__title">퍼포먼스 &amp; 특징</h4><dl class="kv">';
+    html += '<section class="m-sect"><h4 class="m-sect__title">지속력 · 확산력 · 계절</h4><dl class="kv">';
     html += '<dt>지속력</dt><dd>' + esc(p.longevity) + '</dd>';
     if (p.longevityBasis) html += '<dt>지속력 근거</dt><dd>' + esc(p.longevityBasis) + '</dd>';
     html += '<dt>확산력</dt><dd>' + esc(p.sillage) + '</dd>';
@@ -1475,7 +1652,7 @@
     }
 
     /* 호불호 */
-    html += '<section class="m-sect"><h4 class="m-sect__title">호불호 포인트</h4><div class="two-col">';
+    html += '<section class="m-sect"><h4 class="m-sect__title">이런 분께 좋고, 이런 분은 조심</h4><div class="two-col">';
     html += '<div><p class="list-title">이런 분께 추천</p><ul class="bullets">';
     (p.likes || []).forEach(function(l){ html += '<li>' + esc(l) + '</li>'; });
     html += '</ul></div>';
@@ -1492,7 +1669,7 @@
       buys.push(b);
     });
     if (buys.length) {
-      html += '<section class="m-sect"><h4 class="m-sect__title">구매처 보기</h4><div class="buys">';
+      html += '<section class="m-sect"><h4 class="m-sect__title">구매처</h4><div class="buys">';
       buys.slice(0, 6).forEach(function(b){
         html += '<a class="buy" href="' + esc(b.url) + '" target="_blank" rel="noopener noreferrer sponsored">' + esc(b.label)
           + (b.verified === false ? ' <small>SEARCH</small>' : ' <small>↗</small>') + '</a>';
@@ -1503,23 +1680,23 @@
     }
 
     /* 매장 시향 */
-    html += '<section class="m-sect"><h4 class="m-sect__title">매장에서 시향하기</h4>'
-      + '<p class="rates-cap">맡아볼 향을 최대 4종까지 담으면, 가벼운 향부터 순서·시향 위치·확인할 3줄·2분 휴식·직원에게 할 말까지 한 장으로 정리합니다. 새로 만드는 정보 없이 아래 기록만 씁니다.</p>'
+    html += '<section class="m-sect"><h4 class="m-sect__title">매장에서 맡아보고 싶다면</h4>'
+      + '<p class="rates-cap">올리브영·백화점 향수 코너에 갈 때 쓰는 순서표예요. 이 향을 시향 바구니에 담으면, 담은 향들의 무게·확산력·노트·지속력을 함께 살펴 가벼운 향부터 순서와 이유를 알려드려요.</p>'
       + '<div class="m-plan__acts">'
-      + '<button type="button" class="btn-plan" data-plan-start="' + esc(p.id) + '">시향 플랜 만들기 →</button>'
-      + '<button type="button" class="btn-line" data-plan-toggle="' + esc(p.id) + '" aria-pressed="' + (inPlan(p.id) ? 'true' : 'false') + '">' + planToggleLabel(p.id) + '</button>'
+      + '<button type="button" class="btn-plan" data-plan-start="' + esc(p.id) + '">시향 바구니에 담고 순서 보기 →</button>'
+      + '<button type="button" class="basket-btn" data-plan-toggle="' + esc(p.id) + '" aria-pressed="' + (inPlan(p.id) ? 'true' : 'false') + '">' + planToggleLabel(p.id) + '</button>'
       + '</div></section>';
 
     /* 오답 / 보유 */
-    html += '<section class="m-sect"><h4 class="m-sect__title">이 향이 맞지 않았다면</h4>';
-    html += '<div class="m-warn"><p>이 향의 대표 기피 특성(<b>' + esc(p.traits.map(function(t){ return TRAIT_LABEL[t]; }).join(' · ')) + '</b>)을 오답 노트에 추가하고, 112종에서 다시 추천합니다.</p></div>';
+    html += '<section class="m-sect"><h4 class="m-sect__title">이 향이 안 맞았다면</h4>';
+    html += '<div class="m-warn"><p>누르면 ‘<b>' + esc(p.traits.map(function(t){ return TRAIT_LABEL[t]; }).join(' · ')) + '</b>’ 같은 느낌을 오답 노트에 적어두고, 그 느낌이 강한 향은 빼고 다시 골라드려요.</p></div>';
     html += '<div class="m-actions">';
-    html += '<button type="button" class="btn-notm" data-notm="' + esc(p.id) + '">이 향은 내 취향 아님 — 다시 추천</button>';
+    html += '<button type="button" class="btn-notm" data-notm="' + esc(p.id) + '">이 향은 내 취향 아님 — 다르게 추천받기</button>';
     html += '<button type="button" class="btn-owned" data-modal-owned="' + esc(p.id) + '" aria-pressed="' + (state.owned.has(p.id) ? 'true' : 'false') + '">'
-      + (state.owned.has(p.id) ? '이미 가진 향수 — 제외 중' : '이미 가진 향수로 표시 (추천에서 제외)') + '</button>';
+      + (state.owned.has(p.id) ? '이미 가진 향수예요 — 추천에서 빠져 있어요' : '이미 가진 향수예요 (추천에서 빼기)') + '</button>';
     html += '</div></section>';
 
-    html += '<p class="m-footnote">이미지: ' + esc(p.imagePlaceholder ? '보틀 이미지 준비 중 — 실물 확인 후 교체 예정' : (p.imageSource || '공식 보틀 상품컷')) + ' · 기록 확인일 ' + esc(p.verified && typeof p.verified === 'string' ? p.verified : '2026-12-17') + '. 지속력·확산력은 사용 후기 기반 체감치로 개인차가 큽니다. 브랜드명·제품명의 상표권은 각 권리자에게 있습니다.</p>';
+    html += '<p class="m-footnote">사진: ' + esc(p.imagePlaceholder ? '보틀 사진 준비 중 — 실물 확인 후 바꿀 예정' : (p.imageSource || '공식 보틀 상품컷')) + ' · 2026-12-17 확인. 지속력·확산력은 후기에서 자주 언급된 체감 시간이라 사람마다 달라요. 브랜드명·제품명의 상표권은 각 권리자에게 있어요.</p>';
 
     return html;
   }
@@ -1527,8 +1704,8 @@
   function openDetail(id){
     var p = byId(id);
     if (!p) return;
-    modalSource = currentView === 'home' ? 'archive' : 'result';
-    modalBack.textContent = modalSource === 'archive' ? '아카이브로 돌아가기' : '추천 결과로 돌아가기';
+    modalSource = currentView === 'home' ? 'archive' : (currentView === 'gift' ? 'gift' : 'result');
+    modalBack.textContent = modalSource === 'archive' ? '아카이브로 돌아가기' : (modalSource === 'gift' ? '선물 결과로 돌아가기' : '추천 결과로 돌아가기');
     modalBody.innerHTML = detailHtml(p);
     openModal();
   }
@@ -1553,12 +1730,10 @@
   modalBody.addEventListener('click', function(e){
     var lg = e.target.closest('[data-legal]');
     if (lg) { openLegal(lg.dataset.legal); return; }
-    var mPlanToggle = e.target.closest('[data-plan-toggle]');
-    if (mPlanToggle) { togglePlan(mPlanToggle.getAttribute('data-plan-toggle')); return; }
     var mPlanStart = e.target.closest('[data-plan-start]');
     if (mPlanStart) {
       addToPlan(mPlanStart.getAttribute('data-plan-start'), true);
-      planSource = (modalSource === 'archive') ? 'archive' : 'result';
+      planSource = (modalSource === 'archive') ? 'archive' : (modalSource === 'gift' ? 'gift' : 'result');
       closeModal();
       showPlan();
       return;
@@ -1572,14 +1747,14 @@
       p.traits.forEach(function(t){
         if (state.traits.indexOf(t) < 0 && added.length < 1) { state.traits.push(t); added.push(t); }
       });
-      state.lastNote = '‘' + p.brand + ' ' + p.name + '’의 기피 특성' + (added.length ? ' ‘' + TRAIT_LABEL[added[0]] + '’' : '') + '을 오답 노트에 추가했습니다.';
+      state.lastNote = '‘' + p.brand + ' ' + p.name + '’의 기피 특성' + (added.length ? ' ‘' + TRAIT_LABEL[added[0]] + '’' : '') + '을 오답 노트에 적어뒀어요.';
       closeModal();
       if (resultSection.hidden) {
-        showToast('오답 노트에 저장했습니다. 향수 찾기를 마치면 반영됩니다.');
+        showToast('오답 노트에 적어뒀어요. 향수 찾기를 마치면 반영돼요.');
       } else {
         renderAvoid(); renderPicks();
         topScroll(true);
-        showToast('오답 노트에 추가하고 다시 추천했습니다.');
+        showToast('오답 노트에 적고 다시 골랐어요.');
       }
       return;
     }
@@ -1589,33 +1764,34 @@
       if (state.owned.has(id)) state.owned.delete(id);
       else { state.owned.add(id); state.notForMe.delete(id); }
       mo.setAttribute('aria-pressed', state.owned.has(id) ? 'true' : 'false');
-      mo.textContent = state.owned.has(id) ? '이미 가진 향수 — 제외 중' : '이미 가진 향수로 표시 (추천에서 제외)';
+      mo.textContent = state.owned.has(id) ? '이미 가진 향수예요 — 추천에서 빠져 있어요' : '이미 가진 향수예요 (추천에서 빼기)';
       updateFilters(); renderOwnedChips();
       if (!resultSection.hidden) { renderPicks(); renderAvoid(); }
-      showToast(state.owned.has(id) ? '이미 가진 향수로 표시했습니다.' : '제외를 해제했습니다.');
+      showToast(state.owned.has(id) ? '이미 가진 향수예요.' : '다시 추천에 넣었어요.');
     }
   });
 
   /* ============================================================
-     매장 시향 플랜 (IN-STORE TASTING PLAN)
-     - 새 데이터 없음: weight·sillage·scentFlow·cautions·longevity만 사용
-     - 판정·담은 목록은 브라우저 localStorage에만 저장 (개인정보 없음)
+     매장 시향 플랜 · 시향 바구니 (IN-STORE TASTING BASKET)
+     - 새 데이터 없음: weight·sillage·notes·longevity·scentFlow·cautions만 사용
+     - 담은 목록·판정은 브라우저 localStorage에만 저장 (개인정보 없음)
      ============================================================ */
-  var PLAN_MAX = 4;
-  var PLAN_SPOTS = ['왼팔 안쪽', '오른팔 안쪽', '시향지 A', '시향지 B'];
+  var PLAN_MAX = 6;
+  var PLAN_SPOTS = ['왼팔 안쪽', '오른팔 안쪽', '시향지 A', '시향지 B', '시향지 C', '시향지 D'];
   var PLAN_KEY = 'scentchaja.plan.v1';
-  var VERDICTS = [{v:'buy', t:'사겠다'}, {v:'again', t:'한 번 더 맡고 싶다'}, {v:'hold', t:'보류'}];
-  var VERDICT_KO = {buy:'사겠다', again:'한 번 더 맡고 싶다', hold:'보류'};
+  var VERDICTS = [{v:'buy', t:'이 향 살래요'}, {v:'again', t:'다시 맡아볼래요'}, {v:'hold', t:'이번엔 넘어가요'}];
+  var VERDICT_KO = {buy:'이 향 살래요', again:'다시 맡아볼래요', hold:'이번엔 넘어가요'};
   var MOOD_STEM = {clean:'깨끗하', warm:'따뜻하', calm:'차분하', fresh:'산뜻하', intense:'강렬하', romantic:'로맨틱하'};
+  var WEIGHT_KO = {light:'가벼움', balanced:'적당히 균형', heavy:'묵직함'};
   var WEIGHT_TALK = {light:'가볍게 스치는', balanced:'너무 무겁지 않은', heavy:'깊게 남는'};
-  var BUDGET_TALK = {1:'5만원 이하에서', 2:'5만~10만원대에서', 3:'10만~20만원대에서', 4:'20만원 이상에서'};
-  var PLAN_CNT = {1:'한 개', 2:'두 개', 3:'세 개', 4:'네 개'};
+  var BUDGET_TALK = {1:'5만 원 이하에서', 2:'5~10만 원대에서', 3:'10~20만 원대에서', 4:'20만 원 이상에서'};
+  var PLAN_CNT = {1:'한 개', 2:'두 개', 3:'세 개', 4:'네 개', 5:'다섯 개', 6:'여섯 개'};
   var plan = {ids:[], verdicts:{}};
   var planSource = 'result';
   var planSection = $('planSection'), planBodyEl = $('planBody');
 
   function inPlan(id){ return plan.ids.indexOf(id) >= 0; }
-  function planToggleLabel(id){ return inPlan(id) ? '시향 후보에서 빼기' : '시향 후보에 담기'; }
+  function planToggleLabel(id){ return inPlan(id) ? '담김 ✓' : '시향 바구니 담기'; }
 
   function loadPlan(){
     try {
@@ -1637,12 +1813,12 @@
   function addToPlan(id, silent){
     if (!byId(id) || inPlan(id)) return true;
     if (plan.ids.length >= PLAN_MAX) {
-      if (!silent) showToast('시향 후보는 최대 4종까지 담을 수 있습니다 — 하나를 빼고 담아주세요.');
+      if (!silent) showToast('시향 바구니는 최대 여섯 개까지 담을 수 있어요 — 하나를 빼고 담아 주세요.');
       return false;
     }
     plan.ids.push(id);
     savePlan();
-    if (!silent) showToast('시향 후보에 담았습니다 (' + plan.ids.length + '/' + PLAN_MAX + ')');
+    if (!silent) showToast('시향 바구니에 담았어요 (' + plan.ids.length + '/' + PLAN_MAX + ')');
     return true;
   }
   function removeFromPlan(id){
@@ -1652,21 +1828,29 @@
     savePlan();
   }
   function togglePlan(id){
-    if (inPlan(id)) { removeFromPlan(id); showToast('시향 후보에서 뺐습니다.'); }
+    if (inPlan(id)) { removeFromPlan(id); showToast('시향 바구니에서 뺐어요.'); }
     else if (!addToPlan(id)) return;
     syncPlanButtons();
+    updateBasketFab();
     if (!planSection.hidden) { renderPlan(); updatePlanUrl(); }
   }
   function syncPlanButtons(){
     var btns = document.querySelectorAll('[data-plan-toggle]');
     for (var i=0;i<btns.length;i++){
       var id = btns[i].getAttribute('data-plan-toggle');
-      btns[i].setAttribute('aria-pressed', inPlan(id) ? 'true' : 'false');
+      var on = inPlan(id);
+      btns[i].setAttribute('aria-pressed', on ? 'true' : 'false');
       btns[i].textContent = planToggleLabel(id);
+      btns[i].setAttribute('title', on ? '누르면 시향 바구니에서 빠져요' : '매장에서 맡아볼 향으로 담아두기');
     }
   }
+  function updateBasketFab(){
+    if (!basketFab) return;
+    if (basketCount) basketCount.textContent = plan.ids.length;
+    basketFab.hidden = !!((currentView === 'gift') || !planSection.hidden);
+  }
 
-  /* 가벼운 향 → 무거운 향 정렬 (weight 1차, 확산력 2차) */
+  /* 가벼운 향 → 무거운 향: 무게·확산력·노트·지속력을 함께 본다 */
   function sillageHead(t){
     var s = String(t || '');
     var head = s.split('—')[0].trim();
@@ -1682,17 +1866,74 @@
     if (/강/.test(h)) return 5;
     return 3;
   }
-  function planOrdered(){
+  function longevityShort(t){
+    var head = String(t || '').split('—')[0].trim();
+    return head || String(t || '');
+  }
+  var NOTE_HEAVY_WORDS = ['우디','시더','샌달','베티버','패출리','오드','아가우드','앰버','앰브레트','레더','가죽','스파이시','향신료','후추','카다몸','사프란','담배','통카','퉁카','바닐라','벤조인','인센스','유향','몰약','머스크','구르망','프랄린','캐러멜','초콜릿','초콜렛','커피','스모키','우드'];
+  var NOTE_LIGHT_WORDS = ['시트러스','레몬','라임','자몽','오렌지','베르가못','만다린','페티그레인','그린','아쿠아','해양','코튼','비누','알데하이드','프리지아','라일락','수련','캐모마일','녹차','홍차','민트','로즈마리','세이지','바질','페퍼민트','제라늄','블랙커런트','스위트피','복숭아','사과','딸기','자두','베리','열대과일','잎','풋풋'];
+  function countWordHits(text, words){
+    var n = 0;
+    for (var i=0;i<words.length;i++){ if (text.indexOf(words[i]) >= 0) n++; }
+    return n;
+  }
+  function noteProfile(p){
+    var np = p.notesPyramid || {};
+    var text = [p.family || '', p.notes || '', np.top || '', np.mid || '', np.base || ''].join(' ');
+    var heavy = countWordHits(text, NOTE_HEAVY_WORDS);
+    var light = countWordHits(text, NOTE_LIGHT_WORDS);
+    return { light:light, heavy:heavy, lean: Math.max(-4, Math.min(4, light - heavy)) };
+  }
+  function parseHours(p){
+    var t = String(p.longevity || '');
+    var m = t.match(/(\d+)\s*[~～\-–]\s*(\d+)\s*시간/);
+    if (m) return (parseInt(m[1], 10) + parseInt(m[2], 10)) / 2;
+    m = t.match(/(\d+)\s*시간\s*이상/);
+    if (m) return parseInt(m[1], 10) + 0.5;
+    if (/매우\s*긴|긴 편|긴편|진한 편/.test(t)) return 8;
+    if (/짧은 편|짧음/.test(t)) return 4;
+    if (/보통\s*이하/.test(t)) return 4;
+    if (/보통/.test(t)) return 6;
+    if (/긴/.test(t)) return 8;
+    return 5;
+  }
+  function intensityProfile(p){
+    var w = (W_IX[p.weight] == null) ? 1 : W_IX[p.weight];
+    var sil = sillageRank(p.sillage);
+    var hours = parseHours(p);
+    var np = noteProfile(p);
+    var score = w * 26 + sil * 6 + (hours - 5) * 2.4 - np.lean * 2.6;
+    return { p:p, w:w, sil:sil, hours:hours, lean:np.lean, score:score };
+  }
+  function planRanked(){
     var list = [];
     plan.ids.forEach(function(id, i){
       var p = byId(id);
-      if (p) list.push({p:p, i:i, k:(W_IX[p.weight] || 0) * 10 + sillageRank(p.sillage)});
+      if (p) { var x = intensityProfile(p); x.i = i; list.push(x); }
     });
     list.sort(function(a, b){
-      if (a.k !== b.k) return a.k - b.k;
+      if (a.score !== b.score) return a.score - b.score;
       return a.i - b.i;
     });
-    return list.map(function(x){ return x.p; });
+    return list;
+  }
+  function planOrdered(){ return planRanked().map(function(x){ return x.p; }); }
+
+  function planWhy(x, idx, n){
+    var p = x.p;
+    var fam = String(p.family || '그 향').replace(/\s+/g, ' ').trim();
+    var facts = fam + ' 계열에 확산 ‘' + sillageHead(p.sillage) + '’, 지속은 ' + longevityShort(p.longevity);
+    if (n === 1) {
+      return '바구니에 이 향 하나만 담았어요. ' + facts + '. 첫인상부터 잔향까지 천천히 확인해 보세요.';
+    }
+    if (idx === 0) {
+      return '바구니에서 가장 가벼운 쪽이라 01번이에요. ' + facts + ' — 코가 맑을 때 맡아 첫인상을 가장 정확하게 잡아요.';
+    }
+    if (idx === n - 1) {
+      return '바구니에서 가장 묵직한 쪽이라 마지막이에요. ' + facts + ' — 코가 향에 익숙해진 뒤에 맡아 잔향까지 천천히 확인하고 마무리해요.';
+    }
+    var extra = x.lean >= 1 ? ' 가벼운 노트가 먼저 올라오는 편이에요.' : (x.lean <= -1 ? ' 뒤에 무게감 있는 노트가 천천히 올라와요.' : '');
+    return '앞 향의 여운이 가신 2분 뒤에 맡기 좋은 자리예요. ' + facts + '.' + extra;
   }
 
   function flowSplit(f){
@@ -1701,14 +1942,10 @@
     if (idx > 0) return {label:s.slice(0, idx).trim(), body:s.slice(idx + 1).trim()};
     return {label:'', body:s};
   }
-  function longevityShort(t){
-    var head = String(t || '').split('—')[0].trim();
-    return head || String(t || '');
-  }
   function checkLines(p){
     var sf = p.scentFlow || [];
     return [
-      {k:'첫 10분', v:flowSplit(sf[0]).body, note:''},
+      {k:'첫인상 · 10분', v:flowSplit(sf[0]).body, note:''},
       {k:'30분 뒤', v:flowSplit(sf[1]).body, note:''},
       {k:'잔향 · 다시 맡을 때', v:flowSplit(sf[2]).body, note:p.longevity ? '지속력 ' + longevityShort(p.longevity) : ''}
     ];
@@ -1718,7 +1955,7 @@
   function staffLine(){
     var n = plan.ids.length;
     if (!(state.weight && state.moods.length)) {
-      return '이 ' + (PLAN_CNT[n] || n + '개') + '를 가벼운 것부터 하나씩만 뿌려보고 싶어요. 잔향까지 확인하고 싶으니 시간을 좀 주세요.';
+      return '이 ' + (PLAN_CNT[n] || n + '개') + '를 가벼운 것부터 하나씩만 맡아보고 싶어요. 잔향까지 확인하고 싶으니 시간을 좀 주세요.';
     }
     var adj = state.moods.map(function(m){ return MOOD_KO[m]; }).filter(Boolean);
     var moodTxt = adj.length > 1 ? (MOOD_STEM[state.moods[0]] || MOOD_KO[state.moods[0]]) + '고 ' + adj[1] : adj[0];
@@ -1748,9 +1985,10 @@
     var ta = $('copyFallback');
     if (!ta) return;
     ta.hidden = false;
+    ta.classList.add('is-fallback');
     ta.value = text;
     try { ta.focus(); ta.select(); ta.setSelectionRange(0, text.length); } catch(e){}
-    showToast('자동 복사가 막혔습니다 — 아래 상자의 문장을 길게 눌러 복사하세요.');
+    showToast('자동 복사가 막혔어요 — 아래 상자의 글을 길게 눌러 복사해 주세요.');
   }
   function legacyCopy(text, done){
     var ta = document.createElement('textarea');
@@ -1766,7 +2004,7 @@
     done(!!ok);
   }
   function copyText(text){
-    var finish = function(ok){ if (ok) showToast('복사했습니다 — 붙여넣기 하세요.'); else showCopyFallback(text); };
+    var finish = function(ok){ if (ok) showToast('복사했어요 — 붙여넣기만 하면 돼요.'); else showCopyFallback(text); };
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(text).then(function(){ finish(true); }, function(){ legacyCopy(text, finish); });
     } else {
@@ -1781,7 +2019,7 @@
   var REST_GUIDES = [
     '바깥 공기 한 번 마시고, 내 팔 안쪽 냄새로 코를 돌리기.',
     '코는 잠깐 쉬게 두기. 물 한 모금, 어깨 한 번 내리기.',
-    '방금 맡은 향을 한 문장으로 적어두기 — 첫 느낌, 30분 뒤, 잔향.'
+    '방금 맡은 향을 한 문장으로 적어두기 — 첫인상, 30분 뒤, 잔향.'
   ];
   function pad2(n){ return (n < 10 ? '0' : '') + n; }
   function stopTimerClock(){ if (timerTick) { clearInterval(timerTick); timerTick = null; } }
@@ -1796,7 +2034,7 @@
     }
     if (left <= 0) {
       stopTimerClock();
-      timerSubEl.textContent = '2분 지났습니다 — 다음 향으로 넘어가세요.';
+      timerSubEl.textContent = '2분 지났어요 — 다음 향으로 넘어가세요.';
       timerGuideEl.textContent = '마지막으로 물 한 모금. 남은 향은 가벼운 순서 그대로.';
     }
   }
@@ -1819,13 +2057,16 @@
     document.body.style.overflow = '';
   }
 
-  function planItemHtml(p, i){
+  function planItemHtml(p, i, list){
     var lines = checkLines(p);
     var v = plan.verdicts[p.id] || '';
+    var why = planWhy(list[i], i, list.length);
+    var np = p.notesPyramid || {};
+    var topNote = String(np.top || '').split('—')[0].trim() || String(p.notes || '').split('/')[0].split('—')[0].trim();
     var html = '<li class="pitem">';
     html += '<div class="pitem__top">'
       + '<span class="pitem__no">0' + (i + 1) + '</span>'
-      + '<span class="pitem__spot">' + esc(PLAN_SPOTS[i] || '시향지') + '</span>'
+      + '<span class="pitem__spot">' + esc(PLAN_SPOTS[i] || '시향지') + '에 뿌리기</span>'
       + '<span class="pitem__weight">' + esc(WEIGHT_EN[p.weight] || '') + ' · 확산 ' + esc(sillageHead(p.sillage)) + '</span>'
       + '</div>';
     html += '<div class="pitem__main">';
@@ -1836,6 +2077,13 @@
     html += '<p class="pitem__name-ko">' + esc(p.nameKo) + '</p>';
     html += '<p class="pitem__price">' + esc(p.price || '') + '</p>';
     html += '</div></div>';
+    html += '<div class="pitem__why"><b>왜 이 순서인지</b><p>' + esc(why) + '</p></div>';
+    html += '<dl class="pfacts">'
+      + '<div><dt>무게</dt><dd>' + esc(WEIGHT_KO[p.weight] || p.weight || '—') + '</dd></div>'
+      + '<div><dt>확산</dt><dd>' + esc(sillageHead(p.sillage)) + '</dd></div>'
+      + '<div><dt>지속</dt><dd>' + esc(longevityShort(p.longevity)) + '</dd></div>'
+      + '<div><dt>첫 노트</dt><dd>' + esc(topNote || '—') + '</dd></div>'
+      + '</dl>';
     html += '<ul class="checks">';
     lines.forEach(function(l){
       html += '<li><b>' + esc(l.k) + '</b><span>' + esc(l.v) + (l.note ? '<em>' + esc(l.note) + '</em>' : '') + '</span></li>';
@@ -1844,13 +2092,14 @@
     var caution = (p.cautions || [])[0];
     if (caution) html += '<p class="pitem__caution"><b>주의</b><span>' + esc(caution) + '</span></p>';
     html += '<div class="pitem__acts">';
-    html += '<button type="button" class="btn-rest" data-rest="1">2분 쉬기</button>';
-    html += '<div class="verdict-btns" role="group" aria-label="' + esc(p.name) + ' 판정">';
+    html += '<button type="button" class="btn-rest" data-rest="1">2분 쉬기 · 코 쉬는 시간</button>';
+    html += '<div class="verdict-btns" role="group" aria-label="' + esc(p.name) + ' — 이 향 어땠나요">';
     VERDICTS.forEach(function(x){
       html += '<button type="button" class="vb' + (x.v === 'hold' ? ' vb--hold' : '') + '" data-verdict="' + x.v + '" data-vid="' + esc(p.id) + '" aria-pressed="' + (v === x.v ? 'true' : 'false') + '">' + x.t + '</button>';
     });
     html += '</div>';
-    html += '<button type="button" class="pitem__remove" data-plan-remove="' + esc(p.id) + '">목록에서 빼기</button>';
+    html += '<button type="button" class="pitem__remove" data-plan-remove="' + esc(p.id) + '">바구니에서 빼기</button>';
+    html += '<p class="vb-help">「이 향 살래요」는 지금 사고 싶은 향, 「다시 맡아볼래요」는 나중에 한 번 더, 「이번엔 넘어가요」는 별로였던 향이에요.</p>';
     html += '</div></li>';
     return html;
   }
@@ -1866,89 +2115,116 @@
       else if (v === 'again') agains.push(p);
       else holds.push(p);
     });
-    var html = '<p class="eyebrow">VERDICT — 마지막 판정</p>'
-      + '<h3 class="plan-sect-title">맡아본 뒤 한 번씩만 눌러두세요.</h3>'
-      + '<p class="say-note">누른 판정은 이 브라우저에만 저장됩니다. 다시 누르면 취소됩니다.</p>';
+    var html = '<p class="eyebrow">VERDICT — 맡아본 느낌 정리</p>'
+      + '<h3 class="plan-sect-title">맡아본 향마다 느낌을 하나씩 눌러두세요.</h3>'
+      + '<p class="say-note">누른 느낌은 이 기기에만 살짝 저장돼요. 같은 버튼을 다시 누르면 지워져요.</p>';
     html += '<ul class="verdict-list">';
     list.forEach(function(p){
-      html += '<li><b>' + esc(p.brand + ' ' + p.name) + '</b><span>' + (plan.verdicts[p.id] ? esc(VERDICT_KO[plan.verdicts[p.id]]) : '미정') + '</span></li>';
+      html += '<li><b>' + esc(p.brand + ' ' + p.name) + '</b><span>' + (plan.verdicts[p.id] ? esc(VERDICT_KO[plan.verdicts[p.id]]) : '아직 안 눌렀어요') + '</span></li>';
     });
     html += '</ul>';
     if (!done) {
-      return html + '<p class="verdict-wait">아직 판정이 없습니다. 각 향에서 「사겠다 · 한 번 더 맡고 싶다 · 보류」 중 하나를 누르면 여기에 정리됩니다.</p>';
+      return html + '<p class="verdict-wait">아직 누른 향이 없어요. 위에서 「이 향 살래요 · 다시 맡아볼래요 · 이번엔 넘어가요」 중 하나를 누르면 여기에 정리돼요.</p>';
     }
     var kind, picks, title, reason, caution = '';
-    if (buys.length) { kind = 'BUY NOW'; picks = buys; title = '지금 살 것 ' + picks.length + '개'; }
-    else if (agains.length) { kind = 'TRY AGAIN NEXT TIME'; picks = agains; title = '다음에 다시 맡을 ' + picks.length + '개'; }
-    else { kind = 'HOLD'; picks = holds; title = '오늘은 사지 않기 — ' + picks.length + '개 보류'; }
+    if (buys.length) { kind = 'BUY NOW'; picks = buys; title = '지금 마음에 든 향 ' + picks.length + '개'; }
+    else if (agains.length) { kind = 'TRY AGAIN NEXT TIME'; picks = agains; title = '다음에 다시 맡아볼 향 ' + picks.length + '개'; }
+    else { kind = 'HOLD'; picks = holds; title = '오늘은 넘어가요 — ' + picks.length + '개'; }
     var names = picks.map(function(p){ return p.brand + ' ' + p.name; }).join(' · ');
     if (buys.length) {
       var b = buys[0];
-      reason = '지속력 ' + longevityShort(b.longevity) + ' · 확산 ' + sillageHead(b.sillage) + '. 「사겠다」로 기록한 향입니다.';
+      reason = '지속 ' + longevityShort(b.longevity) + ' · 확산 ' + sillageHead(b.sillage) + '. 직접 「이 향 살래요」를 누른 향이에요.';
       caution = (b.cautions || [])[0] || '';
     } else if (agains.length) {
       var a = agains[0];
-      reason = '「한 번 더 맡고 싶다」로 남긴 향입니다. 다음 방문 때는 30분 뒤 잔향부터 다시 확인해 보세요.';
+      reason = '「다시 맡아볼래요」로 남긴 향이에요. 다음에 매장에 오면 30분 뒤 잔향부터 다시 확인해 보세요.';
       caution = (a.cautions || [])[0] || '';
     } else {
-      reason = '지금 바로 살 향은 없다고 정리했습니다. 판정이 바뀌면 위 버튼만 다시 누르면 됩니다.';
+      reason = '오늘 바로 살 향은 없다고 정리했어요. 마음이 바뀌면 위 버튼만 다시 누르면 돼요.';
     }
     html += '<div class="verdict-pick">'
       + '<p class="verdict-pick__k">' + kind + '</p>'
       + '<p class="verdict-pick__t">' + esc(title) + ' — ' + esc(names) + '</p>'
       + '<p class="verdict-pick__r">' + esc(reason) + '</p>'
-      + (caution ? '<p class="verdict-pick__c">구매 전 확인: ' + esc(caution) + '</p>' : '')
+      + (caution ? '<p class="verdict-pick__c">사기 전에 확인: ' + esc(caution) + '</p>' : '')
       + '</div>';
     return html;
   }
 
+  function planSummaryHtml(list){
+    var first = list[0].p, last = list[list.length - 1].p;
+    var flow = list.map(function(x, i){
+      var fam = String(x.p.family || '향').split(' ')[0] || '향';
+      return '<span>0' + (i + 1) + ' ' + esc(fam) + '</span>';
+    }).join('<i>→</i>');
+    var lead = list.length === 1
+      ? '바구니에 담은 향이 하나라 순서도 하나예요. 아래 확인 포인트만 보고 천천히 맡아보세요.'
+      : '가장 가벼운 ' + esc(first.name) + '부터 시작해, 가장 묵직한 ' + esc(last.name) + '으로 마무리하는 ' + list.length + '단계예요. 가벼운 결에서 무거운 결로 갈수록 향이 코에 오래 남아서, 뒤로 갈수록 앞 향에 묻히지 않고 차이를 또렷하게 느낄 수 있어요.';
+    return '<div class="plan-analysis">'
+      + '<p class="eyebrow">ORDER — 어떤 향부터 맡을까</p>'
+      + '<h3 class="plan-sect-title">가벼운 향부터, 이 순서로 맡으세요.</h3>'
+      + '<div class="plan-analysis__flow" aria-label="시향 순서">' + flow + '</div>'
+      + '<p class="plan-analysis__note">' + lead + '</p>'
+      + '</div>';
+  }
+
   function renderPlan(){
-    var list = planOrdered();
-    var backLabel = planSource === 'archive' ? '112종 아카이브로' : (planSource === 'url' ? '처음으로' : (lastResult ? '추천 결과로' : '처음으로'));
-    var html = '<div class="plan-head">'
-      + '<p class="eyebrow">IN-STORE TASTING PLAN</p>'
-      + '<h2 class="plan-title">가벼운 향부터, 이 순서로 맡으세요.</h2>'
-      + '<p class="plan-sub">담은 향을 무게·확산력 기준으로 가벼운 향 → 무거운 향 순서로 1~4번에 놓았습니다. 한 향을 맡고 나면 2분 쉬고, 각 향에서 확인할 3줄만 보면 됩니다.</p>'
-      + '<p class="plan-meta">' + list.length + ' SCENT' + (list.length === 1 ? '' : 'S') + ' · ' + (list.length ? '왼팔 → 오른팔 → 시향지' : 'NO SCENT YET') + ' · 2026.12.18</p>'
+    var list = planRanked();
+    var backLabel = planSource === 'archive' ? '112종 아카이브로' : (planSource === 'gift' ? '선물 결과로' : (planSource === 'url' ? '처음으로' : (lastResult ? '추천 결과로' : '처음으로')));
+    var html = '<div class="plan-banner">'
+      + '<span class="plan-banner__stamp">올리브영 · 백화점 향수 코너 방문용</span>'
+      + '<h2 class="plan-banner__title">매장에서 이 순서로<br />맡아보세요.</h2>'
+      + '<p class="plan-banner__sub">센차자에는 매장이 없어요. 올리브영이나 백화점 향수 코너에 직접 갈 때 이 화면을 켜고, 시향 바구니에 담은 향을 01번부터 차례로 맡아보세요.</p>'
       + '<div class="plan-tools"><button type="button" class="btn-plan btn-plan--line" data-plan-back="1">← ' + esc(backLabel) + '</button></div>'
       + '</div>';
 
+    html += '<div class="plan-guide"><p class="plan-guide__k">이 화면, 이렇게 쓰세요</p><ol>'
+      + '<li><b>01</b><span>01번부터 차례대로 — 왼팔 안쪽 → 오른팔 안쪽 → 시향지 순서로 뿌리고, 한 향을 30분쯤 지켜봐요.</span></li>'
+      + '<li><b>02</b><span>다음 향 전에는 꼭 「2분 쉬기」 — 바로 이어 맡으면 코가 지쳐서 어떤 향이든 비슷하게 느껴져요.</span></li>'
+      + '<li><b>03</b><span>느낌은 버튼 한 번으로 — 「이 향 살래요 / 다시 맡아볼래요 / 이번엔 넘어가요」 중 하나를 눌러두면 맨 아래에 오늘 살 향 하나를 정리해 드려요.</span></li>'
+      + '</ol></div>';
+
     if (!list.length) {
-      html += '<div class="plan-empty"><p class="plan-sub">아직 담은 향이 없습니다. 추천 결과에서 「매장에서 시향하기 · 시향 플랜 만들기」를 누르면 결과 3종이 자동으로 담깁니다. 아카이브에서 향을 열어 「시향 후보에 담기」로 최대 4종까지 더할 수 있습니다.</p>'
-        + '<div class="plan-tools"><button type="button" class="btn-plan" data-plan-back="1">' + (lastResult ? '추천 결과로 가기' : '처음으로 가기') + '</button></div></div>';
+      html += '<div class="plan-empty">'
+        + '<h3 class="plan-sect-title">아직 시향 바구니가 비어 있어요.</h3>'
+        + '<p class="plan-sub">추천 결과 3종을 한 번에 담거나, 112종 아카이브에서 마음에 드는 향을 하나씩 담아보세요. 담은 향은 무게·확산력·노트·지속력을 함께 살펴 가벼운 향부터 순서를 짜드려요.</p>'
+        + '<div class="plan-tools">'
+        + (lastResult && lastResult.picks && lastResult.picks.length ? '<button type="button" class="btn-plan" data-plan-start="result">추천 3종 담고 순서 짜기 →</button>' : '')
+        + '<button type="button" class="btn-plan btn-plan--line" data-plan-archive="1">112종 아카이브에서 고르기 →</button>'
+        + '</div></div>';
       planBodyEl.innerHTML = html;
       syncPlanButtons();
       return;
     }
 
+    html += planSummaryHtml(list);
     html += '<ol class="plan-list">';
-    list.forEach(function(p, i){ html += planItemHtml(p, i); });
+    list.forEach(function(x, i){ html += planItemHtml(x.p, i, list); });
     html += '</ol>';
 
     html += '<section class="plan-staff" aria-label="직원에게 할 말">'
       + '<p class="eyebrow">SAY THIS — 직원에게 한 줄</p>'
-      + '<h3 class="plan-sect-title">이 문장만 그대로 읽으면 됩니다.</h3>'
+      + '<h3 class="plan-sect-title">직원에게 이렇게 말해 보세요.</h3>'
       + '<div class="say-box"><p id="sayText">' + esc(staffLine()) + '</p></div>'
       + '<div class="plan-tools">'
       + '<button type="button" class="btn-plan btn-plan--line" data-copy="say">문장 복사</button>'
       + '<button type="button" class="btn-plan btn-plan--line" data-copy="url">플랜 주소 복사</button>'
       + '</div>'
-      + '<textarea class="copy-fallback" id="copyFallback" readonly hidden aria-label="복사할 문장"></textarea>'
-      + '<p class="say-note">복사가 막히는 환경이면 위에 나타난 상자의 문장을 길게 눌러 직접 복사하세요. 이 문장은 지금까지 고른 취향(분위기·무게·기피·예산)만으로 조립했고, 새로 만든 정보는 없습니다.</p>'
+      + '<p class="say-note">지금까지 고른 취향(분위기·무게·기피·예산)만으로 만든 한 문장이에요. 그대로 읽어도 돼요. 복사가 안 되면 아래 상자에 뜬 글을 길게 눌러 복사하세요.</p>'
       + '</section>';
 
     html += '<section class="plan-verdict" aria-label="마지막 판정"><div id="planVerdictBox">' + verdictHtml() + '</div></section>';
 
     html += '<section class="plan-share" aria-label="플랜 공유">'
       + '<p class="eyebrow">SHARE — 매장에서 다시 열기</p>'
-      + '<h3 class="plan-sect-title">이 주소를 카톡 「나에게 보내기」로 보내두세요.</h3>'
-      + '<p class="say-note">매장에서 열면 이 순서 그대로 다시 뜹니다. 주소에는 향수 ID만 담기고, 취향 답이나 판정은 담기지 않습니다.</p>'
+      + '<h3 class="plan-sect-title">매장 가기 전에 카톡 「나에게 보내기」로 이 주소를 보내두세요.</h3>'
+      + '<p class="say-note">매장에서 열면 이 순서 그대로 다시 떠요. 주소에는 향수 이름만 담기고, 취향 답이나 판정은 담기지 않아요.</p>'
       + '<div class="url-box"><code id="planUrlText">' + esc(planUrl()) + '</code></div>'
       + '<div class="plan-tools"><button type="button" class="btn-plan" data-copy="url">주소 복사</button>'
       + (navigator.share ? '<button type="button" class="btn-plan btn-plan--line" data-share="1">공유하기</button>' : '')
       + '</div></section>';
 
-    html += '<p class="plan-foot">담은 목록과 판정은 이 기기의 브라우저에만 저장되고 서버로 보내지 않습니다. 이름·연락처 같은 개인정보는 받지 않습니다. 향수 설명은 2026-12-17 확인 자료 기준이며, 두통·발진 등 몸의 반응이 있으면 바로 사용을 멈추고 환기하세요.</p>';
+    html += '<p class="plan-foot">담아둔 향과 판정은 이 기기에만 저장돼요. 이름·연락처 같은 건 받지 않아요. 향수 설명은 2026-12-17 확인 자료 기준이고, 두통이나 발진 같은 반응이 있으면 바로 사용을 멈추고 바깥 공기를 쐬어 주세요.</p>';
 
     planBodyEl.innerHTML = html;
     syncPlanButtons();
@@ -1963,6 +2239,14 @@
     renderPlan();
     topScroll(false);
     updatePlanUrl();
+    updateBasketFab();
+  }
+
+  function openBasket(){
+    if (currentView === 'gift') { setView('finder'); }
+    planSource = currentView === 'home' ? 'archive' : 'result';
+    if (!modal.hidden) closeModal();
+    showPlan();
   }
 
   function leavePlan(){
@@ -1973,6 +2257,15 @@
       setTimeout(function(){ scrollToId('archive'); }, 60);
       return;
     }
+    if (planSource === 'gift') {
+      showGiftView();
+      if (gift.mode === 'result') renderGiftResult();
+      else if (gift.mode === 'ask') renderGiftAsk();
+      else if (gift.mode === 'when') renderGiftAskDone();
+      else renderGiftStart();
+      topScroll(false);
+      return;
+    }
     setView('finder');
     if (lastResult) {
       fintro.hidden = true; fquiz.hidden = true; resultSection.hidden = false;
@@ -1980,6 +2273,7 @@
     } else {
       showIntro();
     }
+    updateBasketFab();
   }
 
   function restoreAfterPlan(){
@@ -1987,6 +2281,7 @@
     planSection.hidden = true;
     if (lastResult) { fintro.hidden = true; fquiz.hidden = true; resultSection.hidden = false; }
     else { fintro.hidden = false; fquiz.hidden = true; resultSection.hidden = true; }
+    updateBasketFab();
   }
 
   function startPlanFromResult(){
@@ -1994,7 +2289,7 @@
       lastResult.picks.forEach(function(x){ addToPlan(x.p.id, true); });
     }
     planSource = 'result';
-    if (!plan.ids.length) { showToast('먼저 추천 결과에서 향을 담아주세요.'); return; }
+    if (!plan.ids.length) { showToast('먼저 추천 결과에서 향을 담아 주세요.'); return; }
     if (!modal.hidden) closeModal();
     showPlan();
   }
@@ -2021,6 +2316,10 @@
   planBodyEl.addEventListener('click', function(e){
     var back = e.target.closest('[data-plan-back]');
     if (back) { leavePlan(); return; }
+    var ps = e.target.closest('[data-plan-start]');
+    if (ps) { startPlanFromResult(); return; }
+    var pa = e.target.closest('[data-plan-archive]');
+    if (pa) { planSection.hidden = true; setView('home'); setTimeout(function(){ scrollToId('archive'); }, 60); return; }
     var rest = e.target.closest('[data-rest]');
     if (rest) { startRest(); return; }
     var vb = e.target.closest('[data-verdict]');
@@ -2034,7 +2333,7 @@
       for (var i=0;i<btns.length;i++) btns[i].setAttribute('aria-pressed', plan.verdicts[id] === btns[i].getAttribute('data-verdict') ? 'true' : 'false');
       var box = $('planVerdictBox');
       if (box) box.innerHTML = verdictHtml();
-      showToast(plan.verdicts[id] ? '‘' + VERDICT_KO[v] + '’로 기록했습니다.' : '판정을 지웠습니다.');
+      showToast(plan.verdicts[id] ? '‘' + VERDICT_KO[v] + '’로 적어뒀어요.' : '눌러둔 걸 지웠어요.');
       return;
     }
     var cp = e.target.closest('[data-copy]');
@@ -2047,12 +2346,10 @@
     if (sh) {
       var url = planUrl();
       if (navigator.share) {
-        navigator.share({title:'SCENTCHAJA — 매장 시향 플랜', text:'매장에서 이 순서로 맡아보기', url:url}).catch(function(){});
+        navigator.share({title:'SCENTCHAJA — 올리브영·백화점 시향 순서표', text:'매장에서 이 순서로 맡아보자', url:url}).catch(function(){});
       } else { copyText(url); }
       return;
     }
-    var tg = e.target.closest('[data-plan-toggle]');
-    if (tg) { togglePlan(tg.getAttribute('data-plan-toggle')); return; }
     var rm = e.target.closest('[data-plan-remove]');
     if (rm) { togglePlan(rm.getAttribute('data-plan-remove')); return; }
   });
@@ -2063,6 +2360,436 @@
     restTimerEl.addEventListener('click', function(e){ if (e.target === restTimerEl) closeRest(); });
     document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && !restTimerEl.hidden) closeRest(); });
   }
+
+  /* ============================================================
+     선물 모드 (GIFT MODE)
+     - ?gift=ask&r=..&b=..&n=..                    받는 사람 질문
+     - ?gift=result&r=..&b=..&n=..&m=..&w=..&o=..&t=..  보내는 사람 결과
+     - 링크에는 관계·예산·호칭·취향 답만 담김 (개인정보·향수 이름 없음)
+     ============================================================ */
+  var GIFT_REL = [{v:'friend', t:'친구'}, {v:'lover', t:'연인'}, {v:'family', t:'가족'}, {v:'colleague', t:'직장동료'}, {v:'other', t:'그 외'}];
+  var GIFT_BUDGETS = [{v:0, t:'상관없어요'}, {v:1, t:'5만 원 이하'}, {v:2, t:'5~10만 원'}, {v:3, t:'10~20만 원'}, {v:4, t:'20만 원 이상'}];
+  var GIFT_BUDGET_KO = {0:'예산 상관없이', 1:'5만 원 이하', 2:'5~10만 원', 3:'10~20만 원', 4:'20만 원 이상'};
+  var GIFT_MODE_KO = {friend:'친구', lover:'연인', family:'가족', colleague:'직장동료', other:'소중한 분'};
+  var GASK_STEPS = [
+    { key:'moods', num:'01', tag:'MOOD', title:'요즘 끌리는 분위기는 어떤 쪽인가요?', hint:'두 개까지 고를 수 있어요.', max:2, required:true,
+      options:[{v:'clean',t:'깨끗한'},{v:'warm',t:'따뜻한'},{v:'calm',t:'차분한'},{v:'fresh',t:'산뜻한'},{v:'intense',t:'강렬한'},{v:'romantic',t:'사랑스러운'}] },
+    { key:'weight', num:'02', tag:'WEIGHT', title:'어떤 무게의 향이 편해요?', hint:'하나만 골라주세요.', max:1, required:true,
+      options:[{v:'light',t:'가볍게'},{v:'balanced',t:'적당히 균형 있게'},{v:'heavy',t:'묵직하게'}] },
+    { key:'occ', num:'03', tag:'OCCASION', title:'주로 언제 쓰는 향을 좋아하나요?', hint:'두 개까지 고를 수 있어요.', max:2, required:true,
+      options:[{v:'daily',t:'매일'},{v:'work',t:'학교·직장'},{v:'date',t:'데이트'},{v:'special',t:'특별한 날'}] },
+    { key:'traits', num:'04', tag:'AVOID', title:'이런 느낌은 피하고 싶어요?', hint:'여러 개 골라도 되고, 없으면 그냥 넘어가도 돼요.', max:99, required:false,
+      options: TRAIT_ORDER.map(function(t){ return {v:t, t:TRAIT_LABEL[t]}; }) }
+  ];
+  var gift = { mode:'start', r:'friend', b:0, n:'', hasLink:false };
+  var gans = { step:0, moods:[], weight:null, occ:[], traits:[] };
+
+  function giftRelLabel(v){
+    for (var i=0;i<GIFT_REL.length;i++){ if (GIFT_REL[i].v === v) return GIFT_REL[i].t; }
+    return '친구';
+  }
+  function giftValidRel(v){
+    for (var i=0;i<GIFT_REL.length;i++){ if (GIFT_REL[i].v === v) return v; }
+    return 'friend';
+  }
+  function giftWhoNom(g){
+    var n = String(g.n || '').trim();
+    if (!n) return '소중한 분이';
+    return esc((/(님|씨)$/.test(n) ? n : n + '님') + '이');
+  }
+  function giftAskUrl(g){
+    var q = '?gift=ask&r=' + encodeURIComponent(g.r) + '&b=' + encodeURIComponent(g.b);
+    if (g.n) q += '&n=' + encodeURIComponent(g.n);
+    return planBaseUrl() + q;
+  }
+  function giftShareText(g){
+    var who = String(g.n || '').trim();
+    var url = giftAskUrl(g);
+    return (who ? who + '야, ' : '') + '요즘 향수 취향 테스트 유행이래! 30초만 해봐 — 링크 열어서 질문 4개만 답하면 돼. ' + url;
+  }
+  function giftParams(){
+    var o = {};
+    String(location.search || '').replace(/^\?/, '').split('&').forEach(function(kv){
+      if (!kv) return;
+      var i = kv.indexOf('=');
+      var k = i >= 0 ? kv.slice(0, i) : kv;
+      var v = i >= 0 ? kv.slice(i + 1) : '';
+      try { v = decodeURIComponent(v.replace(/\+/g, ' ')); } catch(e){}
+      o[k] = v;
+    });
+    return o;
+  }
+  function giftAnswersFromQuery(q){
+    function arr(s){ return String(s || '').split(/[.,]/).filter(Boolean); }
+    var moods = arr(q.m).filter(function(x){ return ['clean','warm','calm','fresh','intense','romantic'].indexOf(x) >= 0; }).slice(0, 2);
+    var weight = ['light','balanced','heavy'].indexOf(q.w) >= 0 ? q.w : null;
+    var occ = arr(q.o).filter(function(x){ return ['daily','work','date','special'].indexOf(x) >= 0; }).slice(0, 2);
+    var traits = arr(q.t).filter(function(x){ return TRAIT_ORDER.indexOf(x) >= 0; });
+    return { step:0, moods:moods, weight:weight, occ:occ, traits:traits };
+  }
+  function giftResultUrl(){
+    var q = '?gift=result&r=' + encodeURIComponent(gift.r) + '&b=' + encodeURIComponent(gift.b);
+    if (gift.n) q += '&n=' + encodeURIComponent(gift.n);
+    q += '&m=' + encodeURIComponent(gans.moods.join('.'));
+    q += '&w=' + encodeURIComponent(gans.weight || '');
+    q += '&o=' + encodeURIComponent(gans.occ.join('.'));
+    q += '&t=' + encodeURIComponent(gans.traits.join('.'));
+    return planBaseUrl() + q;
+  }
+  function giftSel(key){
+    if (key === 'weight') return gans.weight ? [gans.weight] : [];
+    return gans[key];
+  }
+
+  function showGiftView(){
+    currentView = 'gift';
+    viewFinder.hidden = true; viewHome.hidden = true; siteFoot.hidden = true;
+    planSection.hidden = true; giftView.hidden = false;
+    var btns = document.querySelectorAll('.nav__btn[data-view]');
+    for (var i=0;i<btns.length;i++) btns[i].setAttribute('aria-current', btns[i].getAttribute('data-view') === 'gift' ? 'page' : 'false');
+    document.title = 'SCENTCHAJA · 센차자 — 선물 모드';
+    updateBasketFab();
+    topScroll(false);
+  }
+
+  function updateGiftLinkTexts(){
+    var u = $('giftAskUrlText'), m = $('giftShareText');
+    if (u) u.textContent = giftAskUrl(gift);
+    if (m) m.textContent = giftShareText(gift);
+  }
+
+  function renderGiftStart(){
+    var relChips = GIFT_REL.map(function(x){
+      return '<button type="button" class="chip" data-gift-rel="' + x.v + '" aria-pressed="' + (gift.r === x.v ? 'true' : 'false') + '">' + x.t + '</button>';
+    }).join('');
+    var budChips = GIFT_BUDGETS.map(function(x){
+      return '<button type="button" class="chip" data-gift-budget="' + x.v + '" aria-pressed="' + (Number(gift.b) === x.v ? 'true' : 'false') + '">' + x.t + '</button>';
+    }).join('');
+    var html = '<div class="gift-head">'
+      + '<p class="eyebrow eyebrow--bar">GIFT MODE · 선물 모드</p>'
+      + '<h2 class="gift-title">향수 선물, 서프라이즈는 지키고<br /><em>취향만 먼저</em> 알아올까요?</h2>'
+      + '<p class="gift-sub">받는 분에게는 30초짜리 취향 질문만 보내요. 고른 취향이 돌아오면, 그 취향과 예산에 딱 맞는 향수 세 가지를 사진과 구매처까지 골라 드려요.</p>'
+      + '</div>'
+      + '<ol class="gift-steps">'
+      + '<li><b>01</b><span>받는 분 호칭과 관계, 예산을 골라요.</span></li>'
+      + '<li><b>02</b><span>만들어진 링크를 카톡으로 보내요. 받는 분은 질문 네 개에 답하고, 향수 이름은 끝까지 보지 않아요.</span></li>'
+      + '<li><b>03</b><span>받는 분이 돌려준 취향 링크를 열면, 선물하기 좋은 향수 세 가지가 사진과 구매처와 함께 떠요.</span></li>'
+      + '</ol>'
+      + '<div class="gift-form">'
+      + '<div class="gift-field"><label class="gift-field__k" for="giftName">받는 분 호칭 <span>· 선택</span></label>'
+      + '<input class="gift-input" id="giftName" type="text" maxlength="16" placeholder="예: 민지, 엄마, 우리 팀장님" value="' + esc(gift.n) + '" autocomplete="off" /></div>'
+      + '<div class="gift-field"><p class="gift-field__k">어떤 사이인가요?</p><div class="chips" role="group" aria-label="관계">' + relChips + '</div></div>'
+      + '<div class="gift-field"><p class="gift-field__k">예산은 어느 정도로 생각하나요?</p><div class="chips" role="group" aria-label="예산">' + budChips + '</div></div>'
+      + '<div><button type="button" class="btn-plan gift-make" data-gift-make="1"><span>선물 취향 링크 만들기</span><span aria-hidden="true">→</span></button></div>'
+      + '</div>';
+    if (gift.hasLink) {
+      html += '<div class="gift-linkbox">'
+        + '<p class="eyebrow">STEP 02 — 링크 보내기</p>'
+        + '<h3 class="gift-linkbox__t">이 링크를 받는 분에게 보내세요.</h3>'
+        + '<div class="url-box"><code id="giftAskUrlText">' + esc(giftAskUrl(gift)) + '</code></div>'
+        + '<div class="gift-msg"><p class="gift-msg__k">카톡에 붙여넣을 문구</p><p id="giftShareText">' + esc(giftShareText(gift)) + '</p></div>'
+        + '<div class="plan-tools">'
+        + '<button type="button" class="btn-plan" data-gift-copy="msg">카톡 문구까지 복사</button>'
+        + '<button type="button" class="btn-plan btn-plan--line" data-gift-copy="url">링크만 복사</button>'
+        + (navigator.share ? '<button type="button" class="btn-plan btn-plan--line" data-gift-share="1">카톡으로 보내기</button>' : '')
+        + '<button type="button" class="text-btn" data-gift-reset="1">설정 바꾸기</button>'
+        + '</div>'
+        + '<p class="say-note">받는 분이 질문을 마치면 ‘취향 전달 링크’를 보내줘요. 그 주소를 열면 여기서 선물 추천 세 가지를 볼 수 있어요. 링크에는 관계·예산·호칭과 고른 취향만 담기고, 향수 이름은 담기지 않아요.</p>'
+        + '</div>';
+    } else {
+      html += '<p class="say-note" style="margin-top:18px">링크에는 관계·예산·호칭만 담겨요. 이름·연락처 같은 개인정보는 받지 않아요.</p>';
+    }
+    giftBody.innerHTML = html;
+    updateBasketFab();
+  }
+
+  function renderGiftAsk(){
+    var s = GASK_STEPS[gans.step];
+    var who = giftWhoNom(gift);
+    var sel = giftSel(s.key);
+    var opts = s.options.map(function(o){
+      var on = sel.indexOf(o.v) >= 0;
+      return '<button type="button" class="opt' + (on ? ' selected' : '') + '" data-gkey="' + s.key + '" data-gval="' + o.v + '" aria-pressed="' + on + '">'
+        + '<span class="opt__main"><span class="opt__row"><span class="dot" aria-hidden="true">·</span><span class="opt__t">' + o.t + '</span></span></span>'
+        + '<span class="opt__arrow" aria-hidden="true">→</span></button>';
+    }).join('');
+    var pctW = Math.round(((gans.step + 1) / GASK_STEPS.length) * 100);
+    var html = '<div class="gask">'
+      + '<div class="gask__head">'
+      + '<p class="eyebrow eyebrow--bar">GIFT · 취향 질문 4개</p>'
+      + '<h2 class="gift-title">' + who + ' 어울리는 향수를 선물하려고 해요.</h2>'
+      + '<p class="gift-sub">추천 결과는 비밀로 보내지고, 취향 질문 4개만 답하면 돼요. 향수 이름은 끝까지 보이지 않아요.</p>'
+      + '</div>'
+      + '<div class="quiz" id="gaskQuiz">'
+      + '<div class="quiz__progress" aria-hidden="true"><span style="width:' + pctW + '%"></span></div>'
+      + '<div class="quiz__meta"><span>' + s.num + '</span><span>/ 04</span><span class="quiz__tag">' + s.tag + '</span></div>'
+      + '<div class="quiz__body">'
+      + '<h3 class="qtitle">' + s.title + '</h3>'
+      + '<p class="qhint">' + s.hint + '</p>'
+      + '<div class="opts" role="group" aria-label="' + s.title + '">' + opts + '</div>'
+      + '</div>'
+      + '<div class="step-nav">'
+      + '<button type="button" class="text-btn" data-gift-prev="1"' + (gans.step === 0 ? ' disabled' : '') + '>← 이전</button>'
+      + '<button type="button" class="text-btn" data-gift-next="1"' + (s.required && sel.length === 0 ? ' disabled' : '') + '>' + (gans.step === GASK_STEPS.length - 1 ? '취향 알려주기 →' : '다음 →') + '</button>'
+      + '</div>'
+      + '</div></div>';
+    giftBody.innerHTML = html;
+    updateBasketFab();
+  }
+
+  function toggleGiftOption(key, val){
+    var s = GASK_STEPS[gans.step];
+    if (key === 'weight') {
+      gans.weight = (gans.weight === val) ? null : val;
+    } else {
+      var arr = gans[key];
+      var i = arr.indexOf(val);
+      if (i >= 0) arr.splice(i, 1);
+      else { arr.push(val); if (arr.length > s.max) arr.shift(); }
+    }
+    renderGiftAsk();
+  }
+
+  function giftAskStepNext(){
+    var s = GASK_STEPS[gans.step];
+    if (s.required && giftSel(s.key).length === 0) return;
+    if (gans.step < GASK_STEPS.length - 1) {
+      gans.step++;
+      renderGiftAsk();
+      topScroll(true);
+    } else {
+      gift.mode = 'when';
+      renderGiftAskDone();
+      topScroll(true);
+    }
+  }
+
+  function renderGiftAskDone(){
+    var who = giftWhoNom(gift);
+    var chips = [];
+    gans.moods.forEach(function(m){ chips.push(MOOD_KO[m]); });
+    chips.push(WEIGHT_KO[gans.weight] || '무게');
+    gans.occ.forEach(function(o){ chips.push(OCC_KO[o]); });
+    if (gans.traits.length) gans.traits.forEach(function(t){ chips.push('피하고 싶은: ' + TRAIT_LABEL[t]); });
+    else chips.push('피하고 싶은 느낌: 따로 없음');
+    var url = giftResultUrl();
+    var html = '<div class="gask">'
+      + '<div class="gask__head">'
+      + '<p class="eyebrow eyebrow--bar">GIFT · 답변 완료</p>'
+      + '<h2 class="gift-title">취향을 다 알려줬어요.</h2>'
+      + '<p class="gift-sub">' + who + ' 어울리는 향수를 선물하려고 해요. 이제 아래 링크를 보내는 분에게 돌려주기만 하면 돼요. 향수 이름은 하나도 담기지 않았어요.</p>'
+      + '</div>'
+      + '<div class="gask__done">'
+      + '<p class="eyebrow">내가 고른 취향</p>'
+      + '<div class="gask__chips">' + chips.map(function(c){ return '<span>' + esc(c) + '</span>'; }).join('') + '</div>'
+      + '<div class="url-box"><code id="giftReturnUrl">' + esc(url) + '</code></div>'
+      + '<div class="plan-tools">'
+      + '<button type="button" class="btn-plan" data-gift-return-copy="1">취향 전달 링크 복사하기</button>'
+      + (navigator.share ? '<button type="button" class="btn-plan btn-plan--line" data-gift-return-share="1">카톡으로 보내기</button>' : '')
+      + '</div>'
+      + '<p class="say-note">보내는 분이 이 링크를 열면, 어울리는 향수 세 가지를 골라 볼 수 있어요.</p>'
+      + '</div></div>';
+    giftBody.innerHTML = html;
+    updateBasketFab();
+  }
+
+  function giftRecommend(g){
+    var list = PERFUMES.map(function(p){
+      var s = 0;
+      var mh = p.moods.filter(function(m){ return g.moods.indexOf(m) >= 0; }).length;
+      s += mh * 30;
+      if (g.moods.length === 2 && mh === 2) s += 14;
+      if (mh === 0) s -= 26;
+      if (g.weight) {
+        var wd = Math.abs(W_IX[p.weight] - W_IX[g.weight]);
+        s += wd === 0 ? 40 : (wd === 1 ? 14 : -34);
+      }
+      var oh = p.occ.filter(function(o){ return g.occ.indexOf(o) >= 0; }).length;
+      s += oh * 20;
+      if (oh === 0) s -= 10;
+      if (g.budget) {
+        var bd = Math.abs(p.budget - g.budget);
+        s += bd === 0 ? 48 : (bd === 1 ? 16 : -30);
+      }
+      var bad = 0;
+      if (p.traits.some(function(t){ return g.traits.indexOf(t) >= 0; })) { bad++; s -= 300; }
+      return { p:p, score:s, bad:bad };
+    });
+    list.sort(function(a, b){
+      if (b.score !== a.score) return b.score - a.score;
+      return (b.p.overallScore || 0) - (a.p.overallScore || 0);
+    });
+    var ok = list.filter(function(x){ return x.bad === 0; });
+    return (ok.length >= 3 ? ok : list).slice(0, 3);
+  }
+
+  function giftWhy(x, g){
+    var p = x.p;
+    var hitMoods = p.moods.filter(function(m){ return g.moods.indexOf(m) >= 0; }).map(function(m){ return MOOD_KO[m]; });
+    var moodTxt = (hitMoods.length ? hitMoods : g.moods.map(function(m){ return MOOD_KO[m]; })).join('·');
+    var wTxt = WEIGHT_SENT[g.weight] || '잘 어울리는';
+    var occHit = p.occ.filter(function(o){ return g.occ.indexOf(o) >= 0; }).map(function(o){ return OCC_KO[o]; })[0] || OCC_KO[g.occ[0]] || '';
+    return '‘' + moodTxt + '’ 결에 ' + wTxt + ' 무게, 그리고 ‘' + occHit + '’ 순간이 잘 맞아요. ' + (p.feeling || '');
+  }
+
+  function renderGiftBad(){
+    giftBody.innerHTML = '<div class="gask"><div class="gask__head">'
+      + '<p class="eyebrow eyebrow--bar">GIFT RESULT</p>'
+      + '<h2 class="gift-title">받은 링크가 조금 불완전해요.</h2>'
+      + '<p class="gift-sub">카톡에서 링크가 잘리면 이렇게 될 수 있어요. 받는 분에게 ‘취향 전달 링크’를 다시 보내달라고 하거나, 직접 선물 링크를 만들어 보세요.</p>'
+      + '<div class="plan-tools" style="margin-top:18px"><button type="button" class="btn-plan" data-gift-new="1">선물 링크 만들기 →</button></div>'
+      + '</div></div>';
+    updateBasketFab();
+  }
+
+  function renderGiftResult(){
+    var rel = giftRelLabel(gift.r);
+    var who = gift.n ? esc(gift.n) : rel;
+    var picks = giftRecommend(gans);
+    var moodTxt = gans.moods.map(function(m){ return MOOD_KO[m]; }).join(' · ') || '—';
+    var occTxt = gans.occ.map(function(o){ return OCC_KO[o]; }).join(' · ') || '—';
+    var traitTxt = gans.traits.length ? gans.traits.map(function(t){ return TRAIT_LABEL[t]; }).join(' · ') : '따로 없음';
+    var cards = picks.map(function(x, i){
+      var p = x.p;
+      var buys = [], seen = {};
+      (p.buyLinks || []).forEach(function(b){ if (!b.url || seen[b.url]) return; seen[b.url] = 1; buys.push(b); });
+      var buyHtml = buys.slice(0, 3).map(function(b){
+        return '<a href="' + esc(b.url) + '" target="_blank" rel="noopener noreferrer sponsored">' + esc(b.label) + ' <small>↗</small></a>';
+      }).join('');
+      return '<li class="gcard">'
+        + '<figure class="bottle">' + bottleMedia(p, i > 0) + '</figure>'
+        + '<div>'
+        + '<div><span class="gcard__no">0' + (i + 1) + '</span>' + (i === 0 ? '<span class="gcard__tag">가장 잘 맞을 향</span>' : '') + '</div>'
+        + '<p class="alias" style="margin-top:10px">' + esc(p.alias) + '</p>'
+        + '<p class="pbrand">' + esc(p.brand) + ' · ' + esc(p.concentration || '') + '</p>'
+        + '<h3 class="gcard__name">' + esc(p.name) + '</h3>'
+        + '<p class="pname--ko">' + esc(p.nameKo) + '</p>'
+        + '<div class="badges">' + badgeHtml(p) + '</div>'
+        + '<p class="gcard__why"><b>왜 이 향인지</b>' + esc(giftWhy(x, gans)) + '</p>'
+        + '<p class="gcard__caution">조심할 점 — ' + esc((p.cautions || [])[0] || '아직 눈에 띄는 주의점은 없어요.') + '</p>'
+        + '<p class="pitem__price">' + esc(p.price || '') + ' · ' + esc(longevityShort(p.longevity)) + ' · 확산 ' + esc(sillageHead(p.sillage)) + '</p>'
+        + '<div class="gcard__buys">' + (buyHtml || '<span class="gcard__caution">확인된 구매처가 아직 없어요.</span>') + '<button type="button" class="gcard__more" data-detail="' + esc(p.id) + '">자세히 보기 →</button></div>'
+        + '</div></li>';
+    }).join('');
+    var html = '<div class="gres">'
+      + '<div class="gres-head">'
+      + '<p class="eyebrow eyebrow--bar">GIFT RESULT · 받은 취향</p>'
+      + '<h2 class="gift-title">' + who + '에게 건넬 향수 세 가지</h2>'
+      + '<p class="gift-sub">받는 분이 골라 보낸 취향과 예산에 맞춰 고른 향이에요. 향수 이름은 받는 분에게 보이지 않았어요.</p>'
+      + '<div class="gres-taste">'
+      + '<p><b>끌리는 분위기</b>' + esc(moodTxt) + '</p>'
+      + '<p><b>편한 무게</b>' + esc(WEIGHT_KO[gans.weight] || '—') + '</p>'
+      + '<p><b>쓰는 순간</b>' + esc(occTxt) + '</p>'
+      + '<p><b>예산</b>' + esc(GIFT_BUDGET_KO[Number(gift.b)] || GIFT_BUDGET_KO[0]) + '</p>'
+      + '<p><b>피하고 싶은 느낌</b>' + esc(traitTxt) + '</p>'
+      + '</div></div>'
+      + '<ol class="gres-list">' + cards + '</ol>'
+      + '<section class="gres-avoid">'
+      + '<p class="list-title list-title--warn">이 향은 피하세요</p>'
+      + '<p>' + (gans.traits.length ? '받는 분이 ‘' + esc(traitTxt) + '’ 같은 느낌을 피하고 싶다고 해서, 그런 향은 후보에서 빼뒀어요.' : '받는 분이 따로 피하고 싶은 느낌은 없다고 했어요. 대신 각 향의 조심할 점을 함께 적어두었어요.') + '</p>'
+      + '</section>'
+      + '<div class="gres-foot">'
+      + '<div class="plan-tools">'
+      + '<button type="button" class="btn-plan" data-gift-new="1">나도 선물 링크 만들기 →</button>'
+      + '<button type="button" class="btn-plan btn-plan--line" data-view="finder">내 향수 찾기 →</button>'
+      + '</div>'
+      + '<p class="gres-foot__note">선물 참고 — 포장·교환·환불 안내는 구매처마다 달라요. 주문 전에 받는 분 주소와 연락처를 한 번 더 확인해 주세요. 일부 구매 링크는 제휴 마케팅으로 수수료를 받을 수 있으며, 추천 순서에는 영향을 주지 않아요. 향수 설명은 2026-12-17 확인 자료 기준이고 사람과 피부에 따라 느낌이 달라요.</p>'
+      + '</div></div>';
+    giftBody.innerHTML = html;
+    updateBasketFab();
+  }
+
+  function applyUrlGift(){
+    var q = giftParams();
+    if (q.gift === 'ask') {
+      gift.r = giftValidRel(q.r);
+      var b = parseInt(q.b, 10);
+      gift.b = (b >= 0 && b <= 4) ? b : 0;
+      gift.n = String(q.n || '').slice(0, 16);
+      gift.mode = 'ask';
+      gans = { step:0, moods:[], weight:null, occ:[], traits:[] };
+      showGiftView();
+      renderGiftAsk();
+      return true;
+    }
+    if (q.gift === 'result') {
+      gift.r = giftValidRel(q.r);
+      var rb = parseInt(q.b, 10);
+      gift.b = (rb >= 0 && rb <= 4) ? rb : 0;
+      gift.n = String(q.n || '').slice(0, 16);
+      var a = giftAnswersFromQuery(q);
+      if (!a.weight || !a.moods.length || !a.occ.length) {
+        gift.mode = 'bad';
+        showGiftView();
+        renderGiftBad();
+        return true;
+      }
+      gans = a;
+      gift.mode = 'result';
+      showGiftView();
+      renderGiftResult();
+      return true;
+    }
+    if (q.gift === 'start') {
+      gift.mode = 'start'; gift.hasLink = false;
+      showGiftView();
+      renderGiftStart();
+      return true;
+    }
+    return false;
+  }
+
+  giftBody.addEventListener('click', function(e){
+    var det = e.target.closest('[data-detail]');
+    if (det) { openDetail(det.getAttribute('data-detail')); return; }
+    var rel = e.target.closest('[data-gift-rel]');
+    if (rel) { gift.r = rel.getAttribute('data-gift-rel'); gift.hasLink = false; renderGiftStart(); return; }
+    var bud = e.target.closest('[data-gift-budget]');
+    if (bud) { gift.b = Number(bud.getAttribute('data-gift-budget')); gift.hasLink = false; renderGiftStart(); return; }
+    if (e.target.closest('[data-gift-make]')) {
+      var nm = $('giftName');
+      if (nm) gift.n = String(nm.value || '').slice(0, 16);
+      gift.hasLink = true;
+      renderGiftStart();
+      setTimeout(function(){ scrollToId('giftAskUrlText'); }, 60);
+      return;
+    }
+    if (e.target.closest('[data-gift-reset]')) { gift.hasLink = false; renderGiftStart(); return; }
+    var gc = e.target.closest('[data-gift-copy]');
+    if (gc) {
+      if (gc.getAttribute('data-gift-copy') === 'msg') copyText(giftShareText(gift));
+      else copyText(giftAskUrl(gift));
+      return;
+    }
+    var gs = e.target.closest('[data-gift-share]');
+    if (gs) {
+      var su = giftAskUrl(gift);
+      if (navigator.share) navigator.share({title:'SCENTCHAJA — 향수 취향 테스트', text:giftShareText(gift), url:su}).catch(function(){});
+      else copyText(giftShareText(gift));
+      return;
+    }
+    var opt = e.target.closest('[data-gopt]');
+    if (opt) { toggleGiftOption(opt.getAttribute('data-gkey'), opt.getAttribute('data-gval')); return; }
+    var opt2 = e.target.closest('.opt[data-gkey]');
+    if (opt2) { toggleGiftOption(opt2.getAttribute('data-gkey'), opt2.getAttribute('data-gval')); return; }
+    if (e.target.closest('[data-gift-prev]')) { if (gans.step > 0) { gans.step--; renderGiftAsk(); topScroll(true); } return; }
+    if (e.target.closest('[data-gift-next]')) { giftAskStepNext(); return; }
+    if (e.target.closest('[data-gift-return-copy]')) { copyText(giftResultUrl()); return; }
+    var rs = e.target.closest('[data-gift-return-share]');
+    if (rs) {
+      var ru = giftResultUrl();
+      if (navigator.share) navigator.share({title:'SCENTCHAJA — 내 향수 취향', text:'내 향수 취향 보내줄게', url:ru}).catch(function(){});
+      else copyText(ru);
+      return;
+    }
+    if (e.target.closest('[data-gift-new]')) { setView('gift'); return; }
+  });
+  giftBody.addEventListener('input', function(e){
+    if (e.target && e.target.id === 'giftName') {
+      gift.n = String(e.target.value || '').slice(0, 16);
+      if (gift.hasLink) updateGiftLinkTexts();
+    }
+  });
 
   /* ---------------- 저널 ---------------- */
   document.querySelectorAll('.journal__row').forEach(function(btn){
@@ -2092,16 +2819,19 @@
       return (p.brand + ' ' + p.name + ' ' + p.nameKo + ' ' + (p.alias || '')).toLowerCase().indexOf(q) >= 0;
     });
     grid.innerHTML = list.map(function(p){
-      return '<button type="button" class="acard" data-archive-detail="' + esc(p.id) + '">'
+      return '<div class="acard">'
+        + '<button type="button" class="acard__open" data-archive-detail="' + esc(p.id) + '">'
         + '<span class="bottle" style="display:flex">' + bottleMedia(p, true) + '</span>'
         + '<span class="acard__brand">' + esc(p.brand) + '</span>'
         + '<span class="acard__name">' + esc(p.name) + '</span>'
         + '<span class="acard__meta">' + (p.overallScore ? '<b>' + p.overallScore.toFixed(2) + '</b> / 5.0' : '평점 미확인') + ' · ' + esc(p.price || '') + '</span>'
-        + '</button>';
+        + '</button>'
+        + '<button type="button" class="basket-btn basket-btn--sm" data-plan-toggle="' + esc(p.id) + '" aria-pressed="' + (inPlan(p.id) ? 'true' : 'false') + '">' + planToggleLabel(p.id) + '</button>'
+        + '</div>';
     }).join('');
     $('archiveCount').textContent = list.length + ' BOTTLES' + (q ? ' · SEARCH “' + filter + '”' : '');
     if (!list.length) {
-      grid.innerHTML = '<p class="archive-sub" style="grid-column:1/-1;padding:40px 0">해당하는 향수가 없습니다. 브랜드 이름이나 영문 향수명으로 다시 찾아보세요.</p>';
+      grid.innerHTML = '<p class="archive-sub" style="grid-column:1/-1;padding:40px 0">해당하는 향수가 없어요. 브랜드 이름이나 영문 향수명으로 다시 찾아보세요.</p>';
     }
   }
 
@@ -2127,6 +2857,12 @@
 
   /* ---------------- 내비 / 뷰 ---------------- */
   document.addEventListener('click', function(e){
+    var fab = e.target.closest('#basketFab');
+    if (fab) { openBasket(); return; }
+    var bopen = e.target.closest('[data-basket-open]');
+    if (bopen) { openBasket(); return; }
+    var pt = e.target.closest('[data-plan-toggle]');
+    if (pt) { togglePlan(pt.getAttribute('data-plan-toggle')); return; }
     var lg = e.target.closest('[data-legal]');
     if (lg && !modalBody.contains(lg)) { openLegal(lg.dataset.legal); return; }
     var v = e.target.closest('[data-view]');
@@ -2150,6 +2886,9 @@
     READY = true;
     plan.ids = plan.ids.filter(function(id){ return !!byId(id); });
     renderArchive('');
+    syncPlanButtons();
+    updateBasketFab();
+    if (applyUrlGift()) return;
     applyUrlPlan();
   }
 
@@ -2158,7 +2897,7 @@
     .then(boot)
     .catch(function(err){
       quizErr.hidden = false;
-      quizErr.textContent = '향수 데이터를 불러오지 못했습니다. 새로고침해 주세요. (' + err.message + ')';
+      quizErr.textContent = '향수 정보를 불러오지 못했어요. 새로고침해 주세요. (' + err.message + ')';
     });
 
   /* ---------------- 시작 뷰 ---------------- */
@@ -2166,12 +2905,14 @@
     var h = (location.hash || '').replace('#','');
     if (h === 'home') setView('home');
     else if (h === 'archive') setView('home', {scroll:'archive'});
+    else if (h === 'gift') setView('gift');
     else setView('finder');
   });
 
   var hash = (location.hash || '').replace('#','');
   if (hash === 'home') setView('home');
   else if (hash === 'archive') setView('home', {scroll:'archive'});
+  else if (hash === 'gift') setView('gift');
   else { currentView = 'finder'; showIntro(); }
 
   renderStep();
