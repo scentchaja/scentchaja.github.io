@@ -2593,6 +2593,26 @@
     updateBasketFab();
   }
 
+  function giftPriceFloor(p){
+    var txt = (p.priceLines || []).join(' ');
+    var m = txt.match(/\d[\d,]{3,}\s*원/g);
+    if (!m) return null;
+    var min = null;
+    m.forEach(function(x){
+      var n = parseInt(x.replace(/[^\d]/g, ''), 10);
+      if (n >= 10000 && (min === null || n < min)) min = n;
+    });
+    return min;
+  }
+  function giftInBudget(p, b){
+    if (!b) return true;
+    var floor = giftPriceFloor(p);
+    if (floor === null) return p.budget === b;
+    if (b === 1) return floor <= 50000;
+    if (b === 2) return floor > 50000 && floor <= 100000;
+    if (b === 3) return floor > 100000 && floor <= 200000;
+    return floor > 200000;
+  }
   function giftRecommend(g){
     var list = PERFUMES.map(function(p){
       var s = 0;
@@ -2620,8 +2640,9 @@
       return (b.p.overallScore || 0) - (a.p.overallScore || 0);
     });
     var ok = list.filter(function(x){ return x.bad === 0; });
+    var strict = g.budget ? ok.filter(function(x){ return giftInBudget(x.p, g.budget); }) : ok;
     var exact = g.budget ? ok.filter(function(x){ return x.p.budget === g.budget; }) : ok;
-    var pool = exact.length >= 3 ? exact : (ok.length >= 3 ? ok : list);
+    var pool = strict.length >= 3 ? strict : (exact.length >= 3 ? exact : (ok.length >= 3 ? ok : list));
     return pool.slice(0, 3);
   }
 
@@ -2695,7 +2716,7 @@
       + '<button type="button" class="btn-plan" data-gift-new="1">나도 선물 링크 만들기 →</button>'
       + '<button type="button" class="btn-plan btn-plan--line" data-view="finder">내 향수 찾기 →</button>'
       + '</div>'
-      + '<p class="gres-foot__note">선물 참고 — 포장·교환·환불 안내는 구매처마다 달라요. 주문 전에 받는 분 주소와 연락처를 한 번 더 확인해 주세요. 일부 구매 링크는 제휴 마케팅으로 수수료를 받을 수 있으며, 추천 순서에는 영향을 주지 않아요. 향수 설명은 2026-12-17 확인 자료 기준이고 사람과 피부에 따라 느낌이 달라요.</p>'
+      + '<p class="gres-foot__note">선물 참고 — 가격은 2026-12-17에 확인된 최저가 기준이라 판매처와 시점에 따라 달라질 수 있어요. 포장·교환·환불 안내는 구매처마다 다르니 주문 전에 받는 분 주소와 연락처를 한 번 더 확인해 주세요. 일부 구매 링크는 제휴 마케팅으로 수수료를 받을 수 있으며, 추천 순서에는 영향을 주지 않아요. 향수 설명은 사람과 피부에 따라 느낌이 달라요.</p>'
       + '</div></div>';
     giftBody.innerHTML = html;
     updateBasketFab();
