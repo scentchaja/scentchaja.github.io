@@ -4,9 +4,9 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <title>SCENTCHAJA · 센차자 — 나의 향수 찾기</title>
-<meta name="description" content="SCENTCHAJA(센차자) — 향수 이름은 몰라도 돼요. 여섯 가지 질문으로 112가지 향 중 나에게 맞는 향을 찾아드려요. 확인된 평점·지속력·호불호까지." />
+<meta name="description" content="SCENTCHAJA(센차자) — 향수 이름은 몰라도 돼요. 여섯 가지 질문으로 수록된 향 중 나에게 맞는 향을 찾아드려요. 확인된 평점·지속력·호불호까지." />
 <meta property="og:title" content="SCENTCHAJA · 센차자 — 나의 향수 찾기" />
-<meta property="og:description" content="향수 이름 없이, 분위기로 향을 찾는 30초. 112종의 기록에서 나의 향수를 찾아보세요." />
+<meta property="og:description" content="향수 이름 없이, 분위기로 향을 찾는 30초. 향 아카이브에서 나의 향수를 찾아보세요." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://scentchaja.github.io/" />
 <meta property="og:image" content="https://scentchaja.github.io/assets/hero.jpg" />
@@ -259,9 +259,12 @@
   .acard{display:flex; flex-direction:column; border-top:1px solid var(--line); padding-top:12px; cursor:default; text-align:left;}
   .acard__open{display:flex; flex-direction:column; width:100%; text-align:left;}
   .acard .bottle{aspect-ratio:3/4; border:0; background:#FAF8F5; padding:clamp(12px,1.6vw,18px);}
-  .acard__brand{font-size:9.5px; letter-spacing:2px; color:var(--muted); text-transform:uppercase; margin-top:12px;}
-  .acard__name{font-size:13px; font-weight:400; margin-top:4px; line-height:1.4; word-break:break-word;}
-  .acard__meta{display:flex; align-items:baseline; gap:6px; margin-top:6px; font-size:11px; color:var(--muted);}
+  .acard__brand{display:flex; align-items:baseline; gap:5px; font-size:11px; font-weight:600; letter-spacing:-.01em; color:var(--muted); margin-top:11px; white-space:nowrap; overflow:hidden;}
+  .acard__brand-ko{flex:none; color:#6f685e; font-weight:700;}
+  .acard__brand-en{flex:0 1 auto; min-width:0; font-size:8.5px; font-weight:600; letter-spacing:1.1px; color:var(--muted); text-transform:uppercase; overflow:hidden; text-overflow:ellipsis;}
+  .acard__name{font-size:13.5px; font-weight:600; margin-top:4px; line-height:1.42; min-height:calc(1.42em * 2); letter-spacing:-.015em; color:#1a1714; word-break:keep-all; overflow-wrap:anywhere; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;}
+  .acard__name-en{font-size:10px; letter-spacing:.07em; color:var(--muted); margin-top:3px; line-height:1.35; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
+  .acard__meta{display:flex; align-items:baseline; gap:6px; margin-top:5px; font-size:11px; color:var(--muted);}
   .acard__meta b{color:#000; font-weight:400;}
   .acard:hover .acard__name{border-bottom:1px solid #000;}
   .archive-count{margin-top:16px; font-size:11px; letter-spacing:2px; color:var(--muted); text-transform:uppercase;}
@@ -1058,8 +1061,10 @@
   .acard{border:1px solid var(--line-soft); border-top:1px solid var(--line-soft); padding:8px 8px 10px; border-radius:18px; background:#fff; box-shadow:var(--shadow-sm); transition:transform .2s ease, box-shadow .2s ease, border-color .2s ease;}
   .acard:hover{transform:translateY(-4px); box-shadow:var(--shadow-md); border-color:#E4D6C6;}
   .acard .bottle{border-radius:12px; background:#FAF7F1; padding:clamp(8px,1.2vw,14px);}
-  .acard__brand{padding:0 2px; font-weight:600; letter-spacing:1.4px; color:#8a8278;}
-  .acard__name{padding:0 2px; font-weight:600;}
+  .acard__brand{padding:0 2px; letter-spacing:-.01em; color:#8a8278;}
+  .acard__brand-ko{color:#6f685e;}
+  .acard__name{padding:0 2px; font-weight:700; color:#1a1714;}
+  .acard__name-en{padding:0 2px;}
   .acard__meta{padding:0 2px;}
   .acard__meta b{color:var(--accent-deep); font-weight:700;}
   .acard:hover .acard__name{border-bottom:0; text-decoration:underline; text-decoration-color:var(--accent); text-decoration-thickness:2px; text-underline-offset:3px;}
@@ -1209,6 +1214,11 @@
     .archive-grid{gap:10px;}
     .acard{padding:6px 6px 8px; border-radius:14px;}
     .acard .bottle{padding:8px;}
+    .acard__brand{font-size:10.5px; margin-top:8px; gap:4px;}
+    .acard__brand-en{font-size:8px; letter-spacing:.8px;}
+    .acard__name{font-size:12.5px; line-height:1.4; min-height:calc(1.4em * 2); margin-top:3px;}
+    .acard__name-en{font-size:9.5px; letter-spacing:.04em; margin-top:2px;}
+    .acard__meta{font-size:10.5px; gap:4px; margin-top:5px;}
     .home-hero__media{border-radius:20px;}
     .fintro__title{letter-spacing:-.045em;}
   }
@@ -1236,16 +1246,16 @@
     <div class="fintro__grid">
       <figure class="fintro__media">
         <img src="assets/hero.jpg" alt="밝은 스톤과 리넨 위에 놓인 투명한 향수 보틀 — SCENTCHAJA" fetchpriority="high" />
-        <span class="fintro__badge">112가지 향 · 실물 보틀 사진</span>
+        <span class="fintro__badge"><span data-perfume-count>112</span>가지 향 · 실물 보틀 사진</span>
       </figure>
       <div class="fintro__copy">
-        <p class="eyebrow">SCENTCHAJA · SCENT ARCHIVE · 112</p>
+        <p class="eyebrow">SCENTCHAJA · SCENT ARCHIVE · <span data-perfume-count>112</span></p>
         <h1 class="fintro__title">나의 향수 찾기<span class="tdot">.</span></h1>
         <p class="fintro__lede">향수 이름은 몰라도 돼요.</p>
         <button type="button" class="btn-start" id="startBtn">
           <span>시작하기</span><span class="arw" aria-hidden="true">→</span>
         </button>
-        <p class="fintro__note">30초 · 여섯 가지 질문 · 112가지 향</p>
+        <p class="fintro__note">30초 · 여섯 가지 질문 · <span data-perfume-count>112</span>가지 향</p>
         <div class="fintro__gift">
           <div>
             <p class="fintro__gift-k">GIFT MODE · 선물 모드</p>
@@ -1311,7 +1321,7 @@
           <p class="home-origin__lead">영어의 <em>scent</em>(향)와 한국어의 <em>찾아</em>가 만나 만들어진 이름입니다.</p>
           <p class="home-body">어려운 향수 용어나 브랜드 이름표가 아니라, 지금 당신이 끌리는 공기와 장면에서 당신다운 향을 찾아준다는 뜻이에요.</p>
         </div>
-        <p class="home-body" style="margin-top:20px">112종의 실제 보틀 사진과 확인된 평점·지속력·호불호를 함께 모았어요. 마지막 선택은 언제나 당신의 피부 위에서 결정됩니다.</p>
+        <p class="home-body" style="margin-top:20px">유명한 향수부터 데일리로 가볍게 쓰는 향까지, 실제 보틀 사진이랑 솔직한 평점·지속력·호불호만 모았어요. 광고 말고, 내 피부에 닿았을 때 기분 좋은 한 병을 찾아보세요.</p>
         <div class="home-cta">
           <button type="button" class="btn-line" data-view="finder">나의 향수 찾기 →</button>
           <button type="button" class="btn-line" data-view="gift">선물 고르기 · 선물 모드 →</button>
@@ -1324,21 +1334,21 @@
     </div>
   </section>
 
-  <section class="archive" id="archive" aria-label="112종 아카이브">
+  <section class="archive" id="archive" aria-label="향수 아카이브">
     <div class="wrap">
       <div class="archive-head">
         <div>
           <p class="eyebrow">THE ARCHIVE</p>
-          <h2 class="archive-title">112 SCENTS</h2>
-          <p class="archive-sub">실물 보틀 사진과 확인된 평점·지속력·호불호를 정리한 아카이브.</p>
+          <h2 class="archive-title"><span data-perfume-count>112</span> SCENTS</h2>
+          <p class="archive-sub">실물 보틀 사진과 확인된 평점·지속력·호불호를 정리한 아카이브. 한글·영문 이름 모두 검색돼요.</p>
         </div>
         <label class="archive-search">
           <span>SEARCH</span>
-          <input type="search" id="archiveSearch" placeholder="브랜드 · 향수 이름으로 찾기" aria-label="아카이브 검색" />
+          <input type="search" id="archiveSearch" placeholder="브랜드 · 향수명 검색 (한글·영문)" aria-label="아카이브 검색" />
         </label>
       </div>
       <div class="archive-grid" id="archiveGrid"></div>
-      <p class="archive-count" id="archiveCount">112 BOTTLES</p>
+      <p class="archive-count" id="archiveCount"><span data-perfume-count>112</span> BOTTLES</p>
     </div>
   </section>
 
@@ -1364,7 +1374,7 @@
         <li>
           <button type="button" class="journal__row" data-article="2">
             <span class="jnum">03</span>
-            <span class="jmeta"><span class="jdate">2026.12.17</span><span class="jtitle">112종의 기록을 읽는 법 — 평점보다 먼저 볼 것</span></span>
+            <span class="jmeta"><span class="jdate">2026.12.17</span><span class="jtitle">아카이브 기록을 읽는 법 — 평점보다 먼저 볼 것</span></span>
             <span class="jarrow" aria-hidden="true">→</span>
           </button>
         </li>
@@ -1379,7 +1389,7 @@
     <p class="foot__brand">SCENTCHAJA</p>
     <p class="foot__tag">정보는 줄이고, 느낌은 더합니다.</p>
     <div class="foot__mid">
-      <span>센차자 · 나의 향수 찾기 · 112 SCENTS</span>
+      <span>센차자 · 나의 향수 찾기 · <span data-perfume-count>112</span> SCENTS</span>
       <nav aria-label="푸터 메뉴">
         <button type="button" data-view="finder">나의 향수 찾기</button>
         <button type="button" data-view="home" data-scroll="archive">아카이브</button>
@@ -1558,13 +1568,13 @@
       num:'02', date:'2026.12.17', title:'흔한 향을 피한다는 것 — 좋은 향과 다른 향의 차이',
       body:[
         '좋은 향은 많지만, 나만의 향은 적습니다. 길을 걷다 세 번쯤 스치고 지나가는 향은 분명 호감을 얻었지만, 동시에 누군가의 이름이 되지 못한 향이기도 합니다.',
-        'SCENTCHAJA의 마지막 질문은 그래서 ‘피하고 싶은 느낌’을 묻습니다. 머리 아픈 강한 향, 길에서 너무 흔한 향, 지나치게 무겁고 답답한 향 — 이 세 가지를 고르면, 해당되는 향은 112종의 후보에서 조용히 빠집니다.',
+        'SCENTCHAJA의 마지막 질문은 그래서 ‘피하고 싶은 느낌’을 묻습니다. 머리 아픈 강한 향, 길에서 너무 흔한 향, 지나치게 무겁고 답답한 향 — 이 세 가지를 고르면, 해당되는 향은 전체 후보에서 조용히 빠집니다.',
         '결과 화면에서는 마음에 들지 않은 향의 ‘자세히 보기’에서 <b>이 향은 내 취향 아님</b>을 누를 수 있습니다. 그 향의 기피 특성이 오답 노트에 쌓이고, 다시 추천이 시작됩니다.',
         '필터는 부정이 아니라 선택의 폭을 좁히는 일입니다. 무엇을 원하지 않는지 알면, 남은 향이 훨씬 선명해집니다.'
       ]
     },
     {
-      num:'03', date:'2026.12.17', title:'112종의 기록을 읽는 법 — 평점보다 먼저 볼 것',
+      num:'03', date:'2026.12.17', title:'아카이브 기록을 읽는 법 — 평점보다 먼저 볼 것',
       body:[
         '이 아카이브의 순위는 평점이 아니라 취향 적합도로 정합니다. 평점이 높은 향이 당신에게 맞는 향이라는 보장은 없기 때문입니다. 평점은 구매를 참고하는 지표로만 함께 표시합니다.',
         '평점은 확인된 출처만 적습니다. 프래그런티카·파르푸모 같은 해외 커뮤니티와 네이버 쇼핑·무신사·글로우픽 같은 국내 판매처의 별점을 모아 단순 평균을 내고, 출처와 건수를 함께 보여줍니다. 확인하지 못한 판매처는 표에 넣지 않습니다.',
@@ -1590,7 +1600,7 @@
       num:'TERMS OF USE', title:'이용약관',
       blocks:[
         { h:'제1조 목적', p:['이 약관은 SCENTCHAJA(이하 “사이트”)가 제공하는 향수 추천 및 향수 정보 열람 서비스의 이용 조건과 절차를 정합니다.'] },
-        { h:'제2조 서비스의 내용', p:['사이트는 여섯 가지 질문을 바탕으로 112종의 향수 중 참고 후보를 제시하고, 확인된 출처의 평점·지속력·호불호 정보를 함께 보여줍니다. 향수 추천 결과는 취향 참고용 정보이며, 구매를 대신하거나 보증하지 않습니다.'] },
+        { h:'제2조 서비스의 내용', p:['사이트는 여섯 가지 질문을 바탕으로 수록된 향수 중 참고 후보를 제시하고, 확인된 출처의 평점·지속력·호불호 정보를 함께 보여줍니다. 향수 추천 결과는 취향 참고용 정보이며, 구매를 대신하거나 보증하지 않습니다.'] },
         { h:'제3조 이용자의 의무', p:['이용자는 사이트의 콘텐츠를 무단으로 복제·배포·판매하거나, 자동화된 방식으로 대량 수집(크롤링)하여 재판매·재게시해서는 안 됩니다.','외부 구매처에서의 거래는 해당 판매처의 약관이 적용됩니다.'] },
         { h:'제4조 지식재산권', p:['사이트가 직접 작성한 큐레이션 문구, 질문 설계, 화면 구성에 대한 권리는 사이트 운영자에게 있습니다. 각 브랜드명·제품명·제품 이미지에 대한 권리는 해당 권리자에게 있습니다.'] },
         { h:'제5조 정보의 정확성과 책임의 한계', p:['사이트는 정보의 정확성을 위해 확인된 출처만 표기하지만, 가격·재고·평점·리뷰는 판매처와 시점에 따라 달라질 수 있으며 그 완전성이나 최신성을 보증하지 않습니다.','사이트는 이용자가 외부 판매처에서 진행한 거래, 향수 사용 후 발생한 피부 반응 등에 대해 책임을 지지 않습니다.'] },
@@ -1682,7 +1692,7 @@
       btns[i].setAttribute('aria-current', btns[i].getAttribute('data-view') === name ? 'page' : 'false');
     }
     document.title = name === 'home'
-      ? 'SCENTCHAJA · 센차자 — 112 SCENTS 아카이브'
+      ? 'SCENTCHAJA · 센차자 — ' + (PERFUMES.length ? PERFUMES.length + ' SCENTS 아카이브' : 'SCENTS 아카이브')
       : (name === 'gift' ? 'SCENTCHAJA · 센차자 — 선물 모드' : 'SCENTCHAJA · 센차자 — 나의 향수 찾기');
     var vh = name === 'home' ? '#home' : (name === 'gift' ? '#gift' : '#finder');
     try { history.replaceState(null, '', location.pathname + vh); } catch(e){}
@@ -1847,7 +1857,27 @@
     if (!p.image) {
       return '<span class="bottle__empty">Bottle<br>image<br>preparing</span>';
     }
-    return '<img src="' + esc(p.image) + ASSET_V + '" alt="' + esc(p.brand + ' ' + p.name) + ' 보틀 이미지"' + (lazy ? ' loading="lazy"' : '') + ' />';
+    return '<img src="' + esc(p.image) + ASSET_V + '" alt="' + esc((p.nameKo || (p.brand + ' ' + p.name)) + ' 보틀 이미지') + '"' + (lazy ? ' loading="lazy"' : '') + ' />';
+  }
+
+  function koNameOnly(p){
+    var ko = p.nameKo || '';
+    var b = p.brandKo || '';
+    if (b && ko.indexOf(b) === 0) return ko.slice(b.length).replace(/^[\s·-]+/, '');
+    return ko;
+  }
+
+  function searchNorm(s){
+    return String(s || '').toLowerCase().replace(/[\s\u00a0·.\-’'&(),/]+/g, '');
+  }
+
+  function syncCounts(){
+    var n = PERFUMES.length;
+    var els = document.querySelectorAll('[data-perfume-count]');
+    for (var i=0;i<els.length;i++) els[i].textContent = n;
+    var arch = document.getElementById('archive');
+    if (arch) arch.setAttribute('aria-label', n + '종 향수 아카이브');
+    if (currentView === 'home') document.title = 'SCENTCHAJA · 센차자 — ' + n + ' SCENTS 아카이브';
   }
 
   /* ---------------- 추천 로직 ---------------- */
@@ -2086,9 +2116,9 @@
     html += '<div class="owned-wrap"><button type="button" class="link-btn" id="ownedToggle" aria-expanded="false">이미 가진 향수 제외 <span id="ownedCount">' + state.owned.size + '</span></button></div>';
     html += '</div>';
     html += '<div class="owned-panel" id="ownedPanel" hidden>'
-      + '<select id="ownedSelect" aria-label="가진 향수 선택"><option value="">향수를 선택하세요 (112종)</option>'
-      + PERFUMES.slice().sort(function(a,b){ return a.brand.localeCompare(b.brand); }).map(function(p){
-          return '<option value="' + esc(p.id) + '">' + esc(p.brand + ' — ' + p.name) + '</option>';
+      + '<select id="ownedSelect" aria-label="가진 향수 선택"><option value="">향수를 선택하세요 (' + PERFUMES.length + '종)</option>'
+      + PERFUMES.slice().sort(function(a,b){ return (a.brandKo || a.brand).localeCompare(b.brandKo || b.brand, 'ko'); }).map(function(p){
+          return '<option value="' + esc(p.id) + '">' + esc(p.nameKo || (p.brand + ' — ' + p.name)) + '</option>';
         }).join('')
       + '</select><button type="button" class="chip" id="ownedAdd">추가</button>'
       + '<div class="chips" id="ownedChips"></div>'
@@ -2124,7 +2154,7 @@
       + '</section>';
 
     html += '<div class="result-actions"><button type="button" class="text-btn" id="retryBtn">다시 찾기 ↺</button>'
-      + '<button type="button" class="text-btn" id="archiveJump">112종 전체 보기 →</button></div>';
+      + '<button type="button" class="text-btn" id="archiveJump">' + PERFUMES.length + '종 전체 보기 →</button></div>';
 
     html += '<div class="result-legal">'
       + '<p>일부 외부 구매 링크는 제휴 마케팅 활동의 일환으로 수수료를 제공받을 수 있습니다. 가격·평점은 2026-12-17 조회 기준이며 판매처·프로모션에 따라 달라질 수 있습니다.</p>'
@@ -2155,7 +2185,7 @@
     var status = $('poolStatus');
     if (status) {
       var bits = [];
-      bits.push('112종 중 <b>' + lastResult.okCount + '종</b>이 취향에 가까워요');
+      bits.push(PERFUMES.length + '종 중 <b>' + lastResult.okCount + '종</b>이 취향에 가까워요');
       bits.push('평점은 참고용');
       status.innerHTML = bits.join(' · ');
       if (lastResult.relaxed) status.innerHTML += '<br>딱 맞는 향이 세 개가 안 돼서, 결이 비슷한 향으로 채웠어요.';
@@ -2200,7 +2230,7 @@
     } else if (state.notForMe.size) {
       html += '<p class="avoid-excluded">내 취향 아님으로 남긴 향 ' + state.notForMe.size + '종은 빼고 골랐어요. <button type="button" class="link-btn" id="avoidClear">초기화</button></p>';
     } else {
-      html += '<p class="avoid-excluded">아직 거른 향이 없어요 — 112종 모두 열려 있어요.</p>';
+      html += '<p class="avoid-excluded">아직 거른 향이 없어요 — ' + PERFUMES.length + '종 모두 열려 있어요.</p>';
     }
     statusEl.innerHTML = html;
   }
@@ -2212,7 +2242,7 @@
     wrap.innerHTML = ids.map(function(id){
       var p = byId(id);
       if (!p) return '';
-      return '<span class="owned-chip">' + esc(p.brand + ' ' + p.name) + '<button type="button" data-owned-remove="' + esc(id) + '" aria-label="제외 해제">×</button></span>';
+      return '<span class="owned-chip">' + esc(p.nameKo || (p.brand + ' ' + p.name)) + '<button type="button" data-owned-remove="' + esc(id) + '" aria-label="제외 해제">×</button></span>';
     }).join('');
   }
 
@@ -2536,7 +2566,7 @@
       p.traits.forEach(function(t){
         if (state.traits.indexOf(t) < 0 && added.length < 1) { state.traits.push(t); added.push(t); }
       });
-      state.lastNote = '‘' + p.brand + ' ' + p.name + '’의 기피 특성' + (added.length ? ' ‘' + TRAIT_LABEL[added[0]] + '’' : '') + '을 오답 노트에 적어뒀어요.';
+      state.lastNote = '‘' + (p.nameKo || (p.brand + ' ' + p.name)) + '’의 기피 특성' + (added.length ? ' ‘' + TRAIT_LABEL[added[0]] + '’' : '') + '을 오답 노트에 적어뒀어요.';
       closeModal();
       if (resultSection.hidden) {
         showToast('오답 노트에 적어뒀어요. 향수 찾기를 마치면 반영돼요.');
@@ -2891,7 +2921,7 @@
     if (caution) html += '<p class="pitem__caution"><b>주의</b><span>' + esc(caution) + '</span></p>';
     html += '<div class="pitem__acts">';
     html += '<button type="button" class="btn-rest" data-rest="1">2분 쉬기</button>';
-    html += '<div class="verdict-btns" role="group" aria-label="' + esc(p.name) + ' — 이 향 어땠나요">';
+    html += '<div class="verdict-btns" role="group" aria-label="' + esc(p.nameKo || p.name) + ' — 이 향 어땠나요">';
     VERDICTS.forEach(function(x){
       html += '<button type="button" class="vb' + (x.v === 'hold' ? ' vb--hold' : '') + '" data-verdict="' + x.v + '" data-vid="' + esc(p.id) + '" aria-pressed="' + (v === x.v ? 'true' : 'false') + '">' + x.t + '</button>';
     });
@@ -2918,7 +2948,7 @@
       + '<p class="say-note">이 기기에만 저장돼요. 다시 누르면 지워져요.</p>';
     html += '<ul class="verdict-list">';
     list.forEach(function(p){
-      html += '<li><b>' + esc(p.brand + ' ' + p.name) + '</b><span>' + (plan.verdicts[p.id] ? esc(VERDICT_KO[plan.verdicts[p.id]]) : '아직 안 눌렀어요') + '</span></li>';
+      html += '<li><b>' + esc(p.nameKo || (p.brand + ' ' + p.name)) + '</b><span>' + (plan.verdicts[p.id] ? esc(VERDICT_KO[plan.verdicts[p.id]]) : '아직 안 눌렀어요') + '</span></li>';
     });
     html += '</ul>';
     if (!done) {
@@ -2928,7 +2958,7 @@
     if (buys.length) { kind = '오늘 살 향'; picks = buys; title = '지금 마음에 든 향 ' + picks.length + '개'; }
     else if (agains.length) { kind = '다음에 다시 맡아볼 향'; picks = agains; title = '다음에 다시 맡아볼 향 ' + picks.length + '개'; }
     else { kind = '오늘은 패스'; picks = holds; title = '오늘은 넘어가요 — ' + picks.length + '개'; }
-    var names = picks.map(function(p){ return p.brand + ' ' + p.name; }).join(' · ');
+    var names = picks.map(function(p){ return p.nameKo || (p.brand + ' ' + p.name); }).join(' · ');
     if (buys.length) {
       var b = buys[0];
       reason = '지속 ' + longevityShort(b.longevity) + ' · 확산 ' + sillageHead(b.sillage) + '. 직접 「이 향 살래요」를 누른 향이에요.';
@@ -2968,7 +2998,7 @@
 
   function renderPlan(){
     var list = planRanked();
-    var backLabel = planSource === 'archive' ? '112종 아카이브로' : (planSource === 'gift' ? '선물 결과로' : (planSource === 'url' ? '처음으로' : (lastResult ? '추천 결과로' : '처음으로')));
+    var backLabel = planSource === 'archive' ? (PERFUMES.length + '종 아카이브로') : (planSource === 'gift' ? '선물 결과로' : (planSource === 'url' ? '처음으로' : (lastResult ? '추천 결과로' : '처음으로')));
     var html = '<div class="plan-banner">'
       + '<span class="plan-banner__stamp">올리브영 · 백화점 향수 코너에서</span>'
       + '<h2 class="plan-banner__title">이 순서대로<br />맡아보세요.</h2>'
@@ -2987,10 +3017,10 @@
     if (!list.length) {
       html += '<div class="plan-empty">'
         + '<h3 class="plan-sect-title">아직 시향 바구니가 비어 있어요.</h3>'
-        + '<p class="plan-sub">추천 결과에서 마음에 드는 향을 담거나, 112종 아카이브에서 하나씩 담아보세요. 가벼운 향부터 순서를 정해 드려요.</p>'
+        + '<p class="plan-sub">추천 결과에서 마음에 드는 향을 담거나, ' + PERFUMES.length + '종 아카이브에서 하나씩 담아보세요. 가벼운 향부터 순서를 정해 드려요.</p>'
         + '<div class="plan-tools">'
         + (lastResult && lastResult.picks && lastResult.picks.length ? '<button type="button" class="btn-plan" data-plan-start="result">추천 3종 담고 순서 짜기 →</button>' : '')
-        + '<button type="button" class="btn-plan btn-plan--line" data-plan-archive="1">112종 아카이브에서 고르기 →</button>'
+        + '<button type="button" class="btn-plan btn-plan--line" data-plan-archive="1">' + PERFUMES.length + '종 아카이브에서 고르기 →</button>'
         + '</div></div>';
       planBodyEl.innerHTML = html;
       syncPlanButtons();
@@ -3639,16 +3669,20 @@
     var grid = $('archiveGrid');
     if (!grid) return;
     var q = (filter || '').trim().toLowerCase();
+    var qNorm = searchNorm(q);
     var list = PERFUMES.filter(function(p){
       if (!q) return true;
-      return (p.brand + ' ' + p.name + ' ' + p.nameKo + ' ' + (p.alias || '')).toLowerCase().indexOf(q) >= 0;
+      var hay = [p.brand, p.brandKo || '', p.name, p.nameKo || '', p.alias || ''].join(' ');
+      return hay.toLowerCase().indexOf(q) >= 0 || (qNorm && searchNorm(hay).indexOf(qNorm) >= 0);
     });
     grid.innerHTML = list.map(function(p){
+      var ko = koNameOnly(p);
       return '<div class="acard">'
-        + '<button type="button" class="acard__open" data-archive-detail="' + esc(p.id) + '">'
+        + '<button type="button" class="acard__open" data-archive-detail="' + esc(p.id) + '" aria-label="' + esc((p.brandKo || p.brand) + ' ' + ko + ' 자세히 보기') + '">'
         + '<span class="bottle" style="display:flex">' + bottleMedia(p, true) + '</span>'
-        + '<span class="acard__brand">' + esc(p.brand) + '</span>'
-        + '<span class="acard__name">' + esc(p.name) + '</span>'
+        + '<span class="acard__brand"><span class="acard__brand-ko">' + esc(p.brandKo || p.brand) + '</span><span class="acard__brand-en">' + esc(p.brand) + '</span></span>'
+        + '<span class="acard__name">' + esc(ko) + '</span>'
+        + '<span class="acard__name-en">' + esc(p.name) + '</span>'
         + '<span class="acard__meta">' + (p.overallScore ? '<b>' + p.overallScore.toFixed(2) + '</b> / 5.0' : '평점 미확인') + ' · ' + esc(p.price || '') + '</span>'
         + '</button>'
         + '<button type="button" class="basket-btn basket-btn--sm" data-plan-toggle="' + esc(p.id) + '" aria-pressed="' + (inPlan(p.id) ? 'true' : 'false') + '">' + planToggleLabel(p.id) + '</button>'
@@ -3656,7 +3690,7 @@
     }).join('');
     $('archiveCount').textContent = list.length + ' BOTTLES' + (q ? ' · SEARCH “' + filter + '”' : '');
     if (!list.length) {
-      grid.innerHTML = '<p class="archive-sub" style="grid-column:1/-1;padding:40px 0">해당하는 향수가 없어요. 브랜드 이름이나 영문 향수명으로 다시 찾아보세요.</p>';
+      grid.innerHTML = '<p class="archive-sub" style="grid-column:1/-1;padding:40px 0">해당하는 향수가 없어요. 한국어나 영문 브랜드·향수 이름으로 다시 찾아보세요.</p>';
     }
   }
 
@@ -3709,6 +3743,7 @@
     PERFUMES = (data.perfumes || []).map(normalizePerfume);
     READY = true;
     plan.ids = plan.ids.filter(function(id){ return !!byId(id); });
+    syncCounts();
     renderArchive('');
     syncPlanButtons();
     updateBasketFab();

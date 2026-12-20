@@ -1,7 +1,7 @@
 {
  "meta": {
   "project": "SCENTCHAJA(센차자) 향수 아카이브",
-  "version": "3.0",
+  "version": "3.1",
   "builtAt": "2026-12-18 (KST)",
   "count": 112,
   "sources": [
@@ -16,12 +16,14 @@
    "mismatchedPlaceholders": 0,
    "fixedPlaceholders": 31,
    "note": "보틀 이미지 오매칭 31종을 공식몰·Parfumo·Fragrantica 실물 컷으로 전량 교체하고 콘택트시트 육안 검수 후 imagePlaceholder를 해제. 2026-12-18 SPA 브랜드(MUSINSA STANDARD 3종·ZARA 3종) 6종 신규 추가."
-  }
+  },
+  "koreanNames": "brandKo·nameKo 112종 전수 한국어 표기 완비(2026-12-20). nameKo = 한국어 브랜드명 + 한국어 향수명."
  },
  "perfumes": [
   {
    "id": "mohave",
    "brand": "BYREDO",
+   "brandKo": "바이레도",
    "name": "MOJAVE GHOST ABSOLU",
    "nameKo": "바이레도 모하비 고스트 앱솔루 드 퍼퓸",
    "alias": "THE QUIET ONE",
@@ -193,6 +195,7 @@
   {
    "id": "blacksaffron",
    "brand": "BYREDO",
+   "brandKo": "바이레도",
    "name": "BLACK SAFFRON",
    "nameKo": "바이레도 블랙 샤프란",
    "alias": "THE MIDNIGHT",
@@ -354,6 +357,7 @@
   {
    "id": "oudwood",
    "brand": "TOM FORD",
+   "brandKo": "톰포드",
    "name": "OUD WOOD",
    "nameKo": "톰포드 오드 우드",
    "alias": "THE DEEP WOOD",
@@ -515,6 +519,7 @@
   {
    "id": "thenoir29",
    "brand": "LE LABO",
+   "brandKo": "르라보",
    "name": "THÉ NOIR 29",
    "nameKo": "르라보 테 누아 29",
    "alias": "THE DRY HOURS",
@@ -673,6 +678,7 @@
   {
    "id": "grischarnel",
    "brand": "BDK PARFUMS",
+   "brandKo": "BDK 파퓸",
    "name": "GRIS CHARNEL",
    "nameKo": "BDK 파퓸 그리 샤르넬",
    "alias": "THE SLOW SMOKE",
@@ -830,6 +836,7 @@
   {
    "id": "tamdao",
    "brand": "DIPTYQUE",
+   "brandKo": "딥디크",
    "name": "TAM DAO",
    "nameKo": "딥디크 탐다오",
    "alias": "THE STILL ROOM",
@@ -986,8 +993,9 @@
   {
    "id": "tacit",
    "brand": "AESOP",
+   "brandKo": "이솝",
    "name": "TACIT",
-   "nameKo": "이솝 테싯 (2026 리뉴얼명 테싯 트루스)",
+   "nameKo": "이솝 테싯",
    "alias": "THE FRESH SIDE",
    "concentration": "오 드 퍼퓸",
    "launched": 2015,
@@ -1143,6 +1151,7 @@
   {
    "id": "woodsage",
    "brand": "JO MALONE",
+   "brandKo": "조말론",
    "name": "WOOD SAGE & SEA SALT",
    "nameKo": "조말론 우드 세이지 앤 씨 솔트 코롱",
    "alias": "THE SALT AIR",
@@ -1298,6 +1307,7 @@
   {
    "id": "lazysunday",
    "brand": "MAISON MARGIELA",
+   "brandKo": "메종 마르지엘라",
    "name": "LAZY SUNDAY MORNING",
    "nameKo": "메종 마르지엘라 레이지 선데이 모닝",
    "alias": "THE CLEAN SHEET",
@@ -1474,6 +1484,7 @@
   {
    "id": "chamo",
    "brand": "TAMBURINS",
+   "brandKo": "탬버린즈",
    "name": "CHAMO",
    "nameKo": "탬버린즈 카모 퍼퓸",
    "alias": "THE SOFT HERB",
@@ -1632,6 +1643,7 @@
   {
    "id": "santalcream",
    "brand": "NONFICTION",
+   "brandKo": "논픽션",
    "name": "SANTAL CREAM",
    "nameKo": "논픽션 상탈 크림 오 드 퍼퓸",
    "alias": "THE WARM SANDAL",
@@ -1792,6 +1804,7 @@
   {
    "id": "cottonhug",
    "brand": "FORMENT",
+   "brandKo": "포맨트",
    "name": "COTTON HUG",
    "nameKo": "포맨트 시그니처 퍼퓸 코튼 허그",
    "alias": "THE FIRST MORNING",
@@ -1945,6 +1958,7 @@
   {
    "id": "sauvage",
    "brand": "DIOR",
+   "brandKo": "디올",
    "name": "SAUVAGE",
    "nameKo": "디올 소바쥬 오 드 뚜왈렛",
    "alias": "THE LOUD CLASSIC",
@@ -2107,6 +2121,7 @@
   {
    "id": "bleudechanel",
    "brand": "CHANEL",
+   "brandKo": "샤넬",
    "name": "BLEU DE CHANEL",
    "nameKo": "샤넬 블루 드 샤넬 오 드 퍼퓸",
    "alias": "THE BLUE CLASSIC",
@@ -2267,6 +2282,7 @@
   {
    "id": "zara-ebony-wood",
    "brand": "ZARA",
+   "brandKo": "자라",
    "name": "EBONY WOOD",
    "nameKo": "자라 에보니 우드",
    "alias": "THE SPICED WOOD",
@@ -2435,6 +2451,7 @@
   {
    "id": "zara-vetiver-pamplemousse",
    "brand": "ZARA",
+   "brandKo": "자라",
    "name": "VETIVER PAMPLEMOUSSE",
    "nameKo": "자라 베티버 팜플무스",
    "alias": "THE BRIGHT PEEL",
@@ -2602,6 +2619,7 @@
   {
    "id": "clean-warm-cotton",
    "brand": "CLEAN",
+   "brandKo": "클린",
    "name": "WARM COTTON",
    "nameKo": "클린 웜 코튼",
    "alias": "THE DRYER SHEET",
@@ -2775,6 +2793,7 @@
   {
    "id": "lanvin-eclat",
    "brand": "LANVIN",
+   "brandKo": "랑방",
    "name": "ÉCLAT D'ARPÈGE",
    "nameKo": "랑방 에끌라 드 아르페쥬",
    "alias": "THE SPRING AIR",
@@ -2935,8 +2954,9 @@
   {
    "id": "ck-one",
    "brand": "CALVIN KLEIN",
+   "brandKo": "캘빈클라인",
    "name": "CK ONE",
-   "nameKo": "캘빈클라인 CK ONE",
+   "nameKo": "캘빈클라인 CK 원",
    "alias": "THE NINETIES CLEAN",
    "concentration": "오 드 뚜왈렛(EDT)",
    "gender": "unisex",
@@ -3108,6 +3128,7 @@
   {
    "id": "montblanc-legend",
    "brand": "MONTBLANC",
+   "brandKo": "몽블랑",
    "name": "LEGEND",
    "nameKo": "몽블랑 레전드",
    "alias": "THE SHAVING CREAM",
@@ -3280,6 +3301,7 @@
   {
    "id": "montblanc-explorer",
    "brand": "MONTBLANC",
+   "brandKo": "몽블랑",
    "name": "EXPLORER",
    "nameKo": "몽블랑 익스플로러",
    "alias": "THE OFFICE ADVENTURE",
@@ -3450,6 +3472,7 @@
   {
    "id": "jv-artisan-pure",
    "brand": "JOHN VARVATOS",
+   "brandKo": "존바바토스",
    "name": "ARTISAN PURE",
    "nameKo": "존바바토스 아티산 퓨어",
    "alias": "THE CITRUS GROVE",
@@ -3615,6 +3638,7 @@
   {
    "id": "bodyshop-whitemusk",
    "brand": "THE BODY SHOP",
+   "brandKo": "더바디샵",
    "name": "WHITE MUSK",
    "nameKo": "더바디샵 화이트 머스크",
    "alias": "THE SKIN MUSK",
@@ -3782,6 +3806,7 @@
   {
    "id": "dg-lightblue",
    "brand": "DOLCE&GABBANA",
+   "brandKo": "돌체앤가바나",
    "name": "LIGHT BLUE",
    "nameKo": "돌체앤가바나 라이트 블루",
    "alias": "THE SICILIAN SUMMER",
@@ -3953,6 +3978,7 @@
   {
    "id": "adp-mirto",
    "brand": "ACQUA DI PARMA",
+   "brandKo": "아쿠아 디 파르마",
    "name": "MIRTO DI PANAREA",
    "nameKo": "아쿠아 디 파르마 미르토 디 파나레아",
    "alias": "THE MEDITERRANEAN",
@@ -4120,6 +4146,7 @@
   {
    "id": "mj-daisy",
    "brand": "MARC JACOBS",
+   "brandKo": "마크 제이콥스",
    "name": "DAISY",
    "nameKo": "마크 제이콥스 데이지",
    "alias": "THE FIRST SPRING",
@@ -4290,6 +4317,7 @@
   {
    "id": "creed-smw",
    "brand": "CREED",
+   "brandKo": "크리드",
    "name": "SILVER MOUNTAIN WATER",
    "nameKo": "크리드 실버 마운틴 워터",
    "alias": "THE COLD STREAM",
@@ -4458,6 +4486,7 @@
   {
    "id": "chloe-edp",
    "brand": "CHLOÉ",
+   "brandKo": "끌로에",
    "name": "CHLOÉ EAU DE PARFUM",
    "nameKo": "끌로에 오 드 퍼퓸",
    "alias": "THE POWDERED ROSE",
@@ -4628,6 +4657,7 @@
   {
    "id": "ysl-libre",
    "brand": "YVES SAINT LAURENT",
+   "brandKo": "입생로랑",
    "name": "LIBRE",
    "nameKo": "입생로랑 리브르",
    "alias": "THE LAVENDER FLAME",
@@ -4801,6 +4831,7 @@
   {
    "id": "chanel-chancetendre",
    "brand": "CHANEL",
+   "brandKo": "샤넬",
    "name": "CHANCE EAU TENDRE EDP",
    "nameKo": "샤넬 샹스 오 땡드르 오 드 퍼퓸",
    "alias": "THE SOFT ROSE",
@@ -4955,6 +4986,7 @@
   {
    "id": "dior-missdior",
    "brand": "DIOR",
+   "brandKo": "디올",
    "name": "MISS DIOR EAU DE PARFUM",
    "nameKo": "디올 미스 디올 오 드 퍼퓸",
    "alias": "THE POWDER BOUQUET",
@@ -5127,6 +5159,7 @@
   {
    "id": "hermes-terre",
    "brand": "HERMÈS",
+   "brandKo": "에르메스",
    "name": "TERRE D'HERMÈS",
    "nameKo": "에르메스 떼르 데르메스",
    "alias": "THE MINERAL EARTH",
@@ -5297,6 +5330,7 @@
   {
    "id": "gucci-bloom",
    "brand": "GUCCI",
+   "brandKo": "구찌",
    "name": "BLOOM",
    "nameKo": "구찌 블룸",
    "alias": "THE WHITE GARDEN",
@@ -5470,6 +5504,7 @@
   {
    "id": "creed-aventus",
    "brand": "CREED",
+   "brandKo": "크리드",
    "name": "AVENTUS",
    "nameKo": "크리드 어벤투스",
    "alias": "THE MODERN ICON",
@@ -5645,8 +5680,9 @@
   {
    "id": "diptyque-doson",
    "brand": "DIPTYQUE",
+   "brandKo": "딥디크",
    "name": "DO SON EAU DE PARFUM",
-   "nameKo": "딥티크 도손",
+   "nameKo": "딥디크 도손",
    "alias": "THE SEA TUBEROSE",
    "concentration": "오 드 퍼퓸(EDP) · EDT 별도",
    "gender": "unisex",
@@ -5813,8 +5849,9 @@
   {
    "id": "diptyque-fleurdepeau",
    "brand": "DIPTYQUE",
+   "brandKo": "딥디크",
    "name": "FLEUR DE PEAU",
-   "nameKo": "딥티크 플레르 드 뽀",
+   "nameKo": "딥디크 플레르 드 뽀",
    "alias": "THE SECOND SKIN",
    "concentration": "오 드 퍼퓸(EDP)",
    "gender": "unisex",
@@ -5984,6 +6021,7 @@
   {
    "id": "byredo-gypsywater",
    "brand": "BYREDO",
+   "brandKo": "바이레도",
    "name": "GYPSY WATER",
    "nameKo": "바이레도 집시 워터",
    "alias": "THE FOREST CAMP",
@@ -6153,6 +6191,7 @@
   {
    "id": "byredo-latulipe",
    "brand": "BYREDO",
+   "brandKo": "바이레도",
    "name": "LA TULIPE",
    "nameKo": "바이레도 라 튤립",
    "alias": "THE CUT STEM",
@@ -6306,6 +6345,7 @@
   {
    "id": "mfk-br540",
    "brand": "MAISON FRANCIS KURKDJIAN",
+   "brandKo": "메종 프란시스 커정",
    "name": "BACCARAT ROUGE 540",
    "nameKo": "메종 프란시스 커정 바카라 루쥬 540",
    "alias": "THE AMBER CLOUD",
@@ -6464,6 +6504,7 @@
   {
    "id": "aesop-hwyl",
    "brand": "AESOP",
+   "brandKo": "이솝",
    "name": "HWYL",
    "nameKo": "이솝 휠",
    "alias": "THE WET FOREST",
@@ -6616,6 +6657,7 @@
   {
    "id": "lelabo-another13",
    "brand": "LE LABO",
+   "brandKo": "르라보",
    "name": "ANOTHER 13",
    "nameKo": "르라보 어나더 13",
    "alias": "THE MAGAZINE SKIN",
@@ -6769,6 +6811,7 @@
   {
    "id": "kilian-angelsshare",
    "brand": "KILIAN",
+   "brandKo": "킬리안",
    "name": "ANGELS' SHARE",
    "nameKo": "킬리안 엔젤스 셰어",
    "alias": "THE COGNAC NIGHT",
@@ -6924,6 +6967,7 @@
   {
    "id": "lelabo-bergamote22",
    "brand": "LE LABO",
+   "brandKo": "르라보",
    "name": "BERGAMOTE 22",
    "nameKo": "르라보 베르가못 22",
    "alias": "THE GREEN SUN",
@@ -7076,6 +7120,7 @@
   {
    "id": "adp-colonia",
    "brand": "ACQUA DI PARMA",
+   "brandKo": "아쿠아 디 파르마",
    "name": "COLONIA",
    "nameKo": "아쿠아 디 파르마 콜로니아",
    "alias": "THE ITALIAN HANDKERCHIEF",
@@ -7228,8 +7273,9 @@
   {
    "id": "tamburins-bergasandal",
    "brand": "TAMBURINS",
+   "brandKo": "탬버린즈",
    "name": "BERGA SANDAL",
-   "nameKo": "버가 샌달",
+   "nameKo": "탬버린즈 버가 샌달",
    "alias": "THE SANDAL",
    "concentration": "퍼퓸(EDP)",
    "gender": "unisex",
@@ -7376,8 +7422,9 @@
   {
    "id": "tamburins-lale",
    "brand": "TAMBURINS",
+   "brandKo": "탬버린즈",
    "name": "LALE",
-   "nameKo": "라레",
+   "nameKo": "탬버린즈 라레",
    "alias": "THE LALE",
    "concentration": "퍼퓸(EDP)",
    "gender": "unisex",
@@ -7505,8 +7552,9 @@
   {
    "id": "tamburins-whitedarjeeling",
    "brand": "TAMBURINS",
+   "brandKo": "탬버린즈",
    "name": "WHITE DARJEELING",
-   "nameKo": "화이트 다즐링",
+   "nameKo": "탬버린즈 화이트 다즐링",
    "alias": "THE DARJEELING",
    "concentration": "퍼퓸(EDP)",
    "gender": "unisex",
@@ -7645,8 +7693,9 @@
   {
    "id": "tamburins-bottari",
    "brand": "TAMBURINS",
+   "brandKo": "탬버린즈",
    "name": "BOTTARI",
-   "nameKo": "보타리",
+   "nameKo": "탬버린즈 보타리",
    "alias": "THE BOTTARI",
    "concentration": "퍼퓸(EDP)",
    "gender": "unisex",
@@ -7778,8 +7827,9 @@
   {
    "id": "nonfiction-gentlenight",
    "brand": "NONFICTION",
+   "brandKo": "논픽션",
    "name": "GENTLE NIGHT",
-   "nameKo": "젠틀 나이트",
+   "nameKo": "논픽션 젠틀 나이트",
    "alias": "THE NIGHT",
    "concentration": "오 드 퍼퓸",
    "gender": "unisex",
@@ -7920,8 +7970,9 @@
   {
    "id": "nonfiction-gaiacflower",
    "brand": "NONFICTION",
+   "brandKo": "논픽션",
    "name": "GAIAC FLOWER",
-   "nameKo": "가이악 플라워",
+   "nameKo": "논픽션 가이악 플라워",
    "alias": "THE FLOWER",
    "concentration": "오 드 퍼퓸",
    "gender": "unisex",
@@ -8058,8 +8109,9 @@
   {
    "id": "nonfiction-simplegarden",
    "brand": "NONFICTION",
+   "brandKo": "논픽션",
    "name": "SIMPLE GARDEN",
-   "nameKo": "심플 가든",
+   "nameKo": "논픽션 심플 가든",
    "alias": "THE GARDEN",
    "concentration": "오 드 퍼퓸",
    "gender": "unisex",
@@ -8198,8 +8250,9 @@
   {
    "id": "sw19-6am",
    "brand": "SW19",
+   "brandKo": "에스더블유19",
    "name": "6AM",
-   "nameKo": "식스 에이엠",
+   "nameKo": "에스더블유19 식스 에이엠",
    "alias": "THE AM",
    "concentration": "오 드 퍼퓸",
    "gender": "unisex",
@@ -8332,8 +8385,9 @@
   {
    "id": "sw19-3pm",
    "brand": "SW19",
+   "brandKo": "에스더블유19",
    "name": "3PM",
-   "nameKo": "쓰리 피엠",
+   "nameKo": "에스더블유19 쓰리 피엠",
    "alias": "THE 3PM",
    "concentration": "오 드 퍼퓸",
    "gender": "unisex",
@@ -8486,8 +8540,9 @@
   {
    "id": "sw19-9pm",
    "brand": "SW19",
+   "brandKo": "에스더블유19",
    "name": "9PM",
-   "nameKo": "나인 피엠",
+   "nameKo": "에스더블유19 나인 피엠",
    "alias": "THE 9PM",
    "concentration": "오 드 퍼퓸",
    "gender": "unisex",
@@ -8625,8 +8680,9 @@
   {
    "id": "sw19-midnight",
    "brand": "SW19",
+   "brandKo": "에스더블유19",
    "name": "MIDNIGHT",
-   "nameKo": "미드나잇",
+   "nameKo": "에스더블유19 미드나잇",
    "alias": "THE MIDNIGHT",
    "concentration": "오 드 퍼퓸",
    "gender": "unisex",
@@ -8748,8 +8804,9 @@
   {
    "id": "loccitane-verbena",
    "brand": "L'OCCITANE",
+   "brandKo": "록시땅",
    "name": "VERBENA",
-   "nameKo": "버베나",
+   "nameKo": "록시땅 버베나",
    "alias": "THE VERBENA",
    "concentration": "오 드 뚜왈렛",
    "gender": "unisex",
@@ -8885,8 +8942,9 @@
   {
    "id": "loccitane-cherryblossom",
    "brand": "L'OCCITANE",
+   "brandKo": "록시땅",
    "name": "CHERRY BLOSSOM",
-   "nameKo": "체리 블라썸",
+   "nameKo": "록시땅 체리 블라썸",
    "alias": "THE CHERRY L'occitane",
    "concentration": "오 드 뚜왈렛",
    "gender": "unisex",
@@ -9011,8 +9069,9 @@
   {
    "id": "addct-peach",
    "brand": "ADDCT",
+   "brandKo": "에이딕트",
    "name": "IT THE PEACH",
-   "nameKo": "잇 더 피치",
+   "nameKo": "에이딕트 잇 더 피치",
    "alias": "THE IT",
    "concentration": "오 드 퍼퓸(워터베이스)",
    "gender": "unisex",
@@ -9136,8 +9195,9 @@
   {
    "id": "addct-voidwood",
    "brand": "ADDCT",
+   "brandKo": "에이딕트",
    "name": "VOID WOOD",
-   "nameKo": "보이드 우드",
+   "nameKo": "에이딕트 보이드 우드",
    "alias": "THE WOOD",
    "concentration": "오 드 퍼퓸(워터베이스)",
    "gender": "unisex",
@@ -9267,8 +9327,9 @@
   {
    "id": "addct-first",
    "brand": "ADDCT",
+   "brandKo": "에이딕트",
    "name": "THE FIRST",
-   "nameKo": "더 퍼스트",
+   "nameKo": "에이딕트 더 퍼스트",
    "alias": "THE FIRST",
    "concentration": "오 드 퍼퓸(워터베이스)",
    "gender": "unisex",
@@ -9389,8 +9450,9 @@
   {
    "id": "granhand-sujisalmon",
    "brand": "GRANHAND",
+   "brandKo": "그랑핸드",
    "name": "SUJI SALMON (MULTI PERFUME)",
-   "nameKo": "수지 살몬 멀티 퍼퓸",
+   "nameKo": "그랑핸드 수지 살몬 멀티 퍼퓸",
    "alias": "THE RASPBERRY",
    "concentration": "멀티 퍼퓸(미스트)",
    "gender": "unisex",
@@ -9512,8 +9574,9 @@
   {
    "id": "tamburins-eveningglow",
    "brand": "TAMBURINS",
+   "brandKo": "탬버린즈",
    "name": "EVENING GLOW",
-   "nameKo": "이브닝 글로우",
+   "nameKo": "탬버린즈 이브닝 글로우",
    "alias": "THE EVENING",
    "concentration": "오 드 퍼퓸",
    "gender": "unisex",
@@ -9641,8 +9704,9 @@
   {
    "id": "jomalone-englishpear",
    "brand": "JO MALONE",
+   "brandKo": "조말론",
    "name": "ENGLISH PEAR & FREESIA",
-   "nameKo": "잉글리쉬 페어 앤 프리지아",
+   "nameKo": "조말론 잉글리쉬 페어 앤 프리지아",
    "alias": "THE PEAR",
    "concentration": "코롱",
    "gender": "unisex",
@@ -9776,8 +9840,9 @@
   {
    "id": "jomalone-peony",
    "brand": "JO MALONE",
+   "brandKo": "조말론",
    "name": "PEONY & BLUSH SUEDE",
-   "nameKo": "피오니 앤 블러쉬 스웨이드",
+   "nameKo": "조말론 피오니 앤 블러쉬 스웨이드",
    "alias": "THE PEONY",
    "concentration": "코롱",
    "gender": "unisex",
@@ -9908,8 +9973,9 @@
   {
    "id": "jomalone-blackberrybay",
    "brand": "JO MALONE",
+   "brandKo": "조말론",
    "name": "BLACKBERRY & BAY",
-   "nameKo": "블랙베리 앤 베이",
+   "nameKo": "조말론 블랙베리 앤 베이",
    "alias": "THE BLACKBERRY",
    "concentration": "코롱",
    "gender": "unisex",
@@ -10041,8 +10107,9 @@
   {
    "id": "jomalone-limebasil",
    "brand": "JO MALONE",
+   "brandKo": "조말론",
    "name": "LIME BASIL & MANDARIN",
-   "nameKo": "라임 바질 앤 만다린",
+   "nameKo": "조말론 라임 바질 앤 만다린",
    "alias": "THE LIME",
    "concentration": "코롱",
    "gender": "unisex",
@@ -10177,8 +10244,9 @@
   {
    "id": "jomalone-myrrhtonka",
    "brand": "JO MALONE",
+   "brandKo": "조말론",
    "name": "MYRRH & TONKA",
-   "nameKo": "미르 앤 통카",
+   "nameKo": "조말론 미르 앤 통카",
    "alias": "THE MYRRH",
    "concentration": "코롱 인텐스",
    "gender": "unisex",
@@ -10297,8 +10365,9 @@
   {
    "id": "mmm-jazzclub",
    "brand": "MAISON MARGIELA",
+   "brandKo": "메종 마르지엘라",
    "name": "JAZZ CLUB",
-   "nameKo": "재즈 클럽",
+   "nameKo": "메종 마르지엘라 재즈 클럽",
    "alias": "THE JAZZ",
    "concentration": "오 드 뚜왈렛",
    "gender": "unisex",
@@ -10439,8 +10508,9 @@
   {
    "id": "mmm-bythefireplace",
    "brand": "MAISON MARGIELA",
+   "brandKo": "메종 마르지엘라",
    "name": "BY THE FIREPLACE",
-   "nameKo": "바이 더 파이어플레이스",
+   "nameKo": "메종 마르지엘라 바이 더 파이어플레이스",
    "alias": "THE FIREPLACE",
    "concentration": "오 드 뚜왈렛",
    "gender": "unisex",
@@ -10572,8 +10642,9 @@
   {
    "id": "mmm-bubblebath",
    "brand": "MAISON MARGIELA",
+   "brandKo": "메종 마르지엘라",
    "name": "BUBBLE BATH",
-   "nameKo": "버블 배스",
+   "nameKo": "메종 마르지엘라 버블 배스",
    "alias": "THE BUBBLE BATH",
    "concentration": "오 드 뚜왈렛",
    "gender": "unisex",
@@ -10709,8 +10780,9 @@
   {
    "id": "mmm-sailingday",
    "brand": "MAISON MARGIELA",
+   "brandKo": "메종 마르지엘라",
    "name": "SAILING DAY",
-   "nameKo": "세일링 데이",
+   "nameKo": "메종 마르지엘라 세일링 데이",
    "alias": "THE SAILING",
    "concentration": "오 드 뚜왈렛",
    "gender": "unisex",
@@ -10843,8 +10915,9 @@
   {
    "id": "mmm-coffeebreak",
    "brand": "MAISON MARGIELA",
+   "brandKo": "메종 마르지엘라",
    "name": "COFFEE BREAK",
-   "nameKo": "커피 브레이크",
+   "nameKo": "메종 마르지엘라 커피 브레이크",
    "alias": "THE COFFEE BREAK",
    "concentration": "오 드 뚜왈렛",
    "gender": "unisex",
@@ -10975,8 +11048,9 @@
   {
    "id": "tf-lostcherry",
    "brand": "TOM FORD",
+   "brandKo": "톰포드",
    "name": "LOST CHERRY",
-   "nameKo": "로스트 체리",
+   "nameKo": "톰포드 로스트 체리",
    "alias": "THE CHERRY Tom",
    "concentration": "오 드 퍼퓸",
    "gender": "unisex",
@@ -11107,8 +11181,9 @@
   {
    "id": "tf-blackorchid",
    "brand": "TOM FORD",
+   "brandKo": "톰포드",
    "name": "BLACK ORCHID",
-   "nameKo": "블랙 오키드",
+   "nameKo": "톰포드 블랙 오키드",
    "alias": "THE ORCHID",
    "concentration": "오 드 퍼퓸",
    "gender": "unisex",
@@ -11248,8 +11323,9 @@
   {
    "id": "tf-whitesuede",
    "brand": "TOM FORD",
+   "brandKo": "톰포드",
    "name": "WHITE SUEDE",
-   "nameKo": "화이트 스웨이드",
+   "nameKo": "톰포드 화이트 스웨이드",
    "alias": "THE SUEDE",
    "concentration": "오 드 퍼퓸",
    "gender": "unisex",
@@ -11379,8 +11455,9 @@
   {
    "id": "tf-neroliportofino",
    "brand": "TOM FORD",
+   "brandKo": "톰포드",
    "name": "NEROLI PORTOFINO",
-   "nameKo": "네롤리 포르토피노",
+   "nameKo": "톰포드 네롤리 포르토피노",
    "alias": "THE NEROLI",
    "concentration": "오 드 퍼퓸",
    "gender": "unisex",
@@ -11512,8 +11589,9 @@
   {
    "id": "tf-bitterpeach",
    "brand": "TOM FORD",
+   "brandKo": "톰포드",
    "name": "BITTER PEACH",
-   "nameKo": "비터 피치",
+   "nameKo": "톰포드 비터 피치",
    "alias": "THE BITTER",
    "concentration": "오 드 퍼퓸",
    "gender": "unisex",
@@ -11633,8 +11711,9 @@
   {
    "id": "tf-ombreleather",
    "brand": "TOM FORD",
+   "brandKo": "톰포드",
    "name": "OMBRE LEATHER",
-   "nameKo": "옴브레 레더",
+   "nameKo": "톰포드 옴브레 레더",
    "alias": "THE LEATHER",
    "concentration": "오 드 퍼퓸",
    "gender": "unisex",
@@ -11756,8 +11835,9 @@
   {
    "id": "chanel-cocomademoiselle",
    "brand": "CHANEL",
+   "brandKo": "샤넬",
    "name": "COCO MADEMOISELLE",
-   "nameKo": "코코 마드모아젤",
+   "nameKo": "샤넬 코코 마드모아젤",
    "alias": "THE PATCHOULI",
    "concentration": "오 드 퍼퓸",
    "gender": "women",
@@ -11913,8 +11993,9 @@
   {
    "id": "chanel-no5leau",
    "brand": "CHANEL",
+   "brandKo": "샤넬",
    "name": "N°5 L'EAU",
-   "nameKo": "넘버5 로",
+   "nameKo": "샤넬 넘버5 로",
    "alias": "THE CHAMPAGNE",
    "concentration": "오 드 뚜왈렛",
    "gender": "women",
@@ -12053,8 +12134,9 @@
   {
    "id": "dior-jadore",
    "brand": "DIOR",
+   "brandKo": "디올",
    "name": "J'ADORE",
-   "nameKo": "자도르",
+   "nameKo": "디올 자도르",
    "alias": "THE GOLD",
    "concentration": "오 드 퍼퓸",
    "gender": "women",
@@ -12197,6 +12279,7 @@
   {
    "id": "dior-hommeintense",
    "brand": "DIOR",
+   "brandKo": "디올",
    "name": "DIOR HOMME INTENSE",
    "nameKo": "디올 옴므 인텐스",
    "alias": "THE IRIS",
@@ -12352,8 +12435,9 @@
   {
    "id": "ysl-monparis",
    "brand": "YVES SAINT LAURENT",
+   "brandKo": "입생로랑",
    "name": "MON PARIS",
-   "nameKo": "몽 파리",
+   "nameKo": "입생로랑 몽 파리",
    "alias": "THE STRAWBERRY",
    "concentration": "오 드 퍼프랑",
    "gender": "women",
@@ -12495,8 +12579,9 @@
   {
    "id": "ysl-blackopium",
    "brand": "YVES SAINT LAURENT",
+   "brandKo": "입생로랑",
    "name": "BLACK OPIUM",
-   "nameKo": "블랙 오피움",
+   "nameKo": "입생로랑 블랙 오피움",
    "alias": "THE COFFEE",
    "concentration": "오 드 퍼프랑",
    "gender": "women",
@@ -12629,8 +12714,9 @@
   {
    "id": "bvlgari-omniaamethyste",
    "brand": "BVLGARI",
+   "brandKo": "불가리",
    "name": "OMNIA AMETHYSTE",
-   "nameKo": "옴니아 아메시스트",
+   "nameKo": "불가리 옴니아 아메시스트",
    "alias": "THE LILAC",
    "concentration": "오 드 뚜왈렛",
    "gender": "women",
@@ -12754,8 +12840,9 @@
   {
    "id": "versace-brightcrystal",
    "brand": "VERSACE",
+   "brandKo": "베르사체",
    "name": "BRIGHT CRYSTAL",
-   "nameKo": "브라이트 크리스탈",
+   "nameKo": "베르사체 브라이트 크리스탈",
    "alias": "THE POMEGRANATE",
    "concentration": "오 드 뚜왈렛",
    "gender": "women",
@@ -12876,8 +12963,9 @@
   {
    "id": "versace-eros",
    "brand": "VERSACE",
+   "brandKo": "베르사체",
    "name": "EROS",
-   "nameKo": "에로스",
+   "nameKo": "베르사체 에로스",
    "alias": "THE MINT",
    "concentration": "오 드 뚜왈렛",
    "gender": "men",
@@ -13006,8 +13094,9 @@
   {
    "id": "jimmychoo-blossom",
    "brand": "JIMMY CHOO",
+   "brandKo": "지미추",
    "name": "BLOSSOM",
-   "nameKo": "블라썸",
+   "nameKo": "지미추 블라썸",
    "alias": "THE BLOSSOM",
    "concentration": "오 드 퍼퓸",
    "gender": "women",
@@ -13139,8 +13228,9 @@
   {
    "id": "ferragamo-incantocharms",
    "brand": "SALVATORE FERRAGAMO",
+   "brandKo": "살바토레 페라가모",
    "name": "INCANTO CHARMS",
-   "nameKo": "인칸토 참",
+   "nameKo": "살바토레 페라가모 인칸토 참",
    "alias": "THE PASSIONFRUIT",
    "concentration": "오 드 뚜왈렛",
    "gender": "women",
@@ -13267,8 +13357,9 @@
   {
    "id": "fm-portraitofalady",
    "brand": "FREDERIC MALLE",
+   "brandKo": "프레데릭 말",
    "name": "PORTRAIT OF A LADY",
-   "nameKo": "포트레이트 오브 어 레이디",
+   "nameKo": "프레데릭 말 포트레이트 오브 어 레이디",
    "alias": "THE PORTRAIT",
    "concentration": "오 드 퍼퓸",
    "gender": "women",
@@ -13407,8 +13498,9 @@
   {
    "id": "lutens-lafilledeberlin",
    "brand": "SERGE LUTENS",
+   "brandKo": "세르주 루텐스",
    "name": "LA FILLE DE BERLIN",
-   "nameKo": "라 필 드 베를린",
+   "nameKo": "세르주 루텐스 라 필 드 베를린",
    "alias": "THE LA",
    "concentration": "오 드 퍼퓸",
    "gender": "unisex",
@@ -13530,8 +13622,9 @@
   {
    "id": "atelier-clementine",
    "brand": "ATELIER COLOGNE",
+   "brandKo": "아틀리에 코롱",
    "name": "CLEMENTINE CALIFORNIA",
-   "nameKo": "클레망틴 캘리포니아",
+   "nameKo": "아틀리에 코롱 클레망틴 캘리포니아",
    "alias": "THE CLEMENTINE",
    "concentration": "압솔뤼 오 드 퍼퓸",
    "gender": "unisex",
@@ -13653,8 +13746,9 @@
   {
    "id": "smn-freesia",
    "brand": "SANTA MARIA NOVELLA",
+   "brandKo": "산타 마리아 노벨라",
    "name": "FREESIA",
-   "nameKo": "프리지아",
+   "nameKo": "산타 마리아 노벨라 프리지아",
    "alias": "THE SOAP",
    "concentration": "오 드 코롱",
    "gender": "unisex",
@@ -13796,8 +13890,9 @@
   {
    "id": "nishane-hacivat",
    "brand": "NISHANE",
+   "brandKo": "니샤네",
    "name": "HACIVAT",
-   "nameKo": "하치바트",
+   "nameKo": "니샤네 하치바트",
    "alias": "THE PINEAPPLE",
    "concentration": "엑스트레 드 퍼퓸",
    "gender": "men",
@@ -13921,8 +14016,9 @@
   {
    "id": "xerjoff-naxos",
    "brand": "XERJOFF",
+   "brandKo": "제르조프",
    "name": "NAXOS",
-   "nameKo": "낙소스",
+   "nameKo": "제르조프 낙소스",
    "alias": "THE HONEY",
    "concentration": "오 드 퍼퓸",
    "gender": "unisex",
@@ -14046,8 +14142,9 @@
   {
    "id": "lelabo-rose31",
    "brand": "LE LABO",
+   "brandKo": "르라보",
    "name": "ROSE 31",
-   "nameKo": "로즈 31",
+   "nameKo": "르라보 로즈 31",
    "alias": "THE ROSE",
    "concentration": "오 드 퍼퓸",
    "gender": "unisex",
@@ -14189,8 +14286,9 @@
   {
    "id": "diptyque-philosykos",
    "brand": "DIPTYQUE",
+   "brandKo": "딥디크",
    "name": "PHILOSYKOS",
-   "nameKo": "필로시코스",
+   "nameKo": "딥디크 필로시코스",
    "alias": "THE FIG",
    "concentration": "오 드 퍼퓸",
    "gender": "unisex",
@@ -14316,8 +14414,9 @@
   {
    "id": "byredo-roseofnoman",
    "brand": "BYREDO",
+   "brandKo": "바이레도",
    "name": "ROSE OF NO MAN'S LAND",
-   "nameKo": "로즈 오브 노 맨즈 랜드",
+   "nameKo": "바이레도 로즈 오브 노 맨즈 랜드",
    "alias": "THE DRY ROSE",
    "concentration": "오 드 퍼퓸",
    "gender": "unisex",
@@ -14448,8 +14547,9 @@
   {
    "id": "byredo-supercedar",
    "brand": "BYREDO",
+   "brandKo": "바이레도",
    "name": "SUPER CEDAR",
-   "nameKo": "슈퍼 시더",
+   "nameKo": "바이레도 슈퍼 시더",
    "alias": "THE CEDAR",
    "concentration": "오 드 퍼퓸",
    "gender": "unisex",
@@ -14578,8 +14678,9 @@
   {
    "id": "lelabo-santal33",
    "brand": "LE LABO",
+   "brandKo": "르라보",
    "name": "SANTAL 33",
-   "nameKo": "상탈 33",
+   "nameKo": "르라보 상탈 33",
    "alias": "THE SANDALWOOD",
    "concentration": "오 드 퍼퓸",
    "gender": "unisex",
@@ -14735,8 +14836,9 @@
   {
    "id": "tf-tobaccovanille",
    "brand": "TOM FORD",
+   "brandKo": "톰포드",
    "name": "TOBACCO VANILLE",
-   "nameKo": "토바코 바닐",
+   "nameKo": "톰포드 토바코 바닐",
    "alias": "THE TOBACCO",
    "concentration": "오 드 퍼퓸",
    "gender": "unisex",
@@ -14879,8 +14981,9 @@
   {
    "id": "jomalone-orangeblossom",
    "brand": "JO MALONE",
+   "brandKo": "조말론",
    "name": "ORANGE BLOSSOM COLOGNE",
-   "nameKo": "오렌지 블로썸 코롱",
+   "nameKo": "조말론 오렌지 블로썸 코롱",
    "alias": "THE ORANGE BLOSSOM",
    "concentration": "코롱",
    "gender": "unisex",
@@ -15030,8 +15133,9 @@
   {
    "id": "byredo-blanche",
    "brand": "BYREDO",
+   "brandKo": "바이레도",
    "name": "BLANCHE",
-   "nameKo": "블랑쉬",
+   "nameKo": "바이레도 블랑쉬",
    "alias": "THE LINEN",
    "concentration": "오 드 퍼퓸",
    "gender": "unisex",
@@ -15171,8 +15275,9 @@
   {
    "id": "smn-angelidifirenze",
    "brand": "SANTA MARIA NOVELLA",
+   "brandKo": "산타 마리아 노벨라",
    "name": "ANGELI DI FIRENZE",
-   "nameKo": "앙젤 디 피렌체",
+   "nameKo": "산타 마리아 노벨라 앙젤 디 피렌체",
    "alias": "THE ANGELI",
    "concentration": "오 드 코롱",
    "gender": "unisex",
@@ -15302,8 +15407,9 @@
   {
    "id": "atelier-oolang",
    "brand": "ATELIER COLOGNE",
+   "brandKo": "아틀리에 코롱",
    "name": "OOLANG INFINI",
-   "nameKo": "울랑 앙피니",
+   "nameKo": "아틀리에 코롱 울랑 앙피니",
    "alias": "THE TEA",
    "concentration": "압솔뤼 오 드 퍼퓸",
    "gender": "unisex",
@@ -15428,8 +15534,9 @@
   {
    "id": "diptyque-ombre",
    "brand": "DIPTYQUE",
+   "brandKo": "딥디크",
    "name": "L'OMBRE DANS L'EAU",
-   "nameKo": "롬브르 단 로",
+   "nameKo": "딥디크 롬브르 단 로",
    "alias": "THE GREEN ROSE",
    "concentration": "오 드 퍼퓸",
    "gender": "unisex",
@@ -15567,6 +15674,7 @@
   {
    "id": "musinsa-smokeoud",
    "brand": "MUSINSA STANDARD",
+   "brandKo": "무신사 스탠다드",
    "name": "SMOKE OUD",
    "nameKo": "무신사 스탠다드 스모크 오우드",
    "alias": "THE SMOKY WOOD",
@@ -15702,6 +15810,7 @@
   {
    "id": "musinsa-aftershower",
    "brand": "MUSINSA STANDARD",
+   "brandKo": "무신사 스탠다드",
    "name": "AFTER SHOWER",
    "nameKo": "무신사 스탠다드 애프터 샤워",
    "alias": "THE WARM STEAM",
@@ -15836,6 +15945,7 @@
   {
    "id": "musinsa-cocomo",
    "brand": "MUSINSA STANDARD",
+   "brandKo": "무신사 스탠다드",
    "name": "KOKOMO",
    "nameKo": "무신사 스탠다드 코코모",
    "alias": "THE CREAMY FIG",
@@ -15983,6 +16093,7 @@
   {
    "id": "zara-seoul",
    "brand": "ZARA",
+   "brandKo": "자라",
    "name": "SEOUL 532-8 SINSA DONG GANGNAM-GU",
    "nameKo": "자라 서울 532-8 신사동 강남구",
    "alias": "THE CITY FRESHIE",
@@ -16118,6 +16229,7 @@
   {
    "id": "zara-lisboa",
    "brand": "ZARA",
+   "brandKo": "자라",
    "name": "LISBOA COLOMBO AVENIDA DO COLEGIO MILITAR",
    "nameKo": "자라 리스보아 콜롬보 아베니다 두 콜레지우 밀리타르",
    "alias": "THE CALM CITRUS",
@@ -16265,6 +16377,7 @@
   {
    "id": "zara-richwarm",
    "brand": "ZARA",
+   "brandKo": "자라",
    "name": "TOBACCO COLLECTION RICH WARM ADDICTIVE",
    "nameKo": "자라 토바코 컬렉션 리치 웜 어딕티브",
    "alias": "THE WARM HONEY",
