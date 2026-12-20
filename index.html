@@ -2234,6 +2234,7 @@
   var MOOD_GON = {clean:'깨끗하', warm:'따뜻하', calm:'차분하', fresh:'산뜻하', intense:'강렬하', romantic:'사랑스럽'};
   var WEIGHT_WHY = {light:'가벼운', balanced:'균형 잡힌', heavy:'묵직한'};
   var OCC_WHY_MOOD = {daily:'데일리 무드', work:'출근길 무드', date:'데이트 무드'};
+  var OCC_WHY_WHERE = {daily:'데일리에', work:'출근길에', date:'데이트에'};
   var OCC_WHY_SENT = {daily:'데일리로 쓰기 좋은 향이에요.', work:'출근길에 어울리는 향이에요.', date:'데이트에 어울리는 향이에요.', special:'특별한 날에 어울리는 향이에요.'};
   function whyDuration(p){
     var head = longevityShort(p.longevity).replace(/^리뷰\s*기준\s*/, '').replace(/^약\s*/, '').trim();
@@ -2269,22 +2270,26 @@
     if (weightOk) adj.push(WEIGHT_WHY[state.weight]);
     var a = adj.join(' ');
     if (a && hitOcc) {
+      if (opts.alt) {
+        if (hitOcc === 'special') return '특별한 날에 어울리는 ' + a + ' 무드예요.';
+        return OCC_WHY_WHERE[hitOcc] + ' 어울리는 ' + a + ' 무드예요.';
+      }
       if (hitOcc === 'special') return '특별한 날에 맞춘 ' + a + ' 무드예요.';
       return a + ' ' + OCC_WHY_MOOD[hitOcc] + '에 맞춰 골랐어요.';
     }
-    if (a) return a + ' 무드에 맞춰 골랐어요.';
+    if (a) return opts.alt ? (a + ' 무드예요.') : (a + ' 무드에 맞춰 골랐어요.');
     if (hitOcc) return OCC_WHY_SENT[hitOcc];
     return '가장 가까운 결로 골랐어요.';
   }
-  function matchWhy(p){
-    var first = whyFirst(p, {weight:true, twoMoods:true});
+  function matchWhy(p, alt){
+    var first = whyFirst(p, {weight:true, twoMoods:true, alt:alt});
     var tail = whyTail(p, false);
     var pref = (state.lasting === 'short' && parseHours(p) <= 5) ? '부담 없이 ' : '';
     var out = first + ' ' + pref + tail;
     if (out.length > 46 && pref) out = first + ' ' + tail;
-    if (out.length > 46) out = whyFirst(p, {weight:false, twoMoods:true}) + ' ' + tail;
-    if (out.length > 46) out = whyFirst(p, {weight:false, twoMoods:false}) + ' ' + tail;
-    if (out.length > 46) out = whyFirst(p, {weight:false, twoMoods:false}) + ' ' + whyTail(p, true);
+    if (out.length > 46) out = whyFirst(p, {weight:false, twoMoods:true, alt:alt}) + ' ' + tail;
+    if (out.length > 46) out = whyFirst(p, {weight:false, twoMoods:false, alt:alt}) + ' ' + tail;
+    if (out.length > 46) out = whyFirst(p, {weight:false, twoMoods:false, alt:alt}) + ' ' + whyTail(p, true);
     return out;
   }
   function priceKnown(p){
@@ -2371,7 +2376,7 @@
       + '<p class="pbrand">' + esc(p.brand) + (p.concentration ? '<span class="pick__conc"> · ' + esc(p.concentration) + '</span>' : '') + '</p>'
       + '<h3 class="pname">' + esc(p.name) + '</h3>'
       + '<p class="pick__price">' + priceHtml(p) + '</p>'
-      + '<p class="pick__why"><b>왜 이 향인지</b> ' + esc(matchWhy(p)) + '</p>'
+      + '<p class="pick__why"><b>왜 이 향인지</b> ' + esc(matchWhy(p, true)) + '</p>'
       + fitBarHtml(x)
       + pickActs(p)
       + '</div></article>';
