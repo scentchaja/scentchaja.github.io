@@ -3,7 +3,7 @@
   "project": "SCENTCHAJA(센차자) 트렌드",
   "version": "1.0",
   "builtAt": "2026-12-21 (KST)",
-  "count": 12,
+  "count": 14,
   "categories": [
    "전체",
    "핫이슈",
@@ -333,6 +333,75 @@
     }
    ],
    "popularity": 70
+  },
+  {
+   "id": "new-nonfiction-irisconcrete",
+   "category": "신상",
+   "perfumeId": "nonfiction-irisconcrete",
+   "headline": "아이리스의 본질을 담은, 논픽션의 새 플로럴",
+   "line": "논픽션 아이리스 콘크리트 — 레몬·스피어민트의 청량함 위로 아이리스 콘크리트·앰브레트 씨드가 포근하게 번져요. 2025년 4월 도미니크 로피옹과 함께한 'THE FLOWERS' 컬렉션이에요.",
+   "sourceType": "신제품 발매 보도",
+   "sourceName": "세계일보",
+   "sourceLabel": "세계일보 · 논픽션 공식몰 · 2025.04",
+   "sourceUrl": "https://www.segye.com/newsView/20250411508678",
+   "sourceDate": "2025-04-11",
+   "verifiedAt": "2026-12-21",
+   "expiresAt": "2027-01-31",
+   "evidence": [
+    {
+     "label": "세계일보 — 논픽션, 플라워 컬렉션 'THE FLOWERS' 출시",
+     "url": "https://www.segye.com/newsView/20250411508678",
+     "date": "2025-04-11"
+    },
+    {
+     "label": "논픽션 공식몰 — THE FLOWERS 컬렉션 · 아이리스 콘크리트",
+     "url": "https://nonfiction4096.cafe24.com/theflowers-rtb.html",
+     "date": "2026-12-21 확인"
+    },
+    {
+     "label": "논픽션 공식몰 — IRIS CONCRETE Eau de Parfum",
+     "url": "https://nonfiction.com/products/iris-concrete-parfum",
+     "date": "2026-12-21 확인"
+    }
+   ],
+   "popularity": 68
+  },
+  {
+   "id": "new-tamburins-sunshine",
+   "category": "신상",
+   "perfumeId": "tamburins-sunshine",
+   "headline": "2025 가을, 탬버린즈가 꺼낸 햇살 같은 새 향",
+   "line": "탬버린즈 선샤인 — 안젤리카·솔티 미네랄·뮤게·가이악 우드가 어우러진 그린 프레시. 2025년 9월 5일 온라인, 6일 HAUS NOWHERE SEOUL에서 공개된 '선샤인' 컬렉션이에요.",
+   "sourceType": "신제품 발매 보도",
+   "sourceName": "패스트페이퍼",
+   "sourceLabel": "패스트페이퍼 · 탬버린즈 공식몰 · 2025.09",
+   "sourceUrl": "https://www.fastpapermag.com/2025/08/27/%EB%82%B4-%EB%AC%B4%EB%A6%8E-%EC%9C%84%EC%97%90%EC%84%9C-%EC%BF%A8%EC%BF%A8%EB%9D%A0%ED%95%98%EB%8A%94-%EA%B0%80%EB%82%98%EB%94%94-%ED%83%AC%EB%B2%84%EB%A6%B0%EC%A6%88%EC%9D%98-%EC%84%A0/",
+   "sourceDate": "2025-08-27",
+   "verifiedAt": "2026-12-21",
+   "expiresAt": "2027-01-31",
+   "evidence": [
+    {
+     "label": "패스트페이퍼 — 내 무릎 위에서 쿨쿨띠하는 가나디? 탬버린즈의 '선샤인' 컬렉션",
+     "url": "https://www.fastpapermag.com/2025/08/27/%EB%82%B4-%EB%AC%B4%EB%A6%8E-%EC%9C%84%EC%97%90%EC%84%9C-%EC%BF%A8%EC%BF%A8%EB%9D%A0%ED%95%98%EB%8A%94-%EA%B0%80%EB%82%98%EB%94%94-%ED%83%AC%EB%B2%84%EB%A6%B0%EC%A6%88%EC%9D%98-%EC%84%A0/",
+     "date": "2025-08-27"
+    },
+    {
+     "label": "allkpop — Tamburins partners up with Felix for 'Sunshine Perfume' campaign",
+     "url": "https://www.allkpop.com/article/2025/08/tamburins-partners-up-with-felix-of-stray-kids-for-new-sunshine-perfume-campaign",
+     "date": "2025-08-30"
+    },
+    {
+     "label": "탬버린즈 공식몰 — SUNSHINE 선샤인 컬렉션",
+     "url": "https://www.tamburins.com/kr/shop/collection/collection-sunshine/",
+     "date": "2026-12-21 확인"
+    },
+    {
+     "label": "탬버린즈 공식 — THE NEW PERFUME COLLECTION, 'SUNSHINE'",
+     "url": "https://www.tamburins.com/kr/exhibition/sunshine/",
+     "date": "2026-12-21 확인"
+    }
+   ],
+   "popularity": 66
   }
  ]
 }
