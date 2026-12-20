@@ -1,0 +1,338 @@
+{
+ "meta": {
+  "project": "SCENTCHAJA(센차자) 트렌드",
+  "version": "1.0",
+  "builtAt": "2026-12-21 (KST)",
+  "count": 12,
+  "categories": [
+   "전체",
+   "핫이슈",
+   "신상",
+   "셀럽"
+  ],
+  "policy": "공개적으로 확인된 1차 출처(인터뷰·방송·공식 채널·매거진 보도·판매처 랭킹·브랜드 공지)가 있는 항목만 등재. 셀럽 사진·방송 캡처·브랜드 로고는 사용하지 않고 아카이브의 실제 보틀 사진만 사용. '쓰는 향수'처럼 단정하지 않고 확인 수준에 맞게 표현.",
+  "popularityNote": "popularity는 편집부 큐레이션 노출 순서(인기순 정렬용)이며 실제 조회수 지표가 아니다.",
+  "disclaimer": "공개적으로 확인된 출처만 실어요. 확인되지 않은 개인 취향은 사실처럼 쓰지 않아요. 셀럽 아이템은 공식 인터뷰·방송·매거진 등 확인된 출처를 바탕으로 정리했으며, 개인의 취향 변화나 협찬 여부에 따라 실제 사용 제품과 다를 수 있습니다. SCENTCHAJA는 연예인·브랜드와 무관한 큐레이션입니다."
+ },
+ "trends": [
+  {
+   "id": "celeb-karina-thenoir29",
+   "category": "셀럽",
+   "perfumeId": "thenoir29",
+   "headline": "카리나가 100ml 통째로 들고 다닌다는 그 향",
+   "line": "무화과·블랙티·담배잎이 차분하게 번지는 우디 티. 르라보 테 누아 29.",
+   "sourceType": "매거진 보도",
+   "sourceName": "얼루어 코리아",
+   "sourceLabel": "얼루어 코리아 · 하퍼스 바자 보도 · 2025.11",
+   "sourceUrl": "https://www.allurekorea.com/2025/11/11/%ec%b9%b4%eb%a6%ac%eb%82%98-%ec%95%84%ec%9d%b4%ec%9c%a0%ea%b0%80-%ec%b0%90%ec%9c%bc%eb%a1%9c-%ec%82%ac%ec%9a%a9%ed%95%98%eb%8a%94-%ed%96%a5%ec%88%98%eb%8a%94-000/",
+   "sourceDate": "2025-11-11",
+   "verifiedAt": "2026-12-21",
+   "expiresAt": "2027-01-21",
+   "evidence": [
+    {
+     "label": "얼루어 코리아 — 카리나가 팬들에게 밝힌 애착 향수",
+     "url": "https://www.allurekorea.com/2025/11/11/%ec%b9%b4%eb%a6%ac%eb%82%98-%ec%95%84%ec%9d%b4%ec%9c%a0%ea%b0%80-%ec%b0%90%ec%9c%bc%eb%a1%9c-%ec%82%ac%ec%9a%a9%ed%95%98%eb%8a%94-%ed%96%a5%ec%88%98%eb%8a%94-000/",
+     "date": "2025-11-11"
+    },
+    {
+     "label": "얼루어 코리아 — 카리나와 유나가 사랑한 그 향수",
+     "url": "https://www.allurekorea.com/2025/04/19/%ec%b9%b4%eb%a6%ac%eb%82%98%ec%99%80-%ec%9c%a0%eb%82%98%ea%b0%80-%ec%82%ac%eb%9e%91%ed%95%9c-%ea%b7%b8-%ed%96%a5%ec%88%98/",
+     "date": "2025-04-19"
+    },
+    {
+     "label": "하퍼스 바자 코리아 — RM, 카리나, 성찬이 선택한 겨울 향수",
+     "url": "https://www.harpersbazaar.co.kr/article/1891520",
+     "date": "2025-11-16"
+    },
+    {
+     "label": "마리끌레르 코리아 — 셀럽들이 애용하는 시그니처 향수",
+     "url": "https://www.marieclairekorea.com/beauty/2025/08/perfume-for-summer/",
+     "date": "2025-08-04"
+    },
+    {
+     "label": "럭셔리 — 셀럽 픽 겨울 향수",
+     "url": "https://luxury.designhouse.co.kr/magazineView/695db3461ba70025756000c1",
+     "date": "2026.12 확인"
+    }
+   ],
+   "popularity": 100
+  },
+  {
+   "id": "celeb-karina-angelsshare",
+   "category": "셀럽",
+   "perfumeId": "kilian-angelsshare",
+   "headline": "겨울이면 다시 소환되는, 코냑 한 잔 같은 단 향",
+   "line": "에스파 카리나가 팬들에게 꼽은 애착 향수. 코냑·시나몬·바닐라가 달콤하게 이어져요.",
+   "sourceType": "매거진 보도",
+   "sourceName": "얼루어 코리아",
+   "sourceLabel": "얼루어 코리아 · 하퍼스 바자 · 에스콰이어 보도 · 2025~2026",
+   "sourceUrl": "https://www.allurekorea.com/2025/11/11/%ec%b9%b4%eb%a6%ac%eb%82%98-%ec%95%84%ec%9d%b4%ec%9c%a0%ea%b0%80-%ec%b0%90%ec%9c%bc%eb%a1%9c-%ec%82%ac%ec%9a%a9%ed%95%98%eb%8a%94-%ed%96%a5%ec%88%98%eb%8a%94-000/",
+   "sourceDate": "2025-11-11",
+   "verifiedAt": "2026-12-21",
+   "expiresAt": "2027-01-21",
+   "evidence": [
+    {
+     "label": "얼루어 코리아 — 카리나가 팬들에게 밝힌 애착 향수",
+     "url": "https://www.allurekorea.com/2025/11/11/%ec%b9%b4%eb%a6%ac%eb%82%98-%ec%95%84%ec%9d%b4%ec%9c%a0%ea%b0%80-%ec%b0%90%ec%9c%bc%eb%a1%9c-%ec%82%ac%ec%9a%a9%ed%95%98%eb%8a%94-%ed%96%a5%ec%88%98%eb%8a%94-000/",
+     "date": "2025-11-11"
+    },
+    {
+     "label": "하퍼스 바자 코리아 — RM, 카리나, 성찬이 선택한 겨울 향수",
+     "url": "https://www.harpersbazaar.co.kr/article/1891520",
+     "date": "2025-11-16"
+    },
+    {
+     "label": "에스콰이어 코리아 — 아이돌이 선택한 젠더리스 가을 향수 4",
+     "url": "https://www.esquirekorea.co.kr/article/1909088",
+     "date": "2026-09-05"
+    },
+    {
+     "label": "얼루어 코리아 — 카리나와 유나가 사랑한 그 향수",
+     "url": "https://www.allurekorea.com/2025/04/19/%ec%b9%b4%eb%a6%ac%eb%82%98%ec%99%80-%ec%9c%a0%eb%82%98%ea%b0%80-%ec%82%ac%eb%9e%91%ed%95%9c-%ea%b7%b8-%ed%96%a5%ec%88%98/",
+     "date": "2025-04-19"
+    }
+   ],
+   "popularity": 88
+  },
+  {
+   "id": "celeb-jungkook-no5leau",
+   "category": "셀럽",
+   "perfumeId": "chanel-no5leau",
+   "headline": "정국이 “가장 나답고 싶을 때” 뿌린다는 향",
+   "line": "샤넬 넘버5 로 — 오랫동안 곁에 둔 향이자 샤넬과의 인연이 시작된 한 병. 레몬·알데하이드·자스민의 맑은 플로럴.",
+   "sourceType": "매거진 인터뷰",
+   "sourceName": "보그 코리아",
+   "sourceLabel": "보그 코리아 인터뷰 · 2026.11.27",
+   "sourceUrl": "https://www.vogue.co.kr/2026/11/27/%ec%a0%95%ea%b5%ad-%ea%b7%b8-%ec%84%a0%eb%aa%85%ed%95%9c-%ed%96%a5%ea%b8%b0/",
+   "sourceDate": "2026-11-27",
+   "verifiedAt": "2026-12-21",
+   "expiresAt": "2027-01-27",
+   "evidence": [
+    {
+     "label": "보그 코리아 — 정국, 그 선명한 향기",
+     "url": "https://www.vogue.co.kr/2026/11/27/%ec%a0%95%ea%b5%ad-%ea%b7%b8-%ec%84%a0%eb%aa%85%ed%95%9c-%ed%96%a5%ea%b8%b0/",
+     "date": "2026-11-27"
+    }
+   ],
+   "popularity": 92
+  },
+  {
+   "id": "celeb-hyunjin-philosykos",
+   "category": "셀럽",
+   "perfumeId": "diptyque-philosykos",
+   "headline": "무화과 제철만 손꼽아 기다리는 그녀의 픽",
+   "line": "르세라핌 허윤진이 좋아하는 딥디크 필로시코스. 무화과 잎과 열매, 시더가 어우러진 초록빛 향.",
+   "sourceType": "매거진 보도",
+   "sourceName": "얼루어 코리아",
+   "sourceLabel": "얼루어 코리아 · 럭셔리 보도 · 2025.11~2026",
+   "sourceUrl": "https://www.allurekorea.com/2025/11/11/%ec%b9%b4%eb%a6%ac%eb%82%98-%ec%95%84%ec%9d%b4%ec%9c%a0%ea%b0%80-%ec%b0%90%ec%9c%bc%eb%a1%9c-%ec%82%ac%ec%9a%a9%ed%95%98%eb%8a%94-%ed%96%a5%ec%88%98%eb%8a%94-000/",
+   "sourceDate": "2025-11-11",
+   "verifiedAt": "2026-12-21",
+   "expiresAt": "2027-01-21",
+   "evidence": [
+    {
+     "label": "얼루어 코리아 — 허윤진이 애정하는 딥티크 필로시코스",
+     "url": "https://www.allurekorea.com/2025/11/11/%ec%b9%b4%eb%a6%ac%eb%82%98-%ec%95%84%ec%9d%b4%ec%9c%a0%ea%b0%80-%ec%b0%90%ec%9c%bc%eb%a1%9c-%ec%82%ac%ec%9a%a9%ed%95%98%eb%8a%94-%ed%96%a5%ec%88%98%eb%8a%94-000/",
+     "date": "2025-11-11"
+    },
+    {
+     "label": "럭셔리 — 셀럽 픽 겨울 향수",
+     "url": "https://luxury.designhouse.co.kr/magazineView/695db3461ba70025756000c1",
+     "date": "2026.12 확인"
+    }
+   ],
+   "popularity": 85
+  },
+  {
+   "id": "celeb-jaehyun-ningning-whitesuede",
+   "category": "셀럽",
+   "perfumeId": "tf-whitesuede",
+   "headline": "NCT 재현·에스파 닝닝이 꺼낸 포근한 스웨이드",
+   "line": "톰포드 화이트 스웨이드 — 부드러운 가죽과 깨끗한 머스크. 코트와 니트에 잘 어울리는 겨울 향.",
+   "sourceType": "매거진 보도",
+   "sourceName": "하퍼스 바자 코리아",
+   "sourceLabel": "하퍼스 바자 · 에스콰이어 코리아 보도 · 2025.11~2026.09",
+   "sourceUrl": "https://www.harpersbazaar.co.kr/article/1891520",
+   "sourceDate": "2025-11-16",
+   "verifiedAt": "2026-12-21",
+   "expiresAt": "2027-01-21",
+   "evidence": [
+    {
+     "label": "하퍼스 바자 코리아 — RM, 카리나, 성찬이 선택한 겨울 향수",
+     "url": "https://www.harpersbazaar.co.kr/article/1891520",
+     "date": "2025-11-16"
+    },
+    {
+     "label": "에스콰이어 코리아 — 아이돌이 선택한 젠더리스 가을 향수 4",
+     "url": "https://www.esquirekorea.co.kr/article/1909088",
+     "date": "2026-09-05"
+    }
+   ],
+   "popularity": 78
+  },
+  {
+   "id": "celeb-rm-santal33",
+   "category": "셀럽",
+   "perfumeId": "lelabo-santal33",
+   "headline": "RM이 고른, 젠더리스 우디의 대표작",
+   "line": "르라보 상탈 33 — 샌달우드·가죽·아이리스가 겹겹이 쌓인 깊고 건조한 우디.",
+   "sourceType": "매거진 보도",
+   "sourceName": "하퍼스 바자 코리아",
+   "sourceLabel": "하퍼스 바자 코리아 보도 · 2025.11.16",
+   "sourceUrl": "https://www.harpersbazaar.co.kr/article/1891520",
+   "sourceDate": "2025-11-16",
+   "verifiedAt": "2026-12-21",
+   "expiresAt": "2027-01-21",
+   "evidence": [
+    {
+     "label": "하퍼스 바자 코리아 — RM, 카리나, 성찬이 선택한 겨울 향수",
+     "url": "https://www.harpersbazaar.co.kr/article/1891520",
+     "date": "2025-11-16"
+    }
+   ],
+   "popularity": 84
+  },
+  {
+   "id": "hot-chloe-edp-oliveyoung",
+   "category": "핫이슈",
+   "perfumeId": "chloe-edp",
+   "headline": "지금 올리브영 향수 랭킹 1위",
+   "line": "끌로에 오 드 퍼퓸 — 갓 꺾은 장미와 리치. 12월 첫째 주 올리브영 향수 주간 베스트 1위(36,300원·별점 4.8).",
+   "sourceType": "판매처 주간 랭킹",
+   "sourceName": "올리브영 향수 주간 베스트",
+   "sourceLabel": "올리브영 향수 주간 베스트 1위 · 2026.12.7~13",
+   "sourceUrl": "https://beauticslab.com/marketing/weekly-rankings/2026/50/perfume",
+   "sourceDate": "2026-12-13",
+   "verifiedAt": "2026-12-21",
+   "expiresAt": "2026-12-27",
+   "evidence": [
+    {
+     "label": "뷰틱스랩 — 올리브영 향수 주간 베스트 TOP 100 (2026.12.7~13)",
+     "url": "https://beauticslab.com/marketing/weekly-rankings/2026/50/perfume",
+     "date": "2026-12-13"
+    }
+   ],
+   "popularity": 96
+  },
+  {
+   "id": "hot-cottonhug-oliveyoung",
+   "category": "핫이슈",
+   "perfumeId": "cottonhug",
+   "headline": "5년 연속 1위, 올리브영 프래그런스 베스트",
+   "line": "포맨트 시그니처 퍼퓸 코튼 허그 — 갓 씻은 이불 같은 클린 머스크. 주간 프래그런스 1위·향수 38위(36,500원·리뷰 10,638개).",
+   "sourceType": "판매처 주간 랭킹",
+   "sourceName": "올리브영 향수 주간 베스트",
+   "sourceLabel": "올리브영 프래그런스 주간 베스트 1위 · 2026.12.7~13",
+   "sourceUrl": "https://beauticslab.com/marketing/weekly-rankings/2026/50/perfume",
+   "sourceDate": "2026-12-13",
+   "verifiedAt": "2026-12-21",
+   "expiresAt": "2026-12-27",
+   "evidence": [
+    {
+     "label": "뷰틱스랩 — 올리브영 향수 주간 베스트 TOP 100 (2026.12.7~13)",
+     "url": "https://beauticslab.com/marketing/weekly-rankings/2026/50/perfume",
+     "date": "2026-12-13"
+    }
+   ],
+   "popularity": 90
+  },
+  {
+   "id": "hot-lazysunday-musinsa",
+   "category": "핫이슈",
+   "perfumeId": "lazysunday",
+   "headline": "지금 무신사 향수 실시간 랭킹 1위",
+   "line": "메종 마르지엘라 레이지 선데이 모닝 — 갓 세탁한 시트와 은방울꽃. 12월 15일 오후 무신사 향수 랭킹 1위(183,600원).",
+   "sourceType": "판매처 실시간 랭킹",
+   "sourceName": "무신사 뷰티 향수 랭킹",
+   "sourceLabel": "무신사 향수 실시간 랭킹 1위 · 2026.12.15 확인",
+   "sourceUrl": "https://www.buyfunz.com/funzwiki-ktrend-musinsa-perfume-ranking-small-bottles-niche-winter-2026/",
+   "sourceDate": "2026-12-15",
+   "verifiedAt": "2026-12-21",
+   "expiresAt": "2026-12-29",
+   "evidence": [
+    {
+     "label": "펀즈위키 — 무신사 향수 실시간 랭킹 (2026-12-15 오후)",
+     "url": "https://www.buyfunz.com/funzwiki-ktrend-musinsa-perfume-ranking-small-bottles-niche-winter-2026/",
+     "date": "2026-12-15"
+    },
+    {
+     "label": "무신사 — 메종 마르지엘라 레플리카 레이지 선데이 모닝",
+     "url": "https://www.musinsa.com/products/2027860",
+     "date": "2026-12-15"
+    }
+   ],
+   "popularity": 94
+  },
+  {
+   "id": "hot-cleanwarmcotton-oliveyoung",
+   "category": "핫이슈",
+   "perfumeId": "clean-warm-cotton",
+   "headline": "올리브영 향수 랭킹 20위, 5만 원 이하 클린 머스크",
+   "line": "클린 웜 코튼 — 갓 건조기에 말린 셔츠 냄새. 주간 향수 20위·별점 4.8(리뷰 2,555개).",
+   "sourceType": "판매처 주간 랭킹",
+   "sourceName": "올리브영 향수 주간 베스트",
+   "sourceLabel": "올리브영 향수 주간 베스트 20위 · 2026.12.7~13",
+   "sourceUrl": "https://beauticslab.com/marketing/weekly-rankings/2026/50/perfume",
+   "sourceDate": "2026-12-13",
+   "verifiedAt": "2026-12-21",
+   "expiresAt": "2026-12-27",
+   "evidence": [
+    {
+     "label": "뷰틱스랩 — 올리브영 향수 주간 베스트 TOP 100 (2026.12.7~13)",
+     "url": "https://beauticslab.com/marketing/weekly-rankings/2026/50/perfume",
+     "date": "2026-12-13"
+    }
+   ],
+   "popularity": 80
+  },
+  {
+   "id": "new-tamburins-eveningglow",
+   "category": "신상",
+   "perfumeId": "tamburins-eveningglow",
+   "headline": "2026 봄, 에그 퍼퓸으로 다시 나온 장미 향",
+   "line": "탬버린즈 이브닝 글로우 — 노을빛 장미·라즈베리·머스크. 3월 3일 '에그 퍼퓸 이브닝 글로우'로 새로 출시됐어요.",
+   "sourceType": "신제품 발매 보도",
+   "sourceName": "아이즈매거진",
+   "sourceLabel": "아이즈매거진 신제품 발매 보도 · 2026.03.02",
+   "sourceUrl": "https://www.eyesmag.com/posts/163862/tamburins-egg-perfume-evening-glow",
+   "sourceDate": "2026-03-02",
+   "verifiedAt": "2026-12-21",
+   "expiresAt": "2027-01-31",
+   "evidence": [
+    {
+     "label": "아이즈매거진 — 탬버린즈 에그 퍼퓸 & 퍼퓸드 핸드워시 발매 정보",
+     "url": "https://www.eyesmag.com/posts/163862/tamburins-egg-perfume-evening-glow",
+     "date": "2026-03-02"
+    }
+   ],
+   "popularity": 72
+  },
+  {
+   "id": "new-tamburins-bottari",
+   "category": "신상",
+   "perfumeId": "tamburins-bottari",
+   "headline": "보따리를 풀 듯 터지는, 탬버린즈의 새 퍼퓸",
+   "line": "탬버린즈 보타리 — 젖은 이끼·나무껍질·앰버 머스크. 2025년 3월 28일 공식 출시된 컬렉션이에요.",
+   "sourceType": "브랜드 공식·매거진 보도",
+   "sourceName": "마리끌레르 코리아",
+   "sourceLabel": "마리끌레르 코리아 · 탬버린즈 공식몰 · 2025.03",
+   "sourceUrl": "https://www.marieclairekorea.com/beauty/2025/03/tamburins-bottari-colletion/",
+   "sourceDate": "2025-03-24",
+   "verifiedAt": "2026-12-21",
+   "expiresAt": "2027-01-31",
+   "evidence": [
+    {
+     "label": "마리끌레르 코리아 — 탬버린즈, 새로운 퍼퓸 컬렉션 보타리 출시",
+     "url": "https://www.marieclairekorea.com/beauty/2025/03/tamburins-bottari-colletion/",
+     "date": "2025-03-24"
+    },
+    {
+     "label": "탬버린즈 공식몰 — 퍼퓸 보타리 50mL",
+     "url": "https://www.tamburins.com/kr/item/12001506/",
+     "date": "2026-12-21 확인"
+    }
+   ],
+   "popularity": 70
+  }
+ ]
+}

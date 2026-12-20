@@ -1,8 +1,8 @@
 {
  "meta": {
   "project": "SCENTCHAJA(센차자) 향수 아카이브",
-  "version": "3.1",
-  "builtAt": "2026-12-18 (KST)",
+  "version": "3.2",
+  "builtAt": "2026-12-21 (KST)",
   "count": 112,
   "sources": [
    "projects/sayu/perfumes-detail-data.json (14종)",
@@ -17,7 +17,8 @@
    "fixedPlaceholders": 31,
    "note": "보틀 이미지 오매칭 31종을 공식몰·Parfumo·Fragrantica 실물 컷으로 전량 교체하고 콘택트시트 육안 검수 후 imagePlaceholder를 해제. 2026-12-18 SPA 브랜드(MUSINSA STANDARD 3종·ZARA 3종) 6종 신규 추가."
   },
-  "koreanNames": "brandKo·nameKo 112종 전수 한국어 표기 완비(2026-12-20). nameKo = 한국어 브랜드명 + 한국어 향수명."
+  "koreanNames": "brandKo·nameKo 112종 전수 한국어 표기 완비(2026-12-20). nameKo = 한국어 브랜드명 + 한국어 향수명.",
+  "priceVolumeNote": "priceVolume은 price 가격대가 어느 용량을 기준으로 한 것인지 priceLines·brand sizes에서 확인한 값. 근거가 없으면 빈 문자열. price에서 끝의 용량 주석은 priceVolume으로 옮겼다."
  },
  "perfumes": [
   {
@@ -190,7 +191,8 @@
    ],
    "styleText": "깔끔한 셔츠·린넨·니트, 꾸미지 않은 듯한 스타일",
    "priceBand": "30만~50만 원대",
-   "overallScore": 4.36
+   "overallScore": 4.36,
+   "priceVolume": "50~100ml 기준"
   },
   {
    "id": "blacksaffron",
@@ -352,7 +354,8 @@
    ],
    "styleText": "레더 재킷·블랙 니트·코트, 또렷한 스타일",
    "priceBand": "30만~40만 원대",
-   "overallScore": 3.91
+   "overallScore": 3.91,
+   "priceVolume": "50~100ml 기준"
   },
   {
    "id": "oudwood",
@@ -514,7 +517,8 @@
    ],
    "styleText": "울 코트·가죽 재킷·정장",
    "priceBand": "20만~50만 원대",
-   "overallScore": 4.29
+   "overallScore": 4.29,
+   "priceVolume": "30~100ml 기준"
   },
   {
    "id": "thenoir29",
@@ -673,7 +677,8 @@
    ],
    "styleText": "니트·셔츠·트렌치, 담백한 스타일",
    "priceBand": "30만 원대",
-   "overallScore": 4.2
+   "overallScore": 4.2,
+   "priceVolume": "50ml 기준"
   },
   {
    "id": "grischarnel",
@@ -831,7 +836,8 @@
    ],
    "styleText": "캐시미어 니트·코트, 차분한 톤",
    "priceBand": "30만~40만 원대",
-   "overallScore": 4.2
+   "overallScore": 4.2,
+   "priceVolume": "100ml 기준"
   },
   {
    "id": "tamdao",
@@ -988,7 +994,8 @@
    ],
    "styleText": "셔츠·니트·코트 어디에나",
    "priceBand": "20만~30만 원대",
-   "overallScore": 4.18
+   "overallScore": 4.18,
+   "priceVolume": "EDP 75ml·EDT 50ml 기준"
   },
   {
    "id": "tacit",
@@ -1146,7 +1153,8 @@
    ],
    "styleText": "린넨 셔츠·반팔·데일리 캐주얼",
    "priceBand": "16만~25만 원대",
-   "overallScore": 4.43
+   "overallScore": 4.43,
+   "priceVolume": "50ml 기준"
   },
   {
    "id": "woodsage",
@@ -1302,7 +1310,8 @@
    ],
    "styleText": "셔츠·반팔·린넨",
    "priceBand": "6만~11만 원대",
-   "overallScore": 4.25
+   "overallScore": 4.25,
+   "priceVolume": "30ml 기준"
   },
   {
    "id": "lazysunday",
@@ -1479,7 +1488,8 @@
    ],
    "styleText": "화이트 셔츠·데님·캐주얼",
    "priceBand": "6만~13만 원대",
-   "overallScore": 4.2
+   "overallScore": 4.2,
+   "priceVolume": "30ml 기준"
   },
   {
    "id": "chamo",
@@ -1638,7 +1648,8 @@
    ],
    "styleText": "데일리·오피스, 무난한 톤",
    "priceBand": "11만~16만 원대",
-   "overallScore": 4.86
+   "overallScore": 4.86,
+   "priceVolume": "50ml 기준"
   },
   {
    "id": "santalcream",
@@ -1799,7 +1810,8 @@
    ],
    "styleText": "니트·셔츠·가벼운 코트",
    "priceBand": "8만~20만 원대",
-   "overallScore": 4.64
+   "overallScore": 4.64,
+   "priceVolume": "30~100ml 기준"
   },
   {
    "id": "cottonhug",
@@ -1953,7 +1965,8 @@
    ],
    "styleText": "캐주얼·교복·출근복",
    "priceBand": "3만~4만 원대",
-   "overallScore": 4.68
+   "overallScore": 4.68,
+   "priceVolume": "50ml 기준"
   },
   {
    "id": "sauvage",
@@ -2116,7 +2129,8 @@
    ],
    "styleText": "셔츠·재킷·캐주얼 모두",
    "priceBand": "11만~20만 원대",
-   "overallScore": 3.86
+   "overallScore": 3.86,
+   "priceVolume": "60~100ml 기준"
   },
   {
    "id": "bleudechanel",
@@ -2277,7 +2291,8 @@
    ],
    "styleText": "정장·셔츠·코트",
    "priceBand": "15만~24만 원대",
-   "overallScore": 4.44
+   "overallScore": 4.44,
+   "priceVolume": "50~100ml 기준"
   },
   {
    "id": "zara-ebony-wood",
@@ -2446,7 +2461,8 @@
     "night"
    ],
    "styleText": "니트·코트 · 블랙 데님 · 무향 데일리",
-   "overallScore": 4.58
+   "overallScore": 4.58,
+   "priceVolume": "100ml 기준"
   },
   {
    "id": "zara-vetiver-pamplemousse",
@@ -2614,7 +2630,8 @@
     "day"
    ],
    "styleText": "흰 셔츠·린넨 · 출근·등교 · 운동 후",
-   "overallScore": 4.69
+   "overallScore": 4.69,
+   "priceVolume": "100ml 기준"
   },
   {
    "id": "clean-warm-cotton",
@@ -2788,7 +2805,8 @@
     "day"
    ],
    "styleText": "흰 티·맨투맨 · 퇴근 후 러닝 · 향수 처음 쓰는 날",
-   "overallScore": 4.34
+   "overallScore": 4.34,
+   "priceVolume": "30~60ml 기준"
   },
   {
    "id": "lanvin-eclat",
@@ -2949,7 +2967,8 @@
     "day"
    ],
    "styleText": "원피스·블라우스 · 면접·상견례 · 봄 나들이",
-   "overallScore": 4.3
+   "overallScore": 4.3,
+   "priceVolume": "30~100ml 기준"
   },
   {
    "id": "ck-one",
@@ -3123,7 +3142,8 @@
     "day"
    ],
    "styleText": "데님·티셔츠 · 공용 향수 입문 · 운동·샤워 후",
-   "overallScore": 4.39
+   "overallScore": 4.39,
+   "priceVolume": "100~200ml 기준"
   },
   {
    "id": "montblanc-legend",
@@ -3296,7 +3316,8 @@
     "night"
    ],
    "styleText": "셔츠·슬랙스 · 출근·데이트 · 첫 남자 향수",
-   "overallScore": 4.48
+   "overallScore": 4.48,
+   "priceVolume": "100ml 기준"
   },
   {
    "id": "montblanc-explorer",
@@ -3467,7 +3488,8 @@
     "night"
    ],
    "styleText": "셔츠·재킷 · 출근·비즈니스 캐주얼 · 여행",
-   "overallScore": 4.66
+   "overallScore": 4.66,
+   "priceVolume": "100ml 기준"
   },
   {
    "id": "jv-artisan-pure",
@@ -3633,7 +3655,8 @@
     "day"
    ],
    "styleText": "린넨 셔츠 · 여름 출근 · 리조트",
-   "overallScore": 4.62
+   "overallScore": 4.62,
+   "priceVolume": "125ml 기준"
   },
   {
    "id": "bodyshop-whitemusk",
@@ -3801,7 +3824,8 @@
     "night"
    ],
    "styleText": "파자마·니트 · 집에서 보내는 날 · 향수 입문",
-   "overallScore": 4.46
+   "overallScore": 4.46,
+   "priceVolume": "30~60ml 기준"
   },
   {
    "id": "dg-lightblue",
@@ -3973,7 +3997,8 @@
     "day"
    ],
    "styleText": "흰 셔츠·데님 · 휴가·바다 · 가벼운 외출",
-   "overallScore": 4.5
+   "overallScore": 4.5,
+   "priceVolume": "50~100ml 기준"
   },
   {
    "id": "adp-mirto",
@@ -4141,7 +4166,8 @@
     "day"
    ],
    "styleText": "린넨·반팔 · 휴양지 · 샤워 후",
-   "overallScore": 4.63
+   "overallScore": 4.63,
+   "priceVolume": "50ml 기준"
   },
   {
    "id": "mj-daisy",
@@ -4312,7 +4338,8 @@
     "day"
    ],
    "styleText": "원피스·가디건 · 봄 데이트 · 첫 향수",
-   "overallScore": 4.42
+   "overallScore": 4.42,
+   "priceVolume": "50ml 기준"
   },
   {
    "id": "creed-smw",
@@ -4481,7 +4508,8 @@
     "day"
    ],
    "styleText": "셔츠·맨투맨 · 출근·여행 · 더운 날",
-   "overallScore": 4.61
+   "overallScore": 4.61,
+   "priceVolume": "50~100ml 기준"
   },
   {
    "id": "chloe-edp",
@@ -4652,7 +4680,8 @@
     "night"
    ],
    "styleText": "셔츠·트렌치 · 출근·데이트 · 결혼식 하객",
-   "overallScore": 4.54
+   "overallScore": 4.54,
+   "priceVolume": "50~75ml 기준"
   },
   {
    "id": "ysl-libre",
@@ -4826,7 +4855,8 @@
     "night"
    ],
    "styleText": "테일러드 재킷 · 출근·저녁 약속 · 선물",
-   "overallScore": 4.54
+   "overallScore": 4.54,
+   "priceVolume": "30~90ml 기준"
   },
   {
    "id": "chanel-chancetendre",
@@ -4981,7 +5011,8 @@
     "day"
    ],
    "styleText": "원피스·재킷 · 출근·데이트 · 선물",
-   "overallScore": 4.48
+   "overallScore": 4.48,
+   "priceVolume": "100ml 기준"
   },
   {
    "id": "dior-missdior",
@@ -5154,7 +5185,8 @@
     "night"
    ],
    "styleText": "원피스·트렌치 · 데이트·하객 · 선물",
-   "overallScore": 4.49
+   "overallScore": 4.49,
+   "priceVolume": "30~50ml 기준"
   },
   {
    "id": "hermes-terre",
@@ -5325,7 +5357,8 @@
     "night"
    ],
    "styleText": "셔츠·코트 · 출근·비즈니스 · 선물",
-   "overallScore": 4.64
+   "overallScore": 4.64,
+   "priceVolume": "50~100ml 기준"
   },
   {
    "id": "gucci-bloom",
@@ -5499,7 +5532,8 @@
     "night"
    ],
    "styleText": "원피스·린넨 · 봄·여름 저녁 · 선물",
-   "overallScore": 4.46
+   "overallScore": 4.46,
+   "priceVolume": "50~100ml 기준"
   },
   {
    "id": "creed-aventus",
@@ -5675,7 +5709,8 @@
     "night"
    ],
    "styleText": "정장·비즈니스 · 기념일·선물 · 성공한 인상",
-   "overallScore": 4.67
+   "overallScore": 4.67,
+   "priceVolume": "50~100ml 기준"
   },
   {
    "id": "diptyque-doson",
@@ -5844,7 +5879,8 @@
     "night"
    ],
    "styleText": "린넨·원피스 · 휴가·바다 · 선물",
-   "overallScore": 4.54
+   "overallScore": 4.54,
+   "priceVolume": "50~75ml 기준"
   },
   {
    "id": "diptyque-fleurdepeau",
@@ -6016,7 +6052,8 @@
     "night"
    ],
    "styleText": "니트·코트 · 출근·데이트 · 겹쳐 쓰기",
-   "overallScore": 4.62
+   "overallScore": 4.62,
+   "priceVolume": "75ml 기준"
   },
   {
    "id": "byredo-gypsywater",
@@ -6186,7 +6223,8 @@
     "night"
    ],
    "styleText": "데님·가죽 · 캠핑·여행 · 무향 니치 입문",
-   "overallScore": 4.59
+   "overallScore": 4.59,
+   "priceVolume": "50~100ml 기준"
   },
   {
    "id": "byredo-latulipe",
@@ -6340,7 +6378,8 @@
     "day"
    ],
    "styleText": "셔츠·원피스 · 봄 출근 · 첫 니치 향수",
-   "overallScore": 4.47
+   "overallScore": 4.47,
+   "priceVolume": "50~100ml 기준"
   },
   {
    "id": "mfk-br540",
@@ -6362,7 +6401,7 @@
    "priceLines": [
     "국내 가격 미확인 — 백화점·공식몰에서 확인 필요"
    ],
-   "price": "20만 원 이상",
+   "price": "가격 미확인",
    "priceKrw": null,
    "priceNote": "국내 판매가 미확인 — 백화점·공식몰에서 확인 필요(네이버 조회 시 로그인 요구로 중단)",
    "longevity": "7시간 이상 — 리뷰 다수가 '하루 종일', '옷에는 이틀'이라고 언급합니다.",
@@ -6451,7 +6490,7 @@
     "totalCount": 30823
    },
    "budget": 3,
-   "priceBand": "20만 원 이상",
+   "priceBand": "가격 미확인",
    "moods": [
     "warm",
     "intense"
@@ -6499,7 +6538,8 @@
     "night"
    ],
    "styleText": "코트·재킷 · 저녁 약속 · 선물",
-   "overallScore": 3.74
+   "overallScore": 3.74,
+   "priceVolume": ""
   },
   {
    "id": "aesop-hwyl",
@@ -6652,7 +6692,8 @@
     "night"
    ],
    "styleText": "울 코트·니트 · 비 오는 날 · 조용한 취향",
-   "overallScore": 4.15
+   "overallScore": 4.15,
+   "priceVolume": ""
   },
   {
    "id": "lelabo-another13",
@@ -6806,7 +6847,8 @@
     "night"
    ],
    "styleText": "셔츠·데님 · 매일 · 겹쳐 쓰기",
-   "overallScore": 4.01
+   "overallScore": 4.01,
+   "priceVolume": ""
   },
   {
    "id": "kilian-angelsshare",
@@ -6962,7 +7004,8 @@
     "night"
    ],
    "styleText": "코트·니트 · 저녁 약속 · 선물",
-   "overallScore": 4.35
+   "overallScore": 4.35,
+   "priceVolume": ""
   },
   {
    "id": "lelabo-bergamote22",
@@ -7115,7 +7158,8 @@
     "day"
    ],
    "styleText": "셔츠·린넨 · 출근·여행 · 겹쳐 쓰기",
-   "overallScore": 4.13
+   "overallScore": 4.13,
+   "priceVolume": ""
   },
   {
    "id": "adp-colonia",
@@ -7268,7 +7312,8 @@
     "day"
    ],
    "styleText": "린넨 셔츠 · 여름 출근 · 클래식 취향",
-   "overallScore": 4.52
+   "overallScore": 4.52,
+   "priceVolume": "50ml 기준"
   },
   {
    "id": "tamburins-bergasandal",
@@ -7294,7 +7339,7 @@
     "50ml · 159,000원 (탬버린즈 공식몰)",
     "11ml · 43,000원 (탬버린즈 공식몰)"
    ],
-   "price": "15만~16만 원대(50ml)",
+   "price": "15만~16만 원대",
    "priceKrw": "50ml · 159,000원 (탬버린즈 공식몰) / 11ml · 43,000원 (탬버린즈 공식몰)",
    "priceNote": null,
    "longevity": "보통 — 5~7시간 — Parfumo 지속력 6.4/10 (5표)",
@@ -7383,7 +7428,7 @@
     "totalCount": 222
    },
    "budget": 3,
-   "priceBand": "15만~16만 원대(50ml)",
+   "priceBand": "15만~16만 원대",
    "moods": [
     "fresh",
     "intense"
@@ -7417,7 +7462,8 @@
     "day"
    ],
    "styleText": "미니멀 · 리조트 · 셔츠·린넨",
-   "overallScore": 4.48
+   "overallScore": 4.48,
+   "priceVolume": "50ml 기준"
   },
   {
    "id": "tamburins-lale",
@@ -7441,7 +7487,7 @@
    "priceLines": [
     "50ml · 159,000원 (탬버린즈 공식몰)"
    ],
-   "price": "15만~16만 원대(50ml)",
+   "price": "15만~16만 원대",
    "priceKrw": "50ml · 159,000원 (탬버린즈 공식몰)",
    "priceNote": null,
    "longevity": "리뷰 기준 4~6시간(커뮤니티 투표 부족) — 커뮤니티 투표 부족, 리뷰 체감 기준",
@@ -7511,7 +7557,7 @@
     "totalCount": 5
    },
    "budget": 3,
-   "priceBand": "15만~16만 원대(50ml)",
+   "priceBand": "15만~16만 원대",
    "moods": [
     "fresh",
     "clean",
@@ -7547,7 +7593,8 @@
     "night"
    ],
    "styleText": "내추럴 · 데일리 · 니트·셔츠",
-   "overallScore": 3.3
+   "overallScore": 3.3,
+   "priceVolume": "50ml 기준"
   },
   {
    "id": "tamburins-whitedarjeeling",
@@ -7571,7 +7618,7 @@
    "priceLines": [
     "50ml · 159,000원 (탬버린즈 공식몰·브랜드스토어)"
    ],
-   "price": "15만~16만 원대(50ml)",
+   "price": "15만~16만 원대",
    "priceKrw": "50ml · 159,000원 (탬버린즈 공식몰·브랜드스토어)",
    "priceNote": null,
    "longevity": "보통 — 5~7시간 — Parfumo 지속력 6.6/10 (7표)",
@@ -7654,7 +7701,7 @@
     "totalCount": 473
    },
    "budget": 3,
-   "priceBand": "15만~16만 원대(50ml)",
+   "priceBand": "15만~16만 원대",
    "moods": [
     "clean"
    ],
@@ -7688,7 +7735,8 @@
     "day"
    ],
    "styleText": "부드러운 캐주얼 · 오피스 · 데일리",
-   "overallScore": 4.26
+   "overallScore": 4.26,
+   "priceVolume": "50ml 기준"
   },
   {
    "id": "tamburins-bottari",
@@ -7714,7 +7762,7 @@
     "50ml · 178,000원 (탬버린즈 공식몰)",
     "11ml · 48,000원 (탬버린즈 공식몰)"
    ],
-   "price": "17~18만 원대(50ml)",
+   "price": "17~18만 원대",
    "priceKrw": "50ml · 178,000원 (탬버린즈 공식몰) / 11ml · 48,000원 (탬버린즈 공식몰)",
    "priceNote": null,
    "longevity": "긴 편 — 7시간 이상 — Parfumo 지속력 8.1/10 (15표)",
@@ -7785,7 +7833,7 @@
     "totalCount": 21
    },
    "budget": 3,
-   "priceBand": "17~18만 원대(50ml)",
+   "priceBand": "17~18만 원대",
    "moods": [
     "clean",
     "warm"
@@ -7822,7 +7870,8 @@
     "night"
    ],
    "styleText": "미니멀 다크 · 무채색 코트 · 전시·서점",
-   "overallScore": 4.3
+   "overallScore": 4.3,
+   "priceVolume": "50ml 기준"
   },
   {
    "id": "nonfiction-gentlenight",
@@ -7846,7 +7895,7 @@
    "priceLines": [
     "50ml · 148,000원 (논픽션 공식몰)"
    ],
-   "price": "14만~15만 원대(50ml)",
+   "price": "14만~15만 원대",
    "priceKrw": "50ml · 148,000원 (논픽션 공식몰)",
    "priceNote": null,
    "longevity": "보통 이하 — 4~5시간 — Parfumo 지속력 5.9/10 (14표)",
@@ -7928,7 +7977,7 @@
     "totalCount": 67
    },
    "budget": 3,
-   "priceBand": "14만~15만 원대(50ml)",
+   "priceBand": "14만~15만 원대",
    "moods": [
     "fresh",
     "clean",
@@ -7965,7 +8014,8 @@
     "night"
    ],
    "styleText": "니트 · 미니멀 · 조용한 데일리",
-   "overallScore": 3.88
+   "overallScore": 3.88,
+   "priceVolume": "50ml 기준"
   },
   {
    "id": "nonfiction-gaiacflower",
@@ -7989,7 +8039,7 @@
    "priceLines": [
     "50ml · 148,000원 (논픽션 공식몰)"
    ],
-   "price": "14만~15만 원대(50ml)",
+   "price": "14만~15만 원대",
    "priceKrw": "50ml · 148,000원 (논픽션 공식몰)",
    "priceNote": null,
    "longevity": "보통 이하 — 4~5시간 — Parfumo 지속력 5.6/10 (7표)",
@@ -8070,7 +8120,7 @@
     "totalCount": 67
    },
    "budget": 3,
-   "priceBand": "14만~15만 원대(50ml)",
+   "priceBand": "14만~15만 원대",
    "moods": [
     "warm"
    ],
@@ -8104,7 +8154,8 @@
     "night"
    ],
    "styleText": "여성스러운 니트 · 데이트 · 드레스",
-   "overallScore": 3.9
+   "overallScore": 3.9,
+   "priceVolume": "50ml 기준"
   },
   {
    "id": "nonfiction-simplegarden",
@@ -8130,7 +8181,7 @@
     "30ml · 69,000원 (논픽션 공식몰)",
     "50ml · 148,000원 (현대Hmall)"
    ],
-   "price": "6만~15만 원대(30/50ml)",
+   "price": "6만~15만 원대",
    "priceKrw": "30ml · 69,000원 (논픽션 공식몰) / 50ml · 148,000원 (현대Hmall)",
    "priceNote": null,
    "longevity": "리뷰 기준 4~6시간 — 커뮤니티 투표 부족, 리뷰 체감 기준",
@@ -8211,7 +8262,7 @@
     "totalCount": 14
    },
    "budget": 2,
-   "priceBand": "6만~15만 원대(30/50ml)",
+   "priceBand": "6만~15만 원대",
    "moods": [
     "fresh",
     "clean"
@@ -8245,7 +8296,8 @@
     "day"
    ],
    "styleText": "셔츠 · 린넨 · 오피스",
-   "overallScore": 4.25
+   "overallScore": 4.25,
+   "priceVolume": "30/50ml 기준"
   },
   {
    "id": "sw19-6am",
@@ -8269,7 +8321,7 @@
    "priceLines": [
     "50ml · 119,000원 (SW19 공식몰)"
    ],
-   "price": "9만~12만 원대(50ml)",
+   "price": "9만~12만 원대",
    "priceKrw": "50ml · 119,000원 (SW19 공식몰)",
    "priceNote": null,
    "longevity": "보통 — 5~7시간 — Parfumo 지속력 7.0/10 (7표)",
@@ -8343,7 +8395,7 @@
     "totalCount": 32
    },
    "budget": 2,
-   "priceBand": "9만~12만 원대(50ml)",
+   "priceBand": "9만~12만 원대",
    "moods": [
     "fresh",
     "clean"
@@ -8380,7 +8432,8 @@
     "night"
    ],
    "styleText": "무채색 · 셔츠 · 차분한 데일리",
-   "overallScore": 3.79
+   "overallScore": 3.79,
+   "priceVolume": "50ml 기준"
   },
   {
    "id": "sw19-3pm",
@@ -8404,7 +8457,7 @@
    "priceLines": [
     "50ml · 119,000원 (SW19 공식몰)"
    ],
-   "price": "10만~12만 원대(50ml)",
+   "price": "10만~12만 원대",
    "priceKrw": "50ml · 119,000원 (SW19 공식몰)",
    "priceNote": null,
    "longevity": "리뷰 기준 3~5시간(짧은 편) — 커뮤니티 투표 부족, 리뷰 체감 기준",
@@ -8496,7 +8549,7 @@
     "totalCount": 883
    },
    "budget": 2,
-   "priceBand": "10만~12만 원대(50ml)",
+   "priceBand": "10만~12만 원대",
    "moods": [
     "fresh",
     "clean",
@@ -8535,7 +8588,8 @@
     "day"
    ],
    "styleText": "화이트 셔츠 · 캐주얼 · 여름 데일리",
-   "overallScore": 4.21
+   "overallScore": 4.21,
+   "priceVolume": "50ml 기준"
   },
   {
    "id": "sw19-9pm",
@@ -8559,7 +8613,7 @@
    "priceLines": [
     "50ml · 119,000원 (SW19 공식몰)"
    ],
-   "price": "9만~12만 원대(50ml)",
+   "price": "9만~12만 원대",
    "priceKrw": "50ml · 119,000원 (SW19 공식몰)",
    "priceNote": null,
    "longevity": "리뷰 기준 6시간 이상(진한 편) — 커뮤니티 투표 부족, 리뷰 체감 기준",
@@ -8640,7 +8694,7 @@
     "totalCount": 17
    },
    "budget": 2,
-   "priceBand": "9만~12만 원대(50ml)",
+   "priceBand": "9만~12만 원대",
    "moods": [
     "fresh",
     "warm",
@@ -8675,7 +8729,8 @@
     "night"
    ],
    "styleText": "코트 · 시크 · 저녁 약속",
-   "overallScore": 3.23
+   "overallScore": 3.23,
+   "priceVolume": "50ml 기준"
   },
   {
    "id": "sw19-midnight",
@@ -8699,7 +8754,7 @@
    "priceLines": [
     "50ml · 119,000원 (SW19 공식몰)"
    ],
-   "price": "8만~12만 원대(50ml)",
+   "price": "8만~12만 원대",
    "priceKrw": "50ml · 119,000원 (SW19 공식몰)",
    "priceNote": null,
    "longevity": "리뷰 기준 5~7시간 — 커뮤니티 투표 부족, 리뷰 체감 기준",
@@ -8763,7 +8818,7 @@
     "totalCount": 59
    },
    "budget": 2,
-   "priceBand": "8만~12만 원대(50ml)",
+   "priceBand": "8만~12만 원대",
    "moods": [
     "clean",
     "romantic"
@@ -8799,7 +8854,8 @@
     "night"
    ],
    "styleText": "슬립·니트 · 센슈얼 · 저녁",
-   "overallScore": 4.26
+   "overallScore": 4.26,
+   "priceVolume": "50ml 기준"
   },
   {
    "id": "loccitane-verbena",
@@ -8823,7 +8879,7 @@
    "priceLines": [
     "100ml · 79,000원 (록시땅)"
    ],
-   "price": "7만~8만 원대(100ml)",
+   "price": "7만~8만 원대",
    "priceKrw": "100ml · 79,000원 (록시땅)",
    "priceNote": null,
    "longevity": "짧음 — 2~4시간 — 커뮤니티 투표 부족, 리뷰 체감 기준",
@@ -8904,7 +8960,7 @@
     "totalCount": 139
    },
    "budget": 2,
-   "priceBand": "7만~8만 원대(100ml)",
+   "priceBand": "7만~8만 원대",
    "moods": [
     "fresh",
     "clean"
@@ -8937,7 +8993,8 @@
     "day"
    ],
    "styleText": "리넨 · 휴양지 · 가벼운 외출",
-   "overallScore": 4.28
+   "overallScore": 4.28,
+   "priceVolume": "100ml 기준"
   },
   {
    "id": "loccitane-cherryblossom",
@@ -8961,7 +9018,7 @@
    "priceLines": [
     "75ml · 79,000원 (록시땅)"
    ],
-   "price": "7만~8만 원대(75ml)",
+   "price": "7만~8만 원대",
    "priceKrw": "75ml · 79,000원 (록시땅)",
    "priceNote": null,
    "longevity": "짧음 — 3~4시간 — 커뮤니티 투표 부족, 리뷰 체감 기준",
@@ -9031,7 +9088,7 @@
     "totalCount": 147
    },
    "budget": 2,
-   "priceBand": "7만~8만 원대(75ml)",
+   "priceBand": "7만~8만 원대",
    "moods": [
     "clean"
    ],
@@ -9064,7 +9121,8 @@
     "day"
    ],
    "styleText": "원피스 · 플로럴 · 데이트",
-   "overallScore": 4.18
+   "overallScore": 4.18,
+   "priceVolume": "75ml 기준"
   },
   {
    "id": "addct-peach",
@@ -9088,7 +9146,7 @@
    "priceLines": [
     "50ml · 63,000원 (에이딕트)"
    ],
-   "price": "4만~6만 원대(50ml)",
+   "price": "4만~6만 원대",
    "priceKrw": "50ml · 63,000원 (에이딕트)",
    "priceNote": null,
    "longevity": "짧음 — 1~3시간 — 커뮤니티 투표 부족, 리뷰 체감 기준",
@@ -9157,7 +9215,7 @@
     "totalCount": 11
    },
    "budget": 1,
-   "priceBand": "4만~6만 원대(50ml)",
+   "priceBand": "4만~6만 원대",
    "moods": [
     "calm"
    ],
@@ -9190,7 +9248,8 @@
     "day"
    ],
    "styleText": "캐주얼 · 산뜻한 데일리",
-   "overallScore": 4.05
+   "overallScore": 4.05,
+   "priceVolume": "50ml 기준"
   },
   {
    "id": "addct-voidwood",
@@ -9214,7 +9273,7 @@
    "priceLines": [
     "50ml · 59,000원 (에이딕트)"
    ],
-   "price": "4만~6만 원대(50ml)",
+   "price": "4만~6만 원대",
    "priceKrw": "50ml · 59,000원 (에이딕트)",
    "priceNote": null,
    "longevity": "짧은 편 — 2~4시간 — 커뮤니티 투표 부족, 리뷰 체감 기준",
@@ -9289,7 +9348,7 @@
     "totalCount": 5
    },
    "budget": 1,
-   "priceBand": "4만~6만 원대(50ml)",
+   "priceBand": "4만~6만 원대",
    "moods": [
     "fresh"
    ],
@@ -9322,7 +9381,8 @@
     "day"
    ],
    "styleText": "중성적 · 무채색 · 데일리",
-   "overallScore": 4.4
+   "overallScore": 4.4,
+   "priceVolume": "50ml 기준"
   },
   {
    "id": "addct-first",
@@ -9346,7 +9406,7 @@
    "priceLines": [
     "50ml · 63,000원 (에이딕트)"
    ],
-   "price": "4만~6만 원대(50ml)",
+   "price": "4만~6만 원대",
    "priceKrw": "50ml · 63,000원 (에이딕트)",
    "priceNote": null,
    "longevity": "보통 — 3~5시간 — 커뮤니티 투표 부족, 리뷰 체감 기준",
@@ -9409,7 +9469,7 @@
     "totalCount": 73
    },
    "budget": 1,
-   "priceBand": "4만~6만 원대(50ml)",
+   "priceBand": "4만~6만 원대",
    "moods": [
     "clean",
     "romantic"
@@ -9445,7 +9505,8 @@
     "night"
    ],
    "styleText": "세미정장 · 깔끔한 캐주얼",
-   "overallScore": 4.4
+   "overallScore": 4.4,
+   "priceVolume": "50ml 기준"
   },
   {
    "id": "granhand-sujisalmon",
@@ -9471,7 +9532,7 @@
     "100ml · 35,000원 (그랑핸드)",
     "200ml · 55,000원 (그랑핸드)"
    ],
-   "price": "3만~5만 원대(100/200ml)",
+   "price": "3만~5만 원대",
    "priceKrw": "100ml · 35,000원 (그랑핸드) / 200ml · 55,000원 (그랑핸드)",
    "priceNote": null,
    "longevity": "짧음 — 2~3시간(미스트) — 커뮤니티 투표 부족, 리뷰 체감 기준",
@@ -9534,7 +9595,7 @@
     "totalCount": 147
    },
    "budget": 1,
-   "priceBand": "3만~5만 원대(100/200ml)",
+   "priceBand": "3만~5만 원대",
    "moods": [
     "clean"
    ],
@@ -9569,7 +9630,8 @@
     "night"
    ],
    "styleText": "데일리 · 옷·침구 레이어링",
-   "overallScore": 4.43
+   "overallScore": 4.43,
+   "priceVolume": "100/200ml 기준"
   },
   {
    "id": "tamburins-eveningglow",
@@ -9593,7 +9655,7 @@
    "priceLines": [
     "50ml · 159,000원 (탬버린즈 공식몰)"
    ],
-   "price": "15만~16만 원대(50ml)",
+   "price": "15만~16만 원대",
    "priceKrw": "50ml · 159,000원 (탬버린즈 공식몰)",
    "priceNote": null,
    "longevity": "리뷰 기준 5~7시간 — 커뮤니티 투표 부족, 리뷰 체감 기준",
@@ -9664,7 +9726,7 @@
     "totalCount": 642
    },
    "budget": 3,
-   "priceBand": "15만~16만 원대(50ml)",
+   "priceBand": "15만~16만 원대",
    "moods": [
     "romantic"
    ],
@@ -9699,7 +9761,8 @@
    ],
    "styleText": "로맨틱 · 니트 · 저녁 약속",
    "overallScore": 4.92,
-   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요",
+   "priceVolume": "50ml 기준"
   },
   {
    "id": "jomalone-englishpear",
@@ -9723,7 +9786,7 @@
    "priceLines": [
     "100ml · 245,000원 (조말론(글로우픽 기준))"
    ],
-   "price": "24만 원대(100ml)",
+   "price": "24만 원대",
    "priceKrw": "100ml · 245,000원 (조말론(글로우픽 기준))",
    "priceNote": null,
    "longevity": "보통 이하 — 4~5시간 — Parfumo 지속력 6.3/10 (596표)",
@@ -9798,7 +9861,7 @@
     "totalCount": 1869
    },
    "budget": 4,
-   "priceBand": "24만 원대(100ml)",
+   "priceBand": "24만 원대",
    "moods": [
     "warm",
     "intense"
@@ -9835,7 +9898,8 @@
     "day"
    ],
    "styleText": "결혼식·행사 · 셔츠 · 선물",
-   "overallScore": 3.93
+   "overallScore": 3.93,
+   "priceVolume": "100ml 기준"
   },
   {
    "id": "jomalone-peony",
@@ -9859,7 +9923,7 @@
    "priceLines": [
     "100ml · 180,000원 (조말론(글로우픽 기준))"
    ],
-   "price": "18만~24만 원대(100ml)",
+   "price": "18만~24만 원대",
    "priceKrw": "100ml · 180,000원 (조말론(글로우픽 기준))",
    "priceNote": null,
    "longevity": "보통 이하 — 4~5시간 — Parfumo 지속력 6.3/10 (357표)",
@@ -9933,7 +9997,7 @@
     "totalCount": 899
    },
    "budget": 3,
-   "priceBand": "18만~24만 원대(100ml)",
+   "priceBand": "18만~24만 원대",
    "moods": [
     "romantic"
    ],
@@ -9968,7 +10032,8 @@
     "night"
    ],
    "styleText": "원피스 · 데이트 · 우아한 캐주얼",
-   "overallScore": 3.91
+   "overallScore": 3.91,
+   "priceVolume": "100ml 기준"
   },
   {
    "id": "jomalone-blackberrybay",
@@ -9992,7 +10057,7 @@
    "priceLines": [
     "50ml · 176,000원 (조말론(글로우픽 기준))"
    ],
-   "price": "17만~24만 원대(50/100ml)",
+   "price": "17만~24만 원대",
    "priceKrw": "50ml · 176,000원 (조말론(글로우픽 기준))",
    "priceNote": null,
    "longevity": "보통 이하 — 4~5시간 — Parfumo 지속력 6.2/10 (499표)",
@@ -10067,7 +10132,7 @@
     "totalCount": 1563
    },
    "budget": 3,
-   "priceBand": "17만~24만 원대(50/100ml)",
+   "priceBand": "17만~24만 원대",
    "moods": [
     "fresh"
    ],
@@ -10102,7 +10167,8 @@
    ],
    "styleText": "셔츠 · 오피스 · 캐주얼",
    "overallScore": 4.08,
-   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요",
+   "priceVolume": "50/100ml 기준"
   },
   {
    "id": "jomalone-limebasil",
@@ -10126,7 +10192,7 @@
    "priceLines": [
     "50ml · 176,000원 (조말론(글로우픽 기준))"
    ],
-   "price": "17만~24만 원대(50/100ml)",
+   "price": "17만~24만 원대",
    "priceKrw": "50ml · 176,000원 (조말론(글로우픽 기준))",
    "priceNote": null,
    "longevity": "보통 — 5~6시간 — Parfumo 지속력 6.2/10 (324표)",
@@ -10200,7 +10266,7 @@
     "totalCount": 704
    },
    "budget": 3,
-   "priceBand": "17만~24만 원대(50/100ml)",
+   "priceBand": "17만~24만 원대",
    "moods": [
     "fresh",
     "clean",
@@ -10239,7 +10305,8 @@
    ],
    "styleText": "셔츠 · 오피스 · 남성적 데일리",
    "overallScore": 3.79,
-   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요",
+   "priceVolume": "50/100ml 기준"
   },
   {
    "id": "jomalone-myrrhtonka",
@@ -10263,7 +10330,7 @@
    "priceLines": [
     "100ml · 가격 확인 필요"
    ],
-   "price": "코롱 인텐스 라인(30~100ml)",
+   "price": "가격 미확인",
    "priceKrw": "100ml · 가격 확인 필요",
    "priceNote": null,
    "longevity": "긴 편 — 7시간 내외 — Parfumo 지속력 7.6/10 (1,229표)",
@@ -10326,7 +10393,7 @@
     "totalCount": 1428
    },
    "budget": 1,
-   "priceBand": "코롱 인텐스 라인(30~100ml)",
+   "priceBand": "가격 미확인",
    "moods": [
     "warm"
    ],
@@ -10360,7 +10427,8 @@
     "night"
    ],
    "styleText": "코트 · 울니트 · 조용한 저녁",
-   "overallScore": 4.0
+   "overallScore": 4.0,
+   "priceVolume": "100ml 기준"
   },
   {
    "id": "mmm-jazzclub",
@@ -10384,7 +10452,7 @@
    "priceLines": [
     "100ml · 185,000원 (레플리카(글로우픽 기준))"
    ],
-   "price": "18만~24만 원대(100ml)",
+   "price": "18만~24만 원대",
    "priceKrw": "100ml · 185,000원 (레플리카(글로우픽 기준))",
    "priceNote": null,
    "longevity": "긴 편 — 7~9시간 — Parfumo 지속력 7.2/10 (3,305표)",
@@ -10469,7 +10537,7 @@
     "totalCount": 4591
    },
    "budget": 3,
-   "priceBand": "18만~24만 원대(100ml)",
+   "priceBand": "18만~24만 원대",
    "moods": [
     "fresh",
     "warm",
@@ -10503,7 +10571,8 @@
     "night"
    ],
    "styleText": "가죽 재킷 · 블랙 · 저녁 모임",
-   "overallScore": 4.4
+   "overallScore": 4.4,
+   "priceVolume": "100ml 기준"
   },
   {
    "id": "mmm-bythefireplace",
@@ -10527,7 +10596,7 @@
    "priceLines": [
     "100ml · 185,000원 (레플리카(글로우픽 기준))"
    ],
-   "price": "18만~24만 원대(100ml)",
+   "price": "18만~24만 원대",
    "priceKrw": "100ml · 185,000원 (레플리카(글로우픽 기준))",
    "priceNote": null,
    "longevity": "긴 편 — 8시간 내외 — Parfumo 지속력 7.7/10 (4,048표)",
@@ -10601,7 +10670,7 @@
     "totalCount": 4671
    },
    "budget": 3,
-   "priceBand": "18만~24만 원대(100ml)",
+   "priceBand": "18만~24만 원대",
    "moods": [
     "fresh",
     "warm",
@@ -10637,7 +10706,8 @@
    ],
    "styleText": "니트 · 크리스마스 · 실내 모임",
    "overallScore": 4.18,
-   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요",
+   "priceVolume": "100ml 기준"
   },
   {
    "id": "mmm-bubblebath",
@@ -10661,7 +10731,7 @@
    "priceLines": [
     "100ml · 240,000원 (메종 마르지엘라 공식)"
    ],
-   "price": "24만 원대(100ml)",
+   "price": "24만 원대",
    "priceKrw": "100ml · 240,000원 (메종 마르지엘라 공식)",
    "priceNote": null,
    "longevity": "보통 — 6~8시간 — Parfumo 지속력 6.5/10 (544표)",
@@ -10736,7 +10806,7 @@
     "totalCount": 726
    },
    "budget": 4,
-   "priceBand": "24만 원대(100ml)",
+   "priceBand": "24만 원대",
    "moods": [
     "fresh",
     "clean",
@@ -10775,7 +10845,8 @@
    ],
    "styleText": "흰 셔츠 · 깨끗한 데일리 · 집에서",
    "overallScore": 3.5,
-   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요",
+   "priceVolume": "100ml 기준"
   },
   {
    "id": "mmm-sailingday",
@@ -10799,7 +10870,7 @@
    "priceLines": [
     "100ml · 240,000원 (메종 마르지엘라 공식)"
    ],
-   "price": "24만 원대(100ml)",
+   "price": "24만 원대",
    "priceKrw": "100ml · 240,000원 (메종 마르지엘라 공식)",
    "priceNote": null,
    "longevity": "보통 이하 — 5~6시간 — Parfumo 지속력 6.3/10 (602표)",
@@ -10873,7 +10944,7 @@
     "totalCount": 789
    },
    "budget": 4,
-   "priceBand": "24만 원대(100ml)",
+   "priceBand": "24만 원대",
    "moods": [
     "clean",
     "warm",
@@ -10910,7 +10981,8 @@
    ],
    "styleText": "린넨 · 리조트 · 캐주얼",
    "overallScore": 3.77,
-   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요",
+   "priceVolume": "100ml 기준"
   },
   {
    "id": "mmm-coffeebreak",
@@ -10934,7 +11006,7 @@
    "priceLines": [
     "100ml · 185,000원 (레플리카(글로우픽 기준))"
    ],
-   "price": "18만~24만 원대(100ml)",
+   "price": "18만~24만 원대",
    "priceKrw": "100ml · 185,000원 (레플리카(글로우픽 기준))",
    "priceNote": null,
    "longevity": "보통 — 5~6시간 — Parfumo 지속력 6.5/10 (538표)",
@@ -11008,7 +11080,7 @@
     "totalCount": 699
    },
    "budget": 3,
-   "priceBand": "18만~24만 원대(100ml)",
+   "priceBand": "18만~24만 원대",
    "moods": [
     "fresh",
     "warm"
@@ -11043,7 +11115,8 @@
     "day"
    ],
    "styleText": "카페 · 니트 · 편한 데일리",
-   "overallScore": 3.53
+   "overallScore": 3.53,
+   "priceVolume": "100ml 기준"
   },
   {
    "id": "tf-lostcherry",
@@ -11067,7 +11140,7 @@
    "priceLines": [
     "50ml · 570,000원 (현대Hmall)"
    ],
-   "price": "50만 원대(50ml)",
+   "price": "50만 원대",
    "priceKrw": "50ml · 570,000원 (현대Hmall)",
    "priceNote": null,
    "longevity": "보통 — 5~7시간 — Parfumo 지속력 6.8/10 (3,909표)",
@@ -11141,7 +11214,7 @@
     "totalCount": 4262
    },
    "budget": 4,
-   "priceBand": "50만 원대(50ml)",
+   "priceBand": "50만 원대",
    "moods": [
     "warm",
     "romantic"
@@ -11176,7 +11249,8 @@
    ],
    "styleText": "시크 · 레드립 · 저녁 약속",
    "overallScore": 4.1,
-   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요",
+   "priceVolume": "50ml 기준"
   },
   {
    "id": "tf-blackorchid",
@@ -11200,7 +11274,7 @@
    "priceLines": [
     "50ml · 132,410원 (다나와 최저가)"
    ],
-   "price": "13만~25만 원대(50ml)",
+   "price": "13만~25만 원대",
    "priceKrw": "50ml · 132,410원 (다나와 최저가)",
    "priceNote": null,
    "longevity": "매우 긴 편 — 8시간 이상 — Parfumo 지속력 8.6/10 (2,489표)",
@@ -11281,7 +11355,7 @@
     "totalCount": 2924
    },
    "budget": 3,
-   "priceBand": "13만~25만 원대(50ml)",
+   "priceBand": "13만~25만 원대",
    "moods": [
     "fresh",
     "warm",
@@ -11318,7 +11392,8 @@
    ],
    "styleText": "블랙 · 가죽 · 저녁",
    "overallScore": 4.11,
-   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요",
+   "priceVolume": "50ml 기준"
   },
   {
    "id": "tf-whitesuede",
@@ -11342,7 +11417,7 @@
    "priceLines": [
     "50ml · 235,000원 (다나와 최저가)"
    ],
-   "price": "23만~35만 원대(50ml)",
+   "price": "23만~35만 원대",
    "priceKrw": "50ml · 235,000원 (다나와 최저가)",
    "priceNote": null,
    "longevity": "긴 편 — 6~8시간 — Parfumo 지속력 7.2/10 (530표)",
@@ -11413,7 +11488,7 @@
     "totalCount": 664
    },
    "budget": 4,
-   "priceBand": "23만~35만 원대(50ml)",
+   "priceBand": "23만~35만 원대",
    "moods": [
     "clean",
     "warm",
@@ -11450,7 +11525,8 @@
    ],
    "styleText": "울코트 · 오피스 · 미니멀",
    "overallScore": 4.0,
-   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요",
+   "priceVolume": "50ml 기준"
   },
   {
    "id": "tf-neroliportofino",
@@ -11474,7 +11550,7 @@
    "priceLines": [
     "50ml · 434,000원 (갤러리아몰)"
    ],
-   "price": "40만 원대(50ml)",
+   "price": "40만 원대",
    "priceKrw": "50ml · 434,000원 (갤러리아몰)",
    "priceNote": null,
    "longevity": "짧은 편 — 3~5시간 — Parfumo 지속력 6.1/10 (1,260표)",
@@ -11548,7 +11624,7 @@
     "totalCount": 1493
    },
    "budget": 4,
-   "priceBand": "40만 원대(50ml)",
+   "priceBand": "40만 원대",
    "moods": [
     "fresh",
     "warm"
@@ -11584,7 +11660,8 @@
    ],
    "styleText": "리조트 · 화이트 · 휴양지",
    "overallScore": 3.7,
-   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요",
+   "priceVolume": "50ml 기준"
   },
   {
    "id": "tf-bitterpeach",
@@ -11608,7 +11685,7 @@
    "priceLines": [
     "50ml · 570,000원 (현대Hmall)"
    ],
-   "price": "50만 원대(50ml)",
+   "price": "50만 원대",
    "priceKrw": "50ml · 570,000원 (현대Hmall)",
    "priceNote": null,
    "longevity": "긴 편 — 6~8시간 — Parfumo 지속력 7.3/10 (1,156표)",
@@ -11671,7 +11748,7 @@
     "totalCount": 1326
    },
    "budget": 4,
-   "priceBand": "50만 원대(50ml)",
+   "priceBand": "50만 원대",
    "moods": [
     "fresh",
     "warm",
@@ -11706,7 +11783,8 @@
     "night"
    ],
    "styleText": "시크 · 저녁 약속 · 레드 포인트",
-   "overallScore": 3.65
+   "overallScore": 3.65,
+   "priceVolume": "50ml 기준"
   },
   {
    "id": "tf-ombreleather",
@@ -11730,7 +11808,7 @@
    "priceLines": [
     "50ml · 가격 확인 필요"
    ],
-   "price": "20만~30만 원대(50ml)",
+   "price": "20만~30만 원대",
    "priceKrw": "50ml · 가격 확인 필요",
    "priceNote": null,
    "longevity": "매우 긴 편 — 10시간 이상 — Parfumo 지속력 8.3/10 (4,015표)",
@@ -11793,7 +11871,7 @@
     "totalCount": 4320
    },
    "budget": 3,
-   "priceBand": "20만~30만 원대(50ml)",
+   "priceBand": "20만~30만 원대",
    "moods": [
     "warm",
     "romantic",
@@ -11830,7 +11908,8 @@
     "night"
    ],
    "styleText": "가죽 재킷 · 블랙 · 시크",
-   "overallScore": 4.15
+   "overallScore": 4.15,
+   "priceVolume": "50ml 기준"
   },
   {
    "id": "chanel-cocomademoiselle",
@@ -11854,7 +11933,7 @@
    "priceLines": [
     "100ml · 286,000원 (샤넬 공식)"
    ],
-   "price": "28만 원대(100ml)",
+   "price": "28만 원대",
    "priceKrw": "100ml · 286,000원 (샤넬 공식)",
    "priceNote": null,
    "longevity": "긴 편 — 7시간 이상 — Parfumo 지속력 8.1/10 (1,762표)",
@@ -11947,7 +12026,7 @@
     "totalCount": 3495
    },
    "budget": 4,
-   "priceBand": "28만 원대(100ml)",
+   "priceBand": "28만 원대",
    "moods": [
     "fresh",
     "clean",
@@ -11988,7 +12067,8 @@
     "night"
    ],
    "styleText": "오피스 · 세미정장 · 데이트",
-   "overallScore": 4.33
+   "overallScore": 4.33,
+   "priceVolume": "100ml 기준"
   },
   {
    "id": "chanel-no5leau",
@@ -12012,7 +12092,7 @@
    "priceLines": [
     "100ml · 286,000원 (샤넬 공식)"
    ],
-   "price": "19만~28만 원대(50/100ml)",
+   "price": "19만~28만 원대",
    "priceKrw": "100ml · 286,000원 (샤넬 공식)",
    "priceNote": null,
    "longevity": "보통 — 4~6시간 — Parfumo 지속력 6.7/10 (568표)",
@@ -12093,7 +12173,7 @@
     "totalCount": 1049
    },
    "budget": 3,
-   "priceBand": "19만~28만 원대(50/100ml)",
+   "priceBand": "19만~28만 원대",
    "moods": [
     "fresh",
     "clean",
@@ -12129,7 +12209,8 @@
     "day"
    ],
    "styleText": "흰 셔츠 · 오피스 · 깨끗한 데일리",
-   "overallScore": 4.13
+   "overallScore": 4.13,
+   "priceVolume": "50/100ml 기준"
   },
   {
    "id": "dior-jadore",
@@ -12153,7 +12234,7 @@
    "priceLines": [
     "100ml · 292,000원 (디올 공식)"
    ],
-   "price": "29만 원대(100ml)",
+   "price": "29만 원대",
    "priceKrw": "100ml · 292,000원 (디올 공식)",
    "priceNote": null,
    "longevity": "긴 편 — 6~8시간 — Parfumo 지속력 7.5/10 (1,263표)",
@@ -12239,7 +12320,7 @@
     "totalCount": 1883
    },
    "budget": 4,
-   "priceBand": "29만 원대(100ml)",
+   "priceBand": "29만 원대",
    "moods": [
     "romantic"
    ],
@@ -12274,7 +12355,8 @@
    ],
    "styleText": "원피스 · 격식 · 기념일",
    "overallScore": 3.66,
-   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요",
+   "priceVolume": "100ml 기준"
   },
   {
    "id": "dior-hommeintense",
@@ -12298,7 +12380,7 @@
    "priceLines": [
     "100ml · 217,000원 (디올 공식)"
    ],
-   "price": "20만~22만 원대(100ml)",
+   "price": "20만~22만 원대",
    "priceKrw": "100ml · 217,000원 (디올 공식)",
    "priceNote": null,
    "longevity": "긴 편 — 8시간 내외 — Parfumo 지속력 8.2/10 (8,523표)",
@@ -12391,7 +12473,7 @@
     "totalCount": 9622
    },
    "budget": 3,
-   "priceBand": "20만~22만 원대(100ml)",
+   "priceBand": "20만~22만 원대",
    "moods": [
     "clean"
    ],
@@ -12430,7 +12512,8 @@
     "night"
    ],
    "styleText": "수트 · 울코트 · 단정한 캐주얼",
-   "overallScore": 4.58
+   "overallScore": 4.58,
+   "priceVolume": "100ml 기준"
   },
   {
    "id": "ysl-monparis",
@@ -12454,7 +12537,7 @@
    "priceLines": [
     "90ml · 189,000원 (정가(현대 181,440원))"
    ],
-   "price": "15만~21만 원대(90ml)",
+   "price": "15만~21만 원대",
    "priceKrw": "90ml · 189,000원 (정가(현대 181,440원))",
    "priceNote": null,
    "longevity": "보통 — 5~7시간 — Parfumo 지속력 7.2/10 (459표)",
@@ -12535,7 +12618,7 @@
     "totalCount": 560
    },
    "budget": 3,
-   "priceBand": "15만~21만 원대(90ml)",
+   "priceBand": "15만~21만 원대",
    "moods": [
     "fresh",
     "clean",
@@ -12574,7 +12657,8 @@
    ],
    "styleText": "캐주얼 · 데이트 · 산뜻한 데일리",
    "overallScore": 3.95,
-   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요",
+   "priceVolume": "90ml 기준"
   },
   {
    "id": "ysl-blackopium",
@@ -12598,7 +12682,7 @@
    "priceLines": [
     "90ml · 320,000원 (입생로랑 공식)"
    ],
-   "price": "19만~32만 원대(50/90ml)",
+   "price": "19만~32만 원대",
    "priceKrw": "90ml · 320,000원 (입생로랑 공식)",
    "priceNote": null,
    "longevity": "긴 편 — 7시간 이상 — Parfumo 지속력 7.5/10 (1,937표)",
@@ -12672,7 +12756,7 @@
     "totalCount": 2496
    },
    "budget": 3,
-   "priceBand": "19만~32만 원대(50/90ml)",
+   "priceBand": "19만~32만 원대",
    "moods": [
     "fresh",
     "warm",
@@ -12709,7 +12793,8 @@
    ],
    "styleText": "블랙 · 시크 · 저녁 모임",
    "overallScore": 3.88,
-   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요",
+   "priceVolume": "50/90ml 기준"
   },
   {
    "id": "bvlgari-omniaamethyste",
@@ -12733,7 +12818,7 @@
    "priceLines": [
     "65ml · 99,800원 (W컨셉(SSG뷰티))"
    ],
-   "price": "9만~11만 원대(65ml)",
+   "price": "9만~11만 원대",
    "priceKrw": "65ml · 99,800원 (W컨셉(SSG뷰티))",
    "priceNote": null,
    "longevity": "짧은 편 — 3~5시간 — Parfumo 지속력 6.2/10 (283표)",
@@ -12796,7 +12881,7 @@
     "totalCount": 377
    },
    "budget": 2,
-   "priceBand": "9만~11만 원대(65ml)",
+   "priceBand": "9만~11만 원대",
    "moods": [
     "fresh",
     "clean",
@@ -12835,7 +12920,8 @@
    ],
    "styleText": "원피스 · 데일리 · 선물",
    "overallScore": 3.6,
-   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요",
+   "priceVolume": "65ml 기준"
   },
   {
    "id": "versace-brightcrystal",
@@ -12859,7 +12945,7 @@
    "priceLines": [
     "90ml · 57,470원 (에누리 최저가)"
    ],
-   "price": "5만~7만 원대(90ml)",
+   "price": "5만~7만 원대",
    "priceKrw": "90ml · 57,470원 (에누리 최저가)",
    "priceNote": null,
    "longevity": "짧은 편 — 3~4시간 — Parfumo 지속력 6.1/10 (572표)",
@@ -12922,7 +13008,7 @@
     "totalCount": 721
    },
    "budget": 1,
-   "priceBand": "5만~7만 원대(90ml)",
+   "priceBand": "5만~7만 원대",
    "moods": [
     "fresh",
     "clean",
@@ -12958,7 +13044,8 @@
    ],
    "styleText": "캐주얼 · 휴양지 · 가벼운 외출",
    "overallScore": 3.3,
-   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요",
+   "priceVolume": "90ml 기준"
   },
   {
    "id": "versace-eros",
@@ -12982,7 +13069,7 @@
    "priceLines": [
     "100ml · 164,000원 (베르사체 공식(품절))"
    ],
-   "price": "7만~16만 원대(50/100ml)",
+   "price": "7만~16만 원대",
    "priceKrw": "100ml · 164,000원 (베르사체 공식(품절))",
    "priceNote": null,
    "longevity": "긴 편 — 7시간 이상 — Parfumo 지속력 7.5/10 (4,643표)",
@@ -13053,7 +13140,7 @@
     "totalCount": 4984
    },
    "budget": 2,
-   "priceBand": "7만~16만 원대(50/100ml)",
+   "priceBand": "7만~16만 원대",
    "moods": [
     "fresh",
     "warm"
@@ -13089,7 +13176,8 @@
    ],
    "styleText": "캐주얼 · 청바지 · 남성 데일리",
    "overallScore": 3.75,
-   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요",
+   "priceVolume": "50/100ml 기준"
   },
   {
    "id": "jimmychoo-blossom",
@@ -13113,7 +13201,7 @@
    "priceLines": [
     "60ml · 56,100원 (SSG.COM)"
    ],
-   "price": "5만~7만 원대(60ml)",
+   "price": "5만~7만 원대",
    "priceKrw": "60ml · 56,100원 (SSG.COM)",
    "priceNote": null,
    "longevity": "짧은 편 — 3~5시간 — Parfumo 지속력 6.1/10 (91표)",
@@ -13187,7 +13275,7 @@
     "totalCount": 119
    },
    "budget": 1,
-   "priceBand": "5만~7만 원대(60ml)",
+   "priceBand": "5만~7만 원대",
    "moods": [
     "fresh",
     "clean",
@@ -13223,7 +13311,8 @@
    ],
    "styleText": "원피스 · 데이트 · 발랄한 데일리",
    "overallScore": 4.15,
-   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요",
+   "priceVolume": "60ml 기준"
   },
   {
    "id": "ferragamo-incantocharms",
@@ -13247,7 +13336,7 @@
    "priceLines": [
     "50ml · 27,890원 (에누리 최저가)"
    ],
-   "price": "2만~4만 원대(50ml)",
+   "price": "2만~4만 원대",
    "priceKrw": "50ml · 27,890원 (에누리 최저가)",
    "priceNote": null,
    "longevity": "짧음 — 2~4시간(프래그런티카 투표 기반) — Parfumo 지속력 4.5/10 (1,984표)",
@@ -13317,7 +13406,7 @@
     "totalCount": 1984
    },
    "budget": 1,
-   "priceBand": "2만~4만 원대(50ml)",
+   "priceBand": "2만~4만 원대",
    "moods": [
     "clean",
     "romantic"
@@ -13352,7 +13441,8 @@
    ],
    "styleText": "캐주얼 · 휴가 · 가벼운 외출",
    "overallScore": 3.91,
-   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요",
+   "priceVolume": "50ml 기준"
   },
   {
    "id": "fm-portraitofalady",
@@ -13376,7 +13466,7 @@
    "priceLines": [
     "50ml · 355,490원 (다나와 최저가)"
    ],
-   "price": "35만~45만 원대(50ml)",
+   "price": "35만~45만 원대",
    "priceKrw": "50ml · 355,490원 (다나와 최저가)",
    "priceNote": null,
    "longevity": "매우 긴 편 — 10시간 이상 — Parfumo 지속력 8.7/10 (1,809표)",
@@ -13457,7 +13547,7 @@
     "totalCount": 2324
    },
    "budget": 4,
-   "priceBand": "35만~45만 원대(50ml)",
+   "priceBand": "35만~45만 원대",
    "moods": [
     "romantic",
     "intense"
@@ -13493,7 +13583,8 @@
     "night"
    ],
    "styleText": "블랙 · 울코트 · 특별한 자리",
-   "overallScore": 4.38
+   "overallScore": 4.38,
+   "priceVolume": "50ml 기준"
   },
   {
    "id": "lutens-lafilledeberlin",
@@ -13517,7 +13608,7 @@
    "priceLines": [
     "50ml · 가격 확인 필요"
    ],
-   "price": "15만~25만 원대(50ml)",
+   "price": "15만~25만 원대",
    "priceKrw": "50ml · 가격 확인 필요",
    "priceNote": null,
    "longevity": "긴 편 — 7~9시간 — Parfumo 지속력 7.5/10 (585표)",
@@ -13581,7 +13672,7 @@
     "totalCount": 774
    },
    "budget": 3,
-   "priceBand": "15만~25만 원대(50ml)",
+   "priceBand": "15만~25만 원대",
    "moods": [
     "clean",
     "warm",
@@ -13617,7 +13708,8 @@
    ],
    "styleText": "다크 로맨틱 · 블랙 · 전시·공연",
    "overallScore": 3.8,
-   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요",
+   "priceVolume": "50ml 기준"
   },
   {
    "id": "atelier-clementine",
@@ -13643,7 +13735,7 @@
     "30ml · 129,000원 (신세계V)",
     "100ml · 249,000원 (롯데ON)"
    ],
-   "price": "12만~25만 원대(30/100ml)",
+   "price": "12만~25만 원대",
    "priceKrw": "30ml · 129,000원 (신세계V) / 100ml · 249,000원 (롯데ON)",
    "priceNote": null,
    "longevity": "보통 — 4~6시간 — Parfumo 지속력 6.4/10 (271표)",
@@ -13706,7 +13798,7 @@
     "totalCount": 342
    },
    "budget": 3,
-   "priceBand": "12만~25만 원대(30/100ml)",
+   "priceBand": "12만~25만 원대",
    "moods": [
     "fresh"
    ],
@@ -13741,7 +13833,8 @@
    ],
    "styleText": "리넨 · 오피스 · 산뜻한 데일리",
    "overallScore": 3.65,
-   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요",
+   "priceVolume": "30/100ml 기준"
   },
   {
    "id": "smn-freesia",
@@ -13767,7 +13860,7 @@
     "100ml · 125,680원 (다나와 최저가)",
     "50ml · 89,965원 (다나와 최저가)"
    ],
-   "price": "9만~23만 원대(50/100ml)",
+   "price": "9만~23만 원대",
    "priceKrw": "100ml · 125,680원 (다나와 최저가) / 50ml · 89,965원 (다나와 최저가)",
    "priceNote": null,
    "longevity": "보통 이하 — 3~5시간 — Parfumo 지속력 6.6/10 (121표)",
@@ -13848,7 +13941,7 @@
     "totalCount": 1130
    },
    "budget": 2,
-   "priceBand": "9만~23만 원대(50/100ml)",
+   "priceBand": "9만~23만 원대",
    "moods": [
     "clean"
    ],
@@ -13885,7 +13978,8 @@
    ],
    "styleText": "흰 셔츠 · 깔끔한 데일리 · 선물",
    "overallScore": 4.33,
-   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요",
+   "priceVolume": "50/100ml 기준"
   },
   {
    "id": "nishane-hacivat",
@@ -13909,7 +14003,7 @@
    "priceLines": [
     "50ml · 가격 확인 필요"
    ],
-   "price": "20만~30만 원대(50ml)",
+   "price": "20만~30만 원대",
    "priceKrw": "50ml · 가격 확인 필요",
    "priceNote": null,
    "longevity": "매우 긴 편 — 8시간 이상 — Parfumo 지속력 8.5/10 (3,594표)",
@@ -13973,7 +14067,7 @@
     "totalCount": 3850
    },
    "budget": 3,
-   "priceBand": "20만~30만 원대(50ml)",
+   "priceBand": "20만~30만 원대",
    "moods": [
     "fresh",
     "calm",
@@ -14011,7 +14105,8 @@
    ],
    "styleText": "캐주얼 · 시크 · 남녀공용",
    "overallScore": 4.05,
-   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요",
+   "priceVolume": "50ml 기준"
   },
   {
    "id": "xerjoff-naxos",
@@ -14035,7 +14130,7 @@
    "priceLines": [
     "100ml · 가격 확인 필요"
    ],
-   "price": "30만 원대(100ml)",
+   "price": "30만 원대",
    "priceKrw": "100ml · 가격 확인 필요",
    "priceNote": null,
    "longevity": "매우 긴 편 — 8시간 이상 — Parfumo 지속력 8.8/10 (14,053표)",
@@ -14098,7 +14193,7 @@
     "totalCount": 14623
    },
    "budget": 4,
-   "priceBand": "30만 원대(100ml)",
+   "priceBand": "30만 원대",
    "moods": [
     "fresh",
     "warm",
@@ -14137,7 +14232,8 @@
     "night"
    ],
    "styleText": "수트 · 시크 · 저녁 약속",
-   "overallScore": 4.45
+   "overallScore": 4.45,
+   "priceVolume": "100ml 기준"
   },
   {
    "id": "lelabo-rose31",
@@ -14161,7 +14257,7 @@
    "priceLines": [
     "50ml · 264,100원 (다나와 최저가)"
    ],
-   "price": "26만~31만 원대(50ml)",
+   "price": "26만~31만 원대",
    "priceKrw": "50ml · 264,100원 (다나와 최저가)",
    "priceNote": null,
    "longevity": "긴 편 — 6~8시간 — Parfumo 지속력 7.2/10 (337표)",
@@ -14243,7 +14339,7 @@
     "totalCount": 467
    },
    "budget": 4,
-   "priceBand": "26만~31만 원대(50ml)",
+   "priceBand": "26만~31만 원대",
    "moods": [
     "clean",
     "romantic"
@@ -14281,7 +14377,8 @@
    ],
    "styleText": "미니멀 · 무채색 · 데일리",
    "overallScore": 3.77,
-   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요",
+   "priceVolume": "50ml 기준"
   },
   {
    "id": "diptyque-philosykos",
@@ -14305,7 +14402,7 @@
    "priceLines": [
     "75ml · 311,600원 (현대Hmall(EDP))"
    ],
-   "price": "17만~33만 원대(EDT 50ml~EDP 75ml)",
+   "price": "17만~33만 원대",
    "priceKrw": "75ml · 311,600원 (현대Hmall(EDP))",
    "priceNote": null,
    "longevity": "보통 이하 — 4~5시간 — Parfumo 지속력 6.4/10 (1,188표)",
@@ -14375,7 +14472,7 @@
     "totalCount": 1412
    },
    "budget": 3,
-   "priceBand": "17만~33만 원대(EDT 50ml~EDP 75ml)",
+   "priceBand": "17만~33만 원대",
    "moods": [
     "calm"
    ],
@@ -14409,7 +14506,8 @@
    ],
    "styleText": "린넨 · 리조트 · 내추럴",
    "overallScore": 4.1,
-   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요",
+   "priceVolume": "EDT 50ml~EDP 75ml 기준"
   },
   {
    "id": "byredo-roseofnoman",
@@ -14433,7 +14531,7 @@
    "priceLines": [
     "50ml · 234,340원 (다나와 최저가)"
    ],
-   "price": "23만~28만 원대(50ml)",
+   "price": "23만~28만 원대",
    "priceKrw": "50ml · 234,340원 (다나와 최저가)",
    "priceNote": null,
    "longevity": "긴 편 — 6~8시간 — Parfumo 지속력 7.3/10 (572표)",
@@ -14504,7 +14602,7 @@
     "totalCount": 701
    },
    "budget": 4,
-   "priceBand": "23만~28만 원대(50ml)",
+   "priceBand": "23만~28만 원대",
    "moods": [
     "warm",
     "romantic"
@@ -14542,7 +14640,8 @@
    ],
    "styleText": "미니멀 · 셔츠 · 데일리",
    "overallScore": 3.85,
-   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요",
+   "priceVolume": "50ml 기준"
   },
   {
    "id": "byredo-supercedar",
@@ -14566,7 +14665,7 @@
    "priceLines": [
     "50ml · 181,925원 (에누리 최저가)"
    ],
-   "price": "18만~29만 원대(50/100ml)",
+   "price": "18만~29만 원대",
    "priceKrw": "50ml · 181,925원 (에누리 최저가)",
    "priceNote": null,
    "longevity": "보통 — 4~6시간 — Parfumo 지속력 6.7/10 (282표)",
@@ -14637,7 +14736,7 @@
     "totalCount": 352
    },
    "budget": 3,
-   "priceBand": "18만~29만 원대(50/100ml)",
+   "priceBand": "18만~29만 원대",
    "moods": [
     "clean",
     "romantic"
@@ -14673,7 +14772,8 @@
    ],
    "styleText": "미니멀 · 무채색 · 오피스",
    "overallScore": 3.55,
-   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요",
+   "priceVolume": "50/100ml 기준"
   },
   {
    "id": "lelabo-santal33",
@@ -14697,7 +14797,7 @@
    "priceLines": [
     "50ml · 319,000원 (르라보 공식가(글로우픽 기준))"
    ],
-   "price": "28만~32만 원대(50ml)",
+   "price": "28만~32만 원대",
    "priceKrw": "50ml · 319,000원 (르라보 공식가(글로우픽 기준))",
    "priceNote": null,
    "longevity": "긴 편 — 7~9시간 — Parfumo 지속력 7.8/10 (1,400표)",
@@ -14790,7 +14890,7 @@
     "totalCount": 1898
    },
    "budget": 4,
-   "priceBand": "28만~32만 원대(50ml)",
+   "priceBand": "28만~32만 원대",
    "moods": [
     "clean",
     "intense"
@@ -14831,7 +14931,8 @@
    ],
    "styleText": "미니멀 · 블랙 · 니치 데일리",
    "overallScore": 3.44,
-   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요",
+   "priceVolume": "50ml 기준"
   },
   {
    "id": "tf-tobaccovanille",
@@ -14855,7 +14956,7 @@
    "priceLines": [
     "50ml · 434,000원 (신세계백화점(SSG))"
    ],
-   "price": "35만~43만 원대(50ml)",
+   "price": "35만~43만 원대",
    "priceKrw": "50ml · 434,000원 (신세계백화점(SSG))",
    "priceNote": null,
    "longevity": "매우 긴 편 — 10시간 이상 — Parfumo 지속력 8.6/10 (5,689표)",
@@ -14940,7 +15041,7 @@
     "totalCount": 6288
    },
    "budget": 4,
-   "priceBand": "35만~43만 원대(50ml)",
+   "priceBand": "35만~43만 원대",
    "moods": [
     "warm",
     "intense"
@@ -14976,7 +15077,8 @@
    ],
    "styleText": "울코트 · 시가 · 저녁 모임",
    "overallScore": 4.3,
-   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요",
+   "priceVolume": "50ml 기준"
   },
   {
    "id": "jomalone-orangeblossom",
@@ -15000,7 +15102,7 @@
    "priceLines": [
     "100ml · 245,000원 (조말론 공식(현대 232,750원))"
    ],
-   "price": "23만~25만 원대(100ml)",
+   "price": "23만~25만 원대",
    "priceKrw": "100ml · 245,000원 (조말론 공식(현대 232,750원))",
    "priceNote": null,
    "longevity": "보통 이하 — 3~5시간 — Parfumo 지속력 6.0/10 (176표)",
@@ -15092,7 +15194,7 @@
     "totalCount": 347
    },
    "budget": 4,
-   "priceBand": "23만~25만 원대(100ml)",
+   "priceBand": "23만~25만 원대",
    "moods": [
     "fresh",
     "clean",
@@ -15128,7 +15230,8 @@
     "day"
    ],
    "styleText": "흰 셔츠 · 원피스 · 깨끗한 데일리",
-   "overallScore": 4.31
+   "overallScore": 4.31,
+   "priceVolume": "100ml 기준"
   },
   {
    "id": "byredo-blanche",
@@ -15152,7 +15255,7 @@
    "priceLines": [
     "50ml · 305,000원 (바이레도 공식가(글로우픽 기준))"
    ],
-   "price": "25만~31만 원대(50ml)",
+   "price": "25만~31만 원대",
    "priceKrw": "50ml · 305,000원 (바이레도 공식가(글로우픽 기준))",
    "priceNote": null,
    "longevity": "보통 — 4~6시간 — Parfumo 지속력 6.7/10 (994표)",
@@ -15234,7 +15337,7 @@
     "totalCount": 1749
    },
    "budget": 4,
-   "priceBand": "25만~31만 원대(50ml)",
+   "priceBand": "25만~31만 원대",
    "moods": [
     "clean",
     "romantic"
@@ -15270,7 +15373,8 @@
    ],
    "styleText": "화이트 셔츠 · 미니멀 · 오피스",
    "overallScore": 3.88,
-   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요",
+   "priceVolume": "50ml 기준"
   },
   {
    "id": "smn-angelidifirenze",
@@ -15294,7 +15398,7 @@
    "priceLines": [
     "100ml · 114,530원 (에누리 최저가)"
    ],
-   "price": "11만~21만 원대(100ml)",
+   "price": "11만~21만 원대",
    "priceKrw": "100ml · 114,530원 (에누리 최저가)",
    "priceNote": null,
    "longevity": "보통 이하 — 3~5시간 — Parfumo 지속력 6.3/10 (144표)",
@@ -15364,7 +15468,7 @@
     "totalCount": 181
    },
    "budget": 3,
-   "priceBand": "11만~21만 원대(100ml)",
+   "priceBand": "11만~21만 원대",
    "moods": [
     "fresh",
     "clean",
@@ -15402,7 +15506,8 @@
    ],
    "styleText": "원피스 · 리조트 · 산뜻한 데일리",
    "overallScore": 3.65,
-   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요",
+   "priceVolume": "100ml 기준"
   },
   {
    "id": "atelier-oolang",
@@ -15426,7 +15531,7 @@
    "priceLines": [
     "30ml · 129,000원 (압솔뤼 라인 표기가(클레망틴 기준 확인))"
    ],
-   "price": "12만~25만 원대(30/100ml)",
+   "price": "12만~25만 원대",
    "priceKrw": "30ml · 129,000원 (압솔뤼 라인 표기가(클레망틴 기준 확인))",
    "priceNote": null,
    "longevity": "짧은 편 — 3~4시간 — Parfumo 지속력 5.5/10 (236표)",
@@ -15490,7 +15595,7 @@
     "totalCount": 310
    },
    "budget": 3,
-   "priceBand": "12만~25만 원대(30/100ml)",
+   "priceBand": "12만~25만 원대",
    "moods": [
     "fresh",
     "clean",
@@ -15529,7 +15634,8 @@
    ],
    "styleText": "셔츠 · 오피스 · 조용한 데일리",
    "overallScore": 3.55,
-   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요"
+   "imageMismatchNote": "표시된 보틀 이미지가 해당 제품과 일치하지 않아(타사 제품 이미지) 노출 보류 — 실물 이미지 재수집 필요",
+   "priceVolume": "30/100ml 기준"
   },
   {
    "id": "diptyque-ombre",
@@ -15553,7 +15659,7 @@
    "priceLines": [
     "50ml · 203,000원 (딥티크 공식가(현대 192,850원·EDT))"
    ],
-   "price": "14만~20만 원대(50ml)",
+   "price": "14만~20만 원대",
    "priceKrw": "50ml · 203,000원 (딥티크 공식가(현대 192,850원·EDT))",
    "priceNote": null,
    "longevity": "긴 편 — 6~8시간 — Parfumo 지속력 7.6/10 (255표)",
@@ -15635,7 +15741,7 @@
     "totalCount": 336
    },
    "budget": 3,
-   "priceBand": "14만~20만 원대(50ml)",
+   "priceBand": "14만~20만 원대",
    "moods": [
     "clean",
     "romantic"
@@ -15669,7 +15775,8 @@
     "day"
    ],
    "styleText": "린넨 · 가든 · 내추럴",
-   "overallScore": 4.42
+   "overallScore": 4.42,
+   "priceVolume": "50ml 기준"
   },
   {
    "id": "musinsa-smokeoud",
@@ -15805,7 +15912,8 @@
    "styleText": "블랙 코트 · 레더 재킷 · 무채색 니트",
    "overallScore": 4.7,
    "imageWidth": 900,
-   "imageHeight": 900
+   "imageHeight": 900,
+   "priceVolume": "50ml 기준"
   },
   {
    "id": "musinsa-aftershower",
@@ -15940,7 +16048,8 @@
    "styleText": "셔츠 · 코튼 티 · 갓 샤워한 듯한 무향 룩",
    "overallScore": 4.8,
    "imageWidth": 900,
-   "imageHeight": 900
+   "imageHeight": 900,
+   "priceVolume": "50ml 기준"
   },
   {
    "id": "musinsa-cocomo",
@@ -16088,7 +16197,8 @@
    "styleText": "니트 · 베이지 팬츠 · 부드러운 톤",
    "overallScore": 4.32,
    "imageWidth": 900,
-   "imageHeight": 900
+   "imageHeight": 900,
+   "priceVolume": "50ml 기준"
   },
   {
    "id": "zara-seoul",
@@ -16224,7 +16334,8 @@
    "styleText": "반팔 티 · 데님 · 운동복",
    "overallScore": 4.0,
    "imageWidth": 375,
-   "imageHeight": 500
+   "imageHeight": 500,
+   "priceVolume": "100ml 기준"
   },
   {
    "id": "zara-lisboa",
@@ -16372,7 +16483,8 @@
    "styleText": "셔츠 · 치노 · 깔끔한 여름 옷",
    "overallScore": 3.87,
    "imageWidth": 375,
-   "imageHeight": 500
+   "imageHeight": 500,
+   "priceVolume": "100ml 기준"
   },
   {
    "id": "zara-richwarm",
@@ -16507,7 +16619,8 @@
    "styleText": "코트 · 목도리 · 다크 톤 니트",
    "overallScore": 4.25,
    "imageWidth": 375,
-   "imageHeight": 500
+   "imageHeight": 500,
+   "priceVolume": "100ml 기준"
   }
  ]
 }
