@@ -1,13 +1,14 @@
 {
  "meta": {
   "project": "SCENTCHAJA(센차자) 향수 아카이브",
-  "version": "3.2",
+  "version": "3.3",
   "builtAt": "2026-12-21 (KST)",
-  "count": 112,
+  "count": 154,
   "sources": [
    "projects/sayu/perfumes-detail-data.json (14종)",
    "projects/sayu/perfumes-detail-extra.json (30종)",
-   "projects/sayu/perfumes-detail-extra2.json (62종)"
+   "projects/sayu/perfumes-detail-extra2.json (62종)",
+   "projects/scentchaja/.work/batch1_oliveyoung_musinsa/batch1.json (42종)"
   ],
   "tagBasis": "moods·weight·occ·budget은 수집 데이터 그대로, 나이대(ageGroups)·직업군(occupations)은 향조·무게감·가격대·상황을 규칙으로 파생.",
   "ratingPolicy": "overall.score는 확인된 출처 평점의 단순 평균. 순위는 취향 적합도 기준이며 평점은 구매 참고 지표.",
@@ -17,8 +18,13 @@
    "fixedPlaceholders": 31,
    "note": "보틀 이미지 오매칭 31종을 공식몰·Parfumo·Fragrantica 실물 컷으로 전량 교체하고 콘택트시트 육안 검수 후 imagePlaceholder를 해제. 2026-12-18 SPA 브랜드(MUSINSA STANDARD 3종·ZARA 3종) 6종 신규 추가."
   },
-  "koreanNames": "brandKo·nameKo 112종 전수 한국어 표기 완비(2026-12-20). nameKo = 한국어 브랜드명 + 한국어 향수명.",
-  "priceVolumeNote": "priceVolume은 price 가격대가 어느 용량을 기준으로 한 것인지 priceLines·brand sizes에서 확인한 값. 근거가 없으면 빈 문자열. price에서 끝의 용량 주석은 priceVolume으로 옮겼다."
+  "koreanNames": "brandKo·nameKo 154종 전수 한국어 표기 완비(2026-12-21). nameKo = 한국어 브랜드명 + 한국어 향수명.",
+  "priceVolumeNote": "priceVolume은 price 가격대가 어느 용량을 기준으로 한 것인지 priceLines·brand sizes에서 확인한 값. 근거가 없으면 빈 문자열. price에서 끝의 용량 주석은 priceVolume으로 옮겼다.",
+  "batch1Merge": {
+   "mergedAt": "2026-12-21 (KST)",
+   "added": 42,
+   "note": "올리브영·무신사·가성비 데일리 42종 통합(112→154). id 중복 0·필수 필드 누락 0·priceVolume 누락 0·이미지 154/154 존재 검증."
+  }
  },
  "perfumes": [
   {
@@ -16621,6 +16627,6202 @@
    "imageWidth": 375,
    "imageHeight": 500,
    "priceVolume": "100ml 기준"
+  },
+  {
+   "id": "musinsa-sheer",
+   "brand": "MUSINSA STANDARD",
+   "brandKo": "무신사 스탠다드",
+   "name": "SHEER",
+   "nameKo": "무신사 스탠다드 시어",
+   "alias": "THE CYPRESS VEIL",
+   "concentration": "오 드 퍼퓸(EDP)",
+   "gender": "unisex",
+   "family": "우디 아로마틱 · 스파이시",
+   "launched": 2025,
+   "image": "assets/perfumes/musinsa-sheer.jpg",
+   "imageSource": "Parfumo 공식 보틀 이미지(media.parfumo.com, 2026-12-20 확인)",
+   "sizes": [
+    "50ml"
+   ],
+   "priceLines": [
+    "50ml · 정가 49,900원 → 39,900원 (무신사, 2026-12-20 확인)"
+   ],
+   "price": "39,900원",
+   "priceKrw": "50ml · 39,900원(정가 49,900원, 무신사)",
+   "priceBand": "3만~5만 원대(50ml)",
+   "priceVolume": "50ml 기준",
+   "priceNote": "무신사 판매가 기준 · 50ml 기준. 2026-12-20 확인.",
+   "longevity": "4~6시간 — 무신사 후기 설문에서 '2~4시간 유지' 응답이 35%로 가장 많음",
+   "longevityBasis": "무신사 구매 후기 만족도 집계(2026-12-20 확인). 지속력은 개인차 큼.",
+   "sillage": "은은함에서 중간 — 몸 가까이에서 잔잔하게 퍼지는 정도",
+   "notes": "사이프러스 · 핑크 페퍼 / 블랙 페퍼 · 프랑킨센스 · 로즈 / 암브록스 슈퍼 · 크리스털라이즈드 모스 · 머스크",
+   "notesPyramid": {
+    "top": "사이프러스 · 핑크 페퍼",
+    "middle": "블랙 페퍼 · 프랑킨센스 · 로즈",
+    "base": "암브록스 슈퍼 · 크리스털라이즈드 모스 · 머스크"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 사이프러스 · 핑크 페퍼가 먼저 퍼집니다.",
+    "30분 뒤: 블랙 페퍼 · 프랑킨센스 · 로즈가 중심을 잡습니다.",
+    "남는 잔향(3시간~): 암브록스 슈퍼 · 크리스털라이즈드 모스 · 머스크가 남습니다."
+   ],
+   "season": "사계절 무난 (봄·가을에 특히 편함)",
+   "dayNight": "낮 위주 · 저녁에도 무리 없음",
+   "style": "셔츠 · 니트 · 무채색 코트",
+   "likes": [
+    "사이프러스·프랑킨센스의 서늘한 우디를 데일리로 쓰고 싶은 분",
+    "4만 원 안쪽 향수 입문용 한 병을 찾는 분",
+    "사무실에서 부담 없는 잔향을 원하는 분"
+   ],
+   "cautions": [
+    "첫 10분은 핑크 페퍼·사이프러스가 다소 날카롭게 튈 수 있습니다.",
+    "달콤함이 거의 없어 스위트한 향을 좋아하면 심심하게 느껴질 수 있습니다."
+   ],
+   "ratings": [
+    {
+     "site": "무신사",
+     "score": 4.8,
+     "count": 827,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://www.musinsa.com/products/5357869",
+     "verified": true,
+     "note": "후기 827건, 만족도 96%(5점 환산 4.8). 2026-12-20 확인."
+    }
+   ],
+   "reviewSummary": [
+    "무신사 후기 827건·만족도 96%(5점 환산 4.8)로 가격 대비 평가가 높습니다.",
+    "향 만족도 '매우 좋아요' 응답 57%, 잔향 만족도 '매우 만족' 45%로 집계됐습니다.",
+    "지속력은 '2~4시간 유지' 응답이 35%로 가장 많아, 은은하게 스치는 데일리향으로 쓰기 좋다는 평입니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "무신사",
+     "url": "https://www.musinsa.com/products/5357869",
+     "type": "store",
+     "verified": true,
+     "note": "50ml 39,900원(정가 49,900원). 2026-12-20 확인."
+    }
+   ],
+   "overall": {
+    "score": 4.8,
+    "scale": 5,
+    "basis": "확인된 출처 평점의 단순 평균",
+    "sourcesUsed": [
+     "무신사"
+    ],
+    "totalCount": 827
+   },
+   "overallScore": 4.8,
+   "budget": 1,
+   "moods": [
+    "clean",
+    "calm"
+   ],
+   "weight": "balanced",
+   "occ": [
+    "daily",
+    "work"
+   ],
+   "avoid": [],
+   "feeling": "마른 사이프러스와 핑크 페퍼가 서늘하게 열리고, 프랑킨센스와 머스크가 비누처럼 조용히 가라앉는 우디 향.",
+   "moment": "매일, 출근길과 사무실",
+   "longNote": "은은하게 4~6시간",
+   "q": "MUSINSA STANDARD 무신사 스탠다드 시어",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "woody",
+    "fresh"
+   ],
+   "ageGroups": [
+    "20대 후반~30대",
+    "20대 초반"
+   ],
+   "occupations": [
+    "오피스·직장인",
+    "학생·캠퍼스"
+   ],
+   "seasonTags": [
+    "all"
+   ],
+   "seasonText": "사계절 무난 (봄·가을에 특히 편함)",
+   "dayNightTags": [
+    "day",
+    "night"
+   ],
+   "styleText": "셔츠 · 니트 · 무채색 코트",
+   "imageWidth": 949,
+   "imageHeight": 949,
+   "batch": "batch1_oliveyoung_musinsa"
+  },
+  {
+   "id": "musinsa-midnightrambler",
+   "brand": "MUSINSA STANDARD",
+   "brandKo": "무신사 스탠다드",
+   "name": "MIDNIGHT RAMBLER",
+   "nameKo": "무신사 스탠다드 미드나잇 램블러",
+   "alias": "THE COLD AIR",
+   "concentration": "오 드 퍼퓸(EDP)",
+   "gender": "unisex",
+   "family": "아쿠아틱 우디 · 머스크",
+   "launched": 2025,
+   "image": "assets/perfumes/musinsa-midnightrambler.jpg",
+   "imageSource": "Parfumo 공식 보틀 이미지(media.parfumo.com, 2026-12-20 확인)",
+   "sizes": [
+    "50ml"
+   ],
+   "priceLines": [
+    "50ml · 정가 49,900원 → 39,900원 (무신사, 2026-12-20 확인)"
+   ],
+   "price": "39,900원",
+   "priceKrw": "50ml · 39,900원(정가 49,900원, 무신사)",
+   "priceBand": "3만~5만 원대(50ml)",
+   "priceVolume": "50ml 기준",
+   "priceNote": "무신사 판매가 기준 · 50ml 기준. 2026-12-20 확인.",
+   "longevity": "리뷰 기준 4~6시간 — 커뮤니티 투표 부족, 리뷰 체감 기준",
+   "longevityBasis": "출처별 리뷰 서술 정리(수치 미확인). 50ml EDP 기준.",
+   "sillage": "은은함에서 중간 — 찬 공기처럼 가볍게 퍼짐",
+   "notes": "아쿠아틱 노트 · 시트러스 노트 · 프로스티드 애플 · 배 / 암브록산 / 앰브레트 씨드 · 모스 · 머스크",
+   "notesPyramid": {
+    "top": "아쿠아틱 노트 · 시트러스 노트 · 프로스티드 애플 · 배",
+    "middle": "암브록산",
+    "base": "앰브레트 씨드 · 모스 · 머스크"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 아쿠아틱 노트 · 시트러스 노트 · 프로스티드 애플 · 배가 먼저 퍼집니다.",
+    "30분 뒤: 암브록산가 중심을 잡습니다.",
+    "남는 잔향(3시간~): 앰브레트 씨드 · 모스 · 머스크가 남습니다."
+   ],
+   "season": "봄·여름에 특히 좋고 사계절 무난",
+   "dayNight": "낮 위주",
+   "style": "셔츠 · 데님 · 스포티한 코트",
+   "likes": [
+    "갓 씻은 듯 서늘하고 깨끗한 향을 좋아하는 분",
+    "가볍게 뿌릴 사계절 데일리향이 필요한 분",
+    "4만 원 안쪽으로 청량한 향을 찾는 분"
+   ],
+   "cautions": [
+    "향이 빠르게 옅어져 강한 존재감을 기대하면 아쉽습니다.",
+    "달콤한 과일향을 기대하면 산뜻한 쪽으로 느껴집니다."
+   ],
+   "ratings": [
+    {
+     "site": "무신사",
+     "score": 4.7,
+     "count": 571,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://www.musinsa.com/products/5357868",
+     "verified": true,
+     "note": "후기 571건, 만족도 94%(5점 환산 4.7). 2026-12-20 확인."
+    }
+   ],
+   "reviewSummary": [
+    "무신사 후기 571건·만족도 94%(5점 환산 4.7)로 무난한 평가를 받았습니다.",
+    "물기 있는 첫인상과 은은한 머스크 잔향이 특징입니다.",
+    "지속력은 '보통'이라는 체감 후기가 많아 가볍게 덧뿌리기 좋습니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "무신사",
+     "url": "https://www.musinsa.com/products/5357868",
+     "type": "store",
+     "verified": true,
+     "note": "50ml 39,900원(정가 49,900원). 2026-12-20 확인."
+    }
+   ],
+   "overall": {
+    "score": 4.7,
+    "scale": 5,
+    "basis": "확인된 출처 평점의 단순 평균",
+    "sourcesUsed": [
+     "무신사"
+    ],
+    "totalCount": 571
+   },
+   "overallScore": 4.7,
+   "budget": 1,
+   "moods": [
+    "clean",
+    "fresh"
+   ],
+   "weight": "light",
+   "occ": [
+    "daily",
+    "work"
+   ],
+   "avoid": [],
+   "feeling": "서리 내린 사과와 찬 물방울이 톡 열리고, 암브록산과 모스가 갓 세탁한 공기처럼 깨끗하게 남습니다.",
+   "moment": "매일, 더운 날 외출",
+   "longNote": "가볍게 4~6시간",
+   "q": "MUSINSA STANDARD 무신사 스탠다드 미드나잇 램블러",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "fresh"
+   ],
+   "ageGroups": [
+    "20대 초반",
+    "20대 후반~30대"
+   ],
+   "occupations": [
+    "학생·캠퍼스",
+    "오피스·직장인"
+   ],
+   "seasonTags": [
+    "spring",
+    "summer",
+    "all"
+   ],
+   "seasonText": "봄·여름에 특히 좋고 사계절 무난",
+   "dayNightTags": [
+    "day"
+   ],
+   "styleText": "셔츠 · 데님 · 스포티한 코트",
+   "imageWidth": 948,
+   "imageHeight": 948,
+   "batch": "batch1_oliveyoung_musinsa"
+  },
+  {
+   "id": "musinsa-luckyguy",
+   "brand": "MUSINSA STANDARD",
+   "brandKo": "무신사 스탠다드",
+   "name": "LUCKY GUY",
+   "nameKo": "무신사 스탠다드 럭키 가이 (노홍철 컬래버)",
+   "alias": "THE LUCKY BREEZE",
+   "concentration": "오 드 퍼퓸(EDP)",
+   "gender": "men",
+   "family": "시트러스 아로마틱 · 우디",
+   "launched": 2025,
+   "image": "assets/perfumes/musinsa-luckyguy.jpg",
+   "imageSource": "Parfumo 공식 보틀 이미지(media.parfumo.com, 2026-12-20 확인)",
+   "sizes": [
+    "50ml"
+   ],
+   "priceLines": [
+    "50ml · 34,900원 (무신사, 2026-12-20 확인)"
+   ],
+   "price": "34,900원",
+   "priceKrw": "50ml · 34,900원 (무신사)",
+   "priceBand": "3만~4만 원대(50ml)",
+   "priceVolume": "50ml 기준",
+   "priceNote": "노홍철 컬래버 '럭키 가이 實行力' · 50ml 기준. 2026-12-20 확인.",
+   "longevity": "리뷰 기준 4~6시간 — 커뮤니티 투표 부족, 리뷰 체감 기준",
+   "longevityBasis": "출처별 리뷰 서술 정리(수치 미확인). 50ml EDP 기준.",
+   "sillage": "중간 — 팔 길이 정도로 은은하게 퍼짐",
+   "notes": "앰브레트 씨드 앱솔뤼 · 카스칼론 · 시트러스 노트 · 생강 / 안젤리카 씨드 · 블랙커런트 · 네롤리 / 암브록스 · 샌달우드",
+   "notesPyramid": {
+    "top": "앰브레트 씨드 앱솔뤼 · 카스칼론 · 시트러스 노트 · 생강",
+    "middle": "안젤리카 씨드 · 블랙커런트 · 네롤리",
+    "base": "암브록스 · 샌달우드"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 앰브레트 씨드 앱솔뤼 · 카스칼론 · 시트러스 노트 · 생강가 먼저 퍼집니다.",
+    "30분 뒤: 안젤리카 씨드 · 블랙커런트 · 네롤리가 중심을 잡습니다.",
+    "남는 잔향(3시간~): 암브록스 · 샌달우드가 남습니다."
+   ],
+   "season": "사계절 무난 (봄·여름에 특히 좋음)",
+   "dayNight": "낮 위주 · 가벼운 저녁 모임에도",
+   "style": "데님 · 셔츠 · 캐주얼 재킷",
+   "likes": [
+    "톡 쏘는 시트러스·생강 계열을 좋아하는 분",
+    "3만 원대 가성비 남성 데일리향을 찾는 분",
+    "선물용으로 무난한 향을 원하는 분"
+   ],
+   "cautions": [
+    "생강·시트러스가 첫인상에서 강하게 느껴질 수 있습니다.",
+    "향이 선명해 지속력은 길지 않다는 평이 있습니다."
+   ],
+   "ratings": [
+    {
+     "site": "무신사",
+     "score": 4.9,
+     "count": 815,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://www.musinsa.com/products/6150470",
+     "verified": true,
+     "note": "후기 815건, 만족도 98%(5점 환산 4.9). 2026-12-20 확인."
+    }
+   ],
+   "reviewSummary": [
+    "무신사 후기 815건·만족도 98%(5점 환산 4.9)로 무신사 스탠다드 라인에서도 상위권 평가입니다.",
+    "산뜻한 시트러스와 부드러운 나무 잔향이 '남녀 모두 쓰기 좋다'는 반응입니다.",
+    "노홍철 컬래버로 출시되며 3만 원대 가격에 화제가 됐습니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "무신사",
+     "url": "https://www.musinsa.com/products/6150470",
+     "type": "store",
+     "verified": true,
+     "note": "50ml 34,900원. 2026-12-20 확인."
+    }
+   ],
+   "overall": {
+    "score": 4.9,
+    "scale": 5,
+    "basis": "확인된 출처 평점의 단순 평균",
+    "sourcesUsed": [
+     "무신사"
+    ],
+    "totalCount": 815
+   },
+   "overallScore": 4.9,
+   "budget": 1,
+   "moods": [
+    "fresh",
+    "clean",
+    "calm"
+   ],
+   "weight": "balanced",
+   "occ": [
+    "daily",
+    "work",
+    "date"
+   ],
+   "avoid": [],
+   "feeling": "생강과 시트러스가 톡 쏘며 열리고, 네롤리와 블랙커런트를 지나 샌달우드의 부드러운 나무로 마무리되는 산뜻한 향.",
+   "moment": "매일, 가벼운 약속",
+   "longNote": "가볍게 4~6시간",
+   "q": "MUSINSA STANDARD 무신사 스탠다드 럭키 가이 (노홍철 컬래버)",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "fresh"
+   ],
+   "ageGroups": [
+    "20대 초반",
+    "20대 후반~30대"
+   ],
+   "occupations": [
+    "학생·캠퍼스",
+    "오피스·직장인"
+   ],
+   "seasonTags": [
+    "spring",
+    "summer",
+    "all"
+   ],
+   "seasonText": "사계절 무난 (봄·여름에 특히 좋음)",
+   "dayNightTags": [
+    "day",
+    "night"
+   ],
+   "styleText": "데님 · 셔츠 · 캐주얼 재킷",
+   "imageWidth": 1081,
+   "imageHeight": 1081,
+   "batch": "batch1_oliveyoung_musinsa"
+  },
+  {
+   "id": "musinsa-ruler",
+   "brand": "MUSINSA STANDARD",
+   "brandKo": "무신사 스탠다드",
+   "name": "RULER",
+   "nameKo": "무신사 스탠다드 룰러 (Gen.G 컬래버)",
+   "alias": "THE SOFT CROWN",
+   "concentration": "오 드 퍼퓸(EDP)",
+   "gender": "men",
+   "family": "플로럴 우디 · 파우더리",
+   "launched": 2026,
+   "image": "assets/perfumes/musinsa-ruler.jpg",
+   "imageSource": "Parfumo 공식 보틀 이미지(media.parfumo.com, 2026-12-20 확인)",
+   "sizes": [
+    "50ml"
+   ],
+   "priceLines": [
+    "50ml · 34,900원 (무신사, 2026-12-20 확인)"
+   ],
+   "price": "34,900원",
+   "priceKrw": "50ml · 34,900원 (무신사)",
+   "priceBand": "3만~4만 원대(50ml)",
+   "priceVolume": "50ml 기준",
+   "priceNote": "Gen.G 컬래버 Ruler · 50ml 기준. 2026-12-20 확인.",
+   "longevity": "리뷰 기준 4~6시간 — 커뮤니티 투표 부족, 리뷰 체감 기준",
+   "longevityBasis": "출처별 리뷰 서술 정리(수치 미확인). 50ml EDP 기준.",
+   "sillage": "은은함에서 중간 — 몸 가까이에서 부드럽게 퍼짐",
+   "notes": "알데하이드 · 베르가못 · 만다린 / 블랙 페퍼 · 로즈 · 화이트 블로썸 / 앰버 · 머스크 · 파우더리 노트 · 샌달우드 · 우디 노트",
+   "notesPyramid": {
+    "top": "알데하이드 · 베르가못 · 만다린",
+    "middle": "블랙 페퍼 · 로즈 · 화이트 블로썸",
+    "base": "앰버 · 머스크 · 파우더리 노트 · 샌달우드 · 우디 노트"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 알데하이드 · 베르가못 · 만다린가 먼저 퍼집니다.",
+    "30분 뒤: 블랙 페퍼 · 로즈 · 화이트 블로썸가 중심을 잡습니다.",
+    "남는 잔향(3시간~): 앰버 · 머스크 · 파우더리 노트 · 샌달우드 · 우디 노트가 남습니다."
+   ],
+   "season": "봄·가을에 특히 좋고 사계절 무난",
+   "dayNight": "낮·저녁 모두",
+   "style": "셔츠 · 슬랙스 · 담은 색 니트",
+   "likes": [
+    "깨끗한 파우더리 플로럴을 좋아하는 분",
+    "남녀 모두 쓸 수 있는 중성적 향을 찾는 분",
+    "Gen.G 컬래버 굿즈로도 눈길 가는 한 병"
+   ],
+   "cautions": [
+    "파우더리한 잔향이 호불호를 탈 수 있습니다.",
+    "무거운 스파이시 향을 기대하면 다르게 느껴질 수 있습니다."
+   ],
+   "ratings": [
+    {
+     "site": "무신사",
+     "score": 4.8,
+     "count": 157,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://www.musinsa.com/products/6453083",
+     "verified": true,
+     "note": "후기 157건, 만족도 96%(5점 환산 4.8). 2026-12-20 확인."
+    }
+   ],
+   "reviewSummary": [
+    "무신사 후기 157건·만족도 96%(5점 환산 4.8)로 출시 직후부터 좋은 평가를 유지하고 있습니다.",
+    "Gen.G 컬래버 라인으로 출시된 3만 원대 EDP입니다.",
+    "깨끗한 알데하이드·플로럴 계열로 사무실·데이트 모두 무난하다는 반응입니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "무신사",
+     "url": "https://www.musinsa.com/products/6453083",
+     "type": "store",
+     "verified": true,
+     "note": "50ml 34,900원. 2026-12-20 확인."
+    }
+   ],
+   "overall": {
+    "score": 4.8,
+    "scale": 5,
+    "basis": "확인된 출처 평점의 단순 평균",
+    "sourcesUsed": [
+     "무신사"
+    ],
+    "totalCount": 157
+   },
+   "overallScore": 4.8,
+   "budget": 1,
+   "moods": [
+    "calm",
+    "clean"
+   ],
+   "weight": "balanced",
+   "occ": [
+    "daily",
+    "work",
+    "date"
+   ],
+   "avoid": [],
+   "feeling": "알데하이드와 베르가못의 깨끗한 첫인상 뒤로, 장미와 화이트 블로썸이 파우더리하게 내려앉는 중성적 향.",
+   "moment": "매일, 오피스와 데이트",
+   "longNote": "은은하게 4~6시간",
+   "q": "MUSINSA STANDARD 무신사 스탠다드 룰러 (Gen.G 컬래버)",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "floral",
+    "powdery"
+   ],
+   "ageGroups": [
+    "20대 초반",
+    "20대 후반~30대"
+   ],
+   "occupations": [
+    "오피스·직장인",
+    "학생·캠퍼스"
+   ],
+   "seasonTags": [
+    "fall",
+    "spring",
+    "all"
+   ],
+   "seasonText": "봄·가을에 특히 좋고 사계절 무난",
+   "dayNightTags": [
+    "day",
+    "night"
+   ],
+   "styleText": "셔츠 · 슬랙스 · 담은 색 니트",
+   "imageWidth": 968,
+   "imageHeight": 968,
+   "batch": "batch1_oliveyoung_musinsa"
+  },
+  {
+   "id": "musinsa-mossyhaze",
+   "brand": "MUSINSA STANDARD",
+   "brandKo": "무신사 스탠다드",
+   "name": "MOSSY HAZE",
+   "nameKo": "무신사 스탠다드 모시 헤이즈",
+   "alias": "THE FOREST MIST",
+   "concentration": "오 드 퍼퓸(EDP)",
+   "gender": "unisex",
+   "family": "아로마틱 우디 · 허브",
+   "launched": 2024,
+   "image": "assets/perfumes/musinsa-mossyhaze.jpg",
+   "imageSource": "Parfumo 공식 보틀 이미지(media.parfumo.com, 2026-12-20 확인)",
+   "sizes": [
+    "50ml"
+   ],
+   "priceLines": [
+    "50ml · 정가 49,900원 → 39,900원 (무신사, 2026-12-20 확인)"
+   ],
+   "price": "39,900원",
+   "priceKrw": "50ml · 39,900원(정가 49,900원, 무신사)",
+   "priceBand": "3만~5만 원대(50ml)",
+   "priceVolume": "50ml 기준",
+   "priceNote": "무신사 판매가 기준 · 50ml 기준. 2026-12-20 확인.",
+   "longevity": "리뷰 기준 4~6시간 — 커뮤니티 투표 부족, 리뷰 체감 기준",
+   "longevityBasis": "출처별 리뷰 서술 정리(수치 미확인). 50ml EDP 기준.",
+   "sillage": "은은함에서 중간 — 몸 주변을 감도는 정도",
+   "notes": "압생트 웜우드 · 바질 · 만다린 · 민트 / 침엽수 우드 · 페퍼 · 소나무 · 로즈 / 시더우드 · 인센스 · 머스크 · 베티버",
+   "notesPyramid": {
+    "top": "압생트 웜우드 · 바질 · 만다린 · 민트",
+    "middle": "침엽수 우드 · 페퍼 · 소나무 · 로즈",
+    "base": "시더우드 · 인센스 · 머스크 · 베티버"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 압생트 웜우드 · 바질 · 만다린 · 민트가 먼저 퍼집니다.",
+    "30분 뒤: 침엽수 우드 · 페퍼 · 소나무 · 로즈가 중심을 잡습니다.",
+    "남는 잔향(3시간~): 시더우드 · 인센스 · 머스크 · 베티버가 남습니다."
+   ],
+   "season": "사계절 무난 (봄·가을 숲 향에 특히 잘 맞음)",
+   "dayNight": "낮 위주",
+   "style": "셔츠 · 트렌치코트 · 린넨",
+   "likes": [
+    "허브·소나무 계열의 서늘한 숲 향을 좋아하는 분",
+    "2,400건 넘는 후기로 검증된 가성비 향을 찾는 분",
+    "봄·가을 데일리향이 필요한 분"
+   ],
+   "cautions": [
+    "민트·압생트의 쌉싸름한 허브 첫인상이 호불호를 탈 수 있습니다.",
+    "달콤하거나 부드러운 향을 기대하면 다르게 느껴질 수 있습니다."
+   ],
+   "ratings": [
+    {
+     "site": "무신사",
+     "score": 4.8,
+     "count": 2495,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://www.musinsa.com/products/4254208",
+     "verified": true,
+     "note": "후기 2,495건, 만족도 96%(5점 환산 4.8). 2026-12-20 확인."
+    }
+   ],
+   "reviewSummary": [
+    "무신사 후기 2,495건·만족도 96%(5점 환산 4.8)로 무신사 스탠다드 대표 베스트셀러입니다.",
+    "허브·소나무의 청량한 숲 향이 '산뜻하고 남녀 모두 쓰기 좋다'는 평가입니다.",
+    "가성비 좋은 데일리 우디를 찾는 분에게 가장 많이 추천되는 한 병입니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "무신사",
+     "url": "https://www.musinsa.com/products/4254208",
+     "type": "store",
+     "verified": true,
+     "note": "50ml 39,900원(정가 49,900원). 2026-12-20 확인."
+    }
+   ],
+   "overall": {
+    "score": 4.8,
+    "scale": 5,
+    "basis": "확인된 출처 평점의 단순 평균",
+    "sourcesUsed": [
+     "무신사"
+    ],
+    "totalCount": 2495
+   },
+   "overallScore": 4.8,
+   "budget": 1,
+   "moods": [
+    "fresh",
+    "calm"
+   ],
+   "weight": "balanced",
+   "occ": [
+    "daily",
+    "work"
+   ],
+   "avoid": [],
+   "feeling": "민트와 바질, 압생트의 허브가 서늘하게 피어나고 소나무·시더·인센스가 안개 낀 숲처럼 남습니다.",
+   "moment": "매일, 비 오는 날과 산책길",
+   "longNote": "은은하게 4~6시간",
+   "q": "MUSINSA STANDARD 무신사 스탠다드 모시 헤이즈",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "woody",
+    "fresh"
+   ],
+   "ageGroups": [
+    "20대 후반~30대",
+    "20대 초반"
+   ],
+   "occupations": [
+    "오피스·직장인",
+    "학생·캠퍼스"
+   ],
+   "seasonTags": [
+    "spring",
+    "fall",
+    "all"
+   ],
+   "seasonText": "사계절 무난 (봄·가을 숲 향에 특히 잘 맞음)",
+   "dayNightTags": [
+    "day"
+   ],
+   "styleText": "셔츠 · 트렌치코트 · 린넨",
+   "imageWidth": 950,
+   "imageHeight": 950,
+   "batch": "batch1_oliveyoung_musinsa"
+  },
+  {
+   "id": "forment-cottonmemory",
+   "brand": "FORMENT",
+   "brandKo": "포맨트",
+   "name": "COTTON MEMORY",
+   "nameKo": "포맨트 시그니처 퍼퓸 코튼 메모리",
+   "alias": "THE OLD LAUNDRY",
+   "concentration": "퍼퓸",
+   "gender": "women",
+   "family": "플로럴 머스크 · 코튼",
+   "launched": 2020,
+   "image": "assets/perfumes/forment-cottonmemory.jpg",
+   "imageSource": "Parfumo 공식 보틀 이미지(media.parfumo.com, 2026-12-20 확인)",
+   "sizes": [
+    "50ml"
+   ],
+   "priceLines": [
+    "50ml · 정가 49,000원 → 46,000원 (올리브영, 2026-12-20 확인)",
+    "50ml · 46,500원 (무신사, 2026-12-20 확인)"
+   ],
+   "price": "46,000원",
+   "priceKrw": "50ml · 46,000원(올리브영) / 46,500원(무신사)",
+   "priceBand": "4만~5만 원대(50ml)",
+   "priceVolume": "50ml 기준",
+   "priceNote": "올리브영·무신사 판매가 기준 · 50ml 기준. 2026-12-20 확인.",
+   "longevity": "리뷰 기준 3~5시간 — 커뮤니티 투표 부족, 리뷰 체감 기준",
+   "longevityBasis": "국내 리뷰 체감 정리(수치 미확인). 포맨트 코튼 라인 공통 특성.",
+   "sillage": "은은함 — 가까이서 맡을 때 편안하게 퍼짐",
+   "notes": "그레이프프루트 · 복숭아 / 히아신스 · 자스민 · 오렌지 블라썸 / 앰버 · 코튼 · 머스크",
+   "notesPyramid": {
+    "top": "그레이프프루트 · 복숭아",
+    "middle": "히아신스 · 자스민 · 오렌지 블라썸",
+    "base": "앰버 · 코튼 · 머스크"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 그레이프프루트 · 복숭아가 먼저 퍼집니다.",
+    "30분 뒤: 히아신스 · 자스민 · 오렌지 블라썸가 중심을 잡습니다.",
+    "남는 잔향(3시간~): 앰버 · 코튼 · 머스크가 남습니다."
+   ],
+   "season": "사계절 무난 (봄·여름에 특히 편함)",
+   "dayNight": "낮 위주",
+   "style": "니트 · 셔츠 · 파스텔 톤",
+   "likes": [
+    "갓 세탁한 이불·옷 냄새를 좋아하는 분",
+    "달지 않은 과일+플로럴 데일리향을 찾는 분",
+    "올리브영·무신사 후기가 많은 검증된 향을 원하는 분"
+   ],
+   "cautions": [
+    "향이 은은해 강한 존재감을 기대하면 아쉽습니다.",
+    "지속력이 3~5시간 정도로 길지 않아 덧뿌림이 필요할 수 있습니다."
+   ],
+   "ratings": [
+    {
+     "site": "무신사",
+     "score": 4.9,
+     "count": 1972,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://www.musinsa.com/products/4902824",
+     "verified": true,
+     "note": "후기 1,972건, 만족도 98%(5점 환산 4.9). 2026-12-20 확인."
+    }
+   ],
+   "reviewSummary": [
+    "무신사 후기 1,972건·만족도 98%(5점 환산 4.9), 올리브영·무신사 입점 인기작입니다.",
+    "복숭아·플로럴의 부드러운 첫인상과 갓 말린 빨래 같은 코튼 잔향이 포맨트 코튼 라인의 시그니처입니다.",
+    "가격 대비 만족도가 높아 선물·재구매 후기가 많습니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "올리브영 검색",
+     "url": "https://www.oliveyoung.co.kr/store/search/getSearchMain.do?query=%ED%8F%AC%EB%A7%A8%ED%8A%B8%20%EC%8B%9C%EA%B7%B8%EB%8B%88%EC%B2%98%20%ED%8D%BC%ED%93%B8%20%EC%BD%94%ED%8A%BC%20%EB%A9%94%EB%AA%A8%EB%A6%AC",
+     "type": "search",
+     "verified": true,
+     "note": "포맨트 시그니처 퍼퓸 코튼메모리 50ml 46,000원. 2026-12-20 확인."
+    },
+    {
+     "label": "무신사",
+     "url": "https://www.musinsa.com/products/4902824",
+     "type": "store",
+     "verified": true,
+     "note": "50ml 46,500원. 후기 1,972건."
+    }
+   ],
+   "overall": {
+    "score": 4.9,
+    "scale": 5,
+    "basis": "확인된 출처 평점의 단순 평균",
+    "sourcesUsed": [
+     "무신사"
+    ],
+    "totalCount": 1972
+   },
+   "overallScore": 4.9,
+   "budget": 1,
+   "moods": [
+    "clean",
+    "warm",
+    "romantic"
+   ],
+   "weight": "light",
+   "occ": [
+    "daily",
+    "date"
+   ],
+   "avoid": [],
+   "feeling": "복숭아와 자몽이 달지 않게 톡 터지고, 히아신스·자스민을 지나 갓 말린 코튼과 머스크로 포근하게 남습니다.",
+   "moment": "매일, 학교와 출근길",
+   "longNote": "은은하게 3~5시간",
+   "q": "FORMENT 포맨트 시그니처 퍼퓸 코튼 메모리",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "floral",
+    "powdery"
+   ],
+   "ageGroups": [
+    "20대 초반",
+    "20대 후반~30대"
+   ],
+   "occupations": [
+    "학생·캠퍼스",
+    "크리에이티브·자유직"
+   ],
+   "seasonTags": [
+    "spring",
+    "summer",
+    "all"
+   ],
+   "seasonText": "사계절 무난 (봄·여름에 특히 편함)",
+   "dayNightTags": [
+    "day"
+   ],
+   "styleText": "니트 · 셔츠 · 파스텔 톤",
+   "imageWidth": 873,
+   "imageHeight": 873,
+   "batch": "batch1_oliveyoung_musinsa"
+  },
+  {
+   "id": "forment-cottonkiss",
+   "brand": "FORMENT",
+   "brandKo": "포맨트",
+   "name": "COTTON KISS",
+   "nameKo": "포맨트 시그니처 퍼퓸 코튼 키스",
+   "alias": "THE SOFT KISS",
+   "concentration": "퍼퓸",
+   "gender": "unisex",
+   "family": "플로럴 머스크 · 코튼",
+   "launched": 2019,
+   "image": "assets/perfumes/forment-cottonkiss.jpg",
+   "imageSource": "Parfumo 공식 보틀 이미지(media.parfumo.com, 2026-12-20 확인)",
+   "sizes": [
+    "50ml"
+   ],
+   "priceLines": [
+    "50ml · 정가 39,000원 → 36,500원 (올리브영, 2026-12-20 확인)",
+    "50ml · 37,000원 (무신사, 2026-12-20 확인)"
+   ],
+   "price": "36,500원",
+   "priceKrw": "50ml · 36,500원(올리브영) / 37,000원(무신사)",
+   "priceBand": "3만~4만 원대(50ml)",
+   "priceVolume": "50ml 기준",
+   "priceNote": "올리브영·무신사 판매가 기준 · 50ml 기준. 2026-12-20 확인.",
+   "longevity": "리뷰 기준 3~5시간 — 커뮤니티 투표 부족, 리뷰 체감 기준",
+   "longevityBasis": "국내 리뷰 체감 정리(수치 미확인). 포맨트 코튼 라인 공통 특성.",
+   "sillage": "은은함 — 몸 가까이에 머무는 정도",
+   "notes": "베르가못 · 리프 그린 / 코튼 · 화이트 블로썸 / 머스크 · 우디 노트",
+   "notesPyramid": {
+    "top": "베르가못 · 리프 그린",
+    "middle": "코튼 · 화이트 블로썸",
+    "base": "머스크 · 우디 노트"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 베르가못 · 리프 그린가 먼저 퍼집니다.",
+    "30분 뒤: 코튼 · 화이트 블로썸가 중심을 잡습니다.",
+    "남는 잔향(3시간~): 머스크 · 우디 노트가 남습니다."
+   ],
+   "season": "사계절 무난",
+   "dayNight": "낮 위주",
+   "style": "니트 · 셔츠 · 데님",
+   "likes": [
+    "파우더리한 코튼 머스크를 좋아하는 분",
+    "가격 부담 없는 데일리 시그니처를 찾는 분",
+    "섬유유연제 향을 좋아하는 분"
+   ],
+   "cautions": [
+    "달콤·파우더리함이 강해 호불호가 있을 수 있습니다.",
+    "지속력이 길지 않아 외출 시 덧뿌림이 필요할 수 있습니다."
+   ],
+   "ratings": [
+    {
+     "site": "무신사",
+     "score": 4.9,
+     "count": 383,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://www.musinsa.com/products/3314950",
+     "verified": true,
+     "note": "후기 383건, 만족도 98%(5점 환산 4.9). 2026-12-20 확인."
+    }
+   ],
+   "reviewSummary": [
+    "무신사 후기 383건·만족도 98%(5점 환산 4.9)로 포맨트 코튼 라인에서 평가가 높습니다.",
+    "코튼·화이트 블로썸의 포근한 파우더리 잔향이 특징입니다.",
+    "3만 원대 가격으로 데일리·선물용 수요가 꾸준합니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "올리브영 검색",
+     "url": "https://www.oliveyoung.co.kr/store/search/getSearchMain.do?query=%ED%8F%AC%EB%A7%A8%ED%8A%B8%20%EC%8B%9C%EA%B7%B8%EB%8B%88%EC%B2%98%20%ED%8D%BC%ED%93%B8%20%EC%BD%94%ED%8A%BC%20%ED%82%A4%EC%8A%A4",
+     "type": "search",
+     "verified": true,
+     "note": "포맨트 시그니처 퍼퓸 코튼키스 50ml 36,500원. 2026-12-20 확인."
+    },
+    {
+     "label": "무신사",
+     "url": "https://www.musinsa.com/products/3314950",
+     "type": "store",
+     "verified": true,
+     "note": "50ml 37,000원. 후기 383건."
+    }
+   ],
+   "overall": {
+    "score": 4.9,
+    "scale": 5,
+    "basis": "확인된 출처 평점의 단순 평균",
+    "sourcesUsed": [
+     "무신사"
+    ],
+    "totalCount": 383
+   },
+   "overallScore": 4.9,
+   "budget": 1,
+   "moods": [
+    "clean",
+    "romantic"
+   ],
+   "weight": "light",
+   "occ": [
+    "daily",
+    "date"
+   ],
+   "avoid": [],
+   "feeling": "베르가못과 풀잎이 싹 열고, 파우더리한 코튼과 화이트 블로썸이 살결처럼 부드럽게 붙는 향.",
+   "moment": "매일, 가까이 앉는 순간",
+   "longNote": "은은하게 3~5시간",
+   "q": "FORMENT 포맨트 시그니처 퍼퓸 코튼 키스",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "powdery",
+    "floral"
+   ],
+   "ageGroups": [
+    "20대 초반",
+    "20대 후반~30대"
+   ],
+   "occupations": [
+    "학생·캠퍼스",
+    "오피스·직장인"
+   ],
+   "seasonTags": [
+    "spring",
+    "summer",
+    "all"
+   ],
+   "seasonText": "사계절 무난",
+   "dayNightTags": [
+    "day"
+   ],
+   "styleText": "니트 · 셔츠 · 데님",
+   "imageWidth": 769,
+   "imageHeight": 769,
+   "batch": "batch1_oliveyoung_musinsa"
+  },
+  {
+   "id": "forment-cottonbath",
+   "brand": "FORMENT",
+   "brandKo": "포맨트",
+   "name": "COTTON BATH",
+   "nameKo": "포맨트 시그니처 퍼퓸 코튼 배쓰",
+   "alias": "THE WARM BATH",
+   "concentration": "퍼퓸",
+   "gender": "unisex",
+   "family": "플로럴 머스크 · 코튼",
+   "launched": 2023,
+   "image": "assets/perfumes/forment-cottonbath.jpg",
+   "imageSource": "Parfumo 공식 보틀 이미지(media.parfumo.com, 2026-12-20 확인)",
+   "sizes": [
+    "50ml"
+   ],
+   "priceLines": [
+    "50ml · 정가 49,000원 → 46,000원 (올리브영, 2026-12-20 확인)",
+    "50ml · 46,500원 (무신사, 2026-12-20 확인)"
+   ],
+   "price": "46,000원",
+   "priceKrw": "50ml · 46,000원(올리브영) / 46,500원(무신사)",
+   "priceBand": "4만~5만 원대(50ml)",
+   "priceVolume": "50ml 기준",
+   "priceNote": "올리브영·무신사 판매가 기준 · 50ml 기준. 2026-12-20 확인.",
+   "longevity": "리뷰 기준 3~5시간 — 커뮤니티 투표 부족, 리뷰 체감 기준",
+   "longevityBasis": "국내 리뷰 체감 정리(수치 미확인). 포맨트 코튼 라인 공통 특성.",
+   "sillage": "은은함 — 몸 가까이에서 비누처럼 퍼짐",
+   "notes": "비누 · 탠저린 · 티 / 아이리스 · 바이올렛 · 화이트 블로썸 / 코튼 · 머스크 · 바닐라 · 베티버",
+   "notesPyramid": {
+    "top": "비누 · 탠저린 · 티",
+    "middle": "아이리스 · 바이올렛 · 화이트 블로썸",
+    "base": "코튼 · 머스크 · 바닐라 · 베티버"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 비누 · 탠저린 · 티가 먼저 퍼집니다.",
+    "30분 뒤: 아이리스 · 바이올렛 · 화이트 블로썸가 중심을 잡습니다.",
+    "남는 잔향(3시간~): 코튼 · 머스크 · 바닐라 · 베티버가 남습니다."
+   ],
+   "season": "사계절 무난 (봄·여름에 특히 편함)",
+   "dayNight": "낮 위주",
+   "style": "목욕가운 · 니트 · 화이트 셔츠",
+   "likes": [
+    "갓 목욕한 듯 깨끗한 비누 향을 좋아하는 분",
+    "아이리스·바이올렛의 포근한 파우더리를 좋아하는 분",
+    "4만 원대 데일리 시그니처를 찾는 분"
+   ],
+   "cautions": [
+    "비누 향이 중심이라 '화장실 비누'처럼 느껴질 수 있습니다.",
+    "지속력이 길지 않다는 평이 있습니다."
+   ],
+   "ratings": [
+    {
+     "site": "무신사",
+     "score": 4.8,
+     "count": 737,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://www.musinsa.com/products/4902858",
+     "verified": true,
+     "note": "후기 737건, 만족도 96%(5점 환산 4.8). 2026-12-20 확인."
+    }
+   ],
+   "reviewSummary": [
+    "무신사 후기 737건·만족도 96%(5점 환산 4.8)로 포맨트 코튼 라인 인기작입니다.",
+    "비누·아이리스 계열의 깨끗한 목욕 직후 향이 특징입니다.",
+    "4만 원대 가격에 데일리로 쓰기 좋다는 반응입니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "올리브영 검색",
+     "url": "https://www.oliveyoung.co.kr/store/search/getSearchMain.do?query=%ED%8F%AC%EB%A7%A8%ED%8A%B8%20%EC%8B%9C%EA%B7%B8%EB%8B%88%EC%B2%98%20%ED%8D%BC%ED%93%B8%20%EC%BD%94%ED%8A%BC%20%EB%B0%B0%EC%93%B0",
+     "type": "search",
+     "verified": true,
+     "note": "포맨트 시그니처 퍼퓸 코튼배쓰 50ml 46,000원. 2026-12-20 확인."
+    },
+    {
+     "label": "무신사",
+     "url": "https://www.musinsa.com/products/4902858",
+     "type": "store",
+     "verified": true,
+     "note": "50ml 46,500원. 후기 737건."
+    }
+   ],
+   "overall": {
+    "score": 4.8,
+    "scale": 5,
+    "basis": "확인된 출처 평점의 단순 평균",
+    "sourcesUsed": [
+     "무신사"
+    ],
+    "totalCount": 737
+   },
+   "overallScore": 4.8,
+   "budget": 1,
+   "moods": [
+    "clean",
+    "calm",
+    "warm"
+   ],
+   "weight": "light",
+   "occ": [
+    "daily",
+    "work"
+   ],
+   "avoid": [],
+   "feeling": "따뜻한 목욕물처럼 비누 향이 부드럽게 열리고, 아이리스·바이올렛이 포근한 수증기처럼 남는 향.",
+   "moment": "매일, 샤워 직후 같은 순간",
+   "longNote": "은은하게 3~5시간",
+   "q": "FORMENT 포맨트 시그니처 퍼퓸 코튼 배쓰",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "fresh",
+    "powdery"
+   ],
+   "ageGroups": [
+    "20대 초반",
+    "20대 후반~30대"
+   ],
+   "occupations": [
+    "학생·캠퍼스",
+    "오피스·직장인"
+   ],
+   "seasonTags": [
+    "spring",
+    "summer",
+    "all"
+   ],
+   "seasonText": "사계절 무난 (봄·여름에 특히 편함)",
+   "dayNightTags": [
+    "day"
+   ],
+   "styleText": "목욕가운 · 니트 · 화이트 셔츠",
+   "imageWidth": 872,
+   "imageHeight": 872,
+   "batch": "batch1_oliveyoung_musinsa"
+  },
+  {
+   "id": "forment-cottonbreeze",
+   "brand": "FORMENT",
+   "brandKo": "포맨트",
+   "name": "COTTON BREEZE",
+   "nameKo": "포맨트 시그니처 퍼퓸 코튼 브리즈",
+   "alias": "THE SPRING BREEZE",
+   "concentration": "퍼퓸",
+   "gender": "unisex",
+   "family": "플로럴 프루티 머스크",
+   "launched": 2021,
+   "image": "assets/perfumes/forment-cottonbreeze.jpg",
+   "imageSource": "Parfumo 공식 보틀 이미지(media.parfumo.com, 2026-12-20 확인)",
+   "sizes": [
+    "50ml"
+   ],
+   "priceLines": [
+    "50ml · 정가 49,000원 → 46,000원 (올리브영, 2026-12-20 확인)"
+   ],
+   "price": "46,000원",
+   "priceKrw": "50ml · 46,000원(올리브영)",
+   "priceBand": "4만~5만 원대(50ml)",
+   "priceVolume": "50ml 기준",
+   "priceNote": "올리브영 판매가 기준 · 50ml 기준. 2026-12-20 확인.",
+   "longevity": "리뷰 기준 3~5시간 — 커뮤니티 투표 부족, 리뷰 체감 기준",
+   "longevityBasis": "국내 리뷰 체감 정리(수치 미확인). 포맨트 코튼 라인 공통 특성.",
+   "sillage": "은은함 — 바람처럼 가볍게 퍼짐",
+   "notes": "블랙커런트 · 아이비 · 패션프루트 / 프리지아 · 가드니아 · 자스민 · 은방울꽃 / 앰버 · 머스크 · 샌달우드 · 베티버",
+   "notesPyramid": {
+    "top": "블랙커런트 · 아이비 · 패션프루트",
+    "middle": "프리지아 · 가드니아 · 자스민 · 은방울꽃",
+    "base": "앰버 · 머스크 · 샌달우드 · 베티버"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 블랙커런트 · 아이비 · 패션프루트가 먼저 퍼집니다.",
+    "30분 뒤: 프리지아 · 가드니아 · 자스민 · 은방울꽃가 중심을 잡습니다.",
+    "남는 잔향(3시간~): 앰버 · 머스크 · 샌달우드 · 베티버가 남습니다."
+   ],
+   "season": "봄·여름에 가장 잘 맞음",
+   "dayNight": "낮 위주",
+   "style": "원피스 · 셔츠 · 가벼운 니트",
+   "likes": [
+    "상큼한 과일+꽃 향을 데일리로 쓰고 싶은 분",
+    "포맨트 코튼 라인 중 가장 화사한 향을 찾는 분",
+    "봄·여름 나들이용 향이 필요한 분"
+   ],
+   "cautions": [
+    "과일 향이 첫인상에서 강해질 수 있습니다.",
+    "은은한 편이라 지속력이 길지 않습니다."
+   ],
+   "ratings": [
+    {
+     "site": "Parfumo",
+     "score": 8.0,
+     "count": 1,
+     "unit": "표",
+     "scale": 10,
+     "url": "https://www.parfumo.com/Perfumes/Forment/cotton-breeze-1",
+     "verified": true,
+     "note": "2026-12-20 확인."
+    }
+   ],
+   "reviewSummary": [
+    "올리브영 판매 50ml 46,000원(정가 49,000원)으로 포맨트 코튼 라인 인기작입니다.",
+    "패션프루트·프리지아의 화사한 과일 꽃 향이 포인트입니다.",
+    "커뮤니티 평가 수가 적어(Parfumo 1표) 국내 판매·리뷰 위주로 참고하는 것이 좋습니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "올리브영 검색",
+     "url": "https://www.oliveyoung.co.kr/store/search/getSearchMain.do?query=%ED%8F%AC%EB%A7%A8%ED%8A%B8%20%EC%8B%9C%EA%B7%B8%EB%8B%88%EC%B2%98%20%ED%8D%BC%ED%93%B8%20%EC%BD%94%ED%8A%BC%20%EB%B8%8C%EB%A6%AC%EC%A6%88",
+     "type": "search",
+     "verified": true,
+     "note": "포맨트 시그니처 퍼퓸 코튼브리즈 50ml 46,000원. 2026-12-20 확인."
+    },
+    {
+     "label": "네이버 쇼핑 검색",
+     "url": "https://search.shopping.naver.com/search/all?query=%ED%8F%AC%EB%A7%A8%ED%8A%B8%20%EC%8B%9C%EA%B7%B8%EB%8B%88%EC%B2%98%20%ED%8D%BC%ED%93%B8%20%EC%BD%94%ED%8A%BC%20%EB%B8%8C%EB%A6%AC%EC%A6%88",
+     "type": "search",
+     "verified": false,
+     "note": "판매처 검색 링크"
+    }
+   ],
+   "overall": {
+    "score": 4.0,
+    "scale": 5,
+    "basis": "확인된 출처 평점을 5점 만점으로 환산한 단순 평균",
+    "sourcesUsed": [
+     "Parfumo"
+    ],
+    "totalCount": 1
+   },
+   "overallScore": 4.0,
+   "budget": 1,
+   "moods": [
+    "fresh",
+    "romantic",
+    "clean"
+   ],
+   "weight": "light",
+   "occ": [
+    "daily",
+    "date"
+   ],
+   "avoid": [],
+   "feeling": "블랙커런트와 패션프루트가 상큼하게 터지고, 프리지아·가드니아가 봄바람처럼 가볍게 흩어지는 향.",
+   "moment": "매일, 봄·여름 외출",
+   "longNote": "은은하게 3~5시간",
+   "q": "FORMENT 포맨트 시그니처 퍼퓸 코튼 브리즈",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "floral",
+    "fresh"
+   ],
+   "ageGroups": [
+    "20대 초반",
+    "20대 후반~30대"
+   ],
+   "occupations": [
+    "학생·캠퍼스",
+    "크리에이티브·자유직"
+   ],
+   "seasonTags": [
+    "spring",
+    "summer"
+   ],
+   "seasonText": "봄·여름에 가장 잘 맞음",
+   "dayNightTags": [
+    "day"
+   ],
+   "styleText": "원피스 · 셔츠 · 가벼운 니트",
+   "imageWidth": 816,
+   "imageHeight": 816,
+   "batch": "batch1_oliveyoung_musinsa"
+  },
+  {
+   "id": "forment-cottonbaby",
+   "brand": "FORMENT",
+   "brandKo": "포맨트",
+   "name": "COTTON BABY",
+   "nameKo": "포맨트 시그니처 퍼퓸 코튼 베이비",
+   "alias": "THE BABY POWDER",
+   "concentration": "퍼퓸",
+   "gender": "unisex",
+   "family": "파우더리 플로럴 · 머스크",
+   "launched": 2025,
+   "image": "assets/perfumes/forment-cottonbaby.jpg",
+   "imageSource": "Parfumo 공식 보틀 이미지(media.parfumo.com, 2026-12-20 확인)",
+   "sizes": [
+    "50ml"
+   ],
+   "priceLines": [
+    "50ml · 정가 49,000원 → 46,000원 (올리브영, 2026-12-20 확인)"
+   ],
+   "price": "46,000원",
+   "priceKrw": "50ml · 46,000원(올리브영)",
+   "priceBand": "4만~5만 원대(50ml)",
+   "priceVolume": "50ml 기준",
+   "priceNote": "올리브영 판매가 기준 · 50ml 기준. 2026-12-20 확인.",
+   "longevity": "리뷰 기준 3~5시간 — 커뮤니티 투표 부족, 리뷰 체감 기준",
+   "longevityBasis": "국내 리뷰 체감 정리(수치 미확인). 포맨트 코튼 라인 공통 특성.",
+   "sillage": "은은함 — 가까이에서 포근하게 퍼짐",
+   "notes": "알데하이드 · 시나몬 · 만다린 · 오렌지 / 카네이션 · 아이리스 · 자스민 · 바이올렛 / 암브록산 · 머스크 · 샌달우드 · 바닐라",
+   "notesPyramid": {
+    "top": "알데하이드 · 시나몬 · 만다린 · 오렌지",
+    "middle": "카네이션 · 아이리스 · 자스민 · 바이올렛",
+    "base": "암브록산 · 머스크 · 샌달우드 · 바닐라"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 알데하이드 · 시나몬 · 만다린 · 오렌지가 먼저 퍼집니다.",
+    "30분 뒤: 카네이션 · 아이리스 · 자스민 · 바이올렛가 중심을 잡습니다.",
+    "남는 잔향(3시간~): 암브록산 · 머스크 · 샌달우드 · 바닐라가 남습니다."
+   ],
+   "season": "사계절 무난",
+   "dayNight": "낮 위주",
+   "style": "니트 · 파자마룩 · 부드러운 셔츠",
+   "likes": [
+    "베이비 파우더·아기 로션 향을 좋아하는 분",
+    "포근한 파우더리 머스크를 데일리로 쓰고 싶은 분",
+    "선물용으로 부드러운 향을 찾는 분"
+   ],
+   "cautions": [
+    "파우더리함이 강해 호불호가 갈릴 수 있습니다.",
+    "달지 않은 향을 기대하면 다소 달게 느껴질 수 있습니다."
+   ],
+   "ratings": [
+    {
+     "site": "Parfumo",
+     "score": 6.5,
+     "count": 2,
+     "unit": "표",
+     "scale": 10,
+     "url": "https://www.parfumo.com/Perfumes/Forment/cotton-baby-perfume",
+     "verified": true,
+     "note": "2026-12-20 확인."
+    }
+   ],
+   "reviewSummary": [
+    "올리브영 판매 50ml 46,000원(정가 49,000원)으로 포맨트 코튼 라인 최신작 중 하나입니다.",
+    "알데하이드·아이리스·바닐라의 포근한 베이비 파우더 계열입니다.",
+    "커뮤니티 표본이 적어(Parfumo 2표) 국내 판매처 정보 위주로 참고하세요."
+   ],
+   "buyLinks": [
+    {
+     "label": "올리브영 검색",
+     "url": "https://www.oliveyoung.co.kr/store/search/getSearchMain.do?query=%ED%8F%AC%EB%A7%A8%ED%8A%B8%20%EC%8B%9C%EA%B7%B8%EB%8B%88%EC%B2%98%20%ED%8D%BC%ED%93%B8%20%EC%BD%94%ED%8A%BC%20%EB%B2%A0%EC%9D%B4%EB%B9%84",
+     "type": "search",
+     "verified": true,
+     "note": "포맨트 시그니처 퍼퓸 코튼베이비 50ml 46,000원. 2026-12-20 확인."
+    },
+    {
+     "label": "네이버 쇼핑 검색",
+     "url": "https://search.shopping.naver.com/search/all?query=%ED%8F%AC%EB%A7%A8%ED%8A%B8%20%EC%8B%9C%EA%B7%B8%EB%8B%88%EC%B2%98%20%ED%8D%BC%ED%93%B8%20%EC%BD%94%ED%8A%BC%20%EB%B2%A0%EC%9D%B4%EB%B9%84",
+     "type": "search",
+     "verified": false,
+     "note": "판매처 검색 링크"
+    }
+   ],
+   "overall": {
+    "score": 3.25,
+    "scale": 5,
+    "basis": "확인된 출처 평점을 5점 만점으로 환산한 단순 평균",
+    "sourcesUsed": [
+     "Parfumo"
+    ],
+    "totalCount": 2
+   },
+   "overallScore": 3.25,
+   "budget": 1,
+   "moods": [
+    "clean",
+    "romantic",
+    "calm"
+   ],
+   "weight": "light",
+   "occ": [
+    "daily",
+    "date"
+   ],
+   "avoid": [],
+   "feeling": "아기 로션처럼 알데하이드와 시나몬이 포근하게 열고, 아이리스·바이올렛·바닐라가 살냄새처럼 남는 향.",
+   "moment": "매일, 포근하게 안기고 싶은 순간",
+   "longNote": "은은하게 3~5시간",
+   "q": "FORMENT 포맨트 시그니처 퍼퓸 코튼 베이비",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "powdery",
+    "floral"
+   ],
+   "ageGroups": [
+    "20대 초반",
+    "20대 후반~30대"
+   ],
+   "occupations": [
+    "학생·캠퍼스",
+    "크리에이티브·자유직"
+   ],
+   "seasonTags": [
+    "all"
+   ],
+   "seasonText": "사계절 무난",
+   "dayNightTags": [
+    "day"
+   ],
+   "styleText": "니트 · 파자마룩 · 부드러운 셔츠",
+   "imageWidth": 800,
+   "imageHeight": 800,
+   "batch": "batch1_oliveyoung_musinsa"
+  },
+  {
+   "id": "sw19-noon",
+   "brand": "SW19",
+   "brandKo": "에스더블유19",
+   "name": "NOON",
+   "nameKo": "에스더블유19 눈",
+   "alias": "THE NOON LIGHT",
+   "concentration": "오 드 퍼퓸",
+   "gender": "unisex",
+   "family": "그린 플로럴 · 파우더리",
+   "launched": 2022,
+   "image": "assets/perfumes/sw19-noon.jpg",
+   "imageSource": "Parfumo 공식 보틀 이미지(media.parfumo.com, 2026-12-20 확인)",
+   "sizes": [
+    "50ml"
+   ],
+   "priceLines": [
+    "50ml · 무신사 107,100원 (SW19 공식몰 119,000원) — 2026-12-20 확인"
+   ],
+   "price": "107,100원",
+   "priceKrw": "50ml · 107,100원(무신사) / 공식몰 119,000원",
+   "priceBand": "10만~12만 원대(50ml)",
+   "priceVolume": "50ml 기준",
+   "priceNote": "무신사 판매가 기준 · 50ml 기준. 공식몰 정가는 119,000원. 2026-12-20 확인.",
+   "longevity": "리뷰 기준 5~7시간 — 커뮤니티 투표 부족(Parfumo 5표), 리뷰 체감 기준",
+   "longevityBasis": "출처별 리뷰 서술 정리(수치 미확인). 50ml EDP 기준.",
+   "sillage": "은은함에서 중간 — 종이처럼 가볍게 퍼짐",
+   "notes": "아몬드 블로썸 · 아쿠아틱 노트 · 그린 리프 · 민트 / 라벤더 · 은방울꽃 · 베티버 / 앰버 · 시더우드 · 머스크 · 오리스 루트",
+   "notesPyramid": {
+    "top": "아몬드 블로썸 · 아쿠아틱 노트 · 그린 리프 · 민트",
+    "middle": "라벤더 · 은방울꽃 · 베티버",
+    "base": "앰버 · 시더우드 · 머스크 · 오리스 루트"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 아몬드 블로썸 · 아쿠아틱 노트 · 그린 리프 · 민트가 먼저 퍼집니다.",
+    "30분 뒤: 라벤더 · 은방울꽃 · 베티버가 중심을 잡습니다.",
+    "남는 잔향(3시간~): 앰버 · 시더우드 · 머스크 · 오리스 루트가 남습니다."
+   ],
+   "season": "사계절 무난 (봄·여름에 특히 좋음)",
+   "dayNight": "낮 위주",
+   "style": "린넨 · 셔츠 · 화이트 니트",
+   "likes": [
+    "베이비파우더 같은 포근한 그린 플로럴을 좋아하는 분",
+    "SW19 라인 중 낮에 어울리는 향을 찾는 분",
+    "선물용으로 무난한 10만 원대 향수"
+   ],
+   "cautions": [
+    "파우더리함이 강해 호불호가 갈릴 수 있습니다.",
+    "그린·민트 계열을 싫어하면 첫인상이 낯설 수 있습니다."
+   ],
+   "ratings": [
+    {
+     "site": "Parfumo",
+     "score": 7.5,
+     "count": 5,
+     "unit": "표",
+     "scale": 10,
+     "url": "https://www.parfumo.com/Perfumes/sw19/noon",
+     "verified": true,
+     "note": "2026-12-20 확인."
+    },
+    {
+     "site": "무신사",
+     "score": 4.9,
+     "count": 153,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://www.musinsa.com/products/2959059",
+     "verified": true,
+     "note": "후기 153건, 만족도 98%(5점 환산 4.9). 2026-12-20 확인."
+    }
+   ],
+   "reviewSummary": [
+    "무신사 후기 153건·만족도 98%(5점 환산 4.9)로 SW19 라인에서 인기가 좋습니다.",
+    "민트·라벤더·은방울꽃이 어우러진 '베이비파우더처럼 포근한' 그린 플로럴로 Parfumo에서도 7.5/10(5표) 평가를 받았습니다.",
+    "낮 데일리로 부담 없고, 50ml 10만 원대의 선물용으로도 적합합니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "무신사",
+     "url": "https://www.musinsa.com/products/2959059",
+     "type": "store",
+     "verified": true,
+     "note": "50ml 107,100원. 후기 153건."
+    },
+    {
+     "label": "SW19 공식몰",
+     "url": "https://sw19official.com/",
+     "type": "store",
+     "verified": true,
+     "note": "SW19 공식 온라인 스토어"
+    }
+   ],
+   "overall": {
+    "score": 4.33,
+    "scale": 5,
+    "basis": "확인된 출처 평점을 5점 만점으로 환산한 단순 평균",
+    "sourcesUsed": [
+     "Parfumo",
+     "무신사"
+    ],
+    "totalCount": 158
+   },
+   "overallScore": 4.33,
+   "budget": 3,
+   "moods": [
+    "clean",
+    "calm",
+    "romantic"
+   ],
+   "weight": "balanced",
+   "occ": [
+    "daily",
+    "date"
+   ],
+   "avoid": [],
+   "feeling": "민트와 라벤더의 그린이 맑게 열리고, 은방울꽃과 오리스가 베이비파우더처럼 포근하게 내려앉는 향.",
+   "moment": "매일, 한낮의 약속",
+   "longNote": "은은하게 5~7시간",
+   "q": "SW19 에스더블유19 눈",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "powdery",
+    "floral"
+   ],
+   "ageGroups": [
+    "20대 후반~30대",
+    "20대 초반"
+   ],
+   "occupations": [
+    "오피스·직장인",
+    "크리에이티브·자유직"
+   ],
+   "seasonTags": [
+    "spring",
+    "summer",
+    "all"
+   ],
+   "seasonText": "사계절 무난 (봄·여름에 특히 좋음)",
+   "dayNightTags": [
+    "day"
+   ],
+   "styleText": "린넨 · 셔츠 · 화이트 니트",
+   "imageWidth": 720,
+   "imageHeight": 720,
+   "batch": "batch1_oliveyoung_musinsa"
+  },
+  {
+   "id": "sw19-8am",
+   "brand": "SW19",
+   "brandKo": "에스더블유19",
+   "name": "8AM",
+   "nameKo": "에스더블유19 에잇 에이엠",
+   "alias": "THE MORNING FACE WASH",
+   "concentration": "오 드 퍼퓸",
+   "gender": "unisex",
+   "family": "플로럴 프레시 · 우디",
+   "launched": 2025,
+   "image": "assets/perfumes/sw19-8am.jpg",
+   "imageSource": "Parfumo 공식 보틀 이미지(media.parfumo.com, 2026-12-20 확인)",
+   "sizes": [
+    "50ml"
+   ],
+   "priceLines": [
+    "50ml · 무신사 107,100원 (SW19 공식몰 119,000원) — 2026-12-20 확인"
+   ],
+   "price": "107,100원",
+   "priceKrw": "50ml · 107,100원(무신사) / 공식몰 119,000원",
+   "priceBand": "10만~12만 원대(50ml)",
+   "priceVolume": "50ml 기준",
+   "priceNote": "무신사 판매가 기준 · 50ml 기준. 공식몰 정가는 119,000원. 2026-12-20 확인.",
+   "longevity": "리뷰 기준 5~7시간 — 커뮤니티 투표 부족(Parfumo 4표), 리뷰 체감 기준",
+   "longevityBasis": "출처별 리뷰 서술 정리(수치 미확인). 50ml EDP 기준.",
+   "sillage": "은은함에서 중간 — 맑게 퍼짐",
+   "notes": "아쿠아틱 노트 · 그린 리프 · 은방울꽃 / 건초 · 자스민 · 파피루스 · 스노우드롭 / 시더우드 · 머스크 · 우드(오우드)",
+   "notesPyramid": {
+    "top": "아쿠아틱 노트 · 그린 리프 · 은방울꽃",
+    "middle": "건초 · 자스민 · 파피루스 · 스노우드롭",
+    "base": "시더우드 · 머스크 · 우드(오우드)"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 아쿠아틱 노트 · 그린 리프 · 은방울꽃가 먼저 퍼집니다.",
+    "30분 뒤: 건초 · 자스민 · 파피루스 · 스노우드롭가 중심을 잡습니다.",
+    "남는 잔향(3시간~): 시더우드 · 머스크 · 우드(오우드)가 남습니다."
+   ],
+   "season": "사계절 무난 (봄·여름에 특히 좋음)",
+   "dayNight": "낮 위주 · 아침용",
+   "style": "맑은 셔츠 · 데님 · 애슬레저",
+   "likes": [
+    "아침에 세수한 듯 맑은 향을 좋아하는 분",
+    "출근·등교 전 가볍게 뿌릴 향이 필요한 분",
+    "SW19 라인의 청량한 향을 찾는 분"
+   ],
+   "cautions": [
+    "비누·물기 있는 향이라 사계절 밤용으로는 약할 수 있습니다.",
+    "지속력은 길지 않다는 의견이 있습니다."
+   ],
+   "ratings": [
+    {
+     "site": "Parfumo",
+     "score": 7.1,
+     "count": 4,
+     "unit": "표",
+     "scale": 10,
+     "url": "https://www.parfumo.com/Perfumes/sw19/8am",
+     "verified": true,
+     "note": "2026-12-20 확인."
+    },
+    {
+     "site": "무신사",
+     "score": 4.8,
+     "count": 64,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://www.musinsa.com/products/4866490",
+     "verified": true,
+     "note": "후기 64건, 만족도 96%(5점 환산 4.8). 2026-12-20 확인."
+    }
+   ],
+   "reviewSummary": [
+    "무신사 후기 64건·만족도 96%(5점 환산 4.8)로 좋은 평가를 받고 있습니다.",
+    "Parfumo 7.1/10(4표)으로 '비눗방울처럼 맑고 침해적이지 않은 향'이라는 반응이 있습니다.",
+    "아침에 세수한 듯한 청량함으로 출근·등교 전용 향으로 제격입니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "무신사",
+     "url": "https://www.musinsa.com/products/4866490",
+     "type": "store",
+     "verified": true,
+     "note": "50ml 107,100원. 후기 64건."
+    },
+    {
+     "label": "SW19 공식몰",
+     "url": "https://sw19official.com/",
+     "type": "store",
+     "verified": true,
+     "note": "SW19 공식 온라인 스토어"
+    }
+   ],
+   "overall": {
+    "score": 4.17,
+    "scale": 5,
+    "basis": "확인된 출처 평점을 5점 만점으로 환산한 단순 평균",
+    "sourcesUsed": [
+     "Parfumo",
+     "무신사"
+    ],
+    "totalCount": 68
+   },
+   "overallScore": 4.17,
+   "budget": 3,
+   "moods": [
+    "fresh",
+    "clean"
+   ],
+   "weight": "light",
+   "occ": [
+    "daily",
+    "work"
+   ],
+   "avoid": [],
+   "feeling": "아침에 세수한 듯 비눗방울 같은 청량함이 먼저 오고, 건초와 자스민, 시더가 부드러운 잔향으로 남는 향.",
+   "moment": "아침, 출근·등교 준비",
+   "longNote": "은은하게 5~7시간",
+   "q": "SW19 에스더블유19 에잇 에이엠",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "fresh"
+   ],
+   "ageGroups": [
+    "20대 초반",
+    "20대 후반~30대"
+   ],
+   "occupations": [
+    "오피스·직장인",
+    "학생·캠퍼스"
+   ],
+   "seasonTags": [
+    "spring",
+    "summer",
+    "all"
+   ],
+   "seasonText": "사계절 무난 (봄·여름에 특히 좋음)",
+   "dayNightTags": [
+    "day"
+   ],
+   "styleText": "맑은 셔츠 · 데님 · 애슬레저",
+   "imageWidth": 1173,
+   "imageHeight": 1173,
+   "batch": "batch1_oliveyoung_musinsa"
+  },
+  {
+   "id": "sw19-twilight",
+   "brand": "SW19",
+   "brandKo": "에스더블유19",
+   "name": "TWILIGHT",
+   "nameKo": "에스더블유19 트와일라잇",
+   "alias": "THE DUSK SKIN",
+   "concentration": "오 드 퍼퓸",
+   "gender": "unisex",
+   "family": "스파이시 우디 · 머스크",
+   "launched": 2024,
+   "image": "assets/perfumes/sw19-twilight.jpg",
+   "imageSource": "Parfumo 공식 보틀 이미지(media.parfumo.com, 2026-12-20 확인)",
+   "sizes": [
+    "50ml"
+   ],
+   "priceLines": [
+    "50ml · 무신사 107,100원 (SW19 공식몰 119,000원) — 2026-12-20 확인"
+   ],
+   "price": "107,100원",
+   "priceKrw": "50ml · 107,100원(무신사) / 공식몰 119,000원",
+   "priceBand": "10만~12만 원대(50ml)",
+   "priceVolume": "50ml 기준",
+   "priceNote": "무신사 판매가 기준 · 50ml 기준. 공식몰 정가는 119,000원. 2026-12-20 확인.",
+   "longevity": "리뷰 기준 5~7시간 — 커뮤니티 투표 부족(Parfumo 5표), 리뷰 체감 기준",
+   "longevityBasis": "출처별 리뷰 서술 정리(수치 미확인). 50ml EDP 기준.",
+   "sillage": "은은함 — 피부에 가까이 붙는 정도",
+   "notes": "애프리콧 블로썸 · 블랙 페퍼 · 블러드 오렌지 · 프리지아 / 캐시미어 · 시더우드 · 파츌리 / 암버그리스 · 시스투스 · 머스크",
+   "notesPyramid": {
+    "top": "애프리콧 블로썸 · 블랙 페퍼 · 블러드 오렌지 · 프리지아",
+    "middle": "캐시미어 · 시더우드 · 파츌리",
+    "base": "암버그리스 · 시스투스 · 머스크"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 애프리콧 블로썸 · 블랙 페퍼 · 블러드 오렌지 · 프리지아가 먼저 퍼집니다.",
+    "30분 뒤: 캐시미어 · 시더우드 · 파츌리가 중심을 잡습니다.",
+    "남는 잔향(3시간~): 암버그리스 · 시스투스 · 머스크가 남습니다."
+   ],
+   "season": "가을·겨울에 특히 좋음",
+   "dayNight": "저녁·밤 위주",
+   "style": "니트 · 슬립 · 어두운 코트",
+   "likes": [
+    "스파이시 우디·머스크의 포근한 잔향을 좋아하는 분",
+    "저녁에 은은하게 남는 향을 찾는 분",
+    "스킨 센트 계열을 좋아하는 분"
+   ],
+   "cautions": [
+    "확산력이 크지 않아 가까이에서 맡는 향입니다.",
+    "후추·시스투스의 스파이시함이 호불호를 탈 수 있습니다."
+   ],
+   "ratings": [
+    {
+     "site": "Parfumo",
+     "score": 7.4,
+     "count": 5,
+     "unit": "표",
+     "scale": 10,
+     "url": "https://www.parfumo.com/Perfumes/sw19/twilight",
+     "verified": true,
+     "note": "2026-12-20 확인."
+    },
+    {
+     "site": "무신사",
+     "score": 4.9,
+     "count": 88,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://www.musinsa.com/products/4268842",
+     "verified": true,
+     "note": "후기 88건, 만족도 98%(5점 환산 4.9). 2026-12-20 확인."
+    }
+   ],
+   "reviewSummary": [
+    "무신사 후기 88건·만족도 98%(5점 환산 4.9)로 평가가 좋습니다.",
+    "Parfumo 7.4/10(5표)으로 '피부에 가깝게 붙는 스파이시·머스크 향'이라는 반응입니다.",
+    "지속력이 길지 않다는 의견이 있어 저녁 외출 시 덧뿌리기를 추천합니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "무신사",
+     "url": "https://www.musinsa.com/products/4268842",
+     "type": "store",
+     "verified": true,
+     "note": "50ml 107,100원. 후기 88건."
+    },
+    {
+     "label": "SW19 공식몰",
+     "url": "https://sw19official.com/",
+     "type": "store",
+     "verified": true,
+     "note": "SW19 공식 온라인 스토어"
+    }
+   ],
+   "overall": {
+    "score": 4.3,
+    "scale": 5,
+    "basis": "확인된 출처 평점을 5점 만점으로 환산한 단순 평균",
+    "sourcesUsed": [
+     "Parfumo",
+     "무신사"
+    ],
+    "totalCount": 93
+   },
+   "overallScore": 4.3,
+   "budget": 3,
+   "moods": [
+    "warm",
+    "calm",
+    "intense"
+   ],
+   "weight": "balanced",
+   "occ": [
+    "date",
+    "daily"
+   ],
+   "avoid": [],
+   "feeling": "살구꽃과 블러드 오렌지가 은은하게 번지고, 캐시미어·시더·머스크가 해 질 녘 피부처럼 가라앉는 향.",
+   "moment": "해 질 녘, 저녁 약속",
+   "longNote": "은은하게 5~7시간",
+   "q": "SW19 에스더블유19 트와일라잇",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "woody",
+    "powdery"
+   ],
+   "ageGroups": [
+    "20대 후반~30대",
+    "20대 초반"
+   ],
+   "occupations": [
+    "크리에이티브·자유직",
+    "오피스·직장인"
+   ],
+   "seasonTags": [
+    "fall",
+    "winter",
+    "spring"
+   ],
+   "seasonText": "가을·겨울에 특히 좋음",
+   "dayNightTags": [
+    "night"
+   ],
+   "styleText": "니트 · 슬립 · 어두운 코트",
+   "imageWidth": 720,
+   "imageHeight": 720,
+   "batch": "batch1_oliveyoung_musinsa"
+  },
+  {
+   "id": "sw19-5pm",
+   "brand": "SW19",
+   "brandKo": "에스더블유19",
+   "name": "5PM",
+   "nameKo": "에스더블유19 파이브 피엠",
+   "alias": "THE GOLDEN HOUR",
+   "concentration": "오 드 퍼퓸",
+   "gender": "unisex",
+   "family": "플로럴 그린 · 우디",
+   "launched": 2026,
+   "image": "assets/perfumes/sw19-5pm.jpg",
+   "imageSource": "Parfumo 공식 보틀 이미지(media.parfumo.com, 2026-12-20 확인)",
+   "sizes": [
+    "50ml",
+    "12ml"
+   ],
+   "priceLines": [
+    "50ml · 무신사 107,100원 (SW19 공식몰 119,000원) — 2026-12-20 확인",
+    "12ml · 37,050원 (무신사, 2026-12-20 확인)"
+   ],
+   "price": "107,100원",
+   "priceKrw": "50ml · 107,100원(무신사) / 공식몰 119,000원",
+   "priceBand": "10만~12만 원대(50ml)",
+   "priceVolume": "50ml 기준",
+   "priceNote": "무신사 판매가 기준 · 50ml 기준. 2026-12-20 확인.",
+   "longevity": "리뷰 기준 5~7시간 — 커뮤니티 투표 부족(Parfumo 3표), 리뷰 체감 기준",
+   "longevityBasis": "출처별 리뷰 서술 정리(수치 미확인). 50ml EDP 기준.",
+   "sillage": "은은함에서 중간 — 산뜻하게 퍼짐",
+   "notes": "프리지아 · 그린 리프 / 매그놀리아 · 로즈 / 오크모스 · 파츌리",
+   "notesPyramid": {
+    "top": "프리지아 · 그린 리프",
+    "middle": "매그놀리아 · 로즈",
+    "base": "오크모스 · 파츌리"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 프리지아 · 그린 리프가 먼저 퍼집니다.",
+    "30분 뒤: 매그놀리아 · 로즈가 중심을 잡습니다.",
+    "남는 잔향(3시간~): 오크모스 · 파츌리가 남습니다."
+   ],
+   "season": "봄·여름·초가을에 좋음",
+   "dayNight": "낮·저녁 초입",
+   "style": "셔츠 · 가디건 · 데님",
+   "likes": [
+    "프리지아·매그놀리아의 산뜻한 꽃 향을 좋아하는 분",
+    "무신사 후기 338건·만족도 100%인 SW19 신작을 찾는 분",
+    "오후~저녁 초입에 쓸 향이 필요한 분"
+   ],
+   "cautions": [
+    "그린·플로럴 계열로 무거운 저녁 향을 기대하면 아쉽습니다.",
+    "커뮤니티 표본이 적어(Parfumo 3표) 국내 후기 위주로 참고하세요."
+   ],
+   "ratings": [
+    {
+     "site": "Parfumo",
+     "score": 7.2,
+     "count": 3,
+     "unit": "표",
+     "scale": 10,
+     "url": "https://www.parfumo.com/Perfumes/sw19/5pm",
+     "verified": true,
+     "note": "2026-12-20 확인."
+    },
+    {
+     "site": "무신사",
+     "score": 5.0,
+     "count": 338,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://www.musinsa.com/products/6367302",
+     "verified": true,
+     "note": "후기 338건, 만족도 100%(5점 환산 5.0). 2026-12-20 확인."
+    }
+   ],
+   "reviewSummary": [
+    "무신사 후기 338건·만족도 100%(5점 환산 5.0)로 2026년 SW19 신작 중 가장 좋은 반응을 얻고 있습니다.",
+    "프리지아·그린 리프·매그놀리아의 산뜻한 플로럴 그린입니다.",
+    "50ml 10만 원대, 12ml 37,050원으로 입문용 미니 사이즈도 있습니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "무신사",
+     "url": "https://www.musinsa.com/products/6367302",
+     "type": "store",
+     "verified": true,
+     "note": "50ml 107,100원. 후기 338건."
+    },
+    {
+     "label": "SW19 공식몰",
+     "url": "https://sw19official.com/",
+     "type": "store",
+     "verified": true,
+     "note": "SW19 공식 온라인 스토어"
+    }
+   ],
+   "overall": {
+    "score": 4.3,
+    "scale": 5,
+    "basis": "확인된 출처 평점을 5점 만점으로 환산한 단순 평균",
+    "sourcesUsed": [
+     "Parfumo",
+     "무신사"
+    ],
+    "totalCount": 341
+   },
+   "overallScore": 4.3,
+   "budget": 3,
+   "moods": [
+    "fresh",
+    "romantic",
+    "calm"
+   ],
+   "weight": "light",
+   "occ": [
+    "daily",
+    "date"
+   ],
+   "avoid": [],
+   "feeling": "프리지아와 그린 리프가 산뜻하게 열고, 매그놀리아·로즈를 지나 우디한 오크모스로 차분하게 마무리되는 향.",
+   "moment": "오후, 해 질 무렵 외출",
+   "longNote": "은은하게 5~7시간",
+   "q": "SW19 에스더블유19 파이브 피엠",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "floral",
+    "fresh"
+   ],
+   "ageGroups": [
+    "20대 초반",
+    "20대 후반~30대"
+   ],
+   "occupations": [
+    "학생·캠퍼스",
+    "오피스·직장인"
+   ],
+   "seasonTags": [
+    "spring",
+    "summer",
+    "fall"
+   ],
+   "seasonText": "봄·여름·초가을에 좋음",
+   "dayNightTags": [
+    "day",
+    "night"
+   ],
+   "styleText": "셔츠 · 가디건 · 데님",
+   "imageWidth": 1200,
+   "imageHeight": 1200,
+   "batch": "batch1_oliveyoung_musinsa"
+  },
+  {
+   "id": "clean-rain",
+   "brand": "CLEAN",
+   "brandKo": "클린",
+   "name": "CLASSIC RAIN",
+   "nameKo": "클린 클래식 레인",
+   "alias": "THE AFTER-RAIN",
+   "concentration": "오 드 퍼퓸(EDP)",
+   "gender": "unisex",
+   "family": "아쿠아틱 프레시 · 플로럴",
+   "launched": 2012,
+   "image": "assets/perfumes/clean-rain.jpg",
+   "imageSource": "Parfumo 공식 보틀 이미지(media.parfumo.com, 2026-12-20 확인)",
+   "sizes": [
+    "60ml"
+   ],
+   "priceLines": [
+    "60ml · 63,000원 (무신사, 2026-12-20 확인)"
+   ],
+   "price": "63,000원",
+   "priceKrw": "60ml · 63,000원(무신사)",
+   "priceBand": "5만~7만 원대(60ml)",
+   "priceVolume": "60ml 기준",
+   "priceNote": "무신사 판매가 기준 · 60ml 기준. 2026-12-20 확인.",
+   "longevity": "5~7시간(보통~긴 편) — Parfumo durability 6.0/10 (59표)",
+   "longevityBasis": "Parfumo 사용자 durability 평점 6.0/10 (59표) 기준. 2026-12-20 확인.",
+   "sillage": "은은함에서 중간 — Parfumo sillage 5.7/10 (58표)",
+   "notes": "멜론 · 나르시서스 · 워터 민트 / 데이지 · 바이올렛 리프 · 워터 릴리 / 머스크 · 우드",
+   "notesPyramid": {
+    "top": "멜론 · 나르시서스 · 워터 민트",
+    "middle": "데이지 · 바이올렛 리프 · 워터 릴리",
+    "base": "머스크 · 우드"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 멜론 · 나르시서스 · 워터 민트가 먼저 퍼집니다.",
+    "30분 뒤: 데이지 · 바이올렛 리프 · 워터 릴리가 중심을 잡습니다.",
+    "남는 잔향(3시간~): 머스크 · 우드가 남습니다."
+   ],
+   "season": "봄·여름에 특히 좋음",
+   "dayNight": "낮 위주",
+   "style": "흰 셔츠 · 데님 · 가벼운 코튼",
+   "likes": [
+    "비 온 뒤 공기처럼 맑고 차가운 향을 좋아하는 분",
+    "멜론·오이 계열의 청량한 향을 찾는 분",
+    "사무실에서 부담 없는 데일리향이 필요한 분"
+   ],
+   "cautions": [
+    "멜론·오이 계열이 호불호를 탈 수 있습니다.",
+    "비누 같은 청량함이 강해 겨울에는 가볍게 느껴질 수 있습니다."
+   ],
+   "ratings": [
+    {
+     "site": "Parfumo",
+     "score": 6.4,
+     "count": 76,
+     "unit": "표",
+     "scale": 10,
+     "url": "https://www.parfumo.com/Perfumes/Clean/Clean_Rain",
+     "verified": true,
+     "note": "2026-12-20 확인."
+    },
+    {
+     "site": "무신사",
+     "score": 4.9,
+     "count": 133,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://www.musinsa.com/products/1937358",
+     "verified": true,
+     "note": "후기 133건, 만족도 98%(5점 환산 4.9). 2026-12-20 확인."
+    }
+   ],
+   "reviewSummary": [
+    "무신사 후기 133건·만족도 98%(5점 환산 4.9)로 좋은 평가입니다.",
+    "Parfumo 6.4/10(76표)으로 '멜론·아쿠아틱이 중심인 가벼운 비 냄새'라는 반응이 많습니다.",
+    "향은 무난하지만 개성이 약하다는 평도 있습니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "무신사",
+     "url": "https://www.musinsa.com/products/1937358",
+     "type": "store",
+     "verified": true,
+     "note": "60ml 63,000원. 후기 133건."
+    },
+    {
+     "label": "네이버 쇼핑 검색",
+     "url": "https://search.shopping.naver.com/search/all?query=%ED%81%B4%EB%A6%B0%20%ED%81%B4%EB%9E%98%EC%8B%9D%20%EB%A0%88%EC%9D%B8",
+     "type": "search",
+     "verified": false,
+     "note": "판매처 검색 링크"
+    }
+   ],
+   "overall": {
+    "score": 4.05,
+    "scale": 5,
+    "basis": "확인된 출처 평점을 5점 만점으로 환산한 단순 평균",
+    "sourcesUsed": [
+     "Parfumo",
+     "무신사"
+    ],
+    "totalCount": 209
+   },
+   "overallScore": 4.05,
+   "budget": 2,
+   "moods": [
+    "clean",
+    "fresh"
+   ],
+   "weight": "light",
+   "occ": [
+    "daily",
+    "work"
+   ],
+   "avoid": [],
+   "feeling": "멜론과 워터 민트가 이슬처럼 차갑게 열리고, 데이지·워터 릴리를 지나 머스크로 맑게 마무리되는 비 온 뒤 공기 같은 향.",
+   "moment": "비 오는 날, 여름 외출",
+   "longNote": "리뷰 기준 5~7시간",
+   "q": "CLEAN 클린 클래식 레인",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "fresh"
+   ],
+   "ageGroups": [
+    "20대 초반",
+    "20대 후반~30대"
+   ],
+   "occupations": [
+    "학생·캠퍼스",
+    "오피스·직장인"
+   ],
+   "seasonTags": [
+    "spring",
+    "summer"
+   ],
+   "seasonText": "봄·여름에 특히 좋음",
+   "dayNightTags": [
+    "day"
+   ],
+   "styleText": "흰 셔츠 · 데님 · 가벼운 코튼",
+   "imageWidth": 720,
+   "imageHeight": 720,
+   "batch": "batch1_oliveyoung_musinsa"
+  },
+  {
+   "id": "clean-coolcotton",
+   "brand": "CLEAN",
+   "brandKo": "클린",
+   "name": "COOL COTTON",
+   "nameKo": "클린 쿨 코튼",
+   "alias": "THE COOL SHEET",
+   "concentration": "오 드 퍼퓸(EDP)",
+   "gender": "unisex",
+   "family": "프레시 코튼 · 시트러스",
+   "launched": 2013,
+   "image": "assets/perfumes/clean-coolcotton.jpg",
+   "imageSource": "Parfumo 공식 보틀 이미지(media.parfumo.com, 2026-12-20 확인)",
+   "sizes": [
+    "60ml",
+    "30ml"
+   ],
+   "priceLines": [
+    "60ml · 63,000원 (무신사, 2026-12-20 확인)",
+    "30ml · 39,000원 (무신사, 2026-12-20 확인)"
+   ],
+   "price": "63,000원",
+   "priceKrw": "60ml · 63,000원 / 30ml · 39,000원(무신사)",
+   "priceBand": "5만~7만 원대(60ml)",
+   "priceVolume": "60ml 기준",
+   "priceNote": "무신사 판매가 기준 · 60ml 기준. 2026-12-20 확인.",
+   "longevity": "5~7시간(보통~긴 편) — Parfumo durability 6.3/10 (58표)",
+   "longevityBasis": "Parfumo 사용자 durability 평점 6.3/10 (58표) 기준. 2026-12-20 확인.",
+   "sillage": "은은함에서 중간 — Parfumo sillage 5.8/10 (58표)",
+   "notes": "레몬 제스트 · 이탈리안 베르가못 · 그린 애플 / 코튼 · 미모사 · 민트 / 머스크 · 앰버 · 복숭아 껍질",
+   "notesPyramid": {
+    "top": "레몬 제스트 · 이탈리안 베르가못 · 그린 애플",
+    "middle": "코튼 · 미모사 · 민트",
+    "base": "머스크 · 앰버 · 복숭아 껍질"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 레몬 제스트 · 이탈리안 베르가못 · 그린 애플가 먼저 퍼집니다.",
+    "30분 뒤: 코튼 · 미모사 · 민트가 중심을 잡습니다.",
+    "남는 잔향(3시간~): 머스크 · 앰버 · 복숭아 껍질가 남습니다."
+   ],
+   "season": "사계절 무난 (봄·여름에 특히 좋음)",
+   "dayNight": "낮 위주",
+   "style": "셔츠 · 코튼 티 · 갓 말린 옷",
+   "likes": [
+    "시트러스·민트가 들어간 깨끗한 코튼 향을 좋아하는 분",
+    "더운 날 쓸 청량한 데일리향을 찾는 분",
+    "클린 웜 코튼보다 시원한 버전을 원하는 분"
+   ],
+   "cautions": [
+    "시트러스·민트가 강해 첫인상이 날카로울 수 있습니다.",
+    "클린 라인 특유의 합성적인 깨끗함이 호불호를 탈 수 있습니다."
+   ],
+   "ratings": [
+    {
+     "site": "Parfumo",
+     "score": 7.3,
+     "count": 69,
+     "unit": "표",
+     "scale": 10,
+     "url": "https://www.parfumo.com/Perfumes/Clean/Cool_Cotton",
+     "verified": true,
+     "note": "2026-12-20 확인."
+    },
+    {
+     "site": "무신사",
+     "score": 4.9,
+     "count": 266,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://www.musinsa.com/products/1937365",
+     "verified": true,
+     "note": "후기 266건, 만족도 98%(5점 환산 4.9). 2026-12-20 확인."
+    }
+   ],
+   "reviewSummary": [
+    "무신사 후기 266건·만족도 98%(5점 환산 4.9)로 좋은 평가입니다.",
+    "Parfumo 7.3/10(69표)으로 '시원한 레몬·민트 코튼'이라는 반응이 많습니다.",
+    "웜 코튼보다 가볍고 청량한 버전으로 여름 데일리로 인기입니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "무신사",
+     "url": "https://www.musinsa.com/products/1937365",
+     "type": "store",
+     "verified": true,
+     "note": "60ml 63,000원. 후기 266건."
+    },
+    {
+     "label": "네이버 쇼핑 검색",
+     "url": "https://search.shopping.naver.com/search/all?query=%ED%81%B4%EB%A6%B0%20%EC%BF%A8%20%EC%BD%94%ED%8A%BC",
+     "type": "search",
+     "verified": false,
+     "note": "판매처 검색 링크"
+    }
+   ],
+   "overall": {
+    "score": 4.28,
+    "scale": 5,
+    "basis": "확인된 출처 평점을 5점 만점으로 환산한 단순 평균",
+    "sourcesUsed": [
+     "Parfumo",
+     "무신사"
+    ],
+    "totalCount": 335
+   },
+   "overallScore": 4.28,
+   "budget": 2,
+   "moods": [
+    "clean",
+    "fresh"
+   ],
+   "weight": "light",
+   "occ": [
+    "daily",
+    "work"
+   ],
+   "avoid": [],
+   "feeling": "레몬 제스트와 그린 애플이 짜릿하게 열고, 시원한 코튼과 민트가 갓 말린 시트처럼 깨끗하게 남습니다.",
+   "moment": "더운 날, 매일",
+   "longNote": "5~7시간(보통~긴 편)",
+   "q": "CLEAN 클린 쿨 코튼",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "fresh"
+   ],
+   "ageGroups": [
+    "20대 초반",
+    "20대 후반~30대"
+   ],
+   "occupations": [
+    "학생·캠퍼스",
+    "오피스·직장인"
+   ],
+   "seasonTags": [
+    "spring",
+    "summer",
+    "all"
+   ],
+   "seasonText": "사계절 무난 (봄·여름에 특히 좋음)",
+   "dayNightTags": [
+    "day"
+   ],
+   "styleText": "셔츠 · 코튼 티 · 갓 말린 옷",
+   "imageWidth": 720,
+   "imageHeight": 720,
+   "batch": "batch1_oliveyoung_musinsa"
+  },
+  {
+   "id": "lanvin-modernprincess",
+   "brand": "LANVIN",
+   "brandKo": "랑방",
+   "name": "MODERN PRINCESS",
+   "nameKo": "랑방 모던 프린세스",
+   "alias": "THE CRISP APPLE",
+   "concentration": "오 드 퍼퓸(EDP)",
+   "gender": "women",
+   "family": "플로럴 프루티",
+   "launched": 2016,
+   "image": "assets/perfumes/lanvin-modernprincess.jpg",
+   "imageSource": "무신사 공식 상품 이미지에서 병 부분만 크롭(2026-12-20 확인)",
+   "sizes": [
+    "30ml",
+    "60ml"
+   ],
+   "priceLines": [
+    "30ml · 56,800원 (무신사, 2026-12-20 확인)",
+    "60ml · 84,000원 (무신사, 2026-12-20 확인)"
+   ],
+   "price": "56,800원",
+   "priceKrw": "30ml · 56,800원 / 60ml · 84,000원(무신사)",
+   "priceBand": "5만~6만 원대(30ml)",
+   "priceVolume": "30ml 기준",
+   "priceNote": "무신사 판매가 기준 · 30ml 기준. 2026-12-20 확인.",
+   "longevity": "5~7시간(보통~긴 편) — Parfumo durability 6.1/10 (47표)",
+   "longevityBasis": "Parfumo 사용자 durability 평점 6.1/10 (47표) 기준. 2026-12-20 확인.",
+   "sillage": "은은함에서 중간 — Parfumo sillage 5.7/10 (47표)",
+   "notes": "레드 커런트 · 크립스 핑크 애플 / 프리지아 · 자스민 / 바닐라 오키드 · 화이트 머스크 · 블론드 우드",
+   "notesPyramid": {
+    "top": "레드 커런트 · 크립스 핑크 애플",
+    "middle": "프리지아 · 자스민",
+    "base": "바닐라 오키드 · 화이트 머스크 · 블론드 우드"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 레드 커런트 · 크립스 핑크 애플가 먼저 퍼집니다.",
+    "30분 뒤: 프리지아 · 자스민가 중심을 잡습니다.",
+    "남는 잔향(3시간~): 바닐라 오키드 · 화이트 머스크 · 블론드 우드가 남습니다."
+   ],
+   "season": "봄·여름·초가을에 좋음",
+   "dayNight": "낮 위주 · 데이트",
+   "style": "원피스 · 셔츠 · 파스텔 니트",
+   "likes": [
+    "아삭한 사과 계열의 사랑스러운 향을 좋아하는 분",
+    "데일리·데이트용 플로럴 프루티를 찾는 분",
+    "선물용으로 무난한 디자이너 향수를 원하는 분"
+   ],
+   "cautions": [
+    "확산력이 크지 않아 존재감을 기대하면 약하게 느껴질 수 있습니다.",
+    "달콤한 과일 향이라 맑은 시트러스를 원하면 다를 수 있습니다."
+   ],
+   "ratings": [
+    {
+     "site": "Parfumo",
+     "score": 6.8,
+     "count": 60,
+     "unit": "표",
+     "scale": 10,
+     "url": "https://www.parfumo.com/Perfumes/Lanvin/Modern_Princess",
+     "verified": true,
+     "note": "2026-12-20 확인."
+    },
+    {
+     "site": "무신사",
+     "score": 4.9,
+     "count": 1192,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://www.musinsa.com/products/2004509",
+     "verified": true,
+     "note": "후기 1,192건(30ml), 만족도 98%(5점 환산 4.9). 2026-12-20 확인."
+    }
+   ],
+   "reviewSummary": [
+    "무신사 후기 1,192건·만족도 98%(5점 환산 4.9)로 가격 대비 만족도가 높습니다.",
+    "Parfumo 6.8/10(60표)으로 '사과 껍질 같은 상큼함에 부드러운 플로럴'이라는 반응입니다.",
+    "'여성스럽지만 유치하지 않다'는 평과 '지속력·확산이 약하다'는 의견이 함께 있습니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "무신사",
+     "url": "https://www.musinsa.com/products/2004509",
+     "type": "store",
+     "verified": true,
+     "note": "30ml 56,800원. 후기 1,192건."
+    },
+    {
+     "label": "네이버 쇼핑 검색",
+     "url": "https://search.shopping.naver.com/search/all?query=%EB%9E%91%EB%B0%A9%20%EB%AA%A8%EB%8D%98%20%ED%94%84%EB%A6%B0%EC%84%B8%EC%8A%A4",
+     "type": "search",
+     "verified": false,
+     "note": "판매처 검색 링크"
+    }
+   ],
+   "overall": {
+    "score": 4.15,
+    "scale": 5,
+    "basis": "확인된 출처 평점을 5점 만점으로 환산한 단순 평균",
+    "sourcesUsed": [
+     "Parfumo",
+     "무신사"
+    ],
+    "totalCount": 1252
+   },
+   "overallScore": 4.15,
+   "budget": 2,
+   "moods": [
+    "romantic",
+    "fresh",
+    "clean"
+   ],
+   "weight": "light",
+   "occ": [
+    "daily",
+    "date"
+   ],
+   "avoid": [],
+   "feeling": "아삭한 핑크 애플과 레드 커런트가 톡 열리고, 프리지아·자스민을 지나 바닐라 오키드로 사랑스럽게 남는 향.",
+   "moment": "데이트, 나들이",
+   "longNote": "5~7시간(보통~긴 편)",
+   "q": "LANVIN 랑방 모던 프린세스",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "floral",
+    "fresh"
+   ],
+   "ageGroups": [
+    "20대 초반",
+    "20대 후반~30대"
+   ],
+   "occupations": [
+    "학생·캠퍼스",
+    "오피스·직장인"
+   ],
+   "seasonTags": [
+    "spring",
+    "summer",
+    "fall"
+   ],
+   "seasonText": "봄·여름·초가을에 좋음",
+   "dayNightTags": [
+    "day",
+    "night"
+   ],
+   "styleText": "원피스 · 셔츠 · 파스텔 니트",
+   "imageWidth": 900,
+   "imageHeight": 900,
+   "batch": "batch1_oliveyoung_musinsa"
+  },
+  {
+   "id": "lanvin-marryme",
+   "brand": "LANVIN",
+   "brandKo": "랑방",
+   "name": "MARRY ME!",
+   "nameKo": "랑방 메리 미",
+   "alias": "THE SPRING AIR",
+   "concentration": "오 드 퍼퓸(EDP)",
+   "gender": "women",
+   "family": "플로럴 프루티",
+   "launched": 2010,
+   "image": "assets/perfumes/lanvin-marryme.jpg",
+   "imageSource": "Parfumo 공식 보틀 이미지(media.parfumo.com, 2026-12-20 확인)",
+   "sizes": [
+    "30ml"
+   ],
+   "priceLines": [
+    "30ml · 64,000원 (무신사, 2026-12-20 확인)"
+   ],
+   "price": "64,000원",
+   "priceKrw": "30ml · 64,000원(무신사)",
+   "priceBand": "6만~7만 원대(30ml)",
+   "priceVolume": "30ml 기준",
+   "priceNote": "무신사 판매가 기준 · 30ml 기준. 2026-12-20 확인.",
+   "longevity": "5~8시간(긴 편) — Parfumo durability 6.7/10 (52표)",
+   "longevityBasis": "Parfumo 사용자 durability 평점 6.7/10 (52표) 기준. 2026-12-20 확인.",
+   "sillage": "은은함에서 중간 — Parfumo sillage 5.6/10 (45표)",
+   "notes": "비터 오렌지 · 자스민 티 / 자스민 · 매그놀리아 / 머스크 · 앰버",
+   "notesPyramid": {
+    "top": "비터 오렌지 · 자스민 티",
+    "middle": "자스민 · 매그놀리아",
+    "base": "머스크 · 앰버"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 비터 오렌지 · 자스민 티가 먼저 퍼집니다.",
+    "30분 뒤: 자스민 · 매그놀리아가 중심을 잡습니다.",
+    "남는 잔향(3시간~): 머스크 · 앰버가 남습니다."
+   ],
+   "season": "봄·가을에 특히 좋음",
+   "dayNight": "낮·저녁 모두",
+   "style": "블라우스 · 트위드 재킷 · 원피스",
+   "likes": [
+    "자스민·매그놀리아의 우아한 플로럴을 좋아하는 분",
+    "로맨틱하지만 가벼운 데일리향을 찾는 분",
+    "이름처럼 특별한 날 선물하기 좋은 향"
+   ],
+   "cautions": [
+    "자스민이 중심이라 자스민을 싫어하면 피하는 게 좋습니다.",
+    "확산력이 크지 않아 은은하게 퍼집니다."
+   ],
+   "ratings": [
+    {
+     "site": "Parfumo",
+     "score": 6.4,
+     "count": 65,
+     "unit": "표",
+     "scale": 10,
+     "url": "https://www.parfumo.com/Perfumes/Lanvin/Marry_me_",
+     "verified": true,
+     "note": "2026-12-20 확인."
+    },
+    {
+     "site": "무신사",
+     "score": 4.9,
+     "count": 168,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://www.musinsa.com/products/2004605",
+     "verified": true,
+     "note": "후기 168건, 만족도 98%(5점 환산 4.9). 2026-12-20 확인."
+    }
+   ],
+   "reviewSummary": [
+    "무신사 후기 168건·만족도 98%(5점 환산 4.9)로 좋은 평가입니다.",
+    "Parfumo 6.4/10(65표)으로 '복숭아·프리지아·매그놀리아의 로맨틱한 플로럴 프루티'라는 반응입니다.",
+    "'봄 공기 한 병 같다'는 호평과 함께, 이름 때문에 망설였다가 반하는 리뷰가 많습니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "무신사",
+     "url": "https://www.musinsa.com/products/2004605",
+     "type": "store",
+     "verified": true,
+     "note": "30ml 64,000원. 후기 168건."
+    },
+    {
+     "label": "네이버 쇼핑 검색",
+     "url": "https://search.shopping.naver.com/search/all?query=%EB%9E%91%EB%B0%A9%20%EB%A9%94%EB%A6%AC%20%EB%AF%B8",
+     "type": "search",
+     "verified": false,
+     "note": "판매처 검색 링크"
+    }
+   ],
+   "overall": {
+    "score": 4.05,
+    "scale": 5,
+    "basis": "확인된 출처 평점을 5점 만점으로 환산한 단순 평균",
+    "sourcesUsed": [
+     "Parfumo",
+     "무신사"
+    ],
+    "totalCount": 233
+   },
+   "overallScore": 4.05,
+   "budget": 2,
+   "moods": [
+    "romantic",
+    "clean"
+   ],
+   "weight": "light",
+   "occ": [
+    "daily",
+    "date"
+   ],
+   "avoid": [],
+   "feeling": "비터 오렌지와 자스민 티가 맑게 열리고, 매그놀리아·자스민이 봄바람처럼 부드럽게 번지는 향.",
+   "moment": "봄날의 약속, 결혼기념일",
+   "longNote": "5~8시간(긴 편)",
+   "q": "LANVIN 랑방 메리 미",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "floral"
+   ],
+   "ageGroups": [
+    "20대 후반~30대",
+    "20대 초반"
+   ],
+   "occupations": [
+    "오피스·직장인",
+    "크리에이티브·자유직"
+   ],
+   "seasonTags": [
+    "spring",
+    "fall"
+   ],
+   "seasonText": "봄·가을에 특히 좋음",
+   "dayNightTags": [
+    "day",
+    "night"
+   ],
+   "styleText": "블라우스 · 트위드 재킷 · 원피스",
+   "imageWidth": 720,
+   "imageHeight": 720,
+   "batch": "batch1_oliveyoung_musinsa"
+  },
+  {
+   "id": "lanvin-jeanne",
+   "brand": "LANVIN",
+   "brandKo": "랑방",
+   "name": "JEANNE LANVIN",
+   "nameKo": "랑방 잔느",
+   "alias": "THE BERRY GARDEN",
+   "concentration": "오 드 퍼퓸(EDP)",
+   "gender": "women",
+   "family": "프루티 플로럴",
+   "launched": 2008,
+   "image": "assets/perfumes/lanvin-jeanne.jpg",
+   "imageSource": "무신사 공식 상품 이미지에서 병 부분만 크롭(2026-12-20 확인)",
+   "sizes": [
+    "30ml",
+    "50ml"
+   ],
+   "priceLines": [
+    "30ml · 60,800원 (무신사, 2026-12-20 확인)",
+    "50ml · 85,600원 (무신사, 2026-12-20 확인)"
+   ],
+   "price": "60,800원",
+   "priceKrw": "30ml · 60,800원 / 50ml · 85,600원(무신사)",
+   "priceBand": "6만~7만 원대(30ml)",
+   "priceVolume": "30ml 기준",
+   "priceNote": "무신사 판매가 기준 · 30ml 기준. 2026-12-20 확인.",
+   "longevity": "5~7시간(보통~긴 편) — Parfumo durability 5.8/10 (67표)",
+   "longevityBasis": "Parfumo 사용자 durability 평점 5.8/10 (67표) 기준. 2026-12-20 확인.",
+   "sillage": "은은함에서 중간 — Parfumo sillage 5.2/10 (61표)",
+   "notes": "블랙베리 · 배 · 레몬 / 프리지아 · 피오니 · 라즈베리 / 머스크 · 암버그리스 · 샌달우드",
+   "notesPyramid": {
+    "top": "블랙베리 · 배 · 레몬",
+    "middle": "프리지아 · 피오니 · 라즈베리",
+    "base": "머스크 · 암버그리스 · 샌달우드"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 블랙베리 · 배 · 레몬가 먼저 퍼집니다.",
+    "30분 뒤: 프리지아 · 피오니 · 라즈베리가 중심을 잡습니다.",
+    "남는 잔향(3시간~): 머스크 · 암버그리스 · 샌달우드가 남습니다."
+   ],
+   "season": "봄·여름에 특히 좋음",
+   "dayNight": "낮 위주",
+   "style": "원피스 · 가벼운 니트 · 리본 디테일",
+   "likes": [
+    "베리·배 계열의 달콤한 프루티 플로럴을 좋아하는 분",
+    "가격 부담 없는 프리미엄 디자이너 향수를 찾는 분",
+    "20대 데일리·데이트 향이 필요한 분"
+   ],
+   "cautions": [
+    "달콤한 과일 향이라 시트러스·우디를 좋아하면 다를 수 있습니다.",
+    "확산력이 크지 않습니다."
+   ],
+   "ratings": [
+    {
+     "site": "Parfumo",
+     "score": 6.8,
+     "count": 89,
+     "unit": "표",
+     "scale": 10,
+     "url": "https://www.parfumo.com/Perfumes/Lanvin/Jeanne_Lanvin",
+     "verified": true,
+     "note": "2026-12-20 확인."
+    },
+    {
+     "site": "무신사",
+     "score": 4.9,
+     "count": 249,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://www.musinsa.com/products/2004594",
+     "verified": true,
+     "note": "후기 249건(30ml), 만족도 98%(5점 환산 4.9). 2026-12-20 확인."
+    }
+   ],
+   "reviewSummary": [
+    "무신사 후기 249건·만족도 98%(5점 환산 4.9)로 랑방 라인 인기작입니다.",
+    "Parfumo 6.8/10(89표)으로 '블랙베리·배·피오니의 사랑스러운 과일 꽃 향'이라는 평가입니다.",
+    "30ml 6만 원대로 입문용·선물용으로 무난합니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "무신사",
+     "url": "https://www.musinsa.com/products/2004594",
+     "type": "store",
+     "verified": true,
+     "note": "30ml 60,800원. 후기 249건."
+    },
+    {
+     "label": "네이버 쇼핑 검색",
+     "url": "https://search.shopping.naver.com/search/all?query=%EB%9E%91%EB%B0%A9%20%EC%9E%94%EB%8A%90",
+     "type": "search",
+     "verified": false,
+     "note": "판매처 검색 링크"
+    }
+   ],
+   "overall": {
+    "score": 4.15,
+    "scale": 5,
+    "basis": "확인된 출처 평점을 5점 만점으로 환산한 단순 평균",
+    "sourcesUsed": [
+     "Parfumo",
+     "무신사"
+    ],
+    "totalCount": 338
+   },
+   "overallScore": 4.15,
+   "budget": 2,
+   "moods": [
+    "romantic",
+    "fresh",
+    "clean"
+   ],
+   "weight": "light",
+   "occ": [
+    "daily",
+    "date"
+   ],
+   "avoid": [],
+   "feeling": "블랙베리와 배의 즙이 달콤하게 열리고, 프리지아·피오니·라즈베리가 밝게 피어나는 베리 가든 향.",
+   "moment": "봄 여행, 가벼운 데이트",
+   "longNote": "5~7시간(보통~긴 편)",
+   "q": "LANVIN 랑방 잔느",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "floral"
+   ],
+   "ageGroups": [
+    "20대 초반",
+    "20대 후반~30대"
+   ],
+   "occupations": [
+    "학생·캠퍼스",
+    "오피스·직장인"
+   ],
+   "seasonTags": [
+    "spring",
+    "summer"
+   ],
+   "seasonText": "봄·여름에 특히 좋음",
+   "dayNightTags": [
+    "day"
+   ],
+   "styleText": "원피스 · 가벼운 니트 · 리본 디테일",
+   "imageWidth": 900,
+   "imageHeight": 900,
+   "batch": "batch1_oliveyoung_musinsa"
+  },
+  {
+   "id": "ea-greentea",
+   "brand": "ELIZABETH ARDEN",
+   "brandKo": "엘리자베스아덴",
+   "name": "GREEN TEA",
+   "nameKo": "엘리자베스아덴 그린티",
+   "alias": "THE COOL TEA",
+   "concentration": "오 드 코롱(EDC)",
+   "gender": "women",
+   "family": "프레시 그린티 · 시트러스",
+   "launched": 1999,
+   "image": "assets/perfumes/ea-greentea.jpg",
+   "imageSource": "Parfumo 공식 보틀 이미지(media.parfumo.com, 2026-12-20 확인)",
+   "sizes": [
+    "30ml",
+    "100ml"
+   ],
+   "priceLines": [
+    "30ml · 18,500원 (무신사, 2026-12-20 확인)",
+    "100ml · 28,100원 (무신사, 2026-12-20 확인)"
+   ],
+   "price": "18,500원",
+   "priceKrw": "30ml · 18,500원 / 100ml · 28,100원(무신사)",
+   "priceBand": "2만 원 이하(30ml)",
+   "priceVolume": "30ml 기준",
+   "priceNote": "무신사 판매가 기준 · 30ml 기준. 2026-12-20 확인.",
+   "longevity": "3~4시간 내외(짧은 편) — Parfumo durability 4.8/10 (938표)",
+   "longevityBasis": "Parfumo 사용자 durability 평점 4.8/10 (938표) 기준. 2026-12-20 확인.",
+   "sillage": "은은함 — Parfumo sillage 4.8/10 (904표)",
+   "notes": "레몬 · 베르가못 / 그린티 · 셀러리 씨드 · 자스민 / 머스크 · 앰버 · 오크모스",
+   "notesPyramid": {
+    "top": "레몬 · 베르가못",
+    "middle": "그린티 · 셀러리 씨드 · 자스민",
+    "base": "머스크 · 앰버 · 오크모스"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 레몬 · 베르가못가 먼저 퍼집니다.",
+    "30분 뒤: 그린티 · 셀러리 씨드 · 자스민가 중심을 잡습니다.",
+    "남는 잔향(3시간~): 머스크 · 앰버 · 오크모스가 남습니다."
+   ],
+   "season": "봄·여름에 특히 좋음",
+   "dayNight": "낮 위주",
+   "style": "셔츠 · 린넨 · 어떤 옷에나 가볍게",
+   "likes": [
+    "갓 우린 녹차처럼 맑고 시원한 향을 좋아하는 분",
+    "가격 부담 없이 매일 뿌릴 향이 필요한 분",
+    "남녀 모두 쓰기 좋은 청량한 향을 찾는 분"
+   ],
+   "cautions": [
+    "지속력이 3~4시간으로 짧아 자주 덧뿌려야 합니다.",
+    "오 드 코롱이라 향이 가볍게 사라집니다."
+   ],
+   "ratings": [
+    {
+     "site": "Parfumo",
+     "score": 7.5,
+     "count": 1129,
+     "unit": "표",
+     "scale": 10,
+     "url": "https://www.parfumo.com/Perfumes/Elizabeth_Arden/Green_Tea",
+     "verified": true,
+     "note": "2026-12-20 확인."
+    },
+    {
+     "site": "무신사",
+     "score": 4.8,
+     "count": 464,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://www.musinsa.com/products/1284601",
+     "verified": true,
+     "note": "후기 464건(30ml), 만족도 96%(5점 환산 4.8). 2026-12-20 확인."
+    }
+   ],
+   "reviewSummary": [
+    "무신사 후기 464건(30ml)·만족도 96%(5점 환산 4.8), 100ml도 후기 832건으로 꾸준한 스테디셀러입니다.",
+    "Parfumo 7.5/10(1,129표)으로 '간단하고 맑은 여름용 녹차 향'이라는 평가가 많습니다.",
+    "지속력은 짧다는 의견이 있지만 가격 대비 만족도가 높습니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "무신사",
+     "url": "https://www.musinsa.com/products/1284601",
+     "type": "store",
+     "verified": true,
+     "note": "30ml 18,500원 / 100ml 28,100원. 후기 464·832건."
+    },
+    {
+     "label": "네이버 쇼핑 검색",
+     "url": "https://search.shopping.naver.com/search/all?query=%EC%97%98%EB%A6%AC%EC%9E%90%EB%B2%A0%EC%8A%A4%EC%95%84%EB%8D%B4%20%EA%B7%B8%EB%A6%B0%ED%8B%B0",
+     "type": "search",
+     "verified": false,
+     "note": "판매처 검색 링크"
+    }
+   ],
+   "overall": {
+    "score": 4.28,
+    "scale": 5,
+    "basis": "확인된 출처 평점을 5점 만점으로 환산한 단순 평균",
+    "sourcesUsed": [
+     "Parfumo",
+     "무신사"
+    ],
+    "totalCount": 1593
+   },
+   "overallScore": 4.28,
+   "budget": 1,
+   "moods": [
+    "fresh",
+    "clean"
+   ],
+   "weight": "light",
+   "occ": [
+    "daily",
+    "work"
+   ],
+   "avoid": [],
+   "feeling": "레몬·베르가못이 톡 쏘고 그린티와 셀러리 씨드가 시원하게 지나가는, 갓 우린 녹차처럼 맑은 향.",
+   "moment": "더운 날, 매일",
+   "longNote": "리뷰 기준 3~4시간",
+   "q": "ELIZABETH ARDEN 엘리자베스아덴 그린티",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "fresh"
+   ],
+   "ageGroups": [
+    "20대 초반",
+    "20대 후반~30대",
+    "40대+"
+   ],
+   "occupations": [
+    "오피스·직장인",
+    "학생·캠퍼스"
+   ],
+   "seasonTags": [
+    "spring",
+    "summer"
+   ],
+   "seasonText": "봄·여름에 특히 좋음",
+   "dayNightTags": [
+    "day"
+   ],
+   "styleText": "셔츠 · 린넨 · 어떤 옷에나 가볍게",
+   "imageWidth": 1200,
+   "imageHeight": 1200,
+   "batch": "batch1_oliveyoung_musinsa"
+  },
+  {
+   "id": "ea-whitetea",
+   "brand": "ELIZABETH ARDEN",
+   "brandKo": "엘리자베스아덴",
+   "name": "WHITE TEA",
+   "nameKo": "엘리자베스아덴 화이트티",
+   "alias": "THE WHITE LINEN",
+   "concentration": "오 드 뚜왈렛(EDT)",
+   "gender": "women",
+   "family": "프레시 플로럴 · 파우더리",
+   "launched": 2017,
+   "image": "assets/perfumes/ea-whitetea.jpg",
+   "imageSource": "Parfumo 공식 보틀 이미지(media.parfumo.com, 2026-12-20 확인)",
+   "sizes": [
+    "30ml",
+    "50ml",
+    "100ml"
+   ],
+   "priceLines": [
+    "30ml · 29,200원 (무신사, 2026-12-20 확인)",
+    "50ml · 40,200원 (무신사, 2026-12-20 확인)",
+    "EDT 100ml · 51,200원 (무신사, 2026-12-20 확인)"
+   ],
+   "price": "29,200원",
+   "priceKrw": "30ml · 29,200원 / 50ml · 40,200원(무신사)",
+   "priceBand": "2만~3만 원대(30ml)",
+   "priceVolume": "30ml 기준",
+   "priceNote": "무신사 판매가 기준 · 30ml 기준. 2026-12-20 확인.",
+   "longevity": "5~7시간(보통~긴 편) — Parfumo durability 6.1/10 (398표)",
+   "longevityBasis": "Parfumo 사용자 durability 평점 6.1/10 (398표) 기준. 2026-12-20 확인.",
+   "sillage": "은은함에서 중간 — Parfumo sillage 5.6/10 (395표)",
+   "notes": "씨 브리즈 · 클라리 세이지 · 이탈리안 만다린 · 화이트 펀 / 화이트 티 · 화이트 아이리스 · 파라과이 마테 앱솔뤼 · 파라다이스 넛 / 앰버맥스 · 벨비온 · 앰브레트 씨드 앱솔뤼 · 인디언 우드 · 베네수엘라 통카빈 앱솔뤼",
+   "notesPyramid": {
+    "top": "씨 브리즈 · 클라리 세이지 · 이탈리안 만다린 · 화이트 펀",
+    "middle": "화이트 티 · 화이트 아이리스 · 파라과이 마테 앱솔뤼 · 파라다이스 넛",
+    "base": "앰버맥스 · 벨비온 · 앰브레트 씨드 앱솔뤼 · 인디언 우드 · 베네수엘라 통카빈 앱솔뤼"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 씨 브리즈 · 클라리 세이지 · 이탈리안 만다린 · 화이트 펀가 먼저 퍼집니다.",
+    "30분 뒤: 화이트 티 · 화이트 아이리스 · 파라과이 마테 앱솔뤼 · 파라다이스 넛가 중심을 잡습니다.",
+    "남는 잔향(3시간~): 앰버맥스 · 벨비온 · 앰브레트 씨드 앱솔뤼 · 인디언 우드 · 베네수엘라 통카빈 앱솔뤼가 남습니다."
+   ],
+   "season": "사계절 무난 (봄·여름에 특히 편함)",
+   "dayNight": "낮 위주",
+   "style": "화이트 셔츠 · 파자마룩 · 린넨",
+   "likes": [
+    "화이트 티·파우더리 계열의 깨끗한 향을 좋아하는 분",
+    "사무실·집에서 부담 없는 향이 필요한 분",
+    "그린티보다 부드럽고 포근한 버전을 찾는 분"
+   ],
+   "cautions": [
+    "존재감이 크지 않아 향수를 잘 안 쓰는 분의 첫 향수로 적합합니다.",
+    "파우더리한 잔향이 호불호를 탈 수 있습니다."
+   ],
+   "ratings": [
+    {
+     "site": "Parfumo",
+     "score": 7.5,
+     "count": 463,
+     "unit": "표",
+     "scale": 10,
+     "url": "https://www.parfumo.com/Perfumes/Elizabeth_Arden/White_Tea",
+     "verified": true,
+     "note": "2026-12-20 확인."
+    },
+    {
+     "site": "무신사",
+     "score": 5.0,
+     "count": 27,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://www.musinsa.com/products/3320334",
+     "verified": true,
+     "note": "후기 27건(30ml), 만족도 100%(5점 환산 5.0). 2026-12-20 확인."
+    }
+   ],
+   "reviewSummary": [
+    "무신사 후기 27건(30ml)·만족도 100%(5점 환산 5.0), EDT 100ml는 후기 19건·만족도 98%입니다.",
+    "Parfumo 7.5/10(463표)으로 '깨끗한 파우더리 화이트 티'라는 평가가 많습니다.",
+    "'화장품 파우더처럼 고급스럽고 포근하다', '사무실·집에서 쓰기 좋다'는 반응이 반복됩니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "무신사",
+     "url": "https://www.musinsa.com/products/3320334",
+     "type": "store",
+     "verified": true,
+     "note": "30ml 29,200원 / 50ml 40,200원. 2026-12-20 확인."
+    },
+    {
+     "label": "네이버 쇼핑 검색",
+     "url": "https://search.shopping.naver.com/search/all?query=%EC%97%98%EB%A6%AC%EC%9E%90%EB%B2%A0%EC%8A%A4%EC%95%84%EB%8D%B4%20%ED%99%94%EC%9D%B4%ED%8A%B8%ED%8B%B0",
+     "type": "search",
+     "verified": false,
+     "note": "판매처 검색 링크"
+    }
+   ],
+   "overall": {
+    "score": 4.38,
+    "scale": 5,
+    "basis": "확인된 출처 평점을 5점 만점으로 환산한 단순 평균",
+    "sourcesUsed": [
+     "Parfumo",
+     "무신사"
+    ],
+    "totalCount": 490
+   },
+   "overallScore": 4.38,
+   "budget": 1,
+   "moods": [
+    "clean",
+    "calm",
+    "romantic"
+   ],
+   "weight": "light",
+   "occ": [
+    "daily",
+    "work"
+   ],
+   "avoid": [],
+   "feeling": "바닷바람 같은 첫인상 뒤로 화이트 티와 아이리스가 고급 화장품 가루처럼 부드럽게 내려앉는 향.",
+   "moment": "매일, 집에서도 편하게",
+   "longNote": "5~7시간(보통~긴 편)",
+   "q": "ELIZABETH ARDEN 엘리자베스아덴 화이트티",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "powdery",
+    "fresh"
+   ],
+   "ageGroups": [
+    "20대 후반~30대",
+    "40대+"
+   ],
+   "occupations": [
+    "오피스·직장인",
+    "크리에이티브·자유직"
+   ],
+   "seasonTags": [
+    "spring",
+    "summer",
+    "all"
+   ],
+   "seasonText": "사계절 무난 (봄·여름에 특히 편함)",
+   "dayNightTags": [
+    "day"
+   ],
+   "styleText": "화이트 셔츠 · 파자마룩 · 린넨",
+   "imageWidth": 720,
+   "imageHeight": 720,
+   "batch": "batch1_oliveyoung_musinsa"
+  },
+  {
+   "id": "ea-greentealavender",
+   "brand": "ELIZABETH ARDEN",
+   "brandKo": "엘리자베스아덴",
+   "name": "GREEN TEA LAVENDER",
+   "nameKo": "엘리자베스아덴 그린티 라벤더",
+   "alias": "THE CALM TEA",
+   "concentration": "오 드 뚜왈렛(EDT)",
+   "gender": "women",
+   "family": "프레시 플로럴 · 라벤더",
+   "launched": 2010,
+   "image": "assets/perfumes/ea-greentealavender.jpg",
+   "imageSource": "Parfumo 공식 보틀 이미지(media.parfumo.com, 2026-12-20 확인)",
+   "sizes": [
+    "100ml"
+   ],
+   "priceLines": [
+    "100ml · 29,900원 (무신사, 2026-12-20 확인)"
+   ],
+   "price": "29,900원",
+   "priceKrw": "100ml · 29,900원(무신사)",
+   "priceBand": "2만~3만 원대(100ml)",
+   "priceVolume": "100ml 기준",
+   "priceNote": "무신사 판매가 기준 · 100ml 기준. 2026-12-20 확인.",
+   "longevity": "4~5시간(보통) — Parfumo durability 5.7/10 (102표)",
+   "longevityBasis": "Parfumo 사용자 durability 평점 5.7/10 (102표) 기준. 2026-12-20 확인.",
+   "sillage": "은은함 — Parfumo sillage 5.2/10 (99표)",
+   "notes": "레몬 · 시칠리안 만다린 · 스피어민트 · 캐모마일 / 그린티 · 라벤더 · 우롱차 · 차이니즈 매그놀리아 / 머스크 · 앰브레트 씨드 · 자작나무",
+   "notesPyramid": {
+    "top": "레몬 · 시칠리안 만다린 · 스피어민트 · 캐모마일",
+    "middle": "그린티 · 라벤더 · 우롱차 · 차이니즈 매그놀리아",
+    "base": "머스크 · 앰브레트 씨드 · 자작나무"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 레몬 · 시칠리안 만다린 · 스피어민트 · 캐모마일가 먼저 퍼집니다.",
+    "30분 뒤: 그린티 · 라벤더 · 우롱차 · 차이니즈 매그놀리아가 중심을 잡습니다.",
+    "남는 잔향(3시간~): 머스크 · 앰브레트 씨드 · 자작나무가 남습니다."
+   ],
+   "season": "봄·여름에 특히 좋음",
+   "dayNight": "낮 위주 · 자기 전에도",
+   "style": "린넨 · 파자마 · 편한 니트",
+   "likes": [
+    "라벤더의 차분한 진정 효과를 좋아하는 분",
+    "그린티 라인에서 편안한 버전을 찾는 분",
+    "100ml 대용량을 저렴하게 쓰고 싶은 분"
+   ],
+   "cautions": [
+    "라벤더가 중심이라 싫어하면 피하는 게 좋습니다.",
+    "지속력이 짧은 편입니다."
+   ],
+   "ratings": [
+    {
+     "site": "Parfumo",
+     "score": 7.3,
+     "count": 130,
+     "unit": "표",
+     "scale": 10,
+     "url": "https://www.parfumo.com/Perfumes/Elizabeth_Arden/Green_Tea_Lavender",
+     "verified": true,
+     "note": "2026-12-20 확인."
+    },
+    {
+     "site": "무신사",
+     "score": 4.6,
+     "count": 94,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://www.musinsa.com/products/1284605",
+     "verified": true,
+     "note": "후기 94건, 만족도 92%(5점 환산 4.6). 2026-12-20 확인."
+    }
+   ],
+   "reviewSummary": [
+    "무신사 후기 94건·만족도 92%(5점 환산 4.6)로 무난한 평가입니다.",
+    "Parfumo 7.3/10(130표)으로 '라벤더가 더해진 차분한 그린티'라는 반응입니다.",
+    "100ml 29,900원으로 가성비가 좋습니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "무신사",
+     "url": "https://www.musinsa.com/products/1284605",
+     "type": "store",
+     "verified": true,
+     "note": "100ml 29,900원. 후기 94건."
+    },
+    {
+     "label": "네이버 쇼핑 검색",
+     "url": "https://search.shopping.naver.com/search/all?query=%EC%97%98%EB%A6%AC%EC%9E%90%EB%B2%A0%EC%8A%A4%EC%95%84%EB%8D%B4%20%EA%B7%B8%EB%A6%B0%ED%8B%B0%20%EB%9D%BC%EB%B2%A4%EB%8D%94",
+     "type": "search",
+     "verified": false,
+     "note": "판매처 검색 링크"
+    }
+   ],
+   "overall": {
+    "score": 4.12,
+    "scale": 5,
+    "basis": "확인된 출처 평점을 5점 만점으로 환산한 단순 평균",
+    "sourcesUsed": [
+     "Parfumo",
+     "무신사"
+    ],
+    "totalCount": 224
+   },
+   "overallScore": 4.12,
+   "budget": 1,
+   "moods": [
+    "calm",
+    "fresh",
+    "clean"
+   ],
+   "weight": "light",
+   "occ": [
+    "daily",
+    "work"
+   ],
+   "avoid": [],
+   "feeling": "레몬과 스피어민트가 서늘하게 열고, 라벤더와 그린티가 차분하게 가라앉는 진정 계열의 향.",
+   "moment": "잠들기 전, 더운 날",
+   "longNote": "리뷰 기준 4~5시간",
+   "q": "ELIZABETH ARDEN 엘리자베스아덴 그린티 라벤더",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "fresh"
+   ],
+   "ageGroups": [
+    "20대 후반~30대",
+    "40대+"
+   ],
+   "occupations": [
+    "오피스·직장인",
+    "크리에이티브·자유직"
+   ],
+   "seasonTags": [
+    "spring",
+    "summer"
+   ],
+   "seasonText": "봄·여름에 특히 좋음",
+   "dayNightTags": [
+    "day",
+    "night"
+   ],
+   "styleText": "린넨 · 파자마 · 편한 니트",
+   "imageWidth": 720,
+   "imageHeight": 720,
+   "batch": "batch1_oliveyoung_musinsa"
+  },
+  {
+   "id": "ea-greenteanectarine",
+   "brand": "ELIZABETH ARDEN",
+   "brandKo": "엘리자베스아덴",
+   "name": "GREEN TEA NECTARINE BLOSSOM",
+   "nameKo": "엘리자베스아덴 그린티 넥타린 블로썸",
+   "alias": "THE PEACH TEA",
+   "concentration": "오 드 뚜왈렛(EDT)",
+   "gender": "women",
+   "family": "프루티 프레시 · 그린티",
+   "launched": 2016,
+   "image": "assets/perfumes/ea-greenteanectarine.jpg",
+   "imageSource": "Parfumo 공식 보틀 이미지(media.parfumo.com, 2026-12-20 확인)",
+   "sizes": [
+    "100ml"
+   ],
+   "priceLines": [
+    "100ml · 30,500원 (무신사, 2026-12-20 확인)"
+   ],
+   "price": "30,500원",
+   "priceKrw": "100ml · 30,500원(무신사)",
+   "priceBand": "3만 원대(100ml)",
+   "priceVolume": "100ml 기준",
+   "priceNote": "무신사 판매가 기준 · 100ml 기준. 2026-12-20 확인.",
+   "longevity": "4~5시간(보통) — Parfumo durability 5.6/10 (97표)",
+   "longevityBasis": "Parfumo 사용자 durability 평점 5.6/10 (97표) 기준. 2026-12-20 확인.",
+   "sillage": "은은함 — Parfumo sillage 5.5/10 (92표)",
+   "notes": "그린티 · 애프리콧 · 복숭아 · 엑조틱 프룻 · 베르가못 / 그린티 · 넥타린 · 플로럴 노트 / 머스크",
+   "notesPyramid": {
+    "top": "그린티 · 애프리콧 · 복숭아 · 엑조틱 프룻 · 베르가못",
+    "middle": "그린티 · 넥타린 · 플로럴 노트",
+    "base": "머스크"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 그린티 · 애프리콧 · 복숭아 · 엑조틱 프룻 · 베르가못가 먼저 퍼집니다.",
+    "30분 뒤: 그린티 · 넥타린 · 플로럴 노트가 중심을 잡습니다.",
+    "남는 잔향(3시간~): 머스크가 남습니다."
+   ],
+   "season": "봄·여름에 특히 좋음",
+   "dayNight": "낮 위주",
+   "style": "파스텔 셔츠 · 데님 · 원피스",
+   "likes": [
+    "복숭아·자두 계열의 달콤한 과즙 향을 좋아하는 분",
+    "그린티 라인 중 과일 향을 원하는 분",
+    "100ml 대용량을 가성비로 쓰고 싶은 분"
+   ],
+   "cautions": [
+    "달콤한 과일 향이라 그린티 오리지널의 쌉싸름함을 기대하면 다릅니다.",
+    "지속력이 짧은 편입니다."
+   ],
+   "ratings": [
+    {
+     "site": "Parfumo",
+     "score": 7.3,
+     "count": 123,
+     "unit": "표",
+     "scale": 10,
+     "url": "https://www.parfumo.com/Perfumes/Elizabeth_Arden/Green_Tea_Nectarine_Blossom",
+     "verified": true,
+     "note": "2026-12-20 확인."
+    },
+    {
+     "site": "무신사",
+     "score": 4.7,
+     "count": 40,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://www.musinsa.com/products/3319812",
+     "verified": true,
+     "note": "후기 40건, 만족도 94%(5점 환산 4.7). 2026-12-20 확인."
+    }
+   ],
+   "reviewSummary": [
+    "무신사 후기 40건·만족도 94%(5점 환산 4.7)로 무난한 평가입니다.",
+    "Parfumo 7.3/10(123표)으로 '복숭아·넥타린 과즙이 그린티에 더해진 향'이라는 반응입니다.",
+    "100ml 30,500원으로 가성비가 좋습니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "무신사",
+     "url": "https://www.musinsa.com/products/3319812",
+     "type": "store",
+     "verified": true,
+     "note": "100ml 30,500원. 후기 40건."
+    },
+    {
+     "label": "네이버 쇼핑 검색",
+     "url": "https://search.shopping.naver.com/search/all?query=%EC%97%98%EB%A6%AC%EC%9E%90%EB%B2%A0%EC%8A%A4%EC%95%84%EB%8D%B4%20%EA%B7%B8%EB%A6%B0%ED%8B%B0%20%EB%84%A5%ED%83%80%EB%A6%B0%20%EB%B8%94%EB%A1%9C%EC%8D%B8",
+     "type": "search",
+     "verified": false,
+     "note": "판매처 검색 링크"
+    }
+   ],
+   "overall": {
+    "score": 4.17,
+    "scale": 5,
+    "basis": "확인된 출처 평점을 5점 만점으로 환산한 단순 평균",
+    "sourcesUsed": [
+     "Parfumo",
+     "무신사"
+    ],
+    "totalCount": 163
+   },
+   "overallScore": 4.17,
+   "budget": 1,
+   "moods": [
+    "fresh",
+    "romantic",
+    "clean"
+   ],
+   "weight": "light",
+   "occ": [
+    "daily",
+    "date"
+   ],
+   "avoid": [],
+   "feeling": "복숭아와 살구의 달콤함이 그린티 위로 번지고, 넥타린이 즙처럼 터지는 과즙 티 향.",
+   "moment": "봄·여름 오후, 나들이",
+   "longNote": "리뷰 기준 4~5시간",
+   "q": "ELIZABETH ARDEN 엘리자베스아덴 그린티 넥타린 블로썸",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "fresh",
+    "sweet"
+   ],
+   "ageGroups": [
+    "20대 초반",
+    "20대 후반~30대"
+   ],
+   "occupations": [
+    "학생·캠퍼스",
+    "오피스·직장인"
+   ],
+   "seasonTags": [
+    "spring",
+    "summer"
+   ],
+   "seasonText": "봄·여름에 특히 좋음",
+   "dayNightTags": [
+    "day"
+   ],
+   "styleText": "파스텔 셔츠 · 데님 · 원피스",
+   "imageWidth": 720,
+   "imageHeight": 720,
+   "batch": "batch1_oliveyoung_musinsa"
+  },
+  {
+   "id": "ea-greenteapistachio",
+   "brand": "ELIZABETH ARDEN",
+   "brandKo": "엘리자베스아덴",
+   "name": "GREEN TEA PISTACHIO CRUNCH",
+   "nameKo": "엘리자베스아덴 그린티 피스타치오 크런치",
+   "alias": "THE PISTACHIO TEA",
+   "concentration": "오 드 뚜왈렛(EDT)",
+   "gender": "women",
+   "family": "프레시 스위트 · 구르망",
+   "launched": 2025,
+   "image": "assets/perfumes/ea-greenteapistachio.jpg",
+   "imageSource": "Parfumo 공식 보틀 이미지(media.parfumo.com, 2026-12-20 확인)",
+   "sizes": [
+    "100ml"
+   ],
+   "priceLines": [
+    "100ml · 23,900원 (무신사, 2026-12-20 확인)"
+   ],
+   "price": "23,900원",
+   "priceKrw": "100ml · 23,900원(무신사)",
+   "priceBand": "2만~3만 원대(100ml)",
+   "priceVolume": "100ml 기준",
+   "priceNote": "무신사 판매가 기준 · 100ml 기준. 2026-12-20 확인.",
+   "longevity": "4~5시간(보통) — Parfumo durability 5.7/10 (77표)",
+   "longevityBasis": "Parfumo 사용자 durability 평점 5.7/10 (77표) 기준. 2026-12-20 확인.",
+   "sillage": "은은함 — Parfumo sillage 5.5/10 (77표)",
+   "notes": "그린티 · 부르봉 바닐라 앱솔뤼 · 헬리오트로프 · 이탈리안 베르가못 · 매그놀리아 · 로즈 워터 · 화이트 앰버 · 피스타치오",
+   "notesPyramid": {
+    "top": "그린티 · 부르봉 바닐라 앱솔뤼 · 헬리오트로프 · 이탈리안 베르가못 · 매그놀리아 · 로즈 워터 · 화이트 앰버 · 피스타치오",
+    "middle": "",
+    "base": ""
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 그린티 · 부르봉 바닐라 앱솔뤼 · 헬리오트로프 · 이탈리안 베르가못 · 매그놀리아 · 로즈 워터 · 화이트 앰버 · 피스타치오가 먼저 퍼집니다.",
+    "30분 뒤: 그린티 · 부르봉 바닐라 앱솔뤼 · 헬리오트로프 · 이탈리안 베르가못 · 매그놀리아 · 로즈 워터 · 화이트 앰버 · 피스타치오가 중심을 잡습니다.",
+    "남는 잔향(3시간~): 가 남습니다."
+   ],
+   "season": "봄·여름·가을에 좋음",
+   "dayNight": "낮 위주",
+   "style": "캐주얼 · 니트 · 데님",
+   "likes": [
+    "피스타치오·바닐라의 고소달콤한 향을 좋아하는 분",
+    "그린티 라인의 컬래버·한정 향을 찾는 분",
+    "가성비 좋은 디저트 계열 향이 필요한 분"
+   ],
+   "cautions": [
+    "고소·달콤함이 강해 호불호가 갈릴 수 있습니다.",
+    "지속력이 짧은 편입니다."
+   ],
+   "ratings": [
+    {
+     "site": "Parfumo",
+     "score": 6.6,
+     "count": 96,
+     "unit": "표",
+     "scale": 10,
+     "url": "https://www.parfumo.com/Perfumes/Elizabeth_Arden/green-tea-pistachio-crunch",
+     "verified": true,
+     "note": "2026-12-20 확인."
+    },
+    {
+     "site": "무신사",
+     "score": 4.7,
+     "count": 15,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://www.musinsa.com/products/5027871",
+     "verified": true,
+     "note": "후기 15건, 만족도 94%(5점 환산 4.7). 2026-12-20 확인."
+    }
+   ],
+   "reviewSummary": [
+    "무신사 후기 15건·만족도 94%(5점 환산 4.7)로 무난한 평가입니다.",
+    "Parfumo 6.6/10(96표)으로 '그린티에 피스타치오·바닐라를 더한 달콤한 버전'이라는 반응입니다.",
+    "100ml 23,900원으로 가볍게 시도하기 좋은 가격입니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "무신사",
+     "url": "https://www.musinsa.com/products/5027871",
+     "type": "store",
+     "verified": true,
+     "note": "100ml 23,900원. 후기 15건."
+    },
+    {
+     "label": "네이버 쇼핑 검색",
+     "url": "https://search.shopping.naver.com/search/all?query=%EC%97%98%EB%A6%AC%EC%9E%90%EB%B2%A0%EC%8A%A4%EC%95%84%EB%8D%B4%20%EA%B7%B8%EB%A6%B0%ED%8B%B0%20%ED%94%BC%EC%8A%A4%ED%83%80%EC%B9%98%EC%98%A4%20%ED%81%AC%EB%9F%B0%EC%B9%98",
+     "type": "search",
+     "verified": false,
+     "note": "판매처 검색 링크"
+    }
+   ],
+   "overall": {
+    "score": 4.0,
+    "scale": 5,
+    "basis": "확인된 출처 평점을 5점 만점으로 환산한 단순 평균",
+    "sourcesUsed": [
+     "Parfumo",
+     "무신사"
+    ],
+    "totalCount": 111
+   },
+   "overallScore": 4.0,
+   "budget": 1,
+   "moods": [
+    "warm",
+    "fresh"
+   ],
+   "weight": "light",
+   "occ": [
+    "daily",
+    "date"
+   ],
+   "avoid": [],
+   "feeling": "고소한 피스타치오와 부드러운 바닐라가 그린티 위에 얹혀, 달콤하면서도 산뜻한 디저트 같은 향.",
+   "moment": "오후 간식 같은 순간",
+   "longNote": "리뷰 기준 4~5시간",
+   "q": "ELIZABETH ARDEN 엘리자베스아덴 그린티 피스타치오 크런치",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "sweet",
+    "fresh"
+   ],
+   "ageGroups": [
+    "20대 초반",
+    "20대 후반~30대"
+   ],
+   "occupations": [
+    "학생·캠퍼스",
+    "크리에이티브·자유직"
+   ],
+   "seasonTags": [
+    "spring",
+    "summer",
+    "fall"
+   ],
+   "seasonText": "봄·여름·가을에 좋음",
+   "dayNightTags": [
+    "day"
+   ],
+   "styleText": "캐주얼 · 니트 · 데님",
+   "imageWidth": 1200,
+   "imageHeight": 1200,
+   "batch": "batch1_oliveyoung_musinsa"
+  },
+  {
+   "id": "jv-artisan",
+   "brand": "JOHN VARVATOS",
+   "brandKo": "존바바토스",
+   "name": "ARTISAN",
+   "nameKo": "존바바토스 아티산",
+   "alias": "THE CITRUS BASKET",
+   "concentration": "오 드 뚜왈렛(EDT)",
+   "gender": "men",
+   "family": "시트러스 아로마틱",
+   "launched": 2009,
+   "image": "assets/perfumes/jv-artisan.jpg",
+   "imageSource": "Parfumo 공식 보틀 이미지(media.parfumo.com, 2026-12-20 확인)",
+   "sizes": [
+    "75ml",
+    "125ml",
+    "40ml"
+   ],
+   "priceLines": [
+    "75ml · 43,600원 (무신사, 2026-12-20 확인)",
+    "125ml · 59,600원 (무신사, 2026-12-20 확인)",
+    "40ml · 31,200원 (무신사, 2026-12-20 확인)"
+   ],
+   "price": "43,600원",
+   "priceKrw": "75ml · 43,600원 / 125ml · 59,600원(무신사)",
+   "priceBand": "4만~6만 원대(75ml)",
+   "priceVolume": "75ml 기준",
+   "priceNote": "무신사 판매가 기준 · 75ml 기준. 2026-12-20 확인.",
+   "longevity": "3~5시간(짧은 편) — Parfumo durability 5.7/10 (380표)",
+   "longevityBasis": "Parfumo 사용자 durability 평점 5.7/10 (380표) 기준. 2026-12-20 확인.",
+   "sillage": "은은함에서 중간 — Parfumo sillage 5.7/10 (367표)",
+   "notes": "미네올라 탠젤로 · 시칠리안 클레멘타인 · 만다린 · 타임 · 마조람 · 프로방스 라벤더 / 아프리칸 오렌지 블라썸 · 인디언 오렌지 재스민 · 생강 / 조지우드 · 케팔리스 · 세레놀라이드 · 옴부 트리",
+   "notesPyramid": {
+    "top": "미네올라 탠젤로 · 시칠리안 클레멘타인 · 만다린 · 타임 · 마조람 · 프로방스 라벤더",
+    "middle": "아프리칸 오렌지 블라썸 · 인디언 오렌지 재스민 · 생강",
+    "base": "조지우드 · 케팔리스 · 세레놀라이드 · 옴부 트리"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 미네올라 탠젤로 · 시칠리안 클레멘타인 · 만다린 · 타임 · 마조람 · 프로방스 라벤더가 먼저 퍼집니다.",
+    "30분 뒤: 아프리칸 오렌지 블라썸 · 인디언 오렌지 재스민 · 생강가 중심을 잡습니다.",
+    "남는 잔향(3시간~): 조지우드 · 케팔리스 · 세레놀라이드 · 옴부 트리가 남습니다."
+   ],
+   "season": "봄·여름에 특히 좋음",
+   "dayNight": "낮 위주",
+   "style": "셔츠 · 린넨 재킷 · 데님",
+   "likes": [
+    "오렌지·만다린의 시원한 시트러스 향을 좋아하는 분",
+    "무신사 후기 3,700건 넘는 검증된 남성 향수를 찾는 분",
+    "여름 데일리향이 필요한 분"
+   ],
+   "cautions": [
+    "지속력이 1~2시간으로 짧다는 후기가 많아 덧뿌림이 필요합니다.",
+    "시트러스가 빠르게 날아가 남는 잔향은 은은합니다."
+   ],
+   "ratings": [
+    {
+     "site": "Parfumo",
+     "score": 7.4,
+     "count": 452,
+     "unit": "표",
+     "scale": 10,
+     "url": "https://www.parfumo.com/Perfumes/John_Varvatos/Artisan_Eau_de_Toilette",
+     "verified": true,
+     "note": "2026-12-20 확인."
+    },
+    {
+     "site": "무신사",
+     "score": 4.8,
+     "count": 3719,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://www.musinsa.com/products/1910209",
+     "verified": true,
+     "note": "후기 3,719건(75ml), 만족도 96%(5점 환산 4.8). 2026-12-20 확인."
+    }
+   ],
+   "reviewSummary": [
+    "무신사 후기 3,719건(75ml)·만족도 96%(5점 환산 4.8)로 베스트셀러입니다.",
+    "Parfumo 7.4/10(452표)으로 '뛰어난 시트러스, 하지만 지속력이 아쉽다'는 반응이 많습니다.",
+    "여름 데일리·사무실용으로 가성비 좋은 시트러스 향으로 인기입니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "무신사",
+     "url": "https://www.musinsa.com/products/1910209",
+     "type": "store",
+     "verified": true,
+     "note": "75ml 43,600원 / 125ml 59,600원. 후기 3,719건."
+    },
+    {
+     "label": "네이버 쇼핑 검색",
+     "url": "https://search.shopping.naver.com/search/all?query=%EC%A1%B4%EB%B0%94%EB%B0%94%ED%86%A0%EC%8A%A4%20%EC%95%84%ED%8B%B0%EC%82%B0",
+     "type": "search",
+     "verified": false,
+     "note": "판매처 검색 링크"
+    }
+   ],
+   "overall": {
+    "score": 4.25,
+    "scale": 5,
+    "basis": "확인된 출처 평점을 5점 만점으로 환산한 단순 평균",
+    "sourcesUsed": [
+     "Parfumo",
+     "무신사"
+    ],
+    "totalCount": 4171
+   },
+   "overallScore": 4.25,
+   "budget": 2,
+   "moods": [
+    "fresh",
+    "clean"
+   ],
+   "weight": "light",
+   "occ": [
+    "daily",
+    "work"
+   ],
+   "avoid": [],
+   "feeling": "오렌지와 만다린이 바구니 가득 터지고, 허브와 생강을 지나 마른 나무로 담백하게 남는 시트러스 아로마틱.",
+   "moment": "더운 날, 출근·모임",
+   "longNote": "3~5시간",
+   "q": "JOHN VARVATOS 존바바토스 아티산",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "fresh"
+   ],
+   "ageGroups": [
+    "20대 후반~30대",
+    "40대+"
+   ],
+   "occupations": [
+    "오피스·직장인",
+    "미팅·영업"
+   ],
+   "seasonTags": [
+    "spring",
+    "summer"
+   ],
+   "seasonText": "봄·여름에 특히 좋음",
+   "dayNightTags": [
+    "day"
+   ],
+   "styleText": "셔츠 · 린넨 재킷 · 데님",
+   "imageWidth": 720,
+   "imageHeight": 720,
+   "batch": "batch1_oliveyoung_musinsa"
+  },
+  {
+   "id": "jv-artisanblu",
+   "brand": "JOHN VARVATOS",
+   "brandKo": "존바바토스",
+   "name": "ARTISAN BLU",
+   "nameKo": "존바바토스 아티산 블루",
+   "alias": "THE BLUE HERB",
+   "concentration": "오 드 뚜왈렛(EDT)",
+   "gender": "men",
+   "family": "아쿠아틱 아로마틱",
+   "launched": 2016,
+   "image": "assets/perfumes/jv-artisanblu.jpg",
+   "imageSource": "Parfumo 공식 보틀 이미지(media.parfumo.com, 2026-12-20 확인)",
+   "sizes": [
+    "75ml",
+    "125ml"
+   ],
+   "priceLines": [
+    "75ml · 43,600원 (무신사, 2026-12-20 확인)",
+    "125ml · 59,600원 (무신사, 2026-12-20 확인)"
+   ],
+   "price": "43,600원",
+   "priceKrw": "75ml · 43,600원 / 125ml · 59,600원(무신사)",
+   "priceBand": "4만~6만 원대(75ml)",
+   "priceVolume": "75ml 기준",
+   "priceNote": "무신사 판매가 기준 · 75ml 기준. 2026-12-20 확인.",
+   "longevity": "4~6시간(보통) — Parfumo durability 6.2/10 (292표)",
+   "longevityBasis": "Parfumo 사용자 durability 평점 6.2/10 (292표) 기준. 2026-12-20 확인.",
+   "sillage": "중간 — Parfumo sillage 6.1/10 (291표)",
+   "notes": "바질 · 프렌치 라벤더 · 비터 오렌지 · 베르가못 · 차요테 / 프렌치 클라리 세이지 · 이집트 제라늄 · 오렌지 블라썸 앱솔뤼 · 팔마로사 · 피렌체 아이리스 / 시더우드 · 파츌리 · 스톤 파인 · 피스타치오 레진",
+   "notesPyramid": {
+    "top": "바질 · 프렌치 라벤더 · 비터 오렌지 · 베르가못 · 차요테",
+    "middle": "프렌치 클라리 세이지 · 이집트 제라늄 · 오렌지 블라썸 앱솔뤼 · 팔마로사 · 피렌체 아이리스",
+    "base": "시더우드 · 파츌리 · 스톤 파인 · 피스타치오 레진"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 바질 · 프렌치 라벤더 · 비터 오렌지 · 베르가못 · 차요테가 먼저 퍼집니다.",
+    "30분 뒤: 프렌치 클라리 세이지 · 이집트 제라늄 · 오렌지 블라썸 앱솔뤼 · 팔마로사 · 피렌체 아이리스가 중심을 잡습니다.",
+    "남는 잔향(3시간~): 시더우드 · 파츌리 · 스톤 파인 · 피스타치오 레진가 남습니다."
+   ],
+   "season": "봄·여름에 특히 좋음",
+   "dayNight": "낮 위주",
+   "style": "셔츠 · 치노팬츠 · 가벼운 재킷",
+   "likes": [
+    "바질·라벤더 허브와 나무 향을 좋아하는 분",
+    "아티산보다 시원한 버전을 찾는 분",
+    "클래식 바버샵 향을 데일리로 쓰고 싶은 분"
+   ],
+   "cautions": [
+    "허브 향이 강해 호불호가 갈릴 수 있습니다.",
+    "지속력이 길지 않다는 평이 있습니다."
+   ],
+   "ratings": [
+    {
+     "site": "Parfumo",
+     "score": 7.4,
+     "count": 321,
+     "unit": "표",
+     "scale": 10,
+     "url": "https://www.parfumo.com/Perfumes/John_Varvatos/Artisan_Blu",
+     "verified": true,
+     "note": "2026-12-20 확인."
+    },
+    {
+     "site": "무신사",
+     "score": 4.8,
+     "count": 784,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://www.musinsa.com/products/1910207",
+     "verified": true,
+     "note": "후기 784건(75ml), 만족도 96%(5점 환산 4.8). 2026-12-20 확인."
+    }
+   ],
+   "reviewSummary": [
+    "무신사 후기 784건(75ml)·만족도 96%(5점 환산 4.8)로 인기작입니다.",
+    "Parfumo 7.4/10(321표)으로 '시트러스·허브에 레진성 나무가 더해진 모던 바버샵 향'이라는 반응입니다.",
+    "'숨은 보석'이라는 호평과 함께 지속력이 짧다는 의견도 있습니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "무신사",
+     "url": "https://www.musinsa.com/products/1910207",
+     "type": "store",
+     "verified": true,
+     "note": "75ml 43,600원. 후기 784건."
+    },
+    {
+     "label": "네이버 쇼핑 검색",
+     "url": "https://search.shopping.naver.com/search/all?query=%EC%A1%B4%EB%B0%94%EB%B0%94%ED%86%A0%EC%8A%A4%20%EC%95%84%ED%8B%B0%EC%82%B0%20%EB%B8%94%EB%A3%A8",
+     "type": "search",
+     "verified": false,
+     "note": "판매처 검색 링크"
+    }
+   ],
+   "overall": {
+    "score": 4.25,
+    "scale": 5,
+    "basis": "확인된 출처 평점을 5점 만점으로 환산한 단순 평균",
+    "sourcesUsed": [
+     "Parfumo",
+     "무신사"
+    ],
+    "totalCount": 1105
+   },
+   "overallScore": 4.25,
+   "budget": 2,
+   "moods": [
+    "fresh",
+    "clean"
+   ],
+   "weight": "light",
+   "occ": [
+    "daily",
+    "work"
+   ],
+   "avoid": [],
+   "feeling": "바질과 라벤더의 허브가 서늘하게 열고, 솔잎·시더·파츌리의 나무 향이 바버샵처럼 단정하게 남는 향.",
+   "moment": "출근길, 여름 외출",
+   "longNote": "4~6시간",
+   "q": "JOHN VARVATOS 존바바토스 아티산 블루",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "fresh"
+   ],
+   "ageGroups": [
+    "20대 후반~30대",
+    "40대+"
+   ],
+   "occupations": [
+    "오피스·직장인",
+    "미팅·영업"
+   ],
+   "seasonTags": [
+    "spring",
+    "summer"
+   ],
+   "seasonText": "봄·여름에 특히 좋음",
+   "dayNightTags": [
+    "day"
+   ],
+   "styleText": "셔츠 · 치노팬츠 · 가벼운 재킷",
+   "imageWidth": 720,
+   "imageHeight": 720,
+   "batch": "batch1_oliveyoung_musinsa"
+  },
+  {
+   "id": "jv-xxtil",
+   "brand": "JOHN VARVATOS",
+   "brandKo": "존바바토스",
+   "name": "XX ARTISAN TEAL",
+   "nameKo": "존바바토스 XX 아티산 틸",
+   "alias": "THE SEA BREEZE",
+   "concentration": "오 드 뚜왈렛(EDT)",
+   "gender": "men",
+   "family": "아쿠아틱 프레시",
+   "launched": 2022,
+   "image": "assets/perfumes/jv-xxtil.jpg",
+   "imageSource": "Parfumo 공식 보틀 이미지(media.parfumo.com, 2026-12-20 확인)",
+   "sizes": [
+    "75ml",
+    "125ml"
+   ],
+   "priceLines": [
+    "75ml · 41,200원 (무신사, 2026-12-20 확인)",
+    "125ml · 56,800원 (무신사, 2026-12-20 확인)"
+   ],
+   "price": "41,200원",
+   "priceKrw": "75ml · 41,200원 / 125ml · 56,800원(무신사)",
+   "priceBand": "4만~6만 원대(75ml)",
+   "priceVolume": "75ml 기준",
+   "priceNote": "무신사 판매가 기준 · 75ml 기준. 2026-12-20 확인.",
+   "longevity": "4~6시간(보통) — Parfumo durability 6.0/10 (57표)",
+   "longevityBasis": "Parfumo 사용자 durability 평점 6.0/10 (57표) 기준. 2026-12-20 확인.",
+   "sillage": "은은함에서 중간 — Parfumo sillage 5.9/10 (61표)",
+   "notes": "레몬 · 로즈마리 / 핑크 페퍼 · 워터 릴리 / 드리프트우드 · 머스크 · 씨 솔트",
+   "notesPyramid": {
+    "top": "레몬 · 로즈마리",
+    "middle": "핑크 페퍼 · 워터 릴리",
+    "base": "드리프트우드 · 머스크 · 씨 솔트"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 레몬 · 로즈마리가 먼저 퍼집니다.",
+    "30분 뒤: 핑크 페퍼 · 워터 릴리가 중심을 잡습니다.",
+    "남는 잔향(3시간~): 드리프트우드 · 머스크 · 씨 솔트가 남습니다."
+   ],
+   "season": "봄·여름에 특히 좋음",
+   "dayNight": "낮 위주",
+   "style": "셔츠 · 반팔 니트 · 데님",
+   "likes": [
+    "바다·소금기 있는 아쿠아틱 향을 좋아하는 분",
+    "아티산 라인에서 가장 시원한 향을 찾는 분",
+    "4만 원대 여름 남성 데일리향이 필요한 분"
+   ],
+   "cautions": [
+    "여름 한정 느낌의 청량함이라 겨울에는 가볍습니다.",
+    "지속력이 길지 않습니다."
+   ],
+   "ratings": [
+    {
+     "site": "Parfumo",
+     "score": 7.1,
+     "count": 64,
+     "unit": "표",
+     "scale": 10,
+     "url": "https://www.parfumo.com/Perfumes/John_Varvatos/john-varvatos-xx-artisan-teal",
+     "verified": true,
+     "note": "2026-12-20 확인."
+    },
+    {
+     "site": "무신사",
+     "score": 4.9,
+     "count": 287,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://www.musinsa.com/products/2634750",
+     "verified": true,
+     "note": "후기 287건(75ml), 만족도 98%(5점 환산 4.9). 2026-12-20 확인."
+    }
+   ],
+   "reviewSummary": [
+    "무신사 후기 287건(75ml)·만족도 98%(5점 환산 4.9)로 평가가 높습니다.",
+    "Parfumo 7.1/10(64표)으로 '레몬·로즈마리·솔트의 시원한 아쿠아틱'이라는 반응입니다.",
+    "75ml 41,200원으로 가성비 좋은 여름 남성향입니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "무신사",
+     "url": "https://www.musinsa.com/products/2634750",
+     "type": "store",
+     "verified": true,
+     "note": "75ml 41,200원. 후기 287건."
+    },
+    {
+     "label": "네이버 쇼핑 검색",
+     "url": "https://search.shopping.naver.com/search/all?query=%EC%A1%B4%EB%B0%94%EB%B0%94%ED%86%A0%EC%8A%A4%20XX%20%EC%95%84%ED%8B%B0%EC%82%B0%20%ED%8B%B8",
+     "type": "search",
+     "verified": false,
+     "note": "판매처 검색 링크"
+    }
+   ],
+   "overall": {
+    "score": 4.22,
+    "scale": 5,
+    "basis": "확인된 출처 평점을 5점 만점으로 환산한 단순 평균",
+    "sourcesUsed": [
+     "Parfumo",
+     "무신사"
+    ],
+    "totalCount": 351
+   },
+   "overallScore": 4.22,
+   "budget": 2,
+   "moods": [
+    "fresh",
+    "clean"
+   ],
+   "weight": "light",
+   "occ": [
+    "daily",
+    "work"
+   ],
+   "avoid": [],
+   "feeling": "레몬과 로즈마리가 산뜻하게 열고, 워터 릴리와 핑크 페퍼를 지나 씨 솔트와 드리프트우드로 시원하게 남는 향.",
+   "moment": "여름 바다, 외출",
+   "longNote": "4~6시간",
+   "q": "JOHN VARVATOS 존바바토스 XX 아티산 틸",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "fresh"
+   ],
+   "ageGroups": [
+    "20대 후반~30대",
+    "20대 초반"
+   ],
+   "occupations": [
+    "오피스·직장인",
+    "학생·캠퍼스"
+   ],
+   "seasonTags": [
+    "spring",
+    "summer"
+   ],
+   "seasonText": "봄·여름에 특히 좋음",
+   "dayNightTags": [
+    "day"
+   ],
+   "styleText": "셔츠 · 반팔 니트 · 데님",
+   "imageWidth": 720,
+   "imageHeight": 720,
+   "batch": "batch1_oliveyoung_musinsa"
+  },
+  {
+   "id": "jv-artisanblack",
+   "brand": "JOHN VARVATOS",
+   "brandKo": "존바바토스",
+   "name": "ARTISAN BLACK",
+   "nameKo": "존바바토스 아티산 블랙",
+   "alias": "THE BLACK WEAVE",
+   "concentration": "오 드 뚜왈렛(EDT)",
+   "gender": "men",
+   "family": "시트러스 아로마틱 · 우디",
+   "launched": 2010,
+   "image": "assets/perfumes/jv-artisanblack.jpg",
+   "imageSource": "Parfumo 공식 보틀 이미지(media.parfumo.com, 2026-12-20 확인)",
+   "sizes": [
+    "125ml"
+   ],
+   "priceLines": [
+    "125ml · 59,600원 (무신사, 2026-12-20 확인)"
+   ],
+   "price": "59,600원",
+   "priceKrw": "125ml · 59,600원(무신사)",
+   "priceBand": "5만~6만 원대(125ml)",
+   "priceVolume": "125ml 기준",
+   "priceNote": "무신사 판매가 기준 · 125ml 기준. 2026-12-20 확인.",
+   "longevity": "4~6시간(보통) — Parfumo durability 5.6/10 (77표)",
+   "longevityBasis": "Parfumo 사용자 durability 평점 5.6/10 (77표) 기준. 2026-12-20 확인.",
+   "sillage": "은은함에서 중간 — Parfumo sillage 5.4/10 (71표)",
+   "notes": "블러드 오렌지 · 레몬 · 칼립손 · 만다린 · 민트 · 타임 · 바질 · 루바브 · 박스우드 · 갈바넘 · 블랙커런트 꽃봉오리 / 생강 · 오렌지 블라썸 · 카다멈 · 코리앤더 씨드 · 자스민 · 네롤리 · 오렌지 재스민 / 부아지리스 · 케팔리스 · 레더 · 베티버 · 오리스 루트 · 파츌리 · 세레놀라이드 · 옴부 트리",
+   "notesPyramid": {
+    "top": "블러드 오렌지 · 레몬 · 칼립손 · 만다린 · 민트 · 타임 · 바질 · 루바브 · 박스우드 · 갈바넘 · 블랙커런트 꽃봉오리",
+    "middle": "생강 · 오렌지 블라썸 · 카다멈 · 코리앤더 씨드 · 자스민 · 네롤리 · 오렌지 재스민",
+    "base": "부아지리스 · 케팔리스 · 레더 · 베티버 · 오리스 루트 · 파츌리 · 세레놀라이드 · 옴부 트리"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 블러드 오렌지 · 레몬 · 칼립손 · 만다린 · 민트 · 타임 · 바질 · 루바브 · 박스우드 · 갈바넘 · 블랙커런트 꽃봉오리가 먼저 퍼집니다.",
+    "30분 뒤: 생강 · 오렌지 블라썸 · 카다멈 · 코리앤더 씨드 · 자스민 · 네롤리 · 오렌지 재스민가 중심을 잡습니다.",
+    "남는 잔향(3시간~): 부아지리스 · 케팔리스 · 레더 · 베티버 · 오리스 루트 · 파츌리 · 세레놀라이드 · 옴부 트리가 남습니다."
+   ],
+   "season": "봄·여름·초가을에 좋음",
+   "dayNight": "낮·저녁 모두",
+   "style": "블랙 셔츠 · 가죽 재킷 · 데님",
+   "likes": [
+    "시트러스+가죽의 어두운 조합을 좋아하는 분",
+    "아티산 오리지널보다 무게감 있는 버전을 찾는 분",
+    "125ml 대용량을 가성비로 쓰고 싶은 분"
+   ],
+   "cautions": [
+    "허브·가죽 계열이 강해 호불호가 갈릴 수 있습니다.",
+    "첫인상의 시트러스가 빠르게 날아갑니다."
+   ],
+   "ratings": [
+    {
+     "site": "Parfumo",
+     "score": 7.0,
+     "count": 103,
+     "unit": "표",
+     "scale": 10,
+     "url": "https://www.parfumo.com/Perfumes/John_Varvatos/Artisan_Black",
+     "verified": true,
+     "note": "2026-12-20 확인."
+    },
+    {
+     "site": "무신사",
+     "score": 4.8,
+     "count": 981,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://www.musinsa.com/products/1960886",
+     "verified": true,
+     "note": "후기 981건(125ml), 만족도 96%(5점 환산 4.8). 2026-12-20 확인."
+    }
+   ],
+   "reviewSummary": [
+    "무신사 후기 981건(125ml)·만족도 96%(5점 환산 4.8)로 인기작입니다.",
+    "Parfumo 7.0/10(103표)으로 '시트러스에서 가죽·우디로 넘어가는 어두운 아티산'이라는 평가입니다.",
+    "125ml 59,600원으로 대용량 가성비가 좋습니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "무신사",
+     "url": "https://www.musinsa.com/products/1960886",
+     "type": "store",
+     "verified": true,
+     "note": "125ml 59,600원. 후기 981건."
+    },
+    {
+     "label": "네이버 쇼핑 검색",
+     "url": "https://search.shopping.naver.com/search/all?query=%EC%A1%B4%EB%B0%94%EB%B0%94%ED%86%A0%EC%8A%A4%20%EC%95%84%ED%8B%B0%EC%82%B0%20%EB%B8%94%EB%9E%99",
+     "type": "search",
+     "verified": false,
+     "note": "판매처 검색 링크"
+    }
+   ],
+   "overall": {
+    "score": 4.15,
+    "scale": 5,
+    "basis": "확인된 출처 평점을 5점 만점으로 환산한 단순 평균",
+    "sourcesUsed": [
+     "Parfumo",
+     "무신사"
+    ],
+    "totalCount": 1084
+   },
+   "overallScore": 4.15,
+   "budget": 2,
+   "moods": [
+    "fresh",
+    "calm",
+    "intense"
+   ],
+   "weight": "balanced",
+   "occ": [
+    "daily",
+    "work",
+    "date"
+   ],
+   "avoid": [],
+   "feeling": "블러드 오렌지와 민트가 선명하게 열고, 허브·생강을 지나 가죽과 파츌리의 어두운 나무로 깊게 남는 향.",
+   "moment": "저녁 외출, 데이트",
+   "longNote": "4~6시간",
+   "q": "JOHN VARVATOS 존바바토스 아티산 블랙",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "fresh",
+    "woody"
+   ],
+   "ageGroups": [
+    "20대 후반~30대",
+    "40대+"
+   ],
+   "occupations": [
+    "오피스·직장인",
+    "미팅·영업"
+   ],
+   "seasonTags": [
+    "spring",
+    "summer",
+    "fall"
+   ],
+   "seasonText": "봄·여름·초가을에 좋음",
+   "dayNightTags": [
+    "day",
+    "night"
+   ],
+   "styleText": "블랙 셔츠 · 가죽 재킷 · 데님",
+   "imageWidth": 720,
+   "imageHeight": 720,
+   "batch": "batch1_oliveyoung_musinsa"
+  },
+  {
+   "id": "jv-artisanforest",
+   "brand": "JOHN VARVATOS",
+   "brandKo": "존바바토스",
+   "name": "ARTISAN FOREST",
+   "nameKo": "존바바토스 아티산 포레스트",
+   "alias": "THE FIG FOREST",
+   "concentration": "오 드 퍼퓸(EDP)",
+   "gender": "men",
+   "family": "그린 우디",
+   "launched": 2025,
+   "image": "assets/perfumes/jv-artisanforest.jpg",
+   "imageSource": "Parfumo 공식 보틀 이미지(media.parfumo.com, 2026-12-20 확인)",
+   "sizes": [
+    "125ml"
+   ],
+   "priceLines": [
+    "125ml · 135,200원 (무신사, 2026-12-20 확인)"
+   ],
+   "price": "135,200원",
+   "priceKrw": "125ml · 135,200원(무신사)",
+   "priceBand": "13만~14만 원대(125ml)",
+   "priceVolume": "125ml 기준",
+   "priceNote": "무신사 판매가 기준 · 125ml 기준. 2026-12-20 확인.",
+   "longevity": "6~8시간(긴 편) — Parfumo durability 6.8/10 (25표)",
+   "longevityBasis": "Parfumo 사용자 durability 평점 6.8/10 (25표) 기준. 2026-12-20 확인.",
+   "sillage": "중간 — Parfumo sillage 6.6/10 (25표)",
+   "notes": "무화과 잎 · 갈바넘 · 미네올라 탠젤로 · 로즈마리 / 바이올렛 리프 · 아르테미시아 · 부쿠 · 스미르나 무화과 / 앰버맥스 · 시더우드 · 파츌리 · 베티버",
+   "notesPyramid": {
+    "top": "무화과 잎 · 갈바넘 · 미네올라 탠젤로 · 로즈마리",
+    "middle": "바이올렛 리프 · 아르테미시아 · 부쿠 · 스미르나 무화과",
+    "base": "앰버맥스 · 시더우드 · 파츌리 · 베티버"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 무화과 잎 · 갈바넘 · 미네올라 탠젤로 · 로즈마리가 먼저 퍼집니다.",
+    "30분 뒤: 바이올렛 리프 · 아르테미시아 · 부쿠 · 스미르나 무화과가 중심을 잡습니다.",
+    "남는 잔향(3시간~): 앰버맥스 · 시더우드 · 파츌리 · 베티버가 남습니다."
+   ],
+   "season": "봄·여름·초가을에 좋음",
+   "dayNight": "낮 위주",
+   "style": "린넨 셔츠 · 올리브 재킷 · 데님",
+   "likes": [
+    "무화과 잎·그린 우디 계열을 좋아하는 분",
+    "아티산 라인 중 EDP로 더 오래 가는 향을 찾는 분",
+    "자연스러운 숲 향을 좋아하는 분"
+   ],
+   "cautions": [
+    "가격대가 다른 아티산 라인보다 높습니다(125ml 13만 원대).",
+    "그린·무화과 계열이 호불호를 탈 수 있습니다."
+   ],
+   "ratings": [
+    {
+     "site": "Parfumo",
+     "score": 7.1,
+     "count": 25,
+     "unit": "표",
+     "scale": 10,
+     "url": "https://www.parfumo.com/Perfumes/John_Varvatos/artisan-forest",
+     "verified": true,
+     "note": "2026-12-20 확인."
+    },
+    {
+     "site": "무신사",
+     "score": 4.9,
+     "count": 39,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://www.musinsa.com/products/5248421",
+     "verified": true,
+     "note": "후기 39건, 만족도 98%(5점 환산 4.9). 2026-12-20 확인."
+    }
+   ],
+   "reviewSummary": [
+    "무신사 후기 39건·만족도 98%(5점 환산 4.9)로 좋은 평가입니다.",
+    "Parfumo 7.1/10(25표)으로 '무화과 잎과 갈바넘의 그린 우디'라는 반응입니다.",
+    "2025년 출시 EDP로 아티산 라인 중 지속력이 가장 좋다는 평가를 받습니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "무신사",
+     "url": "https://www.musinsa.com/products/5248421",
+     "type": "store",
+     "verified": true,
+     "note": "125ml 135,200원. 후기 39건."
+    },
+    {
+     "label": "네이버 쇼핑 검색",
+     "url": "https://search.shopping.naver.com/search/all?query=%EC%A1%B4%EB%B0%94%EB%B0%94%ED%86%A0%EC%8A%A4%20%EC%95%84%ED%8B%B0%EC%82%B0%20%ED%8F%AC%EB%A0%88%EC%8A%A4%ED%8A%B8",
+     "type": "search",
+     "verified": false,
+     "note": "판매처 검색 링크"
+    }
+   ],
+   "overall": {
+    "score": 4.22,
+    "scale": 5,
+    "basis": "확인된 출처 평점을 5점 만점으로 환산한 단순 평균",
+    "sourcesUsed": [
+     "Parfumo",
+     "무신사"
+    ],
+    "totalCount": 64
+   },
+   "overallScore": 4.22,
+   "budget": 3,
+   "moods": [
+    "fresh",
+    "calm"
+   ],
+   "weight": "balanced",
+   "occ": [
+    "daily",
+    "work",
+    "date"
+   ],
+   "avoid": [],
+   "feeling": "무화과 잎과 갈바넘의 초록이 싱그럽게 열고, 잘 익은 무화과와 시더·베티버가 숲속처럼 깊게 남는 향.",
+   "moment": "산책, 주말 나들이",
+   "longNote": "6~8시간(긴 편)",
+   "q": "JOHN VARVATOS 존바바토스 아티산 포레스트",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "woody",
+    "fresh"
+   ],
+   "ageGroups": [
+    "20대 후반~30대",
+    "40대+"
+   ],
+   "occupations": [
+    "오피스·직장인",
+    "크리에이티브·자유직"
+   ],
+   "seasonTags": [
+    "spring",
+    "summer",
+    "fall"
+   ],
+   "seasonText": "봄·여름·초가을에 좋음",
+   "dayNightTags": [
+    "day"
+   ],
+   "styleText": "린넨 셔츠 · 올리브 재킷 · 데님",
+   "imageWidth": 976,
+   "imageHeight": 976,
+   "batch": "batch1_oliveyoung_musinsa"
+  },
+  {
+   "id": "ck-be",
+   "brand": "CALVIN KLEIN",
+   "brandKo": "캘빈클라인",
+   "name": "CK BE",
+   "nameKo": "캘빈클라인 CK 비",
+   "alias": "THE NINETIES SHADOW",
+   "concentration": "오 드 뚜왈렛(EDT)",
+   "gender": "unisex",
+   "family": "프레시 우디 · 아로마틱",
+   "launched": 1996,
+   "image": "assets/perfumes/ck-be.jpg",
+   "imageSource": "Parfumo 공식 보틀 이미지(media.parfumo.com, 2026-12-20 확인)",
+   "sizes": [
+    "50ml",
+    "100ml"
+   ],
+   "priceLines": [
+    "50ml · 46,200원 (무신사, 2026-12-20 확인)",
+    "100ml · 62,300원 (무신사, 2026-12-20 확인)"
+   ],
+   "price": "46,200원",
+   "priceKrw": "50ml · 46,200원 / 100ml · 62,300원(무신사)",
+   "priceBand": "4만~6만 원대(50ml)",
+   "priceVolume": "50ml 기준",
+   "priceNote": "무신사 판매가 기준 · 50ml 기준. 2026-12-20 확인.",
+   "longevity": "4~6시간(보통) — Parfumo durability 5.4/10 (672표)",
+   "longevityBasis": "Parfumo 사용자 durability 평점 5.4/10 (672표) 기준. 2026-12-20 확인.",
+   "sillage": "은은함에서 중간 — Parfumo sillage 5.1/10 (634표)",
+   "notes": "주니퍼베리 · 베르가못 · 만다린 · 민트 / 화이트 피치 · 스파이스 / 샌달우드 · 오포포낙스 · 통카빈",
+   "notesPyramid": {
+    "top": "주니퍼베리 · 베르가못 · 만다린 · 민트",
+    "middle": "화이트 피치 · 스파이스",
+    "base": "샌달우드 · 오포포낙스 · 통카빈"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 주니퍼베리 · 베르가못 · 만다린 · 민트가 먼저 퍼집니다.",
+    "30분 뒤: 화이트 피치 · 스파이스가 중심을 잡습니다.",
+    "남는 잔향(3시간~): 샌달우드 · 오포포낙스 · 통카빈가 남습니다."
+   ],
+   "season": "사계절 무난",
+   "dayNight": "낮·밤 모두",
+   "style": "화이트 티 · 데님 · 미니멀 셔츠",
+   "likes": [
+    "CK 원의 자매 향으로 깨끗한 중성 향을 좋아하는 분",
+    "달지 않은 아로마틱·우디를 찾는 분",
+    "가격 부담 없는 데일리향이 필요한 분"
+   ],
+   "cautions": [
+    "지속력이 아쉽다는 의견이 많습니다.",
+    "옛날 비누·화장품 같은 분위기가 호불호를 탈 수 있습니다."
+   ],
+   "ratings": [
+    {
+     "site": "Parfumo",
+     "score": 6.9,
+     "count": 814,
+     "unit": "표",
+     "scale": 10,
+     "url": "https://www.parfumo.com/Perfumes/Calvin_Klein/CK_Be",
+     "verified": true,
+     "note": "2026-12-20 확인."
+    },
+    {
+     "site": "무신사",
+     "score": 4.8,
+     "count": 5,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://www.musinsa.com/products/6147828",
+     "verified": true,
+     "note": "후기 5건(50ml), 만족도 96%(5점 환산 4.8). 100ml 후기 9건·만족도 100%. 2026-12-20 확인."
+    }
+   ],
+   "reviewSummary": [
+    "무신사 후기 50ml 5건·100ml 9건으로 후기 수는 적지만 만족도는 96~100%입니다.",
+    "Parfumo 6.9/10(814표)으로 '스파이시·아로마틱하면서 약간의 시트러스 비누 느낌'이라는 평가입니다.",
+    "지속력과 확산력이 부족하다는 의견이 꾸준히 있지만 향 자체는 클래식한 호평을 받습니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "무신사",
+     "url": "https://www.musinsa.com/products/6147828",
+     "type": "store",
+     "verified": true,
+     "note": "50ml 46,200원 / 100ml 62,300원. 2026-12-20 확인."
+    },
+    {
+     "label": "네이버 쇼핑 검색",
+     "url": "https://search.shopping.naver.com/search/all?query=%EC%BA%98%EB%B9%88%ED%81%B4%EB%9D%BC%EC%9D%B8%20CK%20%EB%B9%84",
+     "type": "search",
+     "verified": false,
+     "note": "판매처 검색 링크"
+    }
+   ],
+   "overall": {
+    "score": 4.12,
+    "scale": 5,
+    "basis": "확인된 출처 평점을 5점 만점으로 환산한 단순 평균",
+    "sourcesUsed": [
+     "Parfumo",
+     "무신사"
+    ],
+    "totalCount": 819
+   },
+   "overallScore": 4.12,
+   "budget": 2,
+   "moods": [
+    "clean",
+    "calm"
+   ],
+   "weight": "light",
+   "occ": [
+    "daily",
+    "work"
+   ],
+   "avoid": [],
+   "feeling": "주니퍼와 민트가 서늘하게 열고, 화이트 피치와 샌달우드·통카가 비누처럼 깨끗하게 가라앉는 90년대 클래식.",
+   "moment": "매일, 어디에나",
+   "longNote": "4~6시간",
+   "q": "CALVIN KLEIN 캘빈클라인 CK 비",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "fresh",
+    "powdery"
+   ],
+   "ageGroups": [
+    "20대 초반",
+    "20대 후반~30대",
+    "40대+"
+   ],
+   "occupations": [
+    "오피스·직장인",
+    "학생·캠퍼스"
+   ],
+   "seasonTags": [
+    "all"
+   ],
+   "seasonText": "사계절 무난",
+   "dayNightTags": [
+    "day",
+    "night"
+   ],
+   "styleText": "화이트 티 · 데님 · 미니멀 셔츠",
+   "imageWidth": 720,
+   "imageHeight": 720,
+   "batch": "batch1_oliveyoung_musinsa"
+  },
+  {
+   "id": "ck-everyone",
+   "brand": "CALVIN KLEIN",
+   "brandKo": "캘빈클라인",
+   "name": "CK EVERYONE",
+   "nameKo": "캘빈클라인 CK 에브리원",
+   "alias": "THE TEA MUSK",
+   "concentration": "오 드 퍼퓸(EDP)",
+   "gender": "unisex",
+   "family": "프레시 시트러스 · 우디",
+   "launched": 2022,
+   "image": "assets/perfumes/ck-everyone.jpg",
+   "imageSource": "Parfumo 공식 보틀 이미지(media.parfumo.com, 2026-12-20 확인)",
+   "sizes": [
+    "50ml",
+    "100ml"
+   ],
+   "priceLines": [
+    "50ml · 57,700원 (무신사, 2026-12-20 확인)",
+    "100ml · 78,000원 (무신사, 2026-12-20 확인)"
+   ],
+   "price": "57,700원",
+   "priceKrw": "50ml · 57,700원 / 100ml · 78,000원(무신사)",
+   "priceBand": "5만~6만 원대(50ml)",
+   "priceVolume": "50ml 기준",
+   "priceNote": "무신사 판매가 기준 · 50ml 기준. 2026-12-20 확인.",
+   "longevity": "4~6시간(보통) — Parfumo durability 5.8/10 (93표)",
+   "longevityBasis": "Parfumo 사용자 durability 평점 5.8/10 (93표) 기준. 2026-12-20 확인.",
+   "sillage": "은은함에서 중간 — Parfumo sillage 5.6/10 (94표)",
+   "notes": "멕시칸 오렌지 / 실론티 / 아이티 베티버",
+   "notesPyramid": {
+    "top": "멕시칸 오렌지",
+    "middle": "실론티",
+    "base": "아이티 베티버"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 멕시칸 오렌지가 먼저 퍼집니다.",
+    "30분 뒤: 실론티가 중심을 잡습니다.",
+    "남는 잔향(3시간~): 아이티 베티버가 남습니다."
+   ],
+   "season": "사계절 무난",
+   "dayNight": "낮 위주",
+   "style": "코튼 티 · 데님 · 미니멀 셔츠",
+   "likes": [
+    "성별 구분 없는 깨끗한 시트러스-티 향을 좋아하는 분",
+    "CK 원보다 부드러운 EDP를 찾는 분",
+    "데일리로 무난한 향이 필요한 분"
+   ],
+   "cautions": [
+    "무신사 후기 수가 매우 적어(50ml 0건) 참고가 제한됩니다.",
+    "향이 단순해 개성이 부족하다고 느낄 수 있습니다."
+   ],
+   "ratings": [
+    {
+     "site": "Parfumo",
+     "score": 6.5,
+     "count": 106,
+     "unit": "표",
+     "scale": 10,
+     "url": "https://www.parfumo.com/Perfumes/Calvin_Klein/ck-everyone-eau-de-parfum",
+     "verified": true,
+     "note": "2026-12-20 확인."
+    },
+    {
+     "site": "무신사",
+     "score": null,
+     "count": 0,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://www.musinsa.com/products/6148044",
+     "verified": true,
+     "note": "50ml 후기 0건. 100ml(6148081) 후기 3건·만족도 100%. 2026-12-20 확인."
+    }
+   ],
+   "reviewSummary": [
+    "무신사 50ml는 후기 0건, 100ml는 3건·만족도 100%로 표본이 적습니다.",
+    "Parfumo 6.5/10(106표)으로 '오렌지·티·베티버가 깨끗하게 이어지는 성중립 향'이라는 평가입니다.",
+    "리뷰에서는 '향은 좋지만 지속력이 짧다'는 의견이 공통됩니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "무신사",
+     "url": "https://www.musinsa.com/products/6148044",
+     "type": "store",
+     "verified": true,
+     "note": "50ml 57,700원 / 100ml 78,000원. 2026-12-20 확인."
+    },
+    {
+     "label": "네이버 쇼핑 검색",
+     "url": "https://search.shopping.naver.com/search/all?query=%EC%BA%98%EB%B9%88%ED%81%B4%EB%9D%BC%EC%9D%B8%20CK%20%EC%97%90%EB%B8%8C%EB%A6%AC%EC%9B%90",
+     "type": "search",
+     "verified": false,
+     "note": "판매처 검색 링크"
+    }
+   ],
+   "overall": {
+    "score": 3.25,
+    "scale": 5,
+    "basis": "확인된 출처 평점을 5점 만점으로 환산한 단순 평균",
+    "sourcesUsed": [
+     "Parfumo"
+    ],
+    "totalCount": 106
+   },
+   "overallScore": 3.25,
+   "budget": 2,
+   "moods": [
+    "clean",
+    "fresh"
+   ],
+   "weight": "light",
+   "occ": [
+    "daily",
+    "work"
+   ],
+   "avoid": [],
+   "feeling": "멕시칸 오렌지가 맑게 터지고 실론티의 부드러운 티 향과 베티버가 깨끗하게 받쳐주는 성별 없는 향.",
+   "moment": "매일, 누구와도",
+   "longNote": "4~6시간",
+   "q": "CALVIN KLEIN 캘빈클라인 CK 에브리원",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "fresh"
+   ],
+   "ageGroups": [
+    "20대 초반",
+    "20대 후반~30대"
+   ],
+   "occupations": [
+    "학생·캠퍼스",
+    "오피스·직장인"
+   ],
+   "seasonTags": [
+    "spring",
+    "summer",
+    "all"
+   ],
+   "seasonText": "사계절 무난",
+   "dayNightTags": [
+    "day"
+   ],
+   "styleText": "코튼 티 · 데님 · 미니멀 셔츠",
+   "imageWidth": 720,
+   "imageHeight": 720,
+   "batch": "batch1_oliveyoung_musinsa"
+  },
+  {
+   "id": "mmm-underthelemontrees",
+   "brand": "MAISON MARGIELA",
+   "brandKo": "메종 마르지엘라",
+   "name": "REPLICA UNDER THE LEMON TREES",
+   "nameKo": "메종 마르지엘라 레플리카 언더 더 레몬 트리",
+   "alias": "THE LEMON GROVE",
+   "concentration": "오 드 뚜왈렛 (레플리카)",
+   "gender": "unisex",
+   "family": "시트러시 프레시 · 그린티",
+   "launched": 2018,
+   "image": "assets/perfumes/mmm-underthelemontrees.jpg",
+   "imageSource": "Parfumo 공식 보틀 이미지(media.parfumo.com, 2026-12-20 확인)",
+   "sizes": [
+    "100ml"
+   ],
+   "priceLines": [
+    "100ml · 216,000원 (무신사, 2026-12-20 확인)"
+   ],
+   "price": "216,000원",
+   "priceKrw": "100ml · 216,000원(무신사)",
+   "priceBand": "21만~22만 원대(100ml)",
+   "priceVolume": "100ml 기준",
+   "priceNote": "무신사 판매가 기준 · 100ml 기준. 2026-12-20 확인.",
+   "longevity": "5~7시간(보통~긴 편) — Parfumo durability 6.1/10 (574표)",
+   "longevityBasis": "Parfumo 사용자 durability 평점 6.1/10 (574표) 기준. 2026-12-20 확인.",
+   "sillage": "은은함에서 중간 — Parfumo sillage 5.9/10 (568표)",
+   "notes": "칼라몬딘 · 쁘띠그레인 · 카다멈 / 그린티 · 마테 앱솔뤼 · 코리앤더 / 머스크 · 버지니아 시더 · 시스투스 앱솔뤼",
+   "notesPyramid": {
+    "top": "칼라몬딘 · 쁘띠그레인 · 카다멈",
+    "middle": "그린티 · 마테 앱솔뤼 · 코리앤더",
+    "base": "머스크 · 버지니아 시더 · 시스투스 앱솔뤼"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 칼라몬딘 · 쁘띠그레인 · 카다멈가 먼저 퍼집니다.",
+    "30분 뒤: 그린티 · 마테 앱솔뤼 · 코리앤더가 중심을 잡습니다.",
+    "남는 잔향(3시간~): 머스크 · 버지니아 시더 · 시스투스 앱솔뤼가 남습니다."
+   ],
+   "season": "봄·여름에 특히 좋음",
+   "dayNight": "낮 위주",
+   "style": "린넨 셔츠 · 화이트 티 · 가벼운 팬츠",
+   "likes": [
+    "신선한 레몬·라임 계열의 그린 시트러스를 좋아하는 분",
+    "레플리카 라인에서 가벼운 향을 찾는 분",
+    "더운 날 깨끗하게 쓰는 향이 필요한 분"
+   ],
+   "cautions": [
+    "'레몬 세제' 같다는 후기도 있어 호불호가 갈립니다.",
+    "가격대가 100ml 21만 원대로 부담이 있습니다."
+   ],
+   "ratings": [
+    {
+     "site": "Parfumo",
+     "score": 7.3,
+     "count": 743,
+     "unit": "표",
+     "scale": 10,
+     "url": "https://www.parfumo.com/Perfumes/Maison_Margiela/under-the-lemon-trees-1",
+     "verified": true,
+     "note": "2026-12-20 확인."
+    },
+    {
+     "site": "무신사",
+     "score": 4.9,
+     "count": 43,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://www.musinsa.com/products/2027877",
+     "verified": true,
+     "note": "후기 43건(100ml), 만족도 98%(5점 환산 4.9). 2026-12-20 확인."
+    }
+   ],
+   "reviewSummary": [
+    "무신사 후기 43건(100ml)·만족도 98%(5점 환산 4.9)로 좋은 평가입니다.",
+    "Parfumo 7.3/10(743표)으로 '나무에서 딴 듯한 신선한 레몬, 가볍고 깨끗하다'는 반응이 많습니다.",
+    "'레몬 세제 같다', '티 노트는 잘 안 느껴진다'는 의견도 있습니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "무신사",
+     "url": "https://www.musinsa.com/products/2027877",
+     "type": "store",
+     "verified": true,
+     "note": "100ml 216,000원. 후기 43건."
+    },
+    {
+     "label": "네이버 쇼핑 검색",
+     "url": "https://search.shopping.naver.com/search/all?query=%EB%A9%94%EC%A2%85%20%EB%A7%88%EB%A5%B4%EC%A7%80%EC%97%98%EB%9D%BC%20%EB%A0%88%ED%94%8C%EB%A6%AC%EC%B9%B4%20%EC%96%B8%EB%8D%94%20%EB%8D%94%20%EB%A0%88%EB%AA%AC%20%ED%8A%B8%EB%A6%AC",
+     "type": "search",
+     "verified": false,
+     "note": "판매처 검색 링크"
+    }
+   ],
+   "overall": {
+    "score": 4.28,
+    "scale": 5,
+    "basis": "확인된 출처 평점을 5점 만점으로 환산한 단순 평균",
+    "sourcesUsed": [
+     "Parfumo",
+     "무신사"
+    ],
+    "totalCount": 786
+   },
+   "overallScore": 4.28,
+   "budget": 4,
+   "moods": [
+    "fresh",
+    "clean"
+   ],
+   "weight": "light",
+   "occ": [
+    "daily",
+    "work"
+   ],
+   "avoid": [],
+   "feeling": "레몬 나무에서 막 딴 듯 초록빛 칼라몬딘과 그린티, 마테가 어우러진 깨끗하고 그린한 시트러스.",
+   "moment": "여름 오후, 산책",
+   "longNote": "5~7시간(보통~긴 편)",
+   "q": "MAISON MARGIELA 메종 마르지엘라 레플리카 언더 더 레몬 트리",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "fresh"
+   ],
+   "ageGroups": [
+    "20대 후반~30대",
+    "20대 초반"
+   ],
+   "occupations": [
+    "오피스·직장인",
+    "크리에이티브·자유직"
+   ],
+   "seasonTags": [
+    "spring",
+    "summer"
+   ],
+   "seasonText": "봄·여름에 특히 좋음",
+   "dayNightTags": [
+    "day"
+   ],
+   "styleText": "린넨 셔츠 · 화이트 티 · 가벼운 팬츠",
+   "imageWidth": 720,
+   "imageHeight": 720,
+   "batch": "batch1_oliveyoung_musinsa"
+  },
+  {
+   "id": "mmm-whentherainstops",
+   "brand": "MAISON MARGIELA",
+   "brandKo": "메종 마르지엘라",
+   "name": "REPLICA WHEN THE RAIN STOPS",
+   "nameKo": "메종 마르지엘라 레플리카 웬 더 레인 스탑스",
+   "alias": "THE RAIN ON THE GARDEN",
+   "concentration": "오 드 뚜왈렛 (레플리카)",
+   "gender": "unisex",
+   "family": "아쿠아틱 프레시 · 우디",
+   "launched": 2022,
+   "image": "assets/perfumes/mmm-whentherainstops.jpg",
+   "imageSource": "Parfumo 공식 보틀 이미지(media.parfumo.com, 2026-12-20 확인)",
+   "sizes": [
+    "30ml"
+   ],
+   "priceLines": [
+    "30ml · 116,100원 (무신사, 2026-12-20 확인)"
+   ],
+   "price": "116,100원",
+   "priceKrw": "30ml · 116,100원(무신사)",
+   "priceBand": "11만~12만 원대(30ml)",
+   "priceVolume": "30ml 기준",
+   "priceNote": "무신사 판매가 기준 · 30ml 기준. 2026-12-20 확인.",
+   "longevity": "5~8시간(긴 편) — Parfumo durability 6.5/10 (475표)",
+   "longevityBasis": "Parfumo 사용자 durability 평점 6.5/10 (475표) 기준. 2026-12-20 확인.",
+   "sillage": "중간 — Parfumo sillage 6.1/10 (469표)",
+   "notes": "그린 노트 · 핑크 페퍼 · 베르가못 / 아쿠아틱 노트 · 그란디플로룸 자스민 · 터키쉬 로즈 / 모스 · 인도네시아 파츌리 · 솔잎",
+   "notesPyramid": {
+    "top": "그린 노트 · 핑크 페퍼 · 베르가못",
+    "middle": "아쿠아틱 노트 · 그란디플로룸 자스민 · 터키쉬 로즈",
+    "base": "모스 · 인도네시아 파츌리 · 솔잎"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 그린 노트 · 핑크 페퍼 · 베르가못가 먼저 퍼집니다.",
+    "30분 뒤: 아쿠아틱 노트 · 그란디플로룸 자스민 · 터키쉬 로즈가 중심을 잡습니다.",
+    "남는 잔향(3시간~): 모스 · 인도네시아 파츌리 · 솔잎가 남습니다."
+   ],
+   "season": "봄·여름·초가을에 좋음",
+   "dayNight": "낮·저녁 초입",
+   "style": "비 오는 날 코트 · 셔츠 · 데님",
+   "likes": [
+    "비 갠 뒤 정원의 초록·흙 향을 좋아하는 분",
+    "레플리카 라인에서 신선한 향을 찾는 분",
+    "봄·가을 데일리향이 필요한 분"
+   ],
+   "cautions": [
+    "'비 냄새'보다는 그린·파츌리 계열이라는 의견이 있습니다.",
+    "레플리카 특유의 분위기 연출이 호불호를 탈 수 있습니다."
+   ],
+   "ratings": [
+    {
+     "site": "Parfumo",
+     "score": 6.9,
+     "count": 651,
+     "unit": "표",
+     "scale": 10,
+     "url": "https://www.parfumo.com/Perfumes/Maison_Margiela/when-the-rain-stops-1",
+     "verified": true,
+     "note": "2026-12-20 확인."
+    },
+    {
+     "site": "무신사",
+     "score": 4.9,
+     "count": 315,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://www.musinsa.com/products/3122053",
+     "verified": true,
+     "note": "후기 315건(30ml), 만족도 98%(5점 환산 4.9). 2026-12-20 확인."
+    }
+   ],
+   "reviewSummary": [
+    "무신사 후기 315건(30ml)·만족도 98%(5점 환산 4.9)로 인기작입니다.",
+    "Parfumo 6.9/10(651표)으로 '따뜻한 정원에 내리는 시원한 비', '레이지 선데이 모닝의 그린 버전'이라는 반응입니다.",
+    "지속력과 확산력이 좋다는 평이 있지만, '어디서 비가 온 건지 모르겠다'는 유머 섞인 혹평도 일부 있습니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "무신사",
+     "url": "https://www.musinsa.com/products/3122053",
+     "type": "store",
+     "verified": true,
+     "note": "30ml 116,100원. 후기 315건."
+    },
+    {
+     "label": "네이버 쇼핑 검색",
+     "url": "https://search.shopping.naver.com/search/all?query=%EB%A9%94%EC%A2%85%20%EB%A7%88%EB%A5%B4%EC%A7%80%EC%97%98%EB%9D%BC%20%EB%A0%88%ED%94%8C%EB%A6%AC%EC%B9%B4%20%EC%9B%AC%20%EB%8D%94%20%EB%A0%88%EC%9D%B8%20%EC%8A%A4%ED%83%91%EC%8A%A4",
+     "type": "search",
+     "verified": false,
+     "note": "판매처 검색 링크"
+    }
+   ],
+   "overall": {
+    "score": 4.18,
+    "scale": 5,
+    "basis": "확인된 출처 평점을 5점 만점으로 환산한 단순 평균",
+    "sourcesUsed": [
+     "Parfumo",
+     "무신사"
+    ],
+    "totalCount": 966
+   },
+   "overallScore": 4.18,
+   "budget": 3,
+   "moods": [
+    "fresh",
+    "clean",
+    "calm"
+   ],
+   "weight": "light",
+   "occ": [
+    "daily",
+    "date"
+   ],
+   "avoid": [],
+   "feeling": "비 갠 뒤 정원의 풀 향과 핑크 페퍼가 맑게 열리고, 파츌리와 모스·솔잎이 젖은 흙처럼 차분하게 남는 향.",
+   "moment": "비 온 뒤, 산책길",
+   "longNote": "5~8시간(긴 편)",
+   "q": "MAISON MARGIELA 메종 마르지엘라 레플리카 웬 더 레인 스탑스",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "fresh"
+   ],
+   "ageGroups": [
+    "20대 초반",
+    "20대 후반~30대"
+   ],
+   "occupations": [
+    "오피스·직장인",
+    "학생·캠퍼스"
+   ],
+   "seasonTags": [
+    "spring",
+    "summer",
+    "fall"
+   ],
+   "seasonText": "봄·여름·초가을에 좋음",
+   "dayNightTags": [
+    "day",
+    "night"
+   ],
+   "styleText": "비 오는 날 코트 · 셔츠 · 데님",
+   "imageWidth": 720,
+   "imageHeight": 720,
+   "batch": "batch1_oliveyoung_musinsa"
+  },
+  {
+   "id": "jomalone-wildbluebell",
+   "brand": "JO MALONE",
+   "brandKo": "조말론",
+   "name": "WILD BLUEBELL COLOGNE",
+   "nameKo": "조말론 와일드 블루벨 코롱",
+   "alias": "THE BLUEBELL WOODS",
+   "concentration": "코롱",
+   "gender": "women",
+   "family": "플로럴 프레시",
+   "launched": 2011,
+   "image": "assets/perfumes/jomalone-wildbluebell.jpg",
+   "imageSource": "Parfumo 공식 보틀 이미지(media.parfumo.com, 2026-12-20 확인)",
+   "sizes": [
+    "30ml",
+    "50ml",
+    "100ml"
+   ],
+   "priceLines": [
+    "30ml · 최저 76,900원 (네이버 가격비교, 2026-12-20 확인) / 롯데백화점 정상가 110,000원",
+    "50ml · 최저 109,000원 (네이버 가격비교, 2026-12-20 확인)",
+    "100ml · 최저 127,000원 (네이버 가격비교, 2026-12-20 확인)"
+   ],
+   "price": "76,900원",
+   "priceKrw": "30ml · 최저 76,900원 / 50ml · 109,000원 / 100ml · 127,000원(네이버 최저가)",
+   "priceBand": "7만~11만 원대(30ml)",
+   "priceVolume": "30ml 기준",
+   "priceNote": "네이버 가격비교 최저가 기준 · 30ml 기준. 백화점 정상가는 30ml 110,000원. 2026-12-20 확인.",
+   "longevity": "4~6시간(보통) — Parfumo durability 5.6/10 (278표)",
+   "longevityBasis": "Parfumo 사용자 durability 평점 5.6/10 (278표) 기준. 2026-12-20 확인.",
+   "sillage": "은은함에서 중간 — Parfumo sillage 5.3/10 (275표)",
+   "notes": "블루벨 · 그린 리프 · 클로브 / 은방울꽃 · 와일드 로즈 · 감 / 화이트 머스크",
+   "notesPyramid": {
+    "top": "블루벨 · 그린 리프 · 클로브",
+    "middle": "은방울꽃 · 와일드 로즈 · 감",
+    "base": "화이트 머스크"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 블루벨 · 그린 리프 · 클로브가 먼저 퍼집니다.",
+    "30분 뒤: 은방울꽃 · 와일드 로즈 · 감가 중심을 잡습니다.",
+    "남는 잔향(3시간~): 화이트 머스크가 남습니다."
+   ],
+   "season": "봄·여름에 특히 좋음",
+   "dayNight": "낮 위주",
+   "style": "원피스 · 셔츠 · 봄 가디건",
+   "likes": [
+    "수채화 같은 은은한 블루 플로럴을 좋아하는 분",
+    "조말론 코롱 중 대표 인기작을 찾는 분",
+    "봄·여름 데일리향이 필요한 분"
+   ],
+   "cautions": [
+    "조말론 코롱 특성상 지속력이 길지 않습니다.",
+    "'수박 꽃' 같은 과즙감이 호불호를 탈 수 있습니다."
+   ],
+   "ratings": [
+    {
+     "site": "Parfumo",
+     "score": 7.3,
+     "count": 348,
+     "unit": "표",
+     "scale": 10,
+     "url": "https://www.parfumo.com/Perfumes/Jo_Malone/wild-bluebell-cologne",
+     "verified": true,
+     "note": "2026-12-20 확인."
+    },
+    {
+     "site": "네이버 쇼핑",
+     "score": 4.9,
+     "count": 148,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://search.shopping.naver.com/search/all?query=%EC%A1%B0%EB%A7%90%EB%A1%A0%20%EC%A1%B0%EB%A7%90%EB%A1%A0%20%EC%99%80%EC%9D%BC%EB%93%9C%20%EB%B8%94%EB%A3%A8%EB%B2%A8%20%EC%BD%94%EB%A1%B1",
+     "verified": true,
+     "note": "퍼퓸그라피 30ml 83,800원, 별점 4.9·리뷰 148건. 30ml 최저 76,900원. 2026-12-20 확인."
+    }
+   ],
+   "reviewSummary": [
+    "네이버 퍼퓸그라피 30ml 별점 4.9·리뷰 148건, 30ml 최저 76,900원(2026-12-20).",
+    "Parfumo 7.3/10(348표)으로 '싱그러운 블루벨·풀 향에 감의 달콤함'이라는 반응입니다.",
+    "'더운 날 갈증을 풀어주는 향', '이런 향을 쓴 사람을 보면 반할 것 같다'는 호평이 있습니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "네이버 쇼핑",
+     "url": "https://search.shopping.naver.com/search/all?query=%EC%A1%B0%EB%A7%90%EB%A1%A0%20%EC%99%80%EC%9D%BC%EB%93%9C%20%EB%B8%94%EB%A3%A8%EB%B2%A8%20%EC%BD%94%EB%A1%B1",
+     "type": "search",
+     "verified": true,
+     "note": "30ml 최저 76,900원 / 50ml 109,000원 / 100ml 127,000원. 2026-12-20 확인."
+    },
+    {
+     "label": "조말론 공식몰",
+     "url": "https://www.jomalone.co.kr/",
+     "type": "store",
+     "verified": false,
+     "note": "판매처 확인 링크"
+    }
+   ],
+   "overall": {
+    "score": 4.28,
+    "scale": 5,
+    "basis": "확인된 출처 평점을 5점 만점으로 환산한 단순 평균",
+    "sourcesUsed": [
+     "Parfumo",
+     "네이버 쇼핑"
+    ],
+    "totalCount": 496
+   },
+   "overallScore": 4.28,
+   "budget": 2,
+   "moods": [
+    "fresh",
+    "clean",
+    "romantic"
+   ],
+   "weight": "light",
+   "occ": [
+    "daily",
+    "date"
+   ],
+   "avoid": [],
+   "feeling": "블루벨과 풀잎이 수채화처럼 번지고, 은방울꽃과 감의 과즙이 맑게 스며드는 풀밭의 꽃 향.",
+   "moment": "봄 산책, 나들이",
+   "longNote": "4~6시간",
+   "q": "JO MALONE 조말론 와일드 블루벨 코롱",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "fresh",
+    "floral"
+   ],
+   "ageGroups": [
+    "20대 초반",
+    "20대 후반~30대",
+    "40대+"
+   ],
+   "occupations": [
+    "오피스·직장인",
+    "크리에이티브·자유직"
+   ],
+   "seasonTags": [
+    "spring",
+    "summer"
+   ],
+   "seasonText": "봄·여름에 특히 좋음",
+   "dayNightTags": [
+    "day"
+   ],
+   "styleText": "원피스 · 셔츠 · 봄 가디건",
+   "imageWidth": 720,
+   "imageHeight": 720,
+   "batch": "batch1_oliveyoung_musinsa"
+  },
+  {
+   "id": "tamburins-sunshine",
+   "brand": "TAMBURINS",
+   "brandKo": "탬버린즈",
+   "name": "SUNSHINE",
+   "nameKo": "탬버린즈 선샤인",
+   "alias": "THE SUNLIT SALT",
+   "concentration": "퍼퓸",
+   "gender": "unisex",
+   "family": "그린 프레시 · 머스크",
+   "launched": 2025,
+   "image": "assets/perfumes/tamburins-sunshine.jpg",
+   "imageSource": "Parfumo 공식 보틀 이미지(media.parfumo.com, 2026-12-20 확인)",
+   "sizes": [
+    "50ml",
+    "11ml"
+   ],
+   "priceLines": [
+    "50ml · 165,000원 (탬버린즈 공식몰·백화점, 기프트 증정, 2026-12-20 확인)",
+    "11ml · 45,000원 (탬버린즈 공식몰, 2026-12-20 확인)"
+   ],
+   "price": "165,000원",
+   "priceKrw": "50ml · 165,000원 / 11ml · 45,000원(탬버린즈 공식몰)",
+   "priceBand": "16만~17만 원대(50ml)",
+   "priceVolume": "50ml 기준",
+   "priceNote": "탬버린즈 공식몰·백화점 판매가 기준 · 50ml 기준. 2026-12-20 확인.",
+   "longevity": "리뷰 기준 4~6시간 — 커뮤니티 투표 부족(Parfumo 7표), 리뷰 체감 기준",
+   "longevityBasis": "출처별 리뷰 서술 정리(수치 미확인). 리뷰 중 '지속력·확산력이 아쉽다'는 의견 있음.",
+   "sillage": "은은함에서 중간 — 가까이서 은은하게 퍼짐",
+   "notes": "안젤리카 · 미네랄 노트 · 솔트 / 프랑킨센스 · 자스민 · 은방울꽃 / 캐시메란 · 가이악 우드 · 머스크",
+   "notesPyramid": {
+    "top": "안젤리카 · 미네랄 노트 · 솔트",
+    "middle": "프랑킨센스 · 자스민 · 은방울꽃",
+    "base": "캐시메란 · 가이악 우드 · 머스크"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 안젤리카 · 미네랄 노트 · 솔트가 먼저 퍼집니다.",
+    "30분 뒤: 프랑킨센스 · 자스민 · 은방울꽃가 중심을 잡습니다.",
+    "남는 잔향(3시간~): 캐시메란 · 가이악 우드 · 머스크가 남습니다."
+   ],
+   "season": "봄·여름에 특히 좋음",
+   "dayNight": "낮 위주 · 저녁 초입",
+   "style": "린넨 · 화이트 셔츠 · 가벼운 니트",
+   "likes": [
+    "소금기 있는 그린·미네랄 향을 좋아하는 분",
+    "탬버린즈 선샤인 컬렉션의 대표 향을 찾는 분",
+    "선물용으로 패키지까지 예쁜 향수를 원하는 분"
+   ],
+   "cautions": [
+    "지속력과 확산력이 약하다는 리뷰가 있습니다.",
+    "16만 원대 가격대가 부담스러울 수 있습니다."
+   ],
+   "ratings": [
+    {
+     "site": "Parfumo",
+     "score": 7.4,
+     "count": 7,
+     "unit": "표",
+     "scale": 10,
+     "url": "https://www.parfumo.com/Perfumes/tamburins/sunshine-perfume",
+     "verified": true,
+     "note": "2026-12-20 확인."
+    },
+    {
+     "site": "네이버 쇼핑",
+     "score": 4.98,
+     "count": 114,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://search.shopping.naver.com/search/all?query=%ED%83%AC%EB%B2%84%EB%A6%B0%EC%A6%88%20%ED%83%AC%EB%B2%84%EB%A6%B0%EC%A6%88%20%EC%84%A0%EC%83%A4%EC%9D%B8",
+     "verified": true,
+     "note": "탬버린즈 공식몰 50ml 165,000원(기프트 증정), 별점 4.98·리뷰 114건. 11ml 45,000원 별점 4.91·리뷰 241건. 2026-12-20 확인."
+    }
+   ],
+   "reviewSummary": [
+    "네이버 쇼핑 50ml 별점 4.98·리뷰 114건, 11ml 별점 4.91·리뷰 241건으로 평가가 높습니다.",
+    "Parfumo 7.4/10(7표)으로 '허브 그린 오프닝이 빠르게 머스크로 드라이 다운'이라는 반응입니다.",
+    "리뷰 중에는 지속력과 확산력이 아쉽다는 의견도 있습니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "네이버 쇼핑",
+     "url": "https://search.shopping.naver.com/search/all?query=%ED%83%AC%EB%B2%84%EB%A6%B0%EC%A6%88%20%EC%84%A0%EC%83%A4%EC%9D%B8",
+     "type": "search",
+     "verified": true,
+     "note": "50ml 165,000원(기프트 증정), 11ml 45,000원. 2026-12-20 확인."
+    },
+    {
+     "label": "탬버린즈 공식몰",
+     "url": "https://www.tamburins.com/kr/",
+     "type": "store",
+     "verified": true,
+     "note": "탬버린즈 공식 온라인 스토어"
+    }
+   ],
+   "overall": {
+    "score": 4.34,
+    "scale": 5,
+    "basis": "확인된 출처 평점을 5점 만점으로 환산한 단순 평균",
+    "sourcesUsed": [
+     "Parfumo",
+     "네이버 쇼핑"
+    ],
+    "totalCount": 121
+   },
+   "overallScore": 4.34,
+   "budget": 3,
+   "moods": [
+    "fresh",
+    "calm",
+    "clean"
+   ],
+   "weight": "balanced",
+   "occ": [
+    "daily",
+    "date"
+   ],
+   "avoid": [],
+   "feeling": "안젤리카와 짠 미네랄이 서늘하게 열리고, 프랑킨센스와 자스민을 지나 캐시메란·가이악우드로 잔잔히 남는 향.",
+   "moment": "햇살 좋은 날, 나들이",
+   "longNote": "리뷰 기준 4~6시간",
+   "q": "TAMBURINS 탬버린즈 선샤인",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "fresh"
+   ],
+   "ageGroups": [
+    "20대 후반~30대",
+    "20대 초반"
+   ],
+   "occupations": [
+    "크리에이티브·자유직",
+    "오피스·직장인"
+   ],
+   "seasonTags": [
+    "spring",
+    "summer"
+   ],
+   "seasonText": "봄·여름에 특히 좋음",
+   "dayNightTags": [
+    "day",
+    "night"
+   ],
+   "styleText": "린넨 · 화이트 셔츠 · 가벼운 니트",
+   "imageWidth": 1200,
+   "imageHeight": 1200,
+   "batch": "batch1_oliveyoung_musinsa"
+  },
+  {
+   "id": "nonfiction-forrest",
+   "brand": "NONFICTION",
+   "brandKo": "논픽션",
+   "name": "FOR REST",
+   "nameKo": "논픽션 포 레스트",
+   "alias": "THE FOREST STEAM",
+   "concentration": "오 드 퍼퓸",
+   "gender": "unisex",
+   "family": "우디 아로마틱 · 시트러스",
+   "launched": 2021,
+   "image": "assets/perfumes/nonfiction-forrest.jpg",
+   "imageSource": "Parfumo 공식 보틀 이미지(media.parfumo.com, 2026-12-20 확인)",
+   "sizes": [
+    "100ml",
+    "50ml"
+   ],
+   "priceLines": [
+    "100ml · 198,000원 (쿠폰가 177,300원, 논픽션 공식몰·네이버, 2026-12-20 확인)",
+    "50ml · 148,000원 (쿠팡·공식몰, 2026-12-20 확인)"
+   ],
+   "price": "198,000원",
+   "priceKrw": "100ml · 198,000원(쿠폰가 177,300원) / 50ml · 148,000원",
+   "priceBand": "15만~20만 원대(100ml)",
+   "priceVolume": "100ml 기준",
+   "priceNote": "논픽션 공식몰·네이버 판매가 기준 · 100ml 기준. 2026-12-20 확인.",
+   "longevity": "5~7시간(보통~긴 편) — Parfumo durability 6.3/10 (14표)",
+   "longevityBasis": "Parfumo 사용자 durability 평점 6.3/10 (14표) 기준. 2026-12-20 확인.",
+   "sillage": "은은함에서 중간 — Parfumo sillage 5.6/10 (14표)",
+   "notes": "라임 · 유자 · 블랙 페퍼 / 터키쉬 로즈 · 넛멕 · 인센스 / 히노키 · 캐시미어 우드 · 머스크",
+   "notesPyramid": {
+    "top": "라임 · 유자 · 블랙 페퍼",
+    "middle": "터키쉬 로즈 · 넛멕 · 인센스",
+    "base": "히노키 · 캐시미어 우드 · 머스크"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 라임 · 유자 · 블랙 페퍼가 먼저 퍼집니다.",
+    "30분 뒤: 터키쉬 로즈 · 넛멕 · 인센스가 중심을 잡습니다.",
+    "남는 잔향(3시간~): 히노키 · 캐시미어 우드 · 머스크가 남습니다."
+   ],
+   "season": "가을·봄에 특히 좋음 (사계절 무난)",
+   "dayNight": "낮·저녁 모두",
+   "style": "트렌치코트 · 니트 · 린넨 셔츠",
+   "likes": [
+    "히노키·인센스의 차분한 우디를 좋아하는 분",
+    "유자의 쌉싸름한 시트러스를 좋아하는 분",
+    "논픽션 우디 계열을 좋아하는 분"
+   ],
+   "cautions": [
+    "유자·인센스 조합이 호불호를 탈 수 있습니다.",
+    "100ml 20만 원대 가격대가 있습니다."
+   ],
+   "ratings": [
+    {
+     "site": "Parfumo",
+     "score": 7.9,
+     "count": 19,
+     "unit": "표",
+     "scale": 10,
+     "url": "https://www.parfumo.com/Perfumes/nonfiction/for-rest",
+     "verified": true,
+     "note": "2026-12-20 확인."
+    },
+    {
+     "site": "네이버 쇼핑",
+     "score": 4.85,
+     "count": 199,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://search.shopping.naver.com/search/all?query=%EB%85%BC%ED%94%BD%EC%85%98%20%EB%85%BC%ED%94%BD%EC%85%98%20%ED%8F%AC%20%EB%A0%88%EC%8A%A4%ED%8A%B8",
+     "verified": true,
+     "note": "100ml 198,000원(쿠폰가 177,300원), 별점 4.85·리뷰 199건. 공식몰 4.8·115건. 2026-12-20 확인."
+    }
+   ],
+   "reviewSummary": [
+    "네이버 100ml 별점 4.85·리뷰 199건, 공식몰 4.8·115건으로 평가가 높습니다.",
+    "Parfumo 7.9/10(19표)으로 '블랙티·페퍼·히노키·프랑킨센스·넛멕이 어우러진 가을 숲'이라는 반응입니다.",
+    "'유자 시트러스가 히노키·프랑킨센스와 잘 어울린다', '유자가 조금 아쉽다'는 의견이 있습니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "네이버 쇼핑",
+     "url": "https://search.shopping.naver.com/search/all?query=%EB%85%BC%ED%94%BD%EC%85%98%20%ED%8F%AC%20%EB%A0%88%EC%8A%A4%ED%8A%B8",
+     "type": "search",
+     "verified": true,
+     "note": "100ml 198,000원(쿠폰가 177,300원). 2026-12-20 확인."
+    },
+    {
+     "label": "논픽션 공식몰",
+     "url": "https://nonfiction.kr/",
+     "type": "store",
+     "verified": true,
+     "note": "논픽션 공식 온라인 스토어"
+    }
+   ],
+   "overall": {
+    "score": 4.4,
+    "scale": 5,
+    "basis": "확인된 출처 평점을 5점 만점으로 환산한 단순 평균",
+    "sourcesUsed": [
+     "Parfumo",
+     "네이버 쇼핑"
+    ],
+    "totalCount": 218
+   },
+   "overallScore": 4.4,
+   "budget": 3,
+   "moods": [
+    "calm",
+    "fresh"
+   ],
+   "weight": "balanced",
+   "occ": [
+    "daily",
+    "date"
+   ],
+   "avoid": [],
+   "feeling": "유자와 블랙 페퍼가 상큼하게 열고, 히노키와 인센스가 숲속 온천의 수증기처럼 차분하게 피어오르는 향.",
+   "moment": "가을 산책, 차분한 오후",
+   "longNote": "5~7시간(보통~긴 편)",
+   "q": "NONFICTION 논픽션 포 레스트",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "woody",
+    "fresh"
+   ],
+   "ageGroups": [
+    "20대 후반~30대",
+    "20대 초반"
+   ],
+   "occupations": [
+    "크리에이티브·자유직",
+    "오피스·직장인"
+   ],
+   "seasonTags": [
+    "fall",
+    "spring",
+    "all"
+   ],
+   "seasonText": "가을·봄에 특히 좋음 (사계절 무난)",
+   "dayNightTags": [
+    "day",
+    "night"
+   ],
+   "styleText": "트렌치코트 · 니트 · 린넨 셔츠",
+   "imageWidth": 720,
+   "imageHeight": 720,
+   "batch": "batch1_oliveyoung_musinsa"
+  },
+  {
+   "id": "nonfiction-intheshower",
+   "brand": "NONFICTION",
+   "brandKo": "논픽션",
+   "name": "IN THE SHOWER",
+   "nameKo": "논픽션 인 더 셔워",
+   "alias": "THE SMOKY CAMPARI",
+   "concentration": "오 드 퍼퓸",
+   "gender": "unisex",
+   "family": "우디 스모키 · 시트러스",
+   "launched": 2020,
+   "image": "assets/perfumes/nonfiction-intheshower.jpg",
+   "imageSource": "Parfumo 공식 보틀 이미지(media.parfumo.com, 2026-12-20 확인)",
+   "sizes": [
+    "30ml",
+    "100ml"
+   ],
+   "priceLines": [
+    "30ml · 88,000원 (쿠폰가 78,300원, 논픽션 공식몰·네이버, 2026-12-20 확인)",
+    "100ml · 198,000원 (쿠폰가 177,300원, 2026-12-20 확인)"
+   ],
+   "price": "88,000원",
+   "priceKrw": "30ml · 88,000원(쿠폰가 78,300원) / 100ml · 198,000원",
+   "priceBand": "8만~9만 원대(30ml)",
+   "priceVolume": "30ml 기준",
+   "priceNote": "논픽션 공식몰·네이버 판매가 기준 · 30ml 기준. 2026-12-20 확인.",
+   "longevity": "5~7시간(보통~긴 편) — Parfumo durability 6.1/10 (7표)",
+   "longevityBasis": "Parfumo 사용자 durability 평점 6.1/10 (7표) 기준. 표본 적음. 2026-12-20 확인.",
+   "sillage": "중간 — Parfumo sillage 6.4/10 (7표)",
+   "notes": "비터 오렌지 · 캄파리 / 타임 · 패출리 / 가이악우드 · 시더우드 · 토바코",
+   "notesPyramid": {
+    "top": "비터 오렌지 · 캄파리",
+    "middle": "타임 · 패출리",
+    "base": "가이악우드 · 시더우드 · 토바코"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 비터 오렌지 · 캄파리가 먼저 퍼집니다.",
+    "30분 뒤: 타임 · 패출리가 중심을 잡습니다.",
+    "남는 잔향(3시간~): 가이악우드 · 시더우드 · 토바코가 남습니다."
+   ],
+   "season": "가을·겨울에 특히 좋음",
+   "dayNight": "저녁·밤 위주",
+   "style": "가죽 재킷 · 다크 니트 · 코트",
+   "likes": [
+    "캄파리·토바코 같은 스모키 우디를 좋아하는 분",
+    "'샤워'라는 이름과 달리 묵직한 향을 찾는 분",
+    "가을·겨울 저녁 향이 필요한 분"
+   ],
+   "cautions": [
+    "'샤워'라는 이름과 달리 연기·숲처럼 무겁고 스모키합니다.",
+    "불·연기 계열을 싫어하면 피하는 게 좋습니다."
+   ],
+   "ratings": [
+    {
+     "site": "Parfumo",
+     "score": 5.8,
+     "count": 15,
+     "unit": "표",
+     "scale": 10,
+     "url": "https://www.parfumo.com/Perfumes/nonfiction/in-the-shower",
+     "verified": true,
+     "note": "2026-12-20 확인."
+    },
+    {
+     "site": "네이버 쇼핑",
+     "score": 4.88,
+     "count": 52,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://search.shopping.naver.com/search/all?query=%EB%85%BC%ED%94%BD%EC%85%98%20%EB%85%BC%ED%94%BD%EC%85%98%20%EC%9D%B8%20%EB%8D%94%20%EC%85%94%EC%9B%8C",
+     "verified": true,
+     "note": "30ml 88,000원(쿠폰가 78,300원), 별점 4.88·리뷰 52건. 100ml 4.89·28건. 2026-12-20 확인."
+    }
+   ],
+   "reviewSummary": [
+    "네이버 30ml 별점 4.88·리뷰 52건, 100ml 4.89·28건으로 좋은 평가입니다.",
+    "Parfumo 5.8/10(15표)으로 '가이악·솔트·패출리·앰버의 그린 스모키향, 숲속 불길 같다'는 반응입니다.",
+    "스모키한 우디를 좋아하면 추천, 화장실 비누 향을 기대하면 실망할 수 있습니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "네이버 쇼핑",
+     "url": "https://search.shopping.naver.com/search/all?query=%EB%85%BC%ED%94%BD%EC%85%98%20%EC%9D%B8%20%EB%8D%94%20%EC%85%94%EC%9B%8C",
+     "type": "search",
+     "verified": true,
+     "note": "30ml 88,000원(쿠폰가 78,300원). 2026-12-20 확인."
+    },
+    {
+     "label": "논픽션 공식몰",
+     "url": "https://nonfiction.kr/",
+     "type": "store",
+     "verified": true,
+     "note": "논픽션 공식 온라인 스토어"
+    }
+   ],
+   "overall": {
+    "score": 3.89,
+    "scale": 5,
+    "basis": "확인된 출처 평점을 5점 만점으로 환산한 단순 평균",
+    "sourcesUsed": [
+     "Parfumo",
+     "네이버 쇼핑"
+    ],
+    "totalCount": 67
+   },
+   "overallScore": 3.89,
+   "budget": 2,
+   "moods": [
+    "intense",
+    "calm"
+   ],
+   "weight": "balanced",
+   "occ": [
+    "daily",
+    "date"
+   ],
+   "avoid": [
+    "stuffy"
+   ],
+   "feeling": "비터 오렌지와 캄파리의 쌉싸름함이 열리고, 타임·패출리·토바코가 스모키하게 피어오르는 우디 향.",
+   "moment": "가을 저녁, 혼자만의 시간",
+   "longNote": "5~7시간(보통~긴 편)",
+   "q": "NONFICTION 논픽션 인 더 셔워",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "woody",
+    "strong"
+   ],
+   "ageGroups": [
+    "20대 후반~30대",
+    "20대 초반"
+   ],
+   "occupations": [
+    "크리에이티브·자유직",
+    "오피스·직장인"
+   ],
+   "seasonTags": [
+    "fall",
+    "winter"
+   ],
+   "seasonText": "가을·겨울에 특히 좋음",
+   "dayNightTags": [
+    "night"
+   ],
+   "styleText": "가죽 재킷 · 다크 니트 · 코트",
+   "imageWidth": 1085,
+   "imageHeight": 1085,
+   "batch": "batch1_oliveyoung_musinsa"
+  },
+  {
+   "id": "nonfiction-irisconcrete",
+   "brand": "NONFICTION",
+   "brandKo": "논픽션",
+   "name": "IRIS CONCRETE",
+   "nameKo": "논픽션 아이리스 콘크리트",
+   "alias": "THE POWDERY IRIS",
+   "concentration": "오 드 퍼퓸",
+   "gender": "unisex",
+   "family": "플로럴 파우더리 · 우디",
+   "launched": 2025,
+   "image": "assets/perfumes/nonfiction-irisconcrete.jpg",
+   "imageSource": "Parfumo 공식 보틀 이미지(media.parfumo.com, 2026-12-20 확인)",
+   "sizes": [
+    "50ml",
+    "100ml"
+   ],
+   "priceLines": [
+    "50ml · 정가 178,000원 (공식몰 세일 162,000원, 2026-12-20 확인)",
+    "100ml · 정가 235,000원 (공식몰 세일 218,000원, 2026-12-20 확인)"
+   ],
+   "price": "178,000원",
+   "priceKrw": "50ml · 178,000원(세일 162,000원) / 100ml · 235,000원(세일 218,000원)",
+   "priceBand": "16만~18만 원대(50ml)",
+   "priceVolume": "50ml 기준",
+   "priceNote": "논픽션 공식몰 판매가 기준 · 50ml 기준. 2026-12-20 확인.",
+   "longevity": "6~8시간(긴 편) — Parfumo durability 6.8/10 (6표)",
+   "longevityBasis": "Parfumo 사용자 durability 평점 6.8/10 (6표) 기준. 표본 적음. 2026-12-20 확인.",
+   "sillage": "중간 — Parfumo sillage 6.7/10 (6표)",
+   "notes": "레몬 · 앰브레트 씨드 · 스피어민트 / 매스틱트리 앱솔루트 · 아이리스 콘크리트 · 갈바넘 레지노이드 / 시더우드(버지니아) · 머스크 · 블론드우드",
+   "notesPyramid": {
+    "top": "레몬 · 앰브레트 씨드 · 스피어민트",
+    "middle": "매스틱트리 앱솔루트 · 아이리스 콘크리트 · 갈바넘 레지노이드",
+    "base": "시더우드(버지니아) · 머스크 · 블론드우드"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 레몬 · 앰브레트 씨드 · 스피어민트가 먼저 퍼집니다.",
+    "30분 뒤: 매스틱트리 앱솔루트 · 아이리스 콘크리트 · 갈바넘 레지노이드가 중심을 잡습니다.",
+    "남는 잔향(3시간~): 시더우드(버지니아) · 머스크 · 블론드우드가 남습니다."
+   ],
+   "season": "사계절 무난 (봄·가을에 특히 좋음)",
+   "dayNight": "낮·저녁 모두",
+   "style": "화이트 셔츠 · 트렌치코트 · 니트",
+   "likes": [
+    "파우더리한 아이리스를 좋아하는 분",
+    "갈바넘의 그린 터치가 있는 우디 플로럴을 찾는 분",
+    "조향사 도미니크 로피옹의 작품을 경험해 보고 싶은 분"
+   ],
+   "cautions": [
+    "아이리스 계열이 호불호를 탈 수 있습니다.",
+    "50ml 16만 원대 이상의 가격대가 있습니다."
+   ],
+   "ratings": [
+    {
+     "site": "Parfumo",
+     "score": 7.0,
+     "count": 11,
+     "unit": "표",
+     "scale": 10,
+     "url": "https://www.parfumo.com/Perfumes/nonfiction/iris-concrete",
+     "verified": true,
+     "note": "2026-12-20 확인."
+    }
+   ],
+   "reviewSummary": [
+    "논픽션 공식몰 판매가 50ml 178,000원(세일 162,000원), 100ml 235,000원(세일 218,000원)입니다.",
+    "Parfumo 7.0/10(11표)으로 '앞은 플로럴·파우더리, 뒤는 우디·어시 그린'이라는 반응입니다.",
+    "'완벽하게 균형 잡힌 아이리스', '립스틱 같은 파우더리함'이라는 호평이 있습니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "논픽션 공식몰",
+     "url": "https://nonfiction.kr/",
+     "type": "store",
+     "verified": true,
+     "note": "50ml 178,000원(세일 162,000원) / 100ml 235,000원(세일 218,000원). 2026-12-20 확인."
+    },
+    {
+     "label": "네이버 쇼핑 검색",
+     "url": "https://search.shopping.naver.com/search/all?query=%EB%85%BC%ED%94%BD%EC%85%98%20%EC%95%84%EC%9D%B4%EB%A6%AC%EC%8A%A4%20%EC%BD%98%ED%81%AC%EB%A6%AC%ED%8A%B8",
+     "type": "search",
+     "verified": false,
+     "note": "판매처 검색 링크"
+    }
+   ],
+   "overall": {
+    "score": 3.5,
+    "scale": 5,
+    "basis": "확인된 출처 평점을 5점 만점으로 환산한 단순 평균",
+    "sourcesUsed": [
+     "Parfumo"
+    ],
+    "totalCount": 11
+   },
+   "overallScore": 3.5,
+   "budget": 3,
+   "moods": [
+    "calm",
+    "romantic"
+   ],
+   "weight": "balanced",
+   "occ": [
+    "daily",
+    "date",
+    "work"
+   ],
+   "avoid": [],
+   "feeling": "레몬과 스피어민트가 차갑게 열리고, 아이리스의 파우더리함과 갈바넘의 그린이 어우러져 드라이한 시더로 남는 향.",
+   "moment": "차분한 오후, 갤러리 나들이",
+   "longNote": "6~8시간(긴 편)",
+   "q": "NONFICTION 논픽션 아이리스 콘크리트",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "powdery",
+    "floral"
+   ],
+   "ageGroups": [
+    "20대 후반~30대",
+    "40대+"
+   ],
+   "occupations": [
+    "크리에이티브·자유직",
+    "오피스·직장인"
+   ],
+   "seasonTags": [
+    "spring",
+    "fall",
+    "all"
+   ],
+   "seasonText": "사계절 무난 (봄·가을에 특히 좋음)",
+   "dayNightTags": [
+    "day",
+    "night"
+   ],
+   "styleText": "화이트 셔츠 · 트렌치코트 · 니트",
+   "imageWidth": 810,
+   "imageHeight": 810,
+   "batch": "batch1_oliveyoung_musinsa"
+  },
+  {
+   "id": "issey-sel-edt",
+   "brand": "ISSEY MIYAKE",
+   "brandKo": "이세이미야케",
+   "name": "LE SEL D'ISSEY",
+   "nameKo": "이세이미야케 르 셀 디세이 (EDT)",
+   "alias": "THE SEA SALT",
+   "concentration": "오 드 뚜왈렛(EDT)",
+   "gender": "men",
+   "family": "아쿠아틱 프레시 · 우디",
+   "launched": 2024,
+   "image": "assets/perfumes/issey-sel-edt.jpg",
+   "imageSource": "Parfumo 공식 보틀 이미지(media.parfumo.com, 2026-12-20 확인)",
+   "sizes": [
+    "50ml"
+   ],
+   "priceLines": [
+    "50ml · 67,710원 (무신사, 2026-12-20 확인)"
+   ],
+   "price": "67,710원",
+   "priceKrw": "50ml · 67,710원(무신사)",
+   "priceBand": "6만~7만 원대(50ml)",
+   "priceVolume": "50ml 기준",
+   "priceNote": "무신사 판매가 기준 · 50ml 기준. 2026-12-20 확인.",
+   "longevity": "6~8시간(긴 편) — Parfumo durability 7.6/10 (1,030표)",
+   "longevityBasis": "Parfumo 사용자 durability 평점 7.6/10 (1,030표) 기준. 2026-12-20 확인.",
+   "sillage": "중간에서 강함 — Parfumo sillage 7.2/10 (1,022표)",
+   "notes": "솔트 · 생강 / 라미나리아 · 베티버 / 시더우드 · 오크모스",
+   "notesPyramid": {
+    "top": "솔트 · 생강",
+    "middle": "라미나리아 · 베티버",
+    "base": "시더우드 · 오크모스"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 솔트 · 생강가 먼저 퍼집니다.",
+    "30분 뒤: 라미나리아 · 베티버가 중심을 잡습니다.",
+    "남는 잔향(3시간~): 시더우드 · 오크모스가 남습니다."
+   ],
+   "season": "봄·여름에 특히 좋음",
+   "dayNight": "낮 위주",
+   "style": "셔츠 · 린넨 · 반팔 니트",
+   "likes": [
+    "바다·소금·우디를 좋아하는 분",
+    "이세이미야케 최신 라인을 경험해 보고 싶은 분",
+    "여름 남성 데일리향이 필요한 분"
+   ],
+   "cautions": [
+    "소금기 있는 아쿠아틱 향이 호불호를 탈 수 있습니다.",
+    "생강·스파이시함이 첫인상에서 튈 수 있습니다."
+   ],
+   "ratings": [
+    {
+     "site": "Parfumo",
+     "score": 7.9,
+     "count": 1164,
+     "unit": "표",
+     "scale": 10,
+     "url": "https://www.parfumo.com/Perfumes/Issey_Miyake/le-sel-d-issey-eau-de-toilette",
+     "verified": true,
+     "note": "2026-12-20 확인."
+    },
+    {
+     "site": "무신사",
+     "score": 4.8,
+     "count": 123,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://www.musinsa.com/products/4352251",
+     "verified": true,
+     "note": "후기 123건(50ml), 만족도 96%(5점 환산 4.8). 2026-12-20 확인."
+    }
+   ],
+   "reviewSummary": [
+    "무신사 후기 123건(50ml)·만족도 96%(5점 환산 4.8)로 좋은 평가입니다.",
+    "Parfumo 7.9/10(1,164표)으로 '소금·생강·베티버의 신선한 아쿠아틱'이라는 반응입니다.",
+    "지속력·확산력이 좋다는 평가가 많아 남성 여름 향으로 인기입니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "무신사",
+     "url": "https://www.musinsa.com/products/4352251",
+     "type": "store",
+     "verified": true,
+     "note": "50ml 67,710원. 후기 123건."
+    },
+    {
+     "label": "네이버 쇼핑 검색",
+     "url": "https://search.shopping.naver.com/search/all?query=%EC%9D%B4%EC%84%B8%EC%9D%B4%EB%AF%B8%EC%95%BC%EC%BC%80%20%EB%A5%B4%20%EC%85%80%20%EB%94%94%EC%84%B8%EC%9D%B4%20%28EDT%29",
+     "type": "search",
+     "verified": false,
+     "note": "판매처 검색 링크"
+    }
+   ],
+   "overall": {
+    "score": 4.38,
+    "scale": 5,
+    "basis": "확인된 출처 평점을 5점 만점으로 환산한 단순 평균",
+    "sourcesUsed": [
+     "Parfumo",
+     "무신사"
+    ],
+    "totalCount": 1287
+   },
+   "overallScore": 4.38,
+   "budget": 2,
+   "moods": [
+    "fresh",
+    "clean"
+   ],
+   "weight": "light",
+   "occ": [
+    "daily",
+    "work"
+   ],
+   "avoid": [],
+   "feeling": "소금기와 생강이 톡 쏘며 열리고, 베티버와 라미나리아, 시더·오크모스가 바닷바람처럼 시원하게 남는 향.",
+   "moment": "더운 날, 출근·바다",
+   "longNote": "6~8시간(긴 편)",
+   "q": "ISSEY MIYAKE 이세이미야케 르 셀 디세이 (EDT)",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "fresh"
+   ],
+   "ageGroups": [
+    "20대 후반~30대",
+    "40대+"
+   ],
+   "occupations": [
+    "오피스·직장인",
+    "미팅·영업"
+   ],
+   "seasonTags": [
+    "spring",
+    "summer"
+   ],
+   "seasonText": "봄·여름에 특히 좋음",
+   "dayNightTags": [
+    "day"
+   ],
+   "styleText": "셔츠 · 린넨 · 반팔 니트",
+   "imageWidth": 720,
+   "imageHeight": 720,
+   "batch": "batch1_oliveyoung_musinsa"
+  },
+  {
+   "id": "issey-sel-edp",
+   "brand": "ISSEY MIYAKE",
+   "brandKo": "이세이미야케",
+   "name": "LE SEL D'ISSEY EAU DE PARFUM",
+   "nameKo": "이세이미야케 르 셀 디세이 (EDP)",
+   "alias": "THE DEEP TIDE",
+   "concentration": "오 드 퍼퓸(EDP)",
+   "gender": "men",
+   "family": "아쿠아틱 우디 · 앰버",
+   "launched": 2025,
+   "image": "assets/perfumes/issey-sel-edp.jpg",
+   "imageSource": "Parfumo 공식 보틀 이미지(media.parfumo.com, 2026-12-20 확인)",
+   "sizes": [
+    "50ml",
+    "100ml"
+   ],
+   "priceLines": [
+    "50ml · 73,200원 (무신사, 2026-12-20 확인)",
+    "100ml · 98,820원 (무신사, 2026-12-20 확인)"
+   ],
+   "price": "73,200원",
+   "priceKrw": "50ml · 73,200원 / 100ml · 98,820원(무신사)",
+   "priceBand": "7만~10만 원대(50ml)",
+   "priceVolume": "50ml 기준",
+   "priceNote": "무신사 판매가 기준 · 50ml 기준. 2026-12-20 확인.",
+   "longevity": "7~9시간(매우 긴 편) — Parfumo durability 7.8/10 (495표)",
+   "longevityBasis": "Parfumo 사용자 durability 평점 7.8/10 (495표) 기준. 2026-12-20 확인.",
+   "sillage": "중간에서 강함 — Parfumo sillage 7.3/10 (486표)",
+   "notes": "알게 / 시더우드 · 프랑킨센스 · 앰버 / 오크모스",
+   "notesPyramid": {
+    "top": "알게",
+    "middle": "시더우드 · 프랑킨센스 · 앰버",
+    "base": "오크모스"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 알게가 먼저 퍼집니다.",
+    "30분 뒤: 시더우드 · 프랑킨센스 · 앰버가 중심을 잡습니다.",
+    "남는 잔향(3시간~): 오크모스가 남습니다."
+   ],
+   "season": "봄·여름·초가을에 좋음",
+   "dayNight": "낮·저녁 모두",
+   "style": "셔츠 · 재킷 · 데님",
+   "likes": [
+    "르 셀 디세이 EDT의 더 진한 버전을 찾는 분",
+    "해조·앰버 계열의 묵직한 아쿠아틱을 좋아하는 분",
+    "지속력 좋은 남성 향이 필요한 분"
+   ],
+   "cautions": [
+    "EDT보다 무겁고 짙어 더운 한낮엔 부담스러울 수 있습니다.",
+    "가격대가 100ml 10만 원에 가깝습니다."
+   ],
+   "ratings": [
+    {
+     "site": "Parfumo",
+     "score": 7.9,
+     "count": 563,
+     "unit": "표",
+     "scale": 10,
+     "url": "https://www.parfumo.com/Perfumes/Issey_Miyake/le-sel-d-issey-eau-de-parfum",
+     "verified": true,
+     "note": "2026-12-20 확인."
+    },
+    {
+     "site": "무신사",
+     "score": 4.8,
+     "count": 17,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://www.musinsa.com/products/5250703",
+     "verified": true,
+     "note": "후기 17건(50ml), 만족도 96%(5점 환산 4.8). 100ml 후기 32건·만족도 98%. 2026-12-20 확인."
+    }
+   ],
+   "reviewSummary": [
+    "무신사 후기 50ml 17건·만족도 96%, 100ml 32건·만족도 98%로 좋은 평가입니다.",
+    "Parfumo 7.9/10(563표)으로 EDT와 비슷한 선호도를 얻고 있습니다.",
+    "EDT보다 깊고 오래 가는 바다 향으로 평가됩니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "무신사",
+     "url": "https://www.musinsa.com/products/5250703",
+     "type": "store",
+     "verified": true,
+     "note": "50ml 73,200원 / 100ml 98,820원. 2026-12-20 확인."
+    },
+    {
+     "label": "네이버 쇼핑 검색",
+     "url": "https://search.shopping.naver.com/search/all?query=%EC%9D%B4%EC%84%B8%EC%9D%B4%EB%AF%B8%EC%95%BC%EC%BC%80%20%EB%A5%B4%20%EC%85%80%20%EB%94%94%EC%84%B8%EC%9D%B4%20%28EDP%29",
+     "type": "search",
+     "verified": false,
+     "note": "판매처 검색 링크"
+    }
+   ],
+   "overall": {
+    "score": 4.38,
+    "scale": 5,
+    "basis": "확인된 출처 평점을 5점 만점으로 환산한 단순 평균",
+    "sourcesUsed": [
+     "Parfumo",
+     "무신사"
+    ],
+    "totalCount": 580
+   },
+   "overallScore": 4.38,
+   "budget": 2,
+   "moods": [
+    "fresh",
+    "intense"
+   ],
+   "weight": "balanced",
+   "occ": [
+    "daily",
+    "work",
+    "date"
+   ],
+   "avoid": [],
+   "feeling": "해조의 짭짤한 물기와 프랑킨센스가 겹치고, 앰버와 시더·오크모스가 깊고 짙게 가라앉는 아쿠아틱 우디.",
+   "moment": "저녁 외출, 가을 바다",
+   "longNote": "7~9시간(매우 긴 편)",
+   "q": "ISSEY MIYAKE 이세이미야케 르 셀 디세이 (EDP)",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "fresh",
+    "woody"
+   ],
+   "ageGroups": [
+    "20대 후반~30대",
+    "40대+"
+   ],
+   "occupations": [
+    "오피스·직장인",
+    "미팅·영업"
+   ],
+   "seasonTags": [
+    "spring",
+    "summer",
+    "fall"
+   ],
+   "seasonText": "봄·여름·초가을에 좋음",
+   "dayNightTags": [
+    "day",
+    "night"
+   ],
+   "styleText": "셔츠 · 재킷 · 데님",
+   "imageWidth": 1101,
+   "imageHeight": 1101,
+   "batch": "batch1_oliveyoung_musinsa"
+  },
+  {
+   "id": "kenzo-flower",
+   "brand": "KENZO",
+   "brandKo": "겐조",
+   "name": "FLOWER BY KENZO",
+   "nameKo": "겐조 플라워 바이 겐조",
+   "alias": "THE POPPY POWDER",
+   "concentration": "오 드 퍼퓸(EDP)",
+   "gender": "women",
+   "family": "플로럴 파우더리",
+   "launched": 2000,
+   "image": "assets/perfumes/kenzo-flower.jpg",
+   "imageSource": "Parfumo 공식 보틀 이미지(media.parfumo.com, 2026-12-20 확인)",
+   "sizes": [
+    "50ml",
+    "30ml"
+   ],
+   "priceLines": [
+    "50ml · 79,300원 (무신사, 2026-12-20 확인)",
+    "30ml · 60,500원 (무신사, 2026-12-20 확인)"
+   ],
+   "price": "79,300원",
+   "priceKrw": "50ml · 79,300원 / 30ml · 60,500원(무신사)",
+   "priceBand": "6만~8만 원대(50ml)",
+   "priceVolume": "50ml 기준",
+   "priceNote": "무신사 판매가 기준 · 50ml 기준. 2026-12-20 확인.",
+   "longevity": "6~8시간(긴 편) — Parfumo durability 7.4/10 (751표)",
+   "longevityBasis": "Parfumo 사용자 durability 평점 7.4/10 (751표) 기준. 2026-12-20 확인.",
+   "sillage": "중간 — Parfumo sillage 6.9/10 (714표)",
+   "notes": "바이올렛 · 리치 · 생강 · 만다린 / 로즈 · 동백 · 미모사 / 화이트 머스크 · 앰버 · 바닐라 · 프랑킨센스 · 파츌리",
+   "notesPyramid": {
+    "top": "바이올렛 · 리치 · 생강 · 만다린",
+    "middle": "로즈 · 동백 · 미모사",
+    "base": "화이트 머스크 · 앰버 · 바닐라 · 프랑킨센스 · 파츌리"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 바이올렛 · 리치 · 생강 · 만다린가 먼저 퍼집니다.",
+    "30분 뒤: 로즈 · 동백 · 미모사가 중심을 잡습니다.",
+    "남는 잔향(3시간~): 화이트 머스크 · 앰버 · 바닐라 · 프랑킨센스 · 파츌리가 남습니다."
+   ],
+   "season": "사계절 무난 (봄·가을에 특히 좋음)",
+   "dayNight": "낮·저녁 모두",
+   "style": "니트 · 트렌치코트 · 원피스",
+   "likes": [
+    "파우더리한 플로럴의 클래식을 좋아하는 분",
+    "양귀비 병 디자인과 오랜 스테디셀러를 찾는 분",
+    "지속력 좋은 여성 향이 필요한 분"
+   ],
+   "cautions": [
+    "파우더리함이 강해 호불호가 갈릴 수 있습니다.",
+    "20년 넘은 클래식이라 개성이 약하게 느껴질 수 있습니다."
+   ],
+   "ratings": [
+    {
+     "site": "Parfumo",
+     "score": 6.9,
+     "count": 1004,
+     "unit": "표",
+     "scale": 10,
+     "url": "https://www.parfumo.com/Perfumes/Kenzo/FlowerbyKenzo",
+     "verified": true,
+     "note": "2026-12-20 확인."
+    },
+    {
+     "site": "무신사",
+     "score": 4.8,
+     "count": 33,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://www.musinsa.com/products/3356635",
+     "verified": true,
+     "note": "후기 33건(50ml), 만족도 96%(5점 환산 4.8). 2026-12-20 확인."
+    }
+   ],
+   "reviewSummary": [
+    "무신사 후기 33건(50ml)·만족도 96%(5점 환산 4.8)로 좋은 평가입니다.",
+    "Parfumo 6.9/10(1,004표)으로 '클래식한 파우더리 플로럴'이라는 평가가 많습니다.",
+    "지속력이 좋다는 평이 반복됩니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "무신사",
+     "url": "https://www.musinsa.com/products/3356635",
+     "type": "store",
+     "verified": true,
+     "note": "50ml 79,300원 / 30ml 60,500원. 2026-12-20 확인."
+    },
+    {
+     "label": "네이버 쇼핑 검색",
+     "url": "https://search.shopping.naver.com/search/all?query=%EA%B2%90%EC%A1%B0%20%ED%94%8C%EB%9D%BC%EC%9B%8C%20%EB%B0%94%EC%9D%B4%20%EA%B2%90%EC%A1%B0",
+     "type": "search",
+     "verified": false,
+     "note": "판매처 검색 링크"
+    }
+   ],
+   "overall": {
+    "score": 4.12,
+    "scale": 5,
+    "basis": "확인된 출처 평점을 5점 만점으로 환산한 단순 평균",
+    "sourcesUsed": [
+     "Parfumo",
+     "무신사"
+    ],
+    "totalCount": 1037
+   },
+   "overallScore": 4.12,
+   "budget": 2,
+   "moods": [
+    "romantic",
+    "calm",
+    "clean"
+   ],
+   "weight": "balanced",
+   "occ": [
+    "daily",
+    "date"
+   ],
+   "avoid": [],
+   "feeling": "바이올렛과 리치가 부드럽게 열리고, 장미·동백·미모사가 파우더리하게 번지며 화이트 머스크로 포근하게 남는 향.",
+   "moment": "매일, 우아한 약속",
+   "longNote": "6~8시간(긴 편)",
+   "q": "KENZO 겐조 플라워 바이 겐조",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "powdery",
+    "floral"
+   ],
+   "ageGroups": [
+    "20대 후반~30대",
+    "40대+"
+   ],
+   "occupations": [
+    "오피스·직장인",
+    "크리에이티브·자유직"
+   ],
+   "seasonTags": [
+    "spring",
+    "fall",
+    "all"
+   ],
+   "seasonText": "사계절 무난 (봄·가을에 특히 좋음)",
+   "dayNightTags": [
+    "day",
+    "night"
+   ],
+   "styleText": "니트 · 트렌치코트 · 원피스",
+   "imageWidth": 720,
+   "imageHeight": 720,
+   "batch": "batch1_oliveyoung_musinsa"
+  },
+  {
+   "id": "kenzo-homme",
+   "brand": "KENZO",
+   "brandKo": "겐조",
+   "name": "KENZO HOMME (2022)",
+   "nameKo": "겐조 옴므 (2022)",
+   "alias": "THE INK LEATHER",
+   "concentration": "오 드 퍼퓸(EDP)",
+   "gender": "men",
+   "family": "아쿠아틱 레더리",
+   "launched": 2022,
+   "image": "assets/perfumes/kenzo-homme.jpg",
+   "imageSource": "Parfumo 공식 보틀 이미지(media.parfumo.com, 2026-12-20 확인)",
+   "sizes": [
+    "110ml",
+    "40ml"
+   ],
+   "priceLines": [
+    "110ml EDP · 89,900원 (무신사, 2026-12-20 확인)",
+    "40ml EDT · 49,900원 (무신사, 2026-12-20 확인)"
+   ],
+   "price": "89,900원",
+   "priceKrw": "110ml EDP · 89,900원 / 40ml EDT · 49,900원(무신사)",
+   "priceBand": "8만~9만 원대(110ml)",
+   "priceVolume": "110ml 기준",
+   "priceNote": "무신사 판매가 기준 · 110ml EDP 기준. 2026-12-20 확인.",
+   "longevity": "8시간 이상(매우 긴 편) — Parfumo durability 8.5/10 (699표)",
+   "longevityBasis": "Parfumo 사용자 durability 평점 8.5/10 (699표) 기준. 2026-12-20 확인.",
+   "sillage": "강함 — Parfumo sillage 8.1/10 (698표)",
+   "notes": "마린 노트 / 레더 / 파츌리",
+   "notesPyramid": {
+    "top": "마린 노트",
+    "middle": "레더",
+    "base": "파츌리"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 마린 노트가 먼저 퍼집니다.",
+    "30분 뒤: 레더가 중심을 잡습니다.",
+    "남는 잔향(3시간~): 파츌리가 남습니다."
+   ],
+   "season": "가을·겨울에 특히 좋음",
+   "dayNight": "저녁·밤 위주",
+   "style": "가죽 재킷 · 블랙 니트 · 코트",
+   "likes": [
+    "바다+가죽의 묵직한 남성 향을 좋아하는 분",
+    "지속력과 확산력이 강한 향을 원하는 분",
+    "겐조 옴므의 2022 리뉴얼을 경험해 보고 싶은 분"
+   ],
+   "cautions": [
+    "확산력이 강해 뿌리는 양을 조절해야 합니다.",
+    "여름 낮에는 무겁게 느껴질 수 있습니다."
+   ],
+   "ratings": [
+    {
+     "site": "Parfumo",
+     "score": 8.1,
+     "count": 756,
+     "unit": "표",
+     "scale": 10,
+     "url": "https://www.parfumo.com/Perfumes/Kenzo/kenzo-homme-2022-eau-de-parfum",
+     "verified": true,
+     "note": "2026-12-20 확인."
+    },
+    {
+     "site": "무신사",
+     "score": 4.8,
+     "count": 47,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://www.musinsa.com/products/3356595",
+     "verified": true,
+     "note": "후기 47건(110ml EDP), 만족도 96%(5점 환산 4.8). EDT 40ml 후기 28건·98%. 2026-12-20 확인."
+    }
+   ],
+   "reviewSummary": [
+    "무신사 후기 47건(110ml EDP)·만족도 96%(5점 환산 4.8), EDT 40ml는 후기 28건·98%입니다.",
+    "Parfumo 8.1/10(756표)으로 '바다와 가죽, 인상적인 병 디자인'이라는 평가입니다.",
+    "지속력 8.5/10, 확산력 8.1/10으로 성능이 매우 좋다는 평이 많습니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "무신사",
+     "url": "https://www.musinsa.com/products/3356595",
+     "type": "store",
+     "verified": true,
+     "note": "110ml EDP 89,900원 / 40ml EDT 49,900원. 2026-12-20 확인."
+    },
+    {
+     "label": "네이버 쇼핑 검색",
+     "url": "https://search.shopping.naver.com/search/all?query=%EA%B2%90%EC%A1%B0%20%EC%98%B4%EB%AF%80%20%282022%29",
+     "type": "search",
+     "verified": false,
+     "note": "판매처 검색 링크"
+    }
+   ],
+   "overall": {
+    "score": 4.42,
+    "scale": 5,
+    "basis": "확인된 출처 평점을 5점 만점으로 환산한 단순 평균",
+    "sourcesUsed": [
+     "Parfumo",
+     "무신사"
+    ],
+    "totalCount": 803
+   },
+   "overallScore": 4.42,
+   "budget": 2,
+   "moods": [
+    "intense",
+    "fresh"
+   ],
+   "weight": "heavy",
+   "occ": [
+    "date",
+    "special",
+    "work"
+   ],
+   "avoid": [],
+   "feeling": "짠 바다의 물기가 레더를 감싸고, 파츌리와 짙은 잉크빛 나무가 무게감 있게 남는 남성 향.",
+   "moment": "가을·겨울 저녁, 특별한 자리",
+   "longNote": "8시간 이상(매우 긴 편)",
+   "q": "KENZO 겐조 옴므 (2022)",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "woody",
+    "strong"
+   ],
+   "ageGroups": [
+    "20대 후반~30대",
+    "40대+"
+   ],
+   "occupations": [
+    "오피스·직장인",
+    "미팅·영업"
+   ],
+   "seasonTags": [
+    "fall",
+    "winter"
+   ],
+   "seasonText": "가을·겨울에 특히 좋음",
+   "dayNightTags": [
+    "night"
+   ],
+   "styleText": "가죽 재킷 · 블랙 니트 · 코트",
+   "imageWidth": 720,
+   "imageHeight": 720,
+   "batch": "batch1_oliveyoung_musinsa"
   }
  ]
 }
