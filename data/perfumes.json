@@ -38,18 +38,18 @@
    "mergedAt": "2026-12-21 (KST)",
    "added": 50,
    "source": "projects/scentchaja/.work/batch2_designer_niche/batch2.json",
-   "note": "디자이너·니치 50종 통합(204→254). id 중복 0·브랜드+향수명 중복 0·필수 필드 누락 0·priceVolume 누락 0·이미지 254/254 존재 검증. 가격 신뢰도 보정: 공식 정가 기준 재작성 18종, 이상치 라인 정리 1종, 공식 정가 병기 23종, 가격 미확인 3종 공식가 채움."
+   "note": "디자이너·니치 50종 통합(204→254). id 중복 0·브랜드+향수명 중복 0·필수 필드 누락 0·priceVolume 누락 0·이미지 254/254 존재 검증. 가격 신뢰도 보정: 공식 정가 기준 재작성 18종, 이상치 라인 정리 1종, 공식 정가 병기 23종, 정가 미표기 3종 공식가 채움."
   },
   "priceAudit": {
    "checkedAt": "2026-12-21",
    "scope": "batch2 designer_niche 50종 + 공식 정가 패치 6종 + batch4 50종",
-   "note": "에누리 해외·병행 최저가가 국내 공식 정가와 크게 괴리된 럭셔리·니치 항목은 공식몰·백화점 정가 기준으로 교정. 상세 근거: projects/scentchaja/.work/batch2_designer_niche/price_corrections_20261221.md 2026-12-21 감사 패치 6종(mfk-br540·aesop-hwyl·lelabo-another13·kilian-angelsshare·lelabo-bergamote22·narciso-forher) 공식 정가 반영, 가격 확인 중 2종 통일."
+   "note": "에누리 해외·병행 최저가가 국내 공식 정가와 크게 괴리된 럭셔리·니치 항목은 공식몰·백화점 정가 기준으로 교정. 상세 근거: projects/scentchaja/.work/batch2_designer_niche/price_corrections_20261221.md 2026-12-21 감사 패치 6종(mfk-br540·aesop-hwyl·lelabo-another13·kilian-angelsshare·lelabo-bergamote22·narciso-forher) 공식 정가 반영, 정가 미표기 2종 통일."
   },
   "batch4Merge": {
    "mergedAt": "2026-12-21 (KST)",
    "added": 50,
    "source": "projects/scentchaja/.work/batch4_global_niche/batch4.json",
-   "note": "글로벌 베스트셀러·인기 니치 50종 통합(254→304). id 중복 0·브랜드+이름 중복 0·필수 필드 누락 0·priceVolume 누락 0·이미지 304/304 1:1 일치 검증. 공식 정가 패치 6종(mfk-br540·aesop-hwyl·lelabo-another13·kilian-angelsshare·lelabo-bergamote22·narciso-forher) 동시 반영, 가격 미확인 2종(adp-colonia·jomalone-myrrhtonka)은 \"가격 확인 중\"으로 통일."
+   "note": "글로벌 베스트셀러·인기 니치 50종 통합(254→304). id 중복 0·브랜드+이름 중복 0·필수 필드 누락 0·priceVolume 누락 0·이미지 304/304 1:1 일치 검증. 공식 정가 패치 6종(mfk-br540·aesop-hwyl·lelabo-another13·kilian-angelsshare·lelabo-bergamote22·narciso-forher) 동시 반영, 정가 미표기 2종(adp-colonia·jomalone-myrrhtonka)은 별도 표기로 통일."
   },
   "budgetPolicy": {
    "checkedAt": "2026-12-21",
@@ -60,7 +60,7 @@
     "3": "15~30만 (150,000~299,999원)",
     "4": "30만+ (300,000원~)"
    },
-   "budget_null": "없음 — 2026-12-21 마지막 가격 확인 중 2종 공식 정가 채움으로 budget null 0종.",
+   "budget_null": "없음 — 2026-12-21 마지막 정가 미표기 2종 공식 정가 채움으로 budget null 0종.",
    "changedFromPrevious": 63,
    "note": "감사에서 지적된 budget 불일치 21종을 포함해 304종 전수 재계산. 이전 구간(5만 이하/5~10만/10~20만/20만 이상)에서 아카이브 가격대 칩과 동일한 4구간(5만 이하/5~15만/15~30만/30만+)으로 통일."
   },
@@ -71,7 +71,7 @@
     "adp-colonia": "아쿠아 디 파르마 공식 브랜드스토어 — 50ml 정가 220,000원(10% 198,000원), 100ml 정가 300,000원(10% 270,000원). 클래식 콜로니아 EDC(에센자 아님).",
     "jomalone-myrrhtonka": "조 말론 런던 공식 온라인몰 — 100ml 정가 325,000원."
    },
-   "note": "마지막 가격 확인 중 2종의 공식 정가를 채워 304종 전체 가격 완결(가격 확인 중·가격 미확인 0건). budget 구간 재확인: adp-colonia 220,000원→3, jomalone-myrrhtonka 325,000원→4."
+   "note": "마지막 정가 미표기 2종의 공식 정가를 채워 304종 전체 가격 완결(미확인 0건). budget 구간 재확인: adp-colonia 220,000원→3, jomalone-myrrhtonka 325,000원→4."
   }
  },
  "perfumes": [
