@@ -1439,6 +1439,92 @@
   .m-trend__list a{color:#1a1714; text-decoration:underline; text-underline-offset:2px;}
   .m-price .m-price__base{background:var(--accent-soft); color:var(--accent-deep); font-weight:700; display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 8px;}
   .m-price__base small{font-size:10px; font-weight:700; letter-spacing:.08em; opacity:.85;}
+
+  /* ============ v10 — 상단 헤더 통합 검색 (아카이브 308종 + 트렌드 250건) ============ */
+  .hsearch-btn{display:inline-flex; align-items:center; justify-content:center; gap:7px; flex:none; min-height:38px; margin-left:6px; padding:0 15px 0 13px; border:1px solid var(--line-soft); border-radius:999px; background:#FAF7F1; color:#3f3a32; font-size:11.5px; font-weight:600; letter-spacing:.01em; white-space:nowrap; transition:background-color .18s ease, border-color .18s ease, color .18s ease, transform .16s ease;}
+  .hsearch-btn:hover{background:#fff; border-color:var(--ink); color:#000;}
+  .hsearch-btn:active{transform:scale(.96);}
+  .hsearch-btn svg{flex:none; display:block;}
+  .hsearch-btn[aria-expanded="true"], .hsearch-btn[aria-expanded="true"]:hover{background:var(--ink); border-color:var(--ink); color:#fff;}
+  @media (max-width:900px){
+    .hsearch-btn{padding:0; width:40px; gap:0;}
+    .hsearch-btn__txt{display:none;}
+  }
+  @media (max-width:720px){
+    .hsearch-btn{width:44px; height:44px; min-height:44px; margin-left:2px;}
+  }
+
+  .hsearch-panel{position:fixed; left:0; right:0; top:var(--head); bottom:0; z-index:59; padding:0 var(--pad); pointer-events:none;}
+  body.hs-open .basket-fab{opacity:0; visibility:hidden; pointer-events:none;}
+  .hsearch-scrim{position:absolute; inset:0; pointer-events:auto; background:rgba(18,13,8,.4); -webkit-backdrop-filter:blur(3px); backdrop-filter:blur(3px);}
+  .hsearch-card{position:relative; pointer-events:auto; display:flex; flex-direction:column; width:min(580px,100%); max-height:calc(100svh - var(--head) - 16px); margin-left:auto; background:#fff; border:1px solid var(--line-soft); border-top:0; border-radius:0 0 24px 24px; box-shadow:0 34px 64px -28px rgba(40,24,12,.42); overflow:hidden; animation:hsDrop .22s cubic-bezier(.2,.8,.2,1);}
+  @keyframes hsDrop{from{opacity:0; transform:translateY(-10px);} to{opacity:1; transform:none;}}
+  .hsearch-form{flex:none; display:flex; align-items:center; gap:10px; padding:14px 12px 12px 18px; background:#fff; border-bottom:1px solid var(--line-soft); transition:box-shadow .18s ease;}
+  .hsearch-form:focus-within{box-shadow:inset 0 -2px 0 var(--accent);}
+  .hsearch-form__ico{flex:none; display:inline-flex; color:var(--accent);}
+  .hsearch-form input{flex:1 1 auto; min-width:0; height:40px; border:0; outline:0; background:transparent; font:inherit; font-size:15px; font-weight:600; color:#1a1714; letter-spacing:-.01em;}
+  .hsearch-form input:focus-visible{outline:0;}
+  .hsearch-form input::placeholder{color:#9a9184; font-weight:400; letter-spacing:0;}
+  .hsearch-form input::-webkit-search-cancel-button, .hsearch-form input::-webkit-search-decoration{-webkit-appearance:none; appearance:none;}
+  .hsearch-close{flex:none; width:44px; height:44px; margin:-6px -2px -6px 0; display:inline-flex; align-items:center; justify-content:center; border-radius:50%; color:#5c564d; font-size:16px; line-height:1; transition:background-color .16s ease, color .16s ease;}
+  .hsearch-close:hover{background:#F4EEE4; color:#000;}
+  .hsearch-body{overflow-y:auto; -webkit-overflow-scrolling:touch; overscroll-behavior:contain; padding:8px 10px 14px; scrollbar-width:thin; scrollbar-color:#d7cec2 transparent;}
+
+  .hs-sug-t{padding:8px 8px 8px; font-size:11px; font-weight:700; color:#6b6459; letter-spacing:.02em;}
+  .hs-sugs{display:flex; flex-wrap:wrap; gap:8px; padding:0 8px 4px;}
+  .hs-sug{display:inline-flex; align-items:center; justify-content:center; min-height:38px; padding:0 15px; border:1px solid var(--line-soft); border-radius:999px; background:#FAF7F1; color:#3f3a32; font-size:12.5px; font-weight:600; letter-spacing:-.01em; transition:border-color .16s ease, background-color .16s ease, color .16s ease, transform .16s ease;}
+  .hs-sug:hover{border-color:var(--ink); background:#fff; color:#000;}
+  .hs-sug:active{transform:scale(.97);}
+  .hs-tip{margin:14px 8px 2px; padding:14px 16px; border:1px solid var(--line-soft); border-radius:16px; background:#FAF7F1;}
+  .hs-tip p{font-size:12px; line-height:1.7; color:#5c564d; word-break:keep-all;}
+  .hs-tip p + p{margin-top:3px; color:#7d756a; font-size:11.5px;}
+  .hs-tip b{color:#1a1714; font-weight:700;}
+
+  .hs-sec + .hs-sec{margin-top:6px; padding-top:6px; border-top:1px solid var(--line-soft);}
+  .hs-k{display:flex; align-items:baseline; gap:6px; margin:6px 8px 4px; font-size:10px; font-weight:800; letter-spacing:.14em; color:var(--accent-deep);}
+  .hs-k b{font-size:11.5px; font-weight:800; letter-spacing:0; color:#1a1714;}
+  .hs-k em{margin-left:auto; font-style:normal; font-size:10px; font-weight:600; letter-spacing:0; color:#8a8278;}
+  .hs-list{display:flex; flex-direction:column; gap:2px;}
+  .hsr{display:flex; align-items:center; gap:12px; width:100%; min-height:62px; padding:8px 8px; border-radius:14px; transition:background-color .15s ease;}
+  .hsr:hover, .hsr:focus-visible{background:#FAF7F1;}
+  .hsr__thumb{flex:none; width:46px; height:56px; display:flex; align-items:center; justify-content:center; padding:4px; border:1px solid var(--line-soft); border-radius:12px; background:#FAF8F5; overflow:hidden;}
+  .hsr__thumb img{width:100%; height:100%; object-fit:contain;}
+  .hsr__thumb--empty{font-size:8px; line-height:1.25; font-weight:600; color:#9a9184; text-align:center;}
+  .hsr__main{display:flex; flex-direction:column; gap:2px; flex:1 1 auto; min-width:0; text-align:left;}
+  .hsr__brand{display:flex; align-items:baseline; gap:6px; min-width:0; font-size:10.5px; font-weight:700; letter-spacing:.02em; color:var(--accent-deep); line-height:1.35; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
+  .hsr__brand i{flex:none; font-style:normal; font-size:9.5px; font-weight:600; letter-spacing:.06em; color:#9a9184;}
+  .hsr__name{font-size:13.5px; font-weight:700; color:#1a1714; line-height:1.4; letter-spacing:-.01em; word-break:keep-all; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
+  .hsr__meta{font-size:11px; line-height:1.45; color:#7d756a; word-break:keep-all; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
+  .hsr__headline{display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; font-size:13px; font-weight:700; color:#1a1714; line-height:1.42; letter-spacing:-.01em; word-break:keep-all;}
+  .hsr__cat{flex:none; align-self:flex-start; display:inline-flex; align-items:center; justify-content:center; min-width:46px; min-height:22px; margin-top:1px; padding:0 8px; border-radius:999px; background:var(--ink); color:#fff; font-size:10px; font-weight:800; letter-spacing:.02em; line-height:1;}
+  .hsr__cat[data-cat="핫이슈"]{background:var(--accent); color:#fff;}
+  .hsr__cat[data-cat="신상"]{background:var(--ink); color:#fff;}
+  .hsr__cat[data-cat="셀럽"]{background:#fff; color:var(--ink); box-shadow:inset 0 0 0 1.5px var(--ink);}
+  .hsr__go{flex:none; margin-left:2px; color:#c0b6a8; font-size:13px; line-height:1;}
+  .hs-mark{background:var(--accent-soft); color:var(--accent-deep); font-weight:800; border-radius:4px; padding:0 1px;}
+  .hs-more{display:flex; align-items:center; justify-content:center; width:100%; min-height:42px; margin-top:4px; border:1px solid var(--line-soft); border-radius:999px; background:#fff; color:#3f3a32; font-size:12px; font-weight:700; transition:border-color .16s ease, color .16s ease;}
+  .hs-more:hover{border-color:var(--ink); color:#000;}
+  .hs-foot{margin:12px 8px 0; padding-top:10px; border-top:1px solid var(--line-soft); font-size:10.5px; color:#8a8278; letter-spacing:.01em; text-align:center;}
+  .hs-empty{padding:26px 12px 18px; text-align:center;}
+  .hs-empty strong{display:block; font-size:14px; font-weight:700; line-height:1.5; color:#1a1714; word-break:keep-all;}
+  .hs-empty > span{display:block; margin-top:6px; font-size:12px; line-height:1.7; color:#6b6459; word-break:keep-all;}
+  .hs-empty .hs-sugs{justify-content:center; margin-top:14px; padding:0;}
+
+  @media (max-width:720px){
+    .hsearch-panel{padding:0;}
+    .hsearch-card{width:100%; max-height:calc(100svh - var(--head)); border-left:0; border-right:0; border-radius:0 0 22px 22px;}
+    .hsearch-form{padding:12px 8px 10px 16px; gap:8px;}
+    .hsearch-form input{height:44px; font-size:16px;}
+    .hsearch-body{padding:8px 8px 14px;}
+    .hs-sug{min-height:44px;}
+    .hsr{min-height:66px; gap:10px; padding:8px 6px;}
+    .hs-more{min-height:46px;}
+  }
+  @media (max-width:380px){
+    .head-inner{padding:0 8px;}
+    .brand{letter-spacing:0;}
+    .nav__btn{padding:0 4px;}
+  }
 </style>
 </head>
 <body>
@@ -1451,9 +1537,26 @@
       <button type="button" class="nav__btn" data-view="trend">트렌드</button>
       <button type="button" class="nav__btn" data-view="gift">선물 모드</button>
       <button type="button" class="nav__btn" data-view="home">홈</button>
+      <button type="button" class="hsearch-btn" id="hsearchBtn" aria-label="향수·트렌드 검색" aria-expanded="false" aria-controls="hsearchPanel">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="M15.6 15.6 21 21"></path></svg>
+        <span class="hsearch-btn__txt">향수·트렌드 검색</span>
+      </button>
     </nav>
   </div>
 </header>
+
+<!-- ============ 헤더 통합 검색 드롭다운 (아카이브 308 + 트렌드 250) ============ -->
+<div class="hsearch-panel" id="hsearchPanel" hidden>
+  <div class="hsearch-scrim" id="hsearchScrim"></div>
+  <div class="hsearch-card" role="dialog" aria-label="향수·트렌드 통합 검색">
+    <form class="hsearch-form" id="hsearchForm" role="search" autocomplete="off">
+      <span class="hsearch-form__ico" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="M15.6 15.6 21 21"></path></svg></span>
+      <input type="search" id="hsearchInput" placeholder="향수명 · 브랜드 · 셀럽 · 향조 검색" aria-label="향수·트렌드 통합 검색" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" />
+      <button type="button" class="hsearch-close" id="hsearchClose" aria-label="검색 닫기">✕</button>
+    </form>
+    <div class="hsearch-body" id="hsearchBody"></div>
+  </div>
+</div>
 
 <!-- ============================================================
      FINDER VIEW — 첫 화면은 오직 「나의 향수 찾기」만
@@ -2146,10 +2249,12 @@
   /* 탭·버튼으로 화면을 옮길 때: UI 전환 + 히스토리 항목 추가 */
   function setView(name, opts){
     opts = opts || {};
+    var wasSearch = hsearchOpen;
+    hideHsearchUI();
     if (name === 'gift') { gift.mode = 'start'; gift.hasLink = false; gans.step = 0; }
     applyViewUI(name, opts);
     if (name === 'gift') renderGiftStart();
-    pushNav({
+    var navOver = {
       view: name,
       finder: name === 'finder' ? finderMode : undefined,
       scroll: opts.scroll || null,
@@ -2158,7 +2263,9 @@
       giftMode: name === 'gift' ? 'start' : undefined,
       giftHasLink: name === 'gift' ? false : undefined,
       giftStep: name === 'gift' ? 0 : undefined
-    });
+    };
+    /* 검색창을 열어둔 채 탭을 누르면 검색 항목을 탭 항목으로 바꾼다(뒤로가기 = 검색 전 화면) */
+    if (wasSearch) replaceNav(navOver); else pushNav(navOver);
   }
 
   function showIntro(){
@@ -2230,13 +2337,14 @@
   }
 
   function applyOverlayNav(no){
+    if (no.type === 'search') { hideModalUI(); showHsearchUI(false); return; }
     if (no.type === 'detail') {
       trendContextId = no.trendId || '';
       openDetail(no.id, no.source, true);
       return;
     }
     if (no.type === 'legal') { openLegal(no.key, true); return; }
-    if (no.type === 'trendSource') { openTrendSource(no.id, true); return; }
+    if (no.type === 'trendSource') { openTrendSource(no.id, true, no.source === 'search'); return; }
   }
 
   function applyNav(ns){
@@ -2259,9 +2367,11 @@
     if (!no) {
       hideModalUI();
       hideRestUI();
+      hideHsearchUI();
       if (po && po.type !== 'rest') restoreModalSourceScroll(po);
     } else if (no.type === 'rest') {
       hideModalUI();
+      hideHsearchUI();
       if (restTimerEl && restTimerEl.hidden) startRestUI();
     } else {
       hideRestUI();
@@ -3004,7 +3114,7 @@
   var lastFocus = null;
 
   function syncBodyOverflow(){
-    var any = (!modal.hidden) || (restTimerEl && !restTimerEl.hidden);
+    var any = (!modal.hidden) || (restTimerEl && !restTimerEl.hidden) || hsearchOpen;
     document.body.style.overflow = any ? 'hidden' : '';
   }
   function showModalUI(){
@@ -3038,7 +3148,10 @@
   }
   modalClose.addEventListener('click', closeModal);
   modal.addEventListener('click', function(e){ if (e.target === modal) closeModal(); });
-  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && !modal.hidden) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && !modal.hidden) { closeModal(); return; }
+    if (e.key === 'Escape' && hsearchOpen) closeHsearch();
+  });
   modalBack.addEventListener('click', function(){ closeModal(); });
 
   var SITE_KO = {'Fragrantica':'프래그런티카', 'Parfumo':'파르푸모'};
@@ -3131,7 +3244,7 @@
     var html = '';
 
     /* 0) 트렌드에서 들어온 경우 — 카드 맥락과 출처 */
-    if (modalSource === 'trend' && currentTrend && currentTrend.perfumeId === p.id) {
+    if ((modalSource === 'trend' || modalSource === 'search') && currentTrend && currentTrend.perfumeId === p.id) {
       var cev = (currentTrend.evidence || []).slice(0, 4).map(function(x){
         return '<li><a href="' + esc(x.url) + '" target="_blank" rel="noopener noreferrer">' + esc(x.label) + '</a>' + (x.date ? ' · ' + esc(x.date) : '') + '</li>';
       }).join('');
@@ -3286,15 +3399,17 @@
     if (!p) return;
     modalSource = source || (currentView === 'home' ? 'archive' : (currentView === 'gift' ? 'gift' : (currentView === 'trend' ? 'trend' : 'result')));
     currentTrend = null;
-    if (modalSource === 'trend') {
+    if (modalSource === 'trend' || modalSource === 'search') {
       currentTrend = trendContextId ? findTrend(trendContextId) : null;
-      if (!currentTrend || currentTrend.perfumeId !== p.id) currentTrend = findTrendByPerfume(p.id);
+      if (modalSource === 'trend' && (!currentTrend || currentTrend.perfumeId !== p.id)) currentTrend = findTrendByPerfume(p.id);
+      if (currentTrend && currentTrend.perfumeId !== p.id) currentTrend = null;
     }
     modalBack.textContent = modalSource === 'archive' ? '아카이브로 돌아가기'
       : (modalSource === 'gift' ? '선물 결과로 돌아가기'
       : (modalSource === 'trend' ? '트렌드로 돌아가기'
+      : (modalSource === 'search' ? '검색 결과로 돌아가기'
       : (modalSource === 'journal' ? '읽을거리로 돌아가기'
-      : (modalSource === 'trendSource' ? '트렌드로 돌아가기' : '추천 결과로 돌아가기'))));
+      : (modalSource === 'trendSource' ? '트렌드로 돌아가기' : '추천 결과로 돌아가기')))));
     modalBody.innerHTML = detailHtml(p);
     showModalUI();
     if (!fromNav) pushNav({ overlay: { type:'detail', id:p.id, source: modalSource, trendId: trendContextId || '' } });
@@ -3324,8 +3439,9 @@
     var mPlanStart = e.target.closest('[data-plan-start]');
     if (mPlanStart) {
       addToPlan(mPlanStart.getAttribute('data-plan-start'), true);
-      planSource = (modalSource === 'archive') ? 'archive' : (modalSource === 'gift' ? 'gift' : ((modalSource === 'trend' || modalSource === 'trendSource') ? 'trend' : 'result'));
+      planSource = (modalSource === 'archive') ? 'archive' : (modalSource === 'gift' ? 'gift' : ((modalSource === 'trend' || modalSource === 'trendSource') ? 'trend' : (modalSource === 'search' ? 'search' : 'result')));
       hideModalUI();
+      hideHsearchUI();
       showPlan();
       return;
     }
@@ -3340,6 +3456,7 @@
       });
       state.lastNote = '‘' + (p.nameKo || (p.brand + ' ' + p.name)) + '’의 기피 특성' + (added.length ? ' ‘' + TRAIT_LABEL[added[0]] + '’' : '') + '을 오답 노트에 적어뒀어요.';
       hideModalUI();
+      hideHsearchUI();
       replaceNav({ overlay:null });
       if (resultSection.hidden) {
         showToast('오답 노트에 적어뒀어요. 향수 찾기를 마치면 반영돼요.');
@@ -3885,8 +4002,9 @@
     var backLabel = planSource === 'archive' ? (PERFUMES.length + '종 아카이브로')
       : (planSource === 'gift' ? '선물 결과로'
       : (planSource === 'trend' ? '트렌드로'
+      : (planSource === 'search' ? '검색한 향으로'
       : (planSource === 'quiz' ? '질문으로'
-      : (planSource === 'url' || planSource === 'intro' ? '처음으로' : (lastResult ? '추천 결과로' : '처음으로')))));
+      : (planSource === 'url' || planSource === 'intro' ? '처음으로' : (lastResult ? '추천 결과로' : '처음으로'))))));
     var html = '<div class="plan-banner">'
       + '<span class="plan-banner__stamp">올리브영 · 백화점 향수 코너에서</span>'
       + '<h2 class="plan-banner__title">이 순서대로<br />맡아보세요.</h2>'
@@ -3982,6 +4100,7 @@
     else src = lastResult ? 'result' : 'intro';
     planSource = src;
     if (!modal.hidden) hideModalUI();
+    hideHsearchUI();
     showPlan();
   }
 
@@ -4018,6 +4137,7 @@
     planSource = 'result';
     if (!plan.ids.length) { showToast('먼저 추천 결과에서 향을 담아 주세요.'); return; }
     if (!modal.hidden) hideModalUI();
+    hideHsearchUI();
     showPlan();
   }
 
@@ -4757,13 +4877,13 @@
     if (inp) inp.value = '';
     renderTrend();
   }
-  function openTrendSource(tid, fromNav){
+  function openTrendSource(tid, fromNav, fromSearch){
     var t = findTrend(tid);
     if (!t) return;
     var p = t.perfumeId ? byId(t.perfumeId) : null;
-    modalSource = 'trendSource';
+    modalSource = fromSearch ? 'search' : 'trendSource';
     currentTrend = null;
-    modalBack.textContent = '트렌드로 돌아가기';
+    modalBack.textContent = fromSearch ? '검색 결과로 돌아가기' : '트렌드로 돌아가기';
     var ev = (t.evidence || []).map(function(x){
       return '<li><a href="' + esc(x.url) + '" target="_blank" rel="noopener noreferrer">' + esc(x.label) + '</a>' + (x.date ? ' · ' + esc(x.date) : '') + '</li>';
     }).join('');
@@ -4784,7 +4904,7 @@
       + '</div></article>';
     modalBody.innerHTML = html;
     showModalUI();
-    if (!fromNav) pushNav({ overlay: { type:'trendSource', id:t.id, source:'trend' } });
+    if (!fromNav) pushNav({ overlay: { type:'trendSource', id:t.id, source: fromSearch ? 'search' : 'trend' } });
   }
 
   /* ---------------- 아카이브 ---------------- */
@@ -4915,6 +5035,267 @@
     });
   }
 
+  /* ---------------- 헤더 통합 검색 (아카이브 308종 + 트렌드 250건) ---------------- */
+  var hsearchBtn = $('hsearchBtn'), hsearchPanel = $('hsearchPanel'), hsearchForm = $('hsearchForm'),
+      hsearchInput = $('hsearchInput'), hsearchClose = $('hsearchClose'), hsearchBody = $('hsearchBody'),
+      hsearchScrim = $('hsearchScrim');
+  var hsearchOpen = false;
+  var HSEARCH_PAGE = 6, HSEARCH_TPAGE = 4;
+  var hsearchState = { perfumeLimit: HSEARCH_PAGE, trendLimit: HSEARCH_TPAGE };
+  var HSEARCH_SUG = ['에스파 카리나', '바이레도', '블랑쉬', '우디', '르라보', '조말론', '플로럴', '머스크'];
+
+  function hsFold(s){ return trendFold(String(s == null ? '' : s)).toLowerCase(); }
+  function hsTokens(q){
+    var raw = String(q || '').trim().split(/\s+/);
+    var out = [];
+    for (var i=0;i<raw.length;i++){
+      var low = hsFold(raw[i]);
+      if (!low) continue;
+      out.push({ low: low, norm: searchNorm(low) });
+    }
+    return out;
+  }
+  function hsTokenHit(hayLow, hayNorm, tok){
+    if (tok.low && hayLow.indexOf(tok.low) >= 0) return true;
+    if (tok.norm && hayNorm.indexOf(tok.norm) >= 0) return true;
+    return false;
+  }
+  function hsPerfumeHay(p){
+    var np = p.notesPyramid || {};
+    return [p.brand, p.brandKo || '', p.name, p.nameKo || '', p.alias || '', p.family || '',
+      np.top || '', np.mid || '', np.base || '', p.notes || '', p.concentration || ''].join(' ');
+  }
+  function hsPerfumeScore(p, qLow, tokens, qNorm){
+    var hay = hsFold(hsPerfumeHay(p));
+    var hayN = searchNorm(hay);
+    for (var i=0;i<tokens.length;i++){ if (!hsTokenHit(hay, hayN, tokens[i])) return 0; }
+    var s = 8;
+    var bKo = searchNorm(hsFold(p.brandKo || '')), bEn = searchNorm(hsFold(p.brand || ''));
+    var nKo = searchNorm(hsFold(p.nameKo || '')), nEn = searchNorm(hsFold(p.name || '')), al = searchNorm(hsFold(p.alias || ''));
+    if (qNorm){
+      if (bKo === qNorm || bEn === qNorm) s += 100;
+      else if (nKo === qNorm || nEn === qNorm || al === qNorm) s += 90;
+      else if (bKo.indexOf(qNorm) === 0 || bEn.indexOf(qNorm) === 0) s += 72;
+      else if (nKo.indexOf(qNorm) === 0 || nEn.indexOf(qNorm) === 0) s += 62;
+      else if (al.indexOf(qNorm) === 0) s += 58;
+      else if (nKo.indexOf(qNorm) >= 0 || nEn.indexOf(qNorm) >= 0) s += 46;
+      else if (bKo.indexOf(qNorm) >= 0 || bEn.indexOf(qNorm) >= 0) s += 42;
+    }
+    if (qLow && hay.indexOf(qLow) >= 0) s += 18;
+    if (qLow && hsFold(p.family || '').indexOf(qLow) === 0) s += 30;
+    s += (p.overallScore || 0) * 0.8;
+    return s;
+  }
+  function hsTrendScore(t, qLow, tokens, qNorm){
+    var hay = hsFold(trendHay(t));
+    var hayN = searchNorm(hay);
+    for (var i=0;i<tokens.length;i++){ if (!hsTokenHit(hay, hayN, tokens[i])) return 0; }
+    var head = hsFold(t.headline || ''), line = hsFold(t.line || '');
+    var s = 5;
+    if (qLow && head.indexOf(qLow) >= 0) s += 60;
+    else if (qLow && line.indexOf(qLow) >= 0) s += 40;
+    for (var j=0;j<tokens.length;j++){
+      if (tokens[j].low && head.indexOf(tokens[j].low) >= 0) s += 14;
+      else if (tokens[j].low && line.indexOf(tokens[j].low) >= 0) s += 8;
+    }
+    s += (t.popularity || 0) * 0.25;
+    return s;
+  }
+  function hsHighlight(text, tokens){
+    text = String(text == null ? '' : text);
+    if (!tokens || !tokens.length) return esc(text);
+    var low = text.toLowerCase();
+    var ranges = [];
+    for (var i=0;i<tokens.length;i++){
+      var tl = tokens[i];
+      if (!tl) continue;
+      var from = 0, idx;
+      while ((idx = low.indexOf(tl, from)) >= 0 && ranges.length < 40){
+        ranges.push([idx, idx + tl.length]);
+        from = idx + tl.length;
+      }
+    }
+    if (!ranges.length) return esc(text);
+    ranges.sort(function(a, b){ return a[0] - b[0] || b[1] - a[1]; });
+    var merged = [];
+    for (var j=0;j<ranges.length;j++){
+      var last = merged[merged.length - 1];
+      if (last && ranges[j][0] <= last[1]) { if (ranges[j][1] > last[1]) last[1] = ranges[j][1]; }
+      else merged.push([ranges[j][0], ranges[j][1]]);
+    }
+    var out = '', pos = 0;
+    for (var k=0;k<merged.length;k++){
+      out += esc(text.slice(pos, merged[k][0])) + '<mark class="hs-mark">' + esc(text.slice(merged[k][0], merged[k][1])) + '</mark>';
+      pos = merged[k][1];
+    }
+    return out + esc(text.slice(pos));
+  }
+  function hsSugsHtml(){
+    var h = '';
+    for (var i=0;i<HSEARCH_SUG.length;i++){
+      h += '<button type="button" class="hs-sug" data-hs-sug="' + esc(HSEARCH_SUG[i]) + '">' + esc(HSEARCH_SUG[i]) + '</button>';
+    }
+    return h;
+  }
+  function hsSuggestHtml(){
+    return '<div class="hs-sugbox"><p class="hs-sug-t">이렇게 찾아보세요</p><div class="hs-sugs" role="group" aria-label="추천 검색어">' + hsSugsHtml() + '</div></div>'
+      + '<div class="hs-tip"><p>향수 <b>' + PERFUMES.length + '종</b>과 트렌드 <b>' + TRENDS.length + '건</b>을 한 번에 찾아요.</p>'
+      + '<p>브랜드 · 향수명 · 셀럽 · 향조 어느 것으로 검색해도 돼요.</p></div>';
+  }
+  function hsPerfumeRow(p, rawTokens){
+    var ko = koNameOnly(p) || p.nameKo || p.name || '';
+    var brandKo = p.brandKo || p.brand || '';
+    var thumb = p.image
+      ? '<span class="hsr__thumb"><img src="' + esc(p.image) + ASSET_V + '" alt="" loading="lazy" /></span>'
+      : '<span class="hsr__thumb hsr__thumb--empty">사진<br>준비 중</span>';
+    return '<button type="button" class="hsr" data-hs-perfume="' + esc(p.id) + '" aria-label="' + esc(brandKo + ' ' + ko + ' 자세히 보기') + '">'
+      + thumb
+      + '<span class="hsr__main">'
+      + '<span class="hsr__brand">' + hsHighlight(brandKo, rawTokens) + (p.brandKo && p.brand ? '<i>' + esc(p.brand) + '</i>' : '') + '</span>'
+      + '<span class="hsr__name">' + hsHighlight(ko, rawTokens) + '</span>'
+      + '<span class="hsr__meta">' + esc(priceShort(p) || '가격 확인 중') + '</span>'
+      + '</span><span class="hsr__go" aria-hidden="true">→</span></button>';
+  }
+  function hsTrendRow(t, rawTokens){
+    var p = t.perfumeId ? byId(t.perfumeId) : null;
+    var pn = p ? (p.brandKo || p.brand) + ' · ' + koNameOnly(p) : '';
+    var meta = pn ? pn + (t.sourceName ? '  ·  ' + t.sourceName : '') : (t.sourceName || t.sourceLabel || '');
+    return '<button type="button" class="hsr hsr--trend" data-hs-trend="' + esc(t.id) + '">'
+      + '<span class="hsr__cat" data-cat="' + esc(t.category) + '">' + esc(t.category) + '</span>'
+      + '<span class="hsr__main">'
+      + '<span class="hsr__headline">' + hsHighlight(t.headline || '', rawTokens) + '</span>'
+      + '<span class="hsr__meta">' + esc(meta) + '</span>'
+      + '</span><span class="hsr__go" aria-hidden="true">→</span></button>';
+  }
+  function renderHsearch(resetLimits){
+    if (!hsearchBody) return;
+    if (resetLimits) { hsearchState.perfumeLimit = HSEARCH_PAGE; hsearchState.trendLimit = HSEARCH_TPAGE; }
+    var qIn = hsearchInput ? hsearchInput.value : '';
+    var qClean = String(qIn || '').replace(/\s+/g, ' ').trim();
+    if (!READY) {
+      hsearchBody.innerHTML = '<div class="hs-empty"><strong>향수 정보를 불러오는 중이에요.</strong><span>잠시 후 다시 입력해 주세요.</span></div>';
+      return;
+    }
+    if (!qClean) { hsearchBody.innerHTML = hsSuggestHtml(); return; }
+    var qLow = hsFold(qClean), tokens = hsTokens(qClean), qNorm = searchNorm(qLow);
+    var rawTokens = qClean.toLowerCase().split(' ');
+    var plist = [], tlist = [], i;
+    for (i=0;i<PERFUMES.length;i++){
+      var sc = hsPerfumeScore(PERFUMES[i], qLow, tokens, qNorm);
+      if (sc > 0) plist.push({ p: PERFUMES[i], s: sc });
+    }
+    plist.sort(function(a, b){ return (b.s - a.s) || ((b.p.overallScore || 0) - (a.p.overallScore || 0)) || String(a.p.nameKo || '').localeCompare(String(b.p.nameKo || ''), 'ko'); });
+    for (i=0;i<TRENDS.length;i++){
+      var tsc = hsTrendScore(TRENDS[i], qLow, tokens, qNorm);
+      if (tsc > 0) tlist.push({ t: TRENDS[i], s: tsc });
+    }
+    tlist.sort(function(a, b){ return (b.s - a.s) || ((b.t.popularity || 0) - (a.t.popularity || 0)); });
+    var html = '';
+    if (!plist.length && !tlist.length){
+      hsearchBody.innerHTML = '<div class="hs-empty"><strong>‘' + esc(qClean) + '’에 맞는 향수·트렌드가 없어요.</strong>'
+        + '<span>브랜드·향수명·셀럽 이름을 줄이거나, 향조(우디·플로럴·머스크)로 다시 찾아보세요.</span>'
+        + '<div class="hs-sugs" role="group" aria-label="추천 검색어">' + hsSugsHtml() + '</div></div>';
+      return;
+    }
+    if (plist.length){
+      var pShown = plist.slice(0, hsearchState.perfumeLimit);
+      html += '<section class="hs-sec" aria-label="향수 검색 결과"><p class="hs-k"><span>향수 아카이브</span><b>' + plist.length + '</b>' + (plist.length > pShown.length ? '<em>상위 ' + pShown.length + '개</em>' : '') + '</p><div class="hs-list">';
+      for (i=0;i<pShown.length;i++) html += hsPerfumeRow(pShown[i].p, rawTokens);
+      html += '</div>';
+      if (plist.length > pShown.length) html += '<button type="button" class="hs-more" data-hs-more="perfume">향수 더 보기 +' + Math.min(HSEARCH_PAGE, plist.length - pShown.length) + '</button>';
+      html += '</section>';
+    }
+    if (tlist.length){
+      var tShown = tlist.slice(0, hsearchState.trendLimit);
+      html += '<section class="hs-sec" aria-label="트렌드 검색 결과"><p class="hs-k"><span>트렌드</span><b>' + tlist.length + '</b>' + (tlist.length > tShown.length ? '<em>상위 ' + tShown.length + '개</em>' : '') + '</p><div class="hs-list">';
+      for (i=0;i<tShown.length;i++) html += hsTrendRow(tShown[i].t, rawTokens);
+      html += '</div>';
+      if (tlist.length > tShown.length) html += '<button type="button" class="hs-more" data-hs-more="trend">트렌드 더 보기 +' + Math.min(HSEARCH_TPAGE, tlist.length - tShown.length) + '</button>';
+      html += '</section>';
+    }
+    html += '<p class="hs-foot">아카이브 ' + PERFUMES.length + '종 · 트렌드 ' + TRENDS.length + '건에서 찾았어요</p>';
+    hsearchBody.innerHTML = html;
+  }
+
+  function showHsearchUI(focus){
+    if (!hsearchPanel) return;
+    hsearchOpen = true;
+    document.body.classList.add('hs-open');
+    hsearchPanel.hidden = false;
+    if (hsearchBtn) hsearchBtn.setAttribute('aria-expanded', 'true');
+    syncBodyOverflow();
+    if (focus) setTimeout(function(){
+      if (hsearchOpen && hsearchInput) { try { hsearchInput.focus({preventScroll:true}); } catch(e){ hsearchInput.focus(); } }
+    }, 50);
+  }
+  function hideHsearchUI(){
+    if (!hsearchPanel) return;
+    document.body.classList.remove('hs-open');
+    var hadFocus = !hsearchPanel.hidden && hsearchPanel.contains(document.activeElement);
+    if (!hsearchPanel.hidden) hsearchPanel.hidden = true;
+    if (!hsearchOpen) { if (hadFocus && hsearchBtn) { try { hsearchBtn.focus({preventScroll:true}); } catch(e){} } return; }
+    hsearchOpen = false;
+    if (hsearchBtn) hsearchBtn.setAttribute('aria-expanded', 'false');
+    syncBodyOverflow();
+    if (hadFocus && hsearchBtn) { try { hsearchBtn.focus({preventScroll:true}); } catch(e){} }
+  }
+  function openHsearch(){
+    if (hsearchOpen) return;
+    if (hsearchInput) hsearchInput.value = '';
+    renderHsearch(true);
+    showHsearchUI(true);
+    pushNav({ overlay: { type:'search' } });
+  }
+  function closeHsearch(){
+    var cs = history.state;
+    if (cs && cs.sc === NAV_VER && cs.overlay && cs.overlay.type === 'search' && stackDepth() > 0) { history.back(); return; }
+    hideHsearchUI();
+  }
+
+  if (hsearchBtn) hsearchBtn.addEventListener('click', function(){ if (hsearchOpen) closeHsearch(); else openHsearch(); });
+  if (hsearchClose) hsearchClose.addEventListener('click', closeHsearch);
+  if (hsearchScrim) hsearchScrim.addEventListener('click', closeHsearch);
+  if (hsearchInput) hsearchInput.addEventListener('input', function(){ renderHsearch(true); });
+  if (hsearchInput) hsearchInput.addEventListener('focus', function(){ if (hsearchBody && !hsearchBody.children.length) renderHsearch(true); });
+  if (hsearchForm) hsearchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var first = hsearchBody ? hsearchBody.querySelector('.hsr') : null;
+    if (first) first.click();
+  });
+  if (hsearchBody) hsearchBody.addEventListener('click', function(e){
+    var sug = e.target.closest('[data-hs-sug]');
+    if (sug) {
+      hsearchInput.value = sug.getAttribute('data-hs-sug');
+      renderHsearch(true);
+      try { hsearchInput.focus({preventScroll:true}); } catch(err){}
+      return;
+    }
+    var more = e.target.closest('[data-hs-more]');
+    if (more) {
+      if (more.getAttribute('data-hs-more') === 'perfume') hsearchState.perfumeLimit += HSEARCH_PAGE;
+      else hsearchState.trendLimit += HSEARCH_TPAGE;
+      renderHsearch(false);
+      return;
+    }
+    var pr = e.target.closest('[data-hs-perfume]');
+    if (pr) {
+      try { hsearchInput.blur(); } catch(err){}
+      trendContextId = '';
+      openDetail(pr.getAttribute('data-hs-perfume'), 'search');
+      return;
+    }
+    var tr = e.target.closest('[data-hs-trend]');
+    if (tr) {
+      var t = findTrend(tr.getAttribute('data-hs-trend'));
+      if (!t) return;
+      try { hsearchInput.blur(); } catch(err){}
+      var tp = t.perfumeId ? byId(t.perfumeId) : null;
+      if (tp) { trendContextId = t.id; openDetail(tp.id, 'search'); }
+      else { openTrendSource(t.id, false, true); }
+      return;
+    }
+  });
+
   /* ---------------- 토스트 ---------------- */
   var toastTimer = null;
   function showToast(msg){
@@ -4945,6 +5326,7 @@
     var tgo = e.target.closest('[data-trend-go-finder]');
     if (tgo) {
       hideModalUI();
+      hideHsearchUI();
       applyViewUI('finder');
       showIntro();
       pushNav({ view:'finder', finder:'intro', overlay:null, scroll:null });
@@ -4955,7 +5337,7 @@
       var tdid = tdet.getAttribute('data-trend-id') || '';
       if (tdid) trendContextId = tdid;
       var tpid = tdet.getAttribute('data-trend-detail');
-      if (tpid) openDetail(tpid, 'trend');
+      if (tpid) openDetail(tpid, modalSource === 'search' ? 'search' : 'trend');
       return;
     }
     var jdet = e.target.closest('[data-journal-detail]');
