@@ -1756,6 +1756,9 @@
   var trendState = { cat:'전체', sort:'pop', q:'', limit:36 };
   var trendContextId = '';
   var currentTrend = null;
+  var NAV_VER = 1;
+  var lastNav = null;
+  var finderMode = 'intro';   /* finder 화면 내부 상태: intro | quiz | result | plan */
 
   var W_IX = {light:0, balanced:1, heavy:2};
   var MOOD_KO = {clean:'깨끗한', warm:'따뜻한', calm:'차분한', fresh:'산뜻한', intense:'강렬한', romantic:'로맨틱한'};
@@ -1984,8 +1987,138 @@
     }
   }
 
+  /* ---------------- 히스토리 내비게이션 ----------------
+     탭 · 질문 단계 · 결과 · 시향 플랜 · 선물 모드 · 상세/출처/약관 모달 · 휴식 타이머까지
+     모든 화면 전환을 History API 항목으로 남긴다. 그래서 iOS Safari를 포함한 모바일의
+     뒤로가기 버튼·스와이프가 항상 직전 화면으로 돌아간다.
+     - pushNav(): 새 항목을 쌓는다(같은 화면이면 항목을 늘리지 않고 상태만 갱신)
+     - replaceNav(): 현재 항목의 상태·주소만 갱신한다(뒤로가기 항목은 그대로)
+     - popstate/hashchange → applyNav(): 항목의 상태로 화면을 되돌린다
+  ---------------------------------------------------- */
+  function viewHash(name){
+    return name === 'home' ? '#home' : (name === 'gift' ? '#gift' : (name === 'trend' ? '#trend' : '#finder'));
+  }
+  function captureQuiz(){
+    return {
+      step: state.step, moods: state.moods.slice(), weight: state.weight, occ: state.occ.slice(),
+      style: state.style, lasting: state.lasting, budget: state.budget, season: state.season,
+      traits: state.traits.slice(), age: state.age, job: state.job
+    };
+  }
+  function restoreQuiz(q){
+    if (!q) return;
+    state.step = q.step || 0;
+    state.moods = (q.moods || []).slice();
+    state.weight = q.weight || null;
+    state.occ = (q.occ || []).slice();
+    state.style = q.style || null;
+    state.lasting = q.lasting || null;
+    state.budget = (q.budget == null) ? null : q.budget;
+    state.season = q.season || null;
+    state.traits = (q.traits || []).slice();
+    state.age = q.age || null;
+    state.job = q.job || null;
+  }
+  function quizComplete(){
+    return !!(state.weight && state.moods.length && state.occ.length && state.style && state.lasting);
+  }
+  function stackDepth(){
+    var c = history.state;
+    return (c && c.sc === NAV_VER && typeof c.depth === 'number') ? c.depth : 0;
+  }
+  function navBase(){
+    var b = (lastNav && lastNav.sc === NAV_VER) ? lastNav : ((history.state && history.state.sc === NAV_VER) ? history.state : null);
+    if (b) {
+      return { view:b.view, finder:b.finder, step:b.step, planSource:b.planSource, quiz:b.quiz, giftMode:b.giftMode,
+        giftHasLink:b.giftHasLink, giftStep:b.giftStep, search:b.search, scroll:b.scroll };
+    }
+    return { view:currentView, finder:finderMode, step:state.step, planSource:planSource, quiz:captureQuiz(),
+      giftMode:gift.mode, giftHasLink:!!gift.hasLink, giftStep:gans.step, search:location.search, scroll:null };
+  }
+  function buildNav(over){
+    over = over || {};
+    var b = navBase();
+    var n = {
+      sc: NAV_VER,
+      view: over.view !== undefined ? over.view : b.view,
+      finder: over.finder !== undefined ? over.finder : b.finder,
+      step: over.step !== undefined ? over.step : b.step,
+      planSource: over.planSource !== undefined ? over.planSource : b.planSource,
+      quiz: over.quiz !== undefined ? over.quiz : captureQuiz(),
+      giftMode: over.giftMode !== undefined ? over.giftMode : b.giftMode,
+      giftHasLink: over.giftHasLink !== undefined ? over.giftHasLink : b.giftHasLink,
+      giftStep: over.giftStep !== undefined ? over.giftStep : b.giftStep,
+      search: over.search !== undefined ? over.search : (b.search || ''),
+      scroll: over.scroll !== undefined ? over.scroll : b.scroll,
+      overlay: over.overlay !== undefined ? over.overlay : null
+    };
+    if (n.view !== 'gift') n.search = '';
+    return n;
+  }
+  function navOverlayKey(o){
+    if (!o) return '';
+    return o.type + ':' + (o.id || o.key || '') + ':' + (o.source || '') + (o.type === 'detail' ? ':' + (o.trendId || '') : '');
+  }
+  function navSignature(n){
+    if (!n) return '';
+    return [
+      n.view,
+      n.view === 'finder' ? n.finder : '',
+      (n.view === 'finder' && n.finder === 'quiz') ? n.step : '',
+      (n.view === 'finder' && n.finder === 'plan') ? (n.planSource || '') : '',
+      n.view === 'gift' ? n.giftMode : '',
+      (n.view === 'gift' && n.giftMode === 'ask') ? n.giftStep : '',
+      (n.view === 'gift' && n.giftMode === 'start' && n.giftHasLink) ? 'link' : '',
+      n.scroll || '',
+      navOverlayKey(n.overlay)
+    ].join('|');
+  }
+  function baseSignature(n){
+    if (!n) return '';
+    var c = {};
+    for (var k in n) c[k] = n[k];
+    c.overlay = null;
+    return navSignature(c);
+  }
+  function navUrl(n){
+    var base = location.pathname;
+    if (n.view === 'finder') {
+      if (n.finder === 'plan' && plan.ids.length) return base + '?plan=' + plan.ids.join(',') + '#finder';
+      return base + '#finder';
+    }
+    if (n.view === 'gift') return base + (n.search || '') + '#gift';
+    if (n.view === 'trend') return base + '#trend';
+    return base + '#home';
+  }
+  function pushNav(over){
+    var cur = (history.state && history.state.sc === NAV_VER) ? history.state : null;
+    var n = buildNav(over);
+    try {
+      if (cur && navSignature(cur) === navSignature(n)) {
+        n.depth = typeof cur.depth === 'number' ? cur.depth : 0;
+        history.replaceState(n, '', navUrl(n));
+      } else {
+        n.depth = cur ? ((typeof cur.depth === 'number' ? cur.depth : 0) + 1) : 0;
+        history.pushState(n, '', navUrl(n));
+      }
+    } catch(e){}
+    lastNav = n;
+    return n;
+  }
+  function replaceNav(over, opts){
+    var cur = (history.state && history.state.sc === NAV_VER) ? history.state : null;
+    var n = buildNav(over);
+    n.depth = (opts && typeof opts.depth === 'number') ? opts.depth : (cur ? (typeof cur.depth === 'number' ? cur.depth : 0) : 0);
+    try { history.replaceState(n, '', navUrl(n)); } catch(e){}
+    lastNav = n;
+    return n;
+  }
+  function syncInitialNav(over){
+    return replaceNav(over || {}, { depth: 0 });
+  }
+
   /* ---------------- 뷰 전환 ---------------- */
-  function setView(name, opts){
+  function applyViewUI(name, opts){
     currentView = name;
     planSection.hidden = true;
     giftView.hidden = name !== 'gift';
@@ -2000,26 +2133,137 @@
     document.title = name === 'home'
       ? 'SCENTCHAJA · 센차자 — ' + (PERFUMES.length ? PERFUMES.length + ' SCENTS 아카이브' : 'SCENTS 아카이브')
       : (name === 'gift' ? 'SCENTCHAJA · 센차자 — 선물 모드' : (name === 'trend' ? 'SCENTCHAJA · 센차자 — 트렌드' : 'SCENTCHAJA · 센차자 — 나의 향수 찾기'));
-    var vh = name === 'home' ? '#home' : (name === 'gift' ? '#gift' : (name === 'trend' ? '#trend' : '#finder'));
-    try { history.replaceState(null, '', location.pathname + vh); } catch(e){}
-    if (name === 'gift') { gift.mode = 'start'; gift.hasLink = false; renderGiftStart(); }
     if (name === 'trend') renderTrend();
     updateBasketFab();
     topScroll(false);
     if (opts && opts.scroll) setTimeout(function(){ scrollToId(opts.scroll); }, 60);
   }
 
+  /* 탭·버튼으로 화면을 옮길 때: UI 전환 + 히스토리 항목 추가 */
+  function setView(name, opts){
+    opts = opts || {};
+    if (name === 'gift') { gift.mode = 'start'; gift.hasLink = false; gans.step = 0; }
+    applyViewUI(name, opts);
+    if (name === 'gift') renderGiftStart();
+    pushNav({
+      view: name,
+      finder: name === 'finder' ? finderMode : undefined,
+      scroll: opts.scroll || null,
+      overlay: null,
+      search: name === 'gift' ? '' : undefined,
+      giftMode: name === 'gift' ? 'start' : undefined,
+      giftHasLink: name === 'gift' ? false : undefined,
+      giftStep: name === 'gift' ? 0 : undefined
+    });
+  }
+
   function showIntro(){
+    planSection.hidden = true;
+    finderMode = 'intro';
     fintro.hidden = false; fquiz.hidden = true; resultSection.hidden = true;
     updateBasketFab();
     topScroll(false);
   }
-  function showQuiz(){
+  function showQuiz(fromNav){
     clearAutoNext();
+    planSection.hidden = true;
+    finderMode = 'quiz';
     fintro.hidden = true; fquiz.hidden = false; resultSection.hidden = true;
     renderStep('enter');
     updateBasketFab();
     topScroll(false);
+    if (!fromNav) pushNav({ view:'finder', finder:'quiz', step: state.step, overlay:null, quiz: captureQuiz(), scroll:null });
+  }
+
+  /* 히스토리 항목 상태 → 화면 복원 */
+  function applyGiftNav(ns){
+    gift.mode = ns.giftMode || 'start';
+    gift.hasLink = !!ns.giftHasLink;
+    gans.step = Math.max(0, Math.min(GASK_STEPS.length - 1, ns.giftStep || 0));
+    showGiftView();
+    if (gift.mode === 'ask') renderGiftAsk(false);
+    else if (gift.mode === 'when') renderGiftAskDone();
+    else if (gift.mode === 'result') renderGiftResult();
+    else if (gift.mode === 'bad') renderGiftBad();
+    else renderGiftStart();
+  }
+
+  function applyFinderNav(ns, prev){
+    var prevStep = (prev && prev.view === 'finder' && prev.finder === 'quiz') ? prev.step : -1;
+    if (ns.finder === 'plan') {
+      if (!quizComplete() && ns.quiz) restoreQuiz(ns.quiz);
+      showPlanUI(ns.planSource);
+      updatePlanUrl();
+      return;
+    }
+    if (ns.finder === 'result') {
+      if (!quizComplete() && ns.quiz) restoreQuiz(ns.quiz);
+      if (!quizComplete()) { showIntro(); return; }
+      finderMode = 'result';
+      planSection.hidden = true;
+      fintro.hidden = true; fquiz.hidden = true;
+      resultShell(); renderPicks();
+      resultSection.hidden = false;
+      updateBasketFab();
+      topScroll(false);
+      return;
+    }
+    if (ns.finder === 'quiz') {
+      clearAutoNext();
+      state.step = Math.max(0, Math.min(STEPS.length - 1, ns.step || 0));
+      finderMode = 'quiz';
+      planSection.hidden = true;
+      fintro.hidden = true; fquiz.hidden = false; resultSection.hidden = true;
+      var dir;
+      if (prevStep >= 0 && state.step === prevStep - 1) dir = 'prev';
+      else if (prevStep >= 0 && state.step === prevStep + 1) dir = 'next';
+      renderStep(dir);
+      updateBasketFab();
+      topScroll(false);
+      return;
+    }
+    showIntro();
+  }
+
+  function applyOverlayNav(no){
+    if (no.type === 'detail') {
+      trendContextId = no.trendId || '';
+      openDetail(no.id, no.source, true);
+      return;
+    }
+    if (no.type === 'legal') { openLegal(no.key, true); return; }
+    if (no.type === 'trendSource') { openTrendSource(no.id, true); return; }
+  }
+
+  function applyNav(ns){
+    if (!ns || ns.sc !== NAV_VER) {
+      ns = buildNav(navFromHash(location.hash));
+      ns.depth = stackDepth();
+    }
+    var prev = lastNav;
+    var sameBase = !!prev && baseSignature(prev) === baseSignature(ns);
+    if (!sameBase) {
+      if (ns.view === 'gift') {
+        applyGiftNav(ns);
+      } else {
+        applyViewUI(ns.view, { scroll: ns.scroll });
+        if (ns.view === 'finder') applyFinderNav(ns, prev);
+      }
+    }
+    var po = prev ? prev.overlay : null;
+    var no = ns.overlay || null;
+    if (!no) {
+      hideModalUI();
+      hideRestUI();
+      if (po && po.type !== 'rest') restoreModalSourceScroll(po);
+    } else if (no.type === 'rest') {
+      hideModalUI();
+      if (restTimerEl && restTimerEl.hidden) startRestUI();
+    } else {
+      hideRestUI();
+      applyOverlayNav(no);
+    }
+    lastNav = ns;
   }
 
   /* ---------------- 질문 렌더 ---------------- */
@@ -2088,7 +2332,10 @@
     autoTimer = setTimeout(function(){
       autoTimer = null;
       if (state.step !== stepIdx || !state[key]) return;
-      if (state.step < STEPS.length - 1) { state.step++; renderStep('next'); topScroll(true); }
+      if (state.step < STEPS.length - 1) {
+        state.step++; renderStep('next'); topScroll(true);
+        pushNav({ view:'finder', finder:'quiz', step: state.step, overlay:null, quiz: captureQuiz(), scroll:null });
+      }
     }, 240);
   }
   function toggleOption(key, val){
@@ -2124,7 +2371,14 @@
 
   prevBtn.addEventListener('click', function(){
     clearAutoNext();
-    if (state.step > 0) { state.step--; renderStep('prev'); }
+    if (state.step <= 0) return;
+    var cs = history.state;
+    if (cs && cs.sc === NAV_VER && cs.view === 'finder' && cs.finder === 'quiz' && cs.step === state.step && stackDepth() > 0) {
+      history.back();
+      return;
+    }
+    state.step--; renderStep('prev');
+    pushNav({ view:'finder', finder:'quiz', step: state.step, overlay:null, quiz: captureQuiz(), scroll:null });
   });
 
   nextBtn.addEventListener('click', function(){
@@ -2135,6 +2389,7 @@
       state.step++;
       renderStep('next');
       topScroll(true);
+      pushNav({ view:'finder', finder:'quiz', step: state.step, overlay:null, quiz: captureQuiz(), scroll:null });
     } else {
       if (!READY) { quizErr.hidden = false; quizErr.textContent = '향수 데이터를 아직 불러오지 못했어요. 잠시 후 다시 시도해 주세요.'; return; }
       quizErr.hidden = true;
@@ -2647,16 +2902,20 @@
 
   /* ---------------- 결과 표시 ---------------- */
   function showResult(){
-    if (!state.weight || !state.moods.length || !state.occ.length || !state.style || !state.lasting) return;
+    if (!quizComplete()) return;
     state.lastNote = '';
-    setView('finder');
+    applyViewUI('finder');
     fintro.hidden = true;
     fquiz.hidden = true;
+    planSection.hidden = true;
+    finderMode = 'result';
     resultShell();
     renderPicks();
     resultSection.hidden = false;
     playEnter(resultSection);
     topScroll(false);
+    updateBasketFab();
+    pushNav({ view:'finder', finder:'result', step: state.step, overlay:null, quiz: captureQuiz(), scroll:null });
   }
 
   function resetQuiz(){
@@ -2740,35 +2999,43 @@
   /* ---------------- 모달 ---------------- */
   var lastFocus = null;
 
-  function openModal(){
-    lastFocus = document.activeElement;
+  function syncBodyOverflow(){
+    var any = (!modal.hidden) || (restTimerEl && !restTimerEl.hidden);
+    document.body.style.overflow = any ? 'hidden' : '';
+  }
+  function showModalUI(){
+    if (modal.hidden) lastFocus = document.activeElement;
     modal.hidden = false;
-    document.body.style.overflow = 'hidden';
     modalScroll.scrollTop = 0;
+    syncBodyOverflow();
     modalClose.focus();
   }
-  function closeModal(){
+  function hideModalUI(){
+    if (modal.hidden) return;
     modal.hidden = true;
-    document.body.style.overflow = '';
+    syncBodyOverflow();
     if (lastFocus && typeof lastFocus.focus === 'function') lastFocus.focus();
+  }
+  function restoreModalSourceScroll(o){
+    if (!o) return;
+    if (o.source === 'archive') scrollToId('archive');
+    else if (o.source === 'journal') scrollToId('journal');
+  }
+  /* 사용자가 닫기(×·배경·Esc·돌아가기)를 누르면 히스토리 항목을 되돌려 모달만 닫는다 */
+  function closeModal(){
+    var cs = history.state;
+    if (cs && cs.sc === NAV_VER && cs.overlay && cs.overlay.type !== 'rest' && stackDepth() > 0) {
+      history.back();
+      return;
+    }
+    var src = modalSource;
+    hideModalUI();
+    restoreModalSourceScroll({ source: src });
   }
   modalClose.addEventListener('click', closeModal);
   modal.addEventListener('click', function(e){ if (e.target === modal) closeModal(); });
   document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && !modal.hidden) closeModal(); });
-  modalBack.addEventListener('click', function(){
-    closeModal();
-    if (modalSource === 'archive') {
-      scrollToId('archive');
-    } else if (modalSource === 'journal') {
-      scrollToId('journal');
-    } else if (modalSource === 'gift') {
-      topScroll(false);
-    } else if (modalSource === 'trend' || modalSource === 'trendSource') {
-      topScroll(false);
-    } else if (modalSource === 'result') {
-      topScroll(false);
-    }
-  });
+  modalBack.addEventListener('click', function(){ closeModal(); });
 
   var SITE_KO = {'Fragrantica':'프래그런티카', 'Parfumo':'파르푸모'};
 
@@ -3010,7 +3277,7 @@
     return html;
   }
 
-  function openDetail(id, source){
+  function openDetail(id, source, fromNav){
     var p = byId(id);
     if (!p) return;
     modalSource = source || (currentView === 'home' ? 'archive' : (currentView === 'gift' ? 'gift' : (currentView === 'trend' ? 'trend' : 'result')));
@@ -3025,10 +3292,11 @@
       : (modalSource === 'journal' ? '읽을거리로 돌아가기'
       : (modalSource === 'trendSource' ? '트렌드로 돌아가기' : '추천 결과로 돌아가기'))));
     modalBody.innerHTML = detailHtml(p);
-    openModal();
+    showModalUI();
+    if (!fromNav) pushNav({ overlay: { type:'detail', id:p.id, source: modalSource, trendId: trendContextId || '' } });
   }
 
-  function openLegal(key){
+  function openLegal(key, fromNav){
     var doc = LEGAL[key];
     if (!doc) return;
     modalSource = 'legal';
@@ -3042,7 +3310,8 @@
     });
     html += '</article>';
     modalBody.innerHTML = html;
-    openModal();
+    showModalUI();
+    if (!fromNav) pushNav({ overlay: { type:'legal', key:key, source:'legal' } });
   }
 
   modalBody.addEventListener('click', function(e){
@@ -3051,8 +3320,8 @@
     var mPlanStart = e.target.closest('[data-plan-start]');
     if (mPlanStart) {
       addToPlan(mPlanStart.getAttribute('data-plan-start'), true);
-      planSource = (modalSource === 'archive') ? 'archive' : (modalSource === 'gift' ? 'gift' : 'result');
-      closeModal();
+      planSource = (modalSource === 'archive') ? 'archive' : (modalSource === 'gift' ? 'gift' : ((modalSource === 'trend' || modalSource === 'trendSource') ? 'trend' : 'result'));
+      hideModalUI();
       showPlan();
       return;
     }
@@ -3066,7 +3335,8 @@
         if (state.traits.indexOf(t) < 0 && added.length < 1) { state.traits.push(t); added.push(t); }
       });
       state.lastNote = '‘' + (p.nameKo || (p.brand + ' ' + p.name)) + '’의 기피 특성' + (added.length ? ' ‘' + TRAIT_LABEL[added[0]] + '’' : '') + '을 오답 노트에 적어뒀어요.';
-      closeModal();
+      hideModalUI();
+      replaceNav({ overlay:null });
       if (resultSection.hidden) {
         showToast('오답 노트에 적어뒀어요. 향수 찾기를 마치면 반영돼요.');
       } else {
@@ -3302,8 +3572,11 @@
   function planUrl(){ return planBaseUrl() + (plan.ids.length ? '?plan=' + plan.ids.join(',') : ''); }
   function updatePlanUrl(){
     try {
-      if (!plan.ids.length) { history.replaceState(null, '', location.pathname + (location.hash || '#finder')); return; }
-      history.replaceState(null, '', '?plan=' + plan.ids.join(',') + (location.hash || '#finder'));
+      var ns = (history.state && history.state.sc === NAV_VER) ? history.state : null;
+      if (!ns) return;
+      ns.planSource = planSource;
+      history.replaceState(ns, '', navUrl(ns));
+      if (lastNav && lastNav.sc === NAV_VER) lastNav.planSource = planSource;
     } catch(e){}
   }
 
@@ -3365,7 +3638,7 @@
       timerGuideEl.textContent = '마지막으로 물 한 모금. 남은 향은 가벼운 순서 그대로.';
     }
   }
-  function startRest(){
+  function startRestUI(){
     timerTotal = 120;
     timerEnd = Date.now() + timerTotal * 1000;
     guideIdx = 0; tickCount = 0;
@@ -3374,14 +3647,27 @@
     timerNumEl.textContent = '02:00';
     timerBarEl.style.width = '0%';
     restTimerEl.hidden = false;
-    document.body.style.overflow = 'hidden';
+    syncBodyOverflow();
     stopTimerClock();
     timerTick = setInterval(tickTimer, 250);
   }
-  function closeRest(){
+  function startRest(){
+    startRestUI();
+    pushNav({ overlay: { type:'rest' } });
+  }
+  function hideRestUI(){
     stopTimerClock();
     if (restTimerEl) restTimerEl.hidden = true;
-    document.body.style.overflow = '';
+    syncBodyOverflow();
+  }
+  /* 사용자가 닫기(×·배경·Esc)를 누르면 히스토리 항목을 되돌려 타이머만 닫는다 */
+  function closeRest(){
+    var cs = history.state;
+    if (cs && cs.sc === NAV_VER && cs.overlay && cs.overlay.type === 'rest' && stackDepth() > 0) {
+      history.back();
+      return;
+    }
+    hideRestUI();
   }
 
   /* 예상 가격대 — 카드에 보이는 price 표기('319,000원', '30만~50만 원대' 등)를 숫자 범위로 풀어 쓴다 */
@@ -3592,7 +3878,11 @@
 
   function renderPlan(){
     var list = planRanked();
-    var backLabel = planSource === 'archive' ? (PERFUMES.length + '종 아카이브로') : (planSource === 'gift' ? '선물 결과로' : (planSource === 'url' ? '처음으로' : (lastResult ? '추천 결과로' : '처음으로')));
+    var backLabel = planSource === 'archive' ? (PERFUMES.length + '종 아카이브로')
+      : (planSource === 'gift' ? '선물 결과로'
+      : (planSource === 'trend' ? '트렌드로'
+      : (planSource === 'quiz' ? '질문으로'
+      : (planSource === 'url' || planSource === 'intro' ? '처음으로' : (lastResult ? '추천 결과로' : '처음으로')))));
     var html = '<div class="plan-banner">'
       + '<span class="plan-banner__stamp">올리브영 · 백화점 향수 코너에서</span>'
       + '<h2 class="plan-banner__title">이 순서대로<br />맡아보세요.</h2>'
@@ -3658,58 +3948,62 @@
     syncPlanButtons();
   }
 
-  function showPlan(){
-    setView('finder');
+  function showPlanUI(src){
+    if (src) planSource = src;
+    applyViewUI('finder');
     fintro.hidden = true;
     fquiz.hidden = true;
     resultSection.hidden = true;
     planSection.hidden = false;
+    finderMode = 'plan';
     renderPlan();
-    playEnter(planSection);
-    topScroll(false);
-    updatePlanUrl();
     updateBasketFab();
   }
 
+  /* 버튼으로 플랜 화면을 열 때: UI + 새 히스토리 항목(주소에 ?plan= 포함) */
+  function showPlan(){
+    showPlanUI(planSource);
+    playEnter(planSection);
+    topScroll(false);
+    pushNav({ view:'finder', finder:'plan', planSource: planSource, step: state.step, overlay:null, quiz: captureQuiz(), scroll:null });
+  }
+
   function openBasket(){
-    if (currentView === 'gift') { setView('finder'); }
-    planSource = currentView === 'home' ? 'archive' : 'result';
-    if (!modal.hidden) closeModal();
+    var src;
+    if (currentView === 'home') src = 'archive';
+    else if (currentView === 'gift') src = 'gift';
+    else if (currentView === 'trend') src = 'trend';
+    else if (finderMode === 'result') src = 'result';
+    else if (finderMode === 'quiz') src = 'quiz';
+    else src = lastResult ? 'result' : 'intro';
+    planSource = src;
+    if (!modal.hidden) hideModalUI();
     showPlan();
   }
 
   function leavePlan(){
-    closeRest();
-    planSection.hidden = true;
-    if (planSource === 'archive') {
-      setView('home');
-      setTimeout(function(){ scrollToId('archive'); }, 60);
+    hideRestUI();
+    var cs = history.state;
+    if (cs && cs.sc === NAV_VER && cs.view === 'finder' && cs.finder === 'plan' && stackDepth() > 0) {
+      history.back();
       return;
     }
-    if (planSource === 'gift') {
-      showGiftView();
-      if (gift.mode === 'result') renderGiftResult();
-      else if (gift.mode === 'ask') renderGiftAsk();
-      else if (gift.mode === 'when') renderGiftAskDone();
-      else renderGiftStart();
-      topScroll(false);
-      return;
-    }
-    setView('finder');
-    if (lastResult) {
-      fintro.hidden = true; fquiz.hidden = true; resultSection.hidden = false;
-      topScroll(true);
-    } else {
-      showIntro();
-    }
-    updateBasketFab();
+    /* ?plan= 공유 주소로 바로 열린 플랜: 되돌아갈 앱 내부 기록이 없으면 처음 화면으로 */
+    applyViewUI('finder');
+    showIntro();
+    replaceNav({ view:'finder', finder:'intro', step: state.step, overlay:null, scroll:null, quiz: captureQuiz() });
   }
 
   function restoreAfterPlan(){
-    closeRest();
+    hideRestUI();
     planSection.hidden = true;
-    if (lastResult) { fintro.hidden = true; fquiz.hidden = true; resultSection.hidden = false; }
-    else { fintro.hidden = false; fquiz.hidden = true; resultSection.hidden = true; }
+    if (lastResult && quizComplete()) {
+      finderMode = 'result';
+      fintro.hidden = true; fquiz.hidden = true; resultSection.hidden = false;
+    } else {
+      finderMode = 'intro';
+      fintro.hidden = false; fquiz.hidden = true; resultSection.hidden = true;
+    }
     updateBasketFab();
   }
 
@@ -3719,13 +4013,13 @@
     }
     planSource = 'result';
     if (!plan.ids.length) { showToast('먼저 추천 결과에서 향을 담아 주세요.'); return; }
-    if (!modal.hidden) closeModal();
+    if (!modal.hidden) hideModalUI();
     showPlan();
   }
 
   function applyUrlPlan(){
     var m = location.search.match(/[?&]plan=([^&]*)/);
-    if (!m) return;
+    if (!m) return false;
     var ids = [];
     var raw = '';
     try { raw = decodeURIComponent(m[1] || ''); } catch(e){ raw = m[1] || ''; }
@@ -3734,10 +4028,12 @@
       if (!id || !byId(id) || ids.indexOf(id) >= 0 || ids.length >= PLAN_MAX) return;
       ids.push(id);
     });
-    if (!ids.length) return;
+    if (!ids.length) return false;
     plan.ids = ids;
     planSource = 'url';
-    showPlan();
+    showPlanUI('url');
+    syncInitialNav({ view:'finder', finder:'plan', planSource:'url', overlay:null, quiz: captureQuiz() });
+    return true;
   }
 
   loadPlan();
@@ -3748,7 +4044,7 @@
     var ps = e.target.closest('[data-plan-start]');
     if (ps) { startPlanFromResult(); return; }
     var pa = e.target.closest('[data-plan-archive]');
-    if (pa) { planSection.hidden = true; setView('home'); setTimeout(function(){ scrollToId('archive'); }, 60); return; }
+    if (pa) { setView('home', { scroll:'archive' }); return; }
     var rest = e.target.closest('[data-rest]');
     if (rest) { startRest(); return; }
     var vb = e.target.closest('[data-verdict]');
@@ -3987,10 +4283,19 @@
       gans.step++;
       renderGiftAsk(true);
       topScroll(true);
+      pushNav({ view:'gift', giftMode:'ask', giftStep: gans.step, giftHasLink:false, overlay:null, search: location.search });
     } else {
       gift.mode = 'when';
       renderGiftAskDone();
       topScroll(true);
+      pushNav({ view:'gift', giftMode:'when', giftHasLink:false, overlay:null, search: location.search });
+    }
+  }
+  /* 선물 시작 화면 안에서 관계·예산·호칭만 바꾼 경우: 새 항목 없이 현재 항목 상태만 맞춘다 */
+  function syncGiftStartNav(){
+    var cs = history.state;
+    if (cs && cs.sc === NAV_VER && cs.view === 'gift' && cs.giftMode === 'start') {
+      replaceNav({ view:'gift', giftMode:'start', giftHasLink: !!gift.hasLink, giftStep:0, overlay:null, search: location.search });
     }
   }
 
@@ -4178,6 +4483,7 @@
       gans = { step:0, moods:[], weight:null, occ:[], traits:[] };
       showGiftView();
       renderGiftAsk(true);
+      syncInitialNav({ view:'gift', finder:finderMode, giftMode:'ask', giftHasLink:false, giftStep:gans.step, search: location.search, overlay:null });
       return true;
     }
     if (q.gift === 'result') {
@@ -4190,18 +4496,21 @@
         gift.mode = 'bad';
         showGiftView();
         renderGiftBad();
+        syncInitialNav({ view:'gift', finder:finderMode, giftMode:'bad', giftHasLink:false, giftStep:0, search: location.search, overlay:null });
         return true;
       }
       gans = a;
       gift.mode = 'result';
       showGiftView();
       renderGiftResult();
+      syncInitialNav({ view:'gift', finder:finderMode, giftMode:'result', giftHasLink:false, giftStep:0, search: location.search, overlay:null });
       return true;
     }
     if (q.gift === 'start') {
       gift.mode = 'start'; gift.hasLink = false;
       showGiftView();
       renderGiftStart();
+      syncInitialNav({ view:'gift', finder:finderMode, giftMode:'start', giftHasLink:false, giftStep:0, search: location.search, overlay:null });
       return true;
     }
     return false;
@@ -4211,18 +4520,24 @@
     var det = e.target.closest('[data-detail]');
     if (det) { openDetail(det.getAttribute('data-detail')); return; }
     var rel = e.target.closest('[data-gift-rel]');
-    if (rel) { gift.r = rel.getAttribute('data-gift-rel'); gift.hasLink = false; renderGiftStart(); return; }
+    if (rel) { gift.r = rel.getAttribute('data-gift-rel'); gift.hasLink = false; renderGiftStart(); syncGiftStartNav(); return; }
     var bud = e.target.closest('[data-gift-budget]');
-    if (bud) { gift.b = Number(bud.getAttribute('data-gift-budget')); gift.hasLink = false; renderGiftStart(); return; }
+    if (bud) { gift.b = Number(bud.getAttribute('data-gift-budget')); gift.hasLink = false; renderGiftStart(); syncGiftStartNav(); return; }
     if (e.target.closest('[data-gift-make]')) {
       var nm = $('giftName');
       if (nm) gift.n = String(nm.value || '').slice(0, 16);
       gift.hasLink = true;
       renderGiftStart();
+      pushNav({ view:'gift', giftMode:'start', giftHasLink:true, giftStep:0, overlay:null, search: location.search });
       setTimeout(function(){ scrollToId('giftAskUrlText'); }, 60);
       return;
     }
-    if (e.target.closest('[data-gift-reset]')) { gift.hasLink = false; renderGiftStart(); return; }
+    if (e.target.closest('[data-gift-reset]')) {
+      var rcs = history.state;
+      if (rcs && rcs.sc === NAV_VER && rcs.view === 'gift' && rcs.giftMode === 'start' && rcs.giftHasLink && stackDepth() > 0) { history.back(); return; }
+      gift.hasLink = false; renderGiftStart(); syncGiftStartNav();
+      return;
+    }
     var gc = e.target.closest('[data-gift-copy]');
     if (gc) {
       if (gc.getAttribute('data-gift-copy') === 'msg') copyText(giftShareText(gift));
@@ -4240,7 +4555,18 @@
     if (opt) { toggleGiftOption(opt.getAttribute('data-gkey'), opt.getAttribute('data-gval')); return; }
     var opt2 = e.target.closest('.opt[data-gkey]');
     if (opt2) { toggleGiftOption(opt2.getAttribute('data-gkey'), opt2.getAttribute('data-gval')); return; }
-    if (e.target.closest('[data-gift-prev]')) { if (gans.step > 0) { gans.step--; renderGiftAsk(true); topScroll(true); } return; }
+    if (e.target.closest('[data-gift-prev]')) {
+      if (gans.step > 0) {
+        var pcs = history.state;
+        if (pcs && pcs.sc === NAV_VER && pcs.view === 'gift' && pcs.giftMode === 'ask' && pcs.giftStep === gans.step && stackDepth() > 0) {
+          history.back();
+        } else {
+          gans.step--; renderGiftAsk(true); topScroll(true);
+          pushNav({ view:'gift', giftMode:'ask', giftStep: gans.step, giftHasLink:false, overlay:null, search: location.search });
+        }
+      }
+      return;
+    }
     if (e.target.closest('[data-gift-next]')) { giftAskStepNext(); return; }
     if (e.target.closest('[data-gift-return-copy]')) { copyText(giftResultUrl()); return; }
     var rs = e.target.closest('[data-gift-return-share]');
@@ -4427,7 +4753,7 @@
     if (inp) inp.value = '';
     renderTrend();
   }
-  function openTrendSource(tid){
+  function openTrendSource(tid, fromNav){
     var t = findTrend(tid);
     if (!t) return;
     var p = t.perfumeId ? byId(t.perfumeId) : null;
@@ -4453,7 +4779,8 @@
       + '<a class="btn-owned" href="' + esc(t.sourceUrl) + '" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;justify-content:center;text-decoration:none">원문 열기 ↗</a>'
       + '</div></article>';
     modalBody.innerHTML = html;
-    openModal();
+    showModalUI();
+    if (!fromNav) pushNav({ overlay: { type:'trendSource', id:t.id, source:'trend' } });
   }
 
   /* ---------------- 아카이브 ---------------- */
@@ -4612,7 +4939,13 @@
     var tsrc = e.target.closest('[data-trend-source]');
     if (tsrc) { openTrendSource(tsrc.getAttribute('data-trend-source')); return; }
     var tgo = e.target.closest('[data-trend-go-finder]');
-    if (tgo) { closeModal(); setView('finder'); showIntro(); return; }
+    if (tgo) {
+      hideModalUI();
+      applyViewUI('finder');
+      showIntro();
+      pushNav({ view:'finder', finder:'intro', overlay:null, scroll:null });
+      return;
+    }
     var tdet = e.target.closest('[data-trend-detail]');
     if (tdet) {
       var tdid = tdet.getAttribute('data-trend-id') || '';
@@ -4635,7 +4968,10 @@
   startBtn.addEventListener('click', function(){
     showQuiz();
   });
-  backIntro.addEventListener('click', function(){ showIntro(); });
+  backIntro.addEventListener('click', function(){
+    showIntro();
+    pushNav({ view:'finder', finder:'intro', overlay:null, scroll:null });
+  });
 
   /* ---------------- 데이터 로드 ---------------- */
   function boot(data){
@@ -4649,7 +4985,8 @@
     updateBasketFab();
     if (currentView === 'trend') renderTrend();
     if (applyUrlGift()) return;
-    applyUrlPlan();
+    if (applyUrlPlan()) return;
+    syncInitialNav({ view: currentView, finder: finderMode, overlay: null });
   }
 
   Promise.all([
@@ -4664,22 +5001,58 @@
     quizErr.textContent = '향수 정보를 불러오지 못했어요. 새로고침해 주세요. (' + err.message + ')';
   });
 
-  /* ---------------- 시작 뷰 ---------------- */
-  window.addEventListener('hashchange', function(){
-    var h = (location.hash || '').replace('#','');
-    if (h === 'home') setView('home');
-    else if (h === 'archive') setView('home', {scroll:'archive'});
-    else if (h === 'gift') setView('gift');
-    else if (h === 'trend') setView('trend');
-    else setView('finder');
+  /* ---------------- 시작 뷰 · 해시 · 뒤로가기 ---------------- */
+  function navFromHash(h){
+    h = String(h || '').replace('#','');
+    if (h === 'home') return { view:'home', overlay:null, scroll:null };
+    if (h === 'archive') return { view:'home', overlay:null, scroll:'archive' };
+    if (h === 'gift') return { view:'gift', finder:finderMode, overlay:null, giftMode:'start', giftHasLink:false, giftStep:0, search:'' };
+    if (h === 'trend') return { view:'trend', overlay:null };
+    return { view:'finder', finder:finderMode, overlay:null };
+  }
+
+  window.addEventListener('popstate', function(e){
+    var ns = e.state;
+    if (!ns || ns.sc !== NAV_VER) {
+      ns = buildNav(navFromHash(location.hash));
+      ns.depth = 0;
+    }
+    applyNav(ns);
+    if (!history.state || history.state.sc !== NAV_VER) {
+      try { history.replaceState(lastNav, '', navUrl(lastNav)); } catch(err){}
+    }
   });
 
-  var hash = (location.hash || '').replace('#','');
-  if (hash === 'home') setView('home');
-  else if (hash === 'archive') setView('home', {scroll:'archive'});
-  else if (hash === 'gift') setView('gift');
-  else if (hash === 'trend') setView('trend');
-  else { currentView = 'finder'; showIntro(); }
+  /* 주소창 해시를 직접 바꾼 경우처럼 popstate 없는 해시 이동만 처리한다.
+     pushState/popstate로 일어난 화면 이동에서는 현재 해시가 화면과 같으므로 아무것도 하지 않는다. */
+  window.addEventListener('hashchange', function(){
+    var h = (location.hash || '').replace('#','');
+    var cur = history.state;
+    if (cur && cur.sc === NAV_VER) {
+      var exp = cur.view === 'home' ? 'home' : (cur.view === 'gift' ? 'gift' : (cur.view === 'trend' ? 'trend' : 'finder'));
+      if (h === exp || (cur.view === 'home' && h === 'archive')) return;
+    }
+    var ns = buildNav(navFromHash(h));
+    ns.depth = (cur && cur.sc === NAV_VER && typeof cur.depth === 'number') ? cur.depth : 0;
+    applyNav(ns);
+    try { history.replaceState(lastNav, '', navUrl(lastNav)); } catch(err){}
+  });
+
+  /* 최초 진입: 주소의 해시로 첫 화면을 정하고 현재 히스토리 항목에 우리 상태를 심는다(depth 0) */
+  (function initRoute(){
+    var h = (location.hash || '').replace('#','');
+    if (h === 'gift') { gift.mode = 'start'; gift.hasLink = false; gans.step = 0; finderMode = 'intro'; applyViewUI('gift'); renderGiftStart(); }
+    else if (h === 'home') { finderMode = 'intro'; applyViewUI('home'); }
+    else if (h === 'archive') { finderMode = 'intro'; applyViewUI('home', {scroll:'archive'}); }
+    else if (h === 'trend') { finderMode = 'intro'; applyViewUI('trend'); }
+    else { finderMode = 'intro'; currentView = 'finder'; applyViewUI('finder'); showIntro(); }
+    var initOver = navFromHash(h);
+    initOver.quiz = captureQuiz();
+    var n = buildNav(initOver);
+    n.depth = 0;
+    try { history.replaceState(n, '', navUrl(n)); } catch(err){}
+    lastNav = n;
+  })();
 
   renderStep();
 })();
