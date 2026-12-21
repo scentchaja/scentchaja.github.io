@@ -3443,9 +3443,10 @@
   }
   function planFam(p){ return String(p.family || '').split(/\s+/)[0] || '향'; }
   /* 이전 향 → 다음 향 비교 포인트 한 줄 */
-  function planCompareHtml(prev, next){
+  function planCompareHtml(prev, next, step){
     var fa = planFam(prev.p), fb = planFam(next.p);
     var dw = next.w - prev.w, ds = next.sil - prev.sil, dh = next.hours - prev.hours;
+    var alt = (step || 0) % 2 === 1;
     var left, right;
     if (dw > 0) {
       left = prev.w === 0 ? '더 산뜻한 향' : '중간 무게 향';
@@ -3455,7 +3456,9 @@
       right = '더 가벼운 ' + fb + josaRo(fb) + ' 넘어가요';
     } else if (ds > 0) {
       left = fa === fb ? '같은 ' + fb + ' 계열' : '같은 무게';
-      right = fa === fb ? '확산이 더 넓은 쪽으로 넘어가요' : '확산이 더 넓은 ' + fb + josaRo(fb) + ' 넘어가요';
+      right = fa === fb
+        ? (ds >= 2 ? '확산이 한 단계 더 넓어져요' : (alt ? '한 걸음 더 퍼지는 쪽으로 넘어가요' : '확산이 더 넓은 쪽으로 넘어가요'))
+        : '확산이 더 넓은 ' + fb + josaRo(fb) + ' 넘어가요';
     } else if (ds === 0 && dh >= 2) {
       left = fa === fb ? '같은 ' + fb + ' 계열' : '같은 무게';
       right = fa === fb ? '잔향이 더 긴 쪽으로 넘어가요' : '잔향이 더 긴 ' + fb + josaRo(fb) + ' 넘어가요';
@@ -3622,7 +3625,7 @@
     html += planSummaryHtml(list);
     html += '<ol class="plan-list">';
     list.forEach(function(x, i){
-      if (i > 0) html += planCompareHtml(list[i - 1], x);
+      if (i > 0) html += planCompareHtml(list[i - 1], x, i);
       html += planItemHtml(x.p, i, list);
     });
     html += '</ol>';
