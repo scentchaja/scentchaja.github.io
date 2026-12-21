@@ -1,9 +1,9 @@
 {
  "meta": {
   "project": "SCENTCHAJA(센차자) 향수 아카이브",
-  "version": "3.8",
+  "version": "3.9",
   "builtAt": "2026-12-21 (KST)",
-  "count": 304,
+  "count": 308,
   "sources": [
    "projects/sayu/perfumes-detail-data.json (14종)",
    "projects/sayu/perfumes-detail-extra.json (30종)",
@@ -11,7 +11,8 @@
    "projects/scentchaja/.work/batch1_oliveyoung_musinsa/batch1.json (42종)",
    "projects/scentchaja/.work/batch3_classic_korean/batch3.json (50종)",
    "projects/scentchaja/.work/batch2_designer_niche/batch2.json (50종)",
-   "projects/scentchaja/.work/batch4_global_niche/batch4.json (50종)"
+   "projects/scentchaja/.work/batch4_global_niche/batch4.json (50종)",
+   "projects/scentchaja/.work/update_trends_20261221_1030.py (4종)"
   ],
   "tagBasis": "moods·weight·occ·budget은 수집 데이터 그대로, 나이대(ageGroups)·직업군(occupations)은 향조·무게감·가격대·상황을 규칙으로 파생.",
   "ratingPolicy": "overall.score는 확인된 출처 평점의 단순 평균. 순위는 취향 적합도 기준이며 평점은 구매 참고 지표.",
@@ -93,6 +94,17 @@
     "xerjoff-naxos": "100ml 430,000원 (무신사 판매가, 얼루어 코리아 43만원)",
     "thenoir29": "100ml 462,000원 (르 라보 공식몰·롯데백화점 정가)"
    }
+  },
+  "trendUpdate20261221": {
+   "addedAt": "2026-12-21 10:30 (KST)",
+   "added": 4,
+   "ids": [
+    "almas-dove-rollon",
+    "atelierfaye-osmanthuslove",
+    "montblanc-explorerinfinite",
+    "kuoca-rosecake"
+   ],
+   "note": "트렌드 정기 업데이트(2026-12-21 10:30)에서 신규 향수 4종 추가(304→308). 모두 실물 보틀 이미지·가격·출처 확인 후 등재. 알마스 도브 롤온(네이버 쇼핑 14,700원·평점 4.8), 아뜰리에페이 오스만투스 러브(올리브영 32,000원), 몽블랑 익스플로러 인피니트(정가 60ml 114,000원), 쿠오카 로즈 케이크(공식몰 150,000원)."
   }
  },
  "perfumes": [
@@ -45182,6 +45194,647 @@
    "imageWidth": 900,
    "imageHeight": 900,
    "batch": "batch4_global_niche"
+  },
+  {
+   "id": "almas-dove-rollon",
+   "brand": "ALMAS",
+   "brandKo": "알마스",
+   "name": "DOVE'S ROLL ON PERFUME (ORIGINAL)",
+   "nameKo": "알마스 도브 스 롤온 퍼퓸 오리지널",
+   "alias": "THE SOAP ROLL-ON",
+   "concentration": "롤온 퍼퓸 오일(알코올 프리)",
+   "gender": "unisex",
+   "family": "클린 머스크 · 파우더리",
+   "launched": null,
+   "image": "assets/perfumes/almas-dove-rollon.jpg",
+   "imageSource": "네이버 쇼핑 상품 대표 이미지(shopping-phinf.pstatic.net, 2026-12-21 확인)",
+   "sizes": [
+    "6ml"
+   ],
+   "priceLines": [
+    "6ml · 14,700원 (네이버 쇼핑, 2026-12-20 확인)",
+    "6ml · 크로켓 판매가 19,900원 / 쿠폰 최대 할인가 13,700원 (런던 직배송·배송비 9,950원 별도)"
+   ],
+   "price": "14,700원",
+   "priceKrw": "6ml · 14,700원(네이버 쇼핑)",
+   "priceNote": "네이버 쇼핑 최근 확인가 14,700원(2026-12-20, 바라두르 가격 기록). 크로켓 판매가 19,900원·쿠폰가 13,700원(배송비 별도). 롯데ON 44,900원 표기. 해외직구 상품이라 판매처·배송비에 따라 달라집니다. 2026-12-21 확인.",
+   "priceBand": "5만 원 이하(6ml)",
+   "priceVolume": "6ml 기준",
+   "longevity": "3~4시간 — 사용자 후기 기준(롤온 오일 타입)",
+   "longevityBasis": "네이버 블로그·구매 후기에서 3~4시간 은은하게 유지된다는 언급. 알코올 프리 오일. 2026-12-21 확인.",
+   "sillage": "은은함 — 바른 부위 가까이에서 조용히 퍼짐",
+   "notes": "비누 · 코튼 · 파우더 (공식 노트 표기 없음 — 비누 향 계열)",
+   "notesPyramid": {
+    "top": "비누·클린 소프 (공식 노트 표기 없음)",
+    "middle": "코튼·파우더리 머스크 (후기 기준)",
+    "base": "포근한 파우더 잔향 (후기 기준)"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 갓 씻고 나온 듯한 비누 향이 묵직하고 파우더리하게 올라옵니다.",
+    "30분 뒤: 코튼 같은 부드러움과 파우더리한 머스크로 가라앉습니다.",
+    "남는 잔향(3~4시간): 은은한 비누·파우더 잔향이 가까이에 남습니다."
+   ],
+   "season": "사계절 무난 — 갓 씻은 듯한 깨끗한 향을 찾는 날",
+   "dayNight": "낮·밤 모두",
+   "style": "흰 셔츠 · 니트 · 데일리 룩",
+   "likes": [
+    "비누·파우더리 클린 향을 좋아하는 분",
+    "가방에 넣고 덧바르기 좋은 소용량 롤온을 찾는 분",
+    "2만 원 이하 가격대의 데일리 향을 원하는 분"
+   ],
+   "cautions": [
+    "도브(Dove) 비누 브랜드가 아닌 인도 뭄바이 향수 하우스 알마스(Almas) 제품입니다.",
+    "롤온 헤드가 병과 별도 동봉되는 경우가 있어 포장 안 지퍼백을 버리지 말아야 합니다.",
+    "해외직구 상품이라 배송비·배송 기간이 붙습니다.",
+    "처음엔 향이 묵직하고 파우더리하게 강하게 느껴질 수 있어 소량만 바르는 편이 좋습니다."
+   ],
+   "ratings": [
+    {
+     "site": "네이버 쇼핑",
+     "score": 4.8,
+     "count": 1369,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://baradur.app/product/87754441028/%EC%95%8C%EB%A7%88%EC%8A%A4-%EB%8F%84%EB%B8%8C-%EC%8A%A4-%EB%A1%A4%EC%98%A8-%ED%8D%BC%ED%93%B8-%EB%B9%84%EB%88%84%ED%96%A5-%ED%96%A5%EC%88%98-6ml?platform=naver",
+     "verified": true,
+     "note": "'알마스 도브 스 롤온 퍼퓸 비누향 향수 6ml' 평점 4.8/5 · 리뷰 1,369개(2026-12-20 확인, 바라두르 가격 기록 기준)."
+    }
+   ],
+   "reviewSummary": [
+    "네이버 쇼핑 평점 4.8/5(리뷰 1,369개)로 표본이 많고 평가가 좋습니다.",
+    "'베이비 파우더 같은 비누 향'이라는 평이 반복되고, 롤온이라 양 조절이 쉽다는 반응입니다.",
+    "처음엔 묵직·파우더리하게 강하게 올라와 소량만 바르라는 조언이 있습니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "바라두르(네이버 가격 기록)",
+     "url": "https://baradur.app/product/87754441028/%EC%95%8C%EB%A7%88%EC%8A%A4-%EB%8F%84%EB%B8%8C-%EC%8A%A4-%EB%A1%A4%EC%98%A8-%ED%8D%BC%ED%93%B8-%EB%B9%84%EB%88%84%ED%96%A5-%ED%96%A5%EC%88%98-6ml?platform=naver",
+     "type": "compare",
+     "verified": true,
+     "note": "최근 확인가 14,700원 · 평점 4.8(1,369) · 2026-12-20."
+    },
+    {
+     "label": "크로켓",
+     "url": "https://web.croket.co.kr/seller/product/664b5e2953e4629878a43278",
+     "type": "store",
+     "verified": true,
+     "note": "판매가 19,900원 · 쿠폰가 13,700원. 런던 직배송·배송비 별도."
+    },
+    {
+     "label": "롯데ON",
+     "url": "https://www.lotteon.com/p/product/LO2414634768",
+     "type": "store",
+     "verified": false,
+     "note": "44,900원 표기(옵션·판매처 상이 가능). 2026-12-21 확인."
+    }
+   ],
+   "overall": {
+    "score": 4.8,
+    "scale": 5,
+    "basis": "확인된 출처 평점을 5점 만점으로 환산한 단순 평균",
+    "sourcesUsed": [
+     "네이버 쇼핑"
+    ],
+    "totalCount": 1369
+   },
+   "overallScore": 4.8,
+   "budget": 1,
+   "moods": [
+    "clean",
+    "calm"
+   ],
+   "weight": "light",
+   "occ": [
+    "daily"
+   ],
+   "avoid": [],
+   "feeling": "갓 씻고 나온 듯한 비누 향이 파우더리하게 퍼지고, 코튼처럼 보송한 잔향이 은은하게 남는 롤온 향.",
+   "moment": "매일 외출 전, 가방 속 덧바르기",
+   "longNote": "은은하게 3~4시간",
+   "q": "ALMAS 알마스 도브 스 롤온 퍼퓸 6ml",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "fresh",
+    "powdery"
+   ],
+   "ageGroups": [
+    "20대 초반",
+    "20대 후반~30대"
+   ],
+   "occupations": [
+    "오피스·직장인",
+    "학생·캠퍼스"
+   ],
+   "seasonTags": [
+    "all"
+   ],
+   "seasonText": "사계절 무난 — 갓 씻은 듯한 깨끗한 향을 찾는 날",
+   "dayNightTags": [
+    "day",
+    "night"
+   ],
+   "styleText": "흰 셔츠 · 니트 · 데일리 룩",
+   "imageWidth": 600,
+   "imageHeight": 600,
+   "batch": "trend_update_20261221"
+  },
+  {
+   "id": "atelierfaye-osmanthuslove",
+   "brand": "ATELIER FAYE",
+   "brandKo": "아뜰리에페이",
+   "name": "OSMANTHUS LOVE",
+   "nameKo": "아뜰리에페이 오스만투스 러브 퍼퓸",
+   "alias": "THE GOLDEN OSMANTHUS",
+   "concentration": "퍼퓸",
+   "gender": "unisex",
+   "family": "플로럴 프루티 · 금목서",
+   "launched": null,
+   "image": "assets/perfumes/atelierfaye-osmanthuslove.jpg",
+   "imageSource": "아뜰리에페이 공식몰 대표 이미지(atelierfaye.co.kr, 2026-12-21 확인)",
+   "sizes": [
+    "30ml"
+   ],
+   "priceLines": [
+    "30ml · 32,000원 (올리브영, 2026-12-21 확인)",
+    "30ml · 판매가 36,000원 / 소비자가 64,000원 (아뜰리에페이 공식몰, 2026-12-21 확인)"
+   ],
+   "price": "32,000원",
+   "priceKrw": "30ml · 32,000원(올리브영)",
+   "priceNote": "올리브영 판매가 32,000원(정가 39,000원의 17% 할인). 공식몰 판매가 36,000원·소비자가 64,000원. W컨셉 44,900원. 2026-12-21 확인.",
+   "priceBand": "3만~4만 원대(30ml)",
+   "priceVolume": "30ml 기준",
+   "longevity": "3~5시간 안팎 — 후기 기준(개인차 큼)",
+   "longevityBasis": "글로우픽 리뷰(지속력 3~5점, '짧다'는 평과 '좋은 편'이 갈림) · 언파 리뷰 '3~4시간'. 2026-12-21 확인.",
+   "sillage": "중간 — 팔 길이 안쪽으로 과일·꽃 향이 퍼짐",
+   "notes": "살구 · 복숭아 / 오스만투스 · 화이트 로즈 / 아이리스 · 화이트 머스크 · 자스민",
+   "notesPyramid": {
+    "top": "살구 · 복숭아",
+    "middle": "오스만투스 · 화이트 로즈",
+    "base": "아이리스 · 화이트 머스크 · 자스민"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 잘 익은 살구와 복숭아의 달콤함이 먼저 퍼집니다.",
+    "30분 뒤: 금목서(오스만투스)와 화이트 로즈의 꽃 향이 중심을 잡습니다.",
+    "남는 잔향(3~5시간): 아이리스·화이트 머스크·자스민이 부드럽게 남습니다."
+   ],
+   "season": "봄·여름·가을에 좋고, 사계절 무난",
+   "dayNight": "낮 위주 · 저녁 약속에도 무리 없음",
+   "style": "니트 · 셔츠 · 원피스, 단정한 데일리",
+   "likes": [
+    "복숭아 같은 달콤한 과일 향을 좋아하는 분",
+    "금목서(오스만투스) 꽃 향을 찾는 분",
+    "3만 원대에 금목서 데일리 향을 들이고 싶은 분"
+   ],
+   "cautions": [
+    "복숭아·과일 향이 먼저 오고 꽃 향이 뒤따라, '금목서 원형'을 기대하면 다르게 느껴질 수 있습니다.",
+    "지속력이 짧다는 리뷰와 좋다는 리뷰가 갈립니다.",
+    "달콤한 냄새가 계속 날 수 있어 향에 민감하면 소량 시향 후 구매를 권합니다."
+   ],
+   "ratings": [
+    {
+     "site": "글로우픽",
+     "score": 3.63,
+     "count": 8,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://www.glowpick.com/products/156618/details",
+     "verified": true,
+     "note": "글로우픽 평점 3.63/5 · 리뷰 8건(2026-12-21 확인)."
+    },
+    {
+     "site": "올리브영",
+     "score": 4.1,
+     "count": 120,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000267364",
+     "verified": true,
+     "note": "뷰틱스랩 올리브영 미니향수 월간 베스트(2026.11) 표기 '아뜰리에페이 퍼퓸 30ml 오스만투스 러브2' 별점 4.1·리뷰 120건. 2026-12-21 확인."
+    },
+    {
+     "site": "아뜰리에페이 공식몰",
+     "score": null,
+     "count": 3036,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://atelierfaye.co.kr/product/%EA%B2%8C%EB%A6%B4%EB%9D%BC%ED%95%A0%EC%9D%B8-osmanthus-love-%EC%98%A4%EC%8A%A4%EB%A7%8C%ED%88%AC%EC%8A%A4-%EB%9F%AC%EB%B8%8C-floral-%EA%B8%88%EB%AA%A9%EC%84%9C%ED%96%A5/36/category/1/display/2/",
+     "verified": true,
+     "note": "공식몰 리뷰 3,036개(별점 미표기). 2026-12-21 확인."
+    }
+   ],
+   "reviewSummary": [
+    "글로우픽 리뷰 8건 평점 3.63/5로, '금목서 재현이 좋다'는 평과 '그냥 달콤한 복숭아 같다'는 평이 갈립니다.",
+    "지속력은 '3~4시간', '하루 종일은 어렵다'는 의견과 '은은하게 오래 간다'는 의견이 함께 있습니다.",
+    "올리브영 월간 미니향수 랭킹 기준 별점 4.1(리뷰 120건)로 실사용 표본이 더 많습니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "올리브영",
+     "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000267364",
+     "type": "store",
+     "verified": true,
+     "note": "30ml 32,000원(정가 39,000원). 2026-12-21 확인."
+    },
+    {
+     "label": "아뜰리에페이 공식몰",
+     "url": "https://atelierfaye.co.kr/product/%EA%B2%8C%EB%A6%B4%EB%9D%BC%ED%95%A0%EC%9D%B8-osmanthus-love-%EC%98%A4%EC%8A%A4%EB%A7%8C%ED%88%AC%EC%8A%A4-%EB%9F%AC%EB%B8%8C-floral-%EA%B8%88%EB%AA%A9%EC%84%9C%ED%96%A5/36/category/1/display/2/",
+     "type": "store",
+     "verified": true,
+     "note": "30ml 판매가 36,000원·소비자가 64,000원. 2026-12-21 확인."
+    },
+    {
+     "label": "글로우픽",
+     "url": "https://www.glowpick.com/products/156618/details",
+     "type": "review",
+     "verified": true,
+     "note": "평점 3.63 · 리뷰 8건."
+    }
+   ],
+   "overall": {
+    "score": 3.87,
+    "scale": 5,
+    "basis": "확인된 출처 평점을 5점 만점으로 환산한 단순 평균 (글로우픽 3.63 · 올리브영 4.1)",
+    "sourcesUsed": [
+     "글로우픽",
+     "올리브영"
+    ],
+    "totalCount": 128
+   },
+   "overallScore": 3.87,
+   "budget": 1,
+   "moods": [
+    "sweet",
+    "romantic",
+    "fresh"
+   ],
+   "weight": "light",
+   "occ": [
+    "daily",
+    "date"
+   ],
+   "avoid": [],
+   "feeling": "잘 익은 복숭아와 살구가 달콤하게 열리고, 금목서와 화이트 로즈가 포근하게 번진 뒤 머스크로 부드럽게 남는 꽃·과일 향.",
+   "moment": "봄·여름 외출, 가벼운 데이트",
+   "longNote": "은은하게 3~5시간",
+   "q": "ATELIER FAYE 아뜰리에페이 오스만투스 러브 퍼퓸 30ml",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "sweet",
+    "floral"
+   ],
+   "ageGroups": [
+    "20대 초반",
+    "20대 후반~30대"
+   ],
+   "occupations": [
+    "학생·캠퍼스",
+    "오피스·직장인"
+   ],
+   "seasonTags": [
+    "spring",
+    "summer",
+    "fall"
+   ],
+   "seasonText": "봄·여름·가을에 좋고, 사계절 무난",
+   "dayNightTags": [
+    "day"
+   ],
+   "styleText": "니트 · 셔츠 · 원피스, 단정한 데일리",
+   "imageWidth": 1000,
+   "imageHeight": 1000,
+   "batch": "trend_update_20261221"
+  },
+  {
+   "id": "montblanc-explorerinfinite",
+   "brand": "MONTBLANC",
+   "brandKo": "몽블랑",
+   "name": "EXPLORER INFINITE",
+   "nameKo": "몽블랑 익스플로러 인피니트 오 드 퍼퓸",
+   "alias": "THE ENDLESS HORIZON",
+   "concentration": "오 드 퍼퓸(EDP)",
+   "gender": "men",
+   "family": "우디 아로마틱",
+   "launched": 2026,
+   "perfumer": "조르디 페르난데스 · 앙투안 메종디외",
+   "image": "assets/perfumes/montblanc-explorerinfinite.jpg",
+   "imageSource": "몽블랑 공식 온라인 스토어 보틀 이미지(montblanc.com, 2026-12-21 확인)",
+   "sizes": [
+    "60ml",
+    "100ml"
+   ],
+   "priceLines": [
+    "60ml · 정가 114,000원 (몽블랑·HANPR, 2026-12-21 확인)",
+    "100ml · 정가 151,000원 (몽블랑·HANPR, 2026-12-21 확인)",
+    "무신사 판매가 60ml 121,000원 · 100ml 160,000원"
+   ],
+   "price": "114,000원",
+   "priceKrw": "60ml · 114,000원(정가)",
+   "priceNote": "출시 보도 기준 정가 60ml 114,000원·100ml 151,000원(HANPR, 2026-12-01). 무신사 판매가 60ml 121,000원·100ml 160,000원. 2026-12-21 확인.",
+   "priceBand": "10만~15만 원대(60~100ml)",
+   "priceVolume": "60ml 기준",
+   "longevity": "6~8시간 (긴 편) — Parfumo 사용자 평가 7.8/10 (83표)",
+   "longevityBasis": "Parfumo 사용자 평가 longevity 7.8/10(83표, 2026-12-21 확인). 개인차 큼.",
+   "sillage": "중간~강함 — Parfumo 확산력 7.5/10 (83표)",
+   "notes": "베르가못 · 블랙커런트 · 레몬 필 / 패출리(술라웨시) · 세이지 · 라벤더 / 머스크 · 베티버 · 파인 · 시더우드 · 바닐라",
+   "notesPyramid": {
+    "top": "베르가못 · 블랙커런트 · 레몬 필",
+    "middle": "패출리(술라웨시) · 세이지 · 라벤더",
+    "base": "머스크 · 베티버 · 파인 · 시더우드 · 바닐라"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 레몬 필과 베르가못, 블랙커런트가 상큼하게 열립니다.",
+    "30분 뒤: 술라웨시 패출리와 세이지·라벤더가 묵직하게 중심을 잡습니다.",
+    "남는 잔향(6~8시간): 머스크·베티버·시더우드가 깊고 오래 남습니다."
+   ],
+   "season": "사계절 무난 — 가을·겨울에 특히 잘 맞음",
+   "dayNight": "낮·밤 모두",
+   "style": "셔츠 · 코트 · 심플한 데일리",
+   "likes": [
+    "오리지널 익스플로러의 깊은 버전을 찾는 분",
+    "시트러스 시작에 우디·패출리 잔향을 좋아하는 분",
+    "가을·겨울 출근길에 묵직하게 쓰는 남성향을 원하는 분"
+   ],
+   "cautions": [
+    "오리지널 익스플로러와 69% 유사(Parfumo 비교) — 기존 향의 연장선이라 크게 다른 향을 기대하면 아쉽습니다.",
+    "남성용 우디 아로마틱으로 분류됩니다.",
+    "출시 초기라 국내 실사용 후기가 아직 적습니다."
+   ],
+   "ratings": [
+    {
+     "site": "Fragrantica",
+     "score": 4.09,
+     "count": 286,
+     "unit": "표",
+     "scale": 5,
+     "url": "https://www.fragrantica.com/perfume/Montblanc/Explorer-Infinite-137098.html",
+     "verified": true,
+     "note": "Fragrantica 평점 4.09/5 · 286표(리뷰 68건). 2026-12-21 확인."
+    },
+    {
+     "site": "Parfumo",
+     "score": 8.0,
+     "count": 95,
+     "unit": "표",
+     "scale": 10,
+     "url": "https://www.parfumo.com/Perfumes/Montblanc/explorer-infinite",
+     "verified": true,
+     "note": "Parfumo 8.0/10 · 95표(향 8.0·지속력 7.8·확산력 7.5). 2026-12-21 확인."
+    }
+   ],
+   "reviewSummary": [
+    "Fragrantica 4.09/5(286표)·Parfumo 8.0/10(95표)로 초반 평가가 좋은 편입니다.",
+    "오리지널 익스플로러와 69% 유사하다고 평가되며, 상큼한 레몬·베르가못 시작과 묵직한 패출리 잔향이 특징으로 꼽힙니다.",
+    "지속력 7.8·확산력 7.5(Parfumo)로 오래 남고 준다는 평이 많습니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "몽블랑 공식 온라인 스토어",
+     "url": "https://www.montblanc.com/en-us/montblanc-explorer-infinite-eau-de-parfum-60ml-MB138802.html",
+     "type": "store",
+     "verified": true,
+     "note": "Explorer Infinite EDP 60ml 공식 페이지. 2026-12-21 확인."
+    },
+    {
+     "label": "무신사",
+     "url": "https://www.musinsa.com/products/7961177",
+     "type": "store",
+     "verified": true,
+     "note": "100ml 160,000원(60ml 상품 7961179 121,000원). 2026-12-21 확인."
+    },
+    {
+     "label": "Fragrantica",
+     "url": "https://www.fragrantica.com/perfume/Montblanc/Explorer-Infinite-137098.html",
+     "type": "review",
+     "verified": true,
+     "note": "평점 4.09 · 286표."
+    }
+   ],
+   "overall": {
+    "score": 4.05,
+    "scale": 5,
+    "basis": "확인된 출처 평점을 5점 만점으로 환산한 단순 평균 (Fragrantica 4.09 · Parfumo 8.0÷2)",
+    "sourcesUsed": [
+     "Fragrantica",
+     "Parfumo"
+    ],
+    "totalCount": 381
+   },
+   "overallScore": 4.05,
+   "budget": 2,
+   "moods": [
+    "fresh",
+    "calm"
+   ],
+   "weight": "balanced",
+   "occ": [
+    "daily",
+    "work"
+   ],
+   "avoid": [],
+   "feeling": "레몬과 블랙커런트가 상큼하게 열리고, 술라웨시 패출리와 세이지가 묵직하게 받친 뒤 머스크·베티버로 오래 남는 우디 아로마틱.",
+   "moment": "출근길, 가을·겨울 데일리",
+   "longNote": "오래 남음 — 6~8시간",
+   "q": "MONTBLANC 몽블랑 익스플로러 인피니트 오 드 퍼퓸",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "woody",
+    "fresh"
+   ],
+   "ageGroups": [
+    "20대 후반~30대",
+    "40대+"
+   ],
+   "occupations": [
+    "오피스·직장인",
+    "미팅·영업"
+   ],
+   "seasonTags": [
+    "spring",
+    "summer",
+    "fall",
+    "winter"
+   ],
+   "seasonText": "사계절 무난 — 가을·겨울에 특히 잘 맞음",
+   "dayNightTags": [
+    "day",
+    "night"
+   ],
+   "styleText": "셔츠 · 코트 · 심플한 데일리",
+   "imageWidth": 720,
+   "imageHeight": 720,
+   "batch": "trend_update_20261221"
+  },
+  {
+   "id": "kuoca-rosecake",
+   "brand": "KUOCA",
+   "brandKo": "쿠오카",
+   "name": "ROSE CAKE",
+   "nameKo": "쿠오카 로즈 케이크 오 드 퍼퓸",
+   "alias": "ROSE CREAM CAKE",
+   "concentration": "오 드 퍼퓸(EDP)",
+   "gender": "unisex",
+   "family": "플로럴 · 스파이시 우디",
+   "launched": 2026,
+   "image": "assets/perfumes/kuoca-rosecake.jpg",
+   "imageSource": "쿠오카 공식몰 상품 이미지(kuoca.com, 2026-12-21 확인)",
+   "sizes": [
+    "50ml"
+   ],
+   "priceLines": [
+    "50ml · 150,000원 (쿠오카 공식몰, 2026-12-21 확인)",
+    "50ml · 19,800엔(세금 포함) (쿠오카 재팬 공식몰, 2026-12-21 확인)"
+   ],
+   "price": "150,000원",
+   "priceKrw": "50ml · 150,000원(공식몰)",
+   "priceNote": "쿠오카 공식몰 정가 150,000원·50ml. 일본 공식몰 50ml 19,800엔(세금 포함). 2026-12-21 확인.",
+   "priceBand": "15만~16만 원대(50ml)",
+   "priceVolume": "50ml 기준",
+   "longevity": "4~5시간 안팎 — 후기 기준(표본 적음)",
+   "longevityBasis": "Fragrantica 매거진 리뷰 '피부에서 3~4시간' · Parfumo 짧은 평가 지속력 7/10(1건). 2026-12-21 확인.",
+   "sillage": "중간 — 장미가 선명하게 퍼진 뒤 잔잔해짐",
+   "notes": "목련 · 핑크 페퍼 · 베르가못 · 블랙커런트 / 헤이즐넛 · 장미 · 제라늄 · 밀크 / 화이트 머스크 · 산타마놀 · 올카녹스 · 앰버우드",
+   "notesPyramid": {
+    "top": "목련 · 핑크 페퍼 · 베르가못 · 블랙커런트",
+    "middle": "헤이즐넛 · 장미 · 제라늄 · 밀크",
+    "base": "화이트 머스크 · 산타마놀 · 올카녹스 · 앰버우드"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 핑크 페퍼의 톡 쏘는 향과 장미가 선명하게 올라옵니다.",
+    "30분 뒤: 헤이즐넛 크림의 고소하고 부드러운 단맛이 장미와 섞입니다.",
+    "남는 잔향(4~5시간): 화이트 머스크와 앰버우드가 따뜻하게 가라앉습니다."
+   ],
+   "season": "가을·겨울에 특히 좋고 봄에도 무난",
+   "dayNight": "낮·저녁 모두",
+   "style": "니트 · 코트 · 로맨틱한 데일리",
+   "likes": [
+    "달콤한 장미 향을 좋아하는 분",
+    "로즈 케이크 바디케어 향을 그대로 쓰고 싶던 분",
+    "고소한 헤이즐넛 크림과 장미 조합을 찾는 분"
+   ],
+   "cautions": [
+    "이름처럼 진한 케이크 단맛보다는 '깨끗하고 드라이한 장미'가 먼저 온다는 평이 있습니다.",
+    "50ml 15만 원으로 가격대가 있습니다.",
+    "표본이 적은 신제품이라 지속력·확산 평가는 참고 정도로 보는 게 좋습니다."
+   ],
+   "ratings": [
+    {
+     "site": "Fragrantica",
+     "score": 3.86,
+     "count": 7,
+     "unit": "표",
+     "scale": 5,
+     "url": "https://www.fragrantica.com/perfume/Kuoca/Rose-Cake-138206.html",
+     "verified": true,
+     "note": "Fragrantica 평점 3.86/5 · 7표(2026-12-21 확인)."
+    },
+    {
+     "site": "Parfumo",
+     "score": 6.3,
+     "count": 3,
+     "unit": "표",
+     "scale": 10,
+     "url": "https://www.parfumo.com/Perfumes/kuoca/rose-cake",
+     "verified": true,
+     "note": "Parfumo 6.3/10 · 3표(짧은 평가 2건). 2026-12-21 확인."
+    }
+   ],
+   "reviewSummary": [
+    "Fragrantica 3.86/5(7표)·Parfumo 6.3/10(3표)로 표본은 적지만 평균 이상의 평가입니다.",
+    "핑크 페퍼가 더한 선명한 장미에 헤이즐넛 크림의 부드러움이 겹치고, 장미 향은 '드라이하고 깨끗한 쪽'이라는 평이 많습니다.",
+    "지속력은 3~4시간 안팎으로 무난하고, 확산력은 중간 정도라는 의견입니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "쿠오카 공식몰",
+     "url": "https://kuoca.com/product/%EB%A1%9C%EC%A6%88%EC%BC%80%EC%9D%B4%ED%81%AC-%EC%98%A4-%EB%93%9C-%ED%8D%BC%ED%93%B8/389/",
+     "type": "store",
+     "verified": true,
+     "note": "50ml 150,000원. 2026-12-21 확인."
+    },
+    {
+     "label": "Fragrantica",
+     "url": "https://www.fragrantica.com/perfume/Kuoca/Rose-Cake-138206.html",
+     "type": "review",
+     "verified": true,
+     "note": "평점 3.86 · 7표."
+    },
+    {
+     "label": "Parfumo",
+     "url": "https://www.parfumo.com/Perfumes/kuoca/rose-cake",
+     "type": "review",
+     "verified": true,
+     "note": "6.3/10 · 3표."
+    }
+   ],
+   "overall": {
+    "score": 3.51,
+    "scale": 5,
+    "basis": "확인된 출처 평점을 5점 만점으로 환산한 단순 평균 (Fragrantica 3.86 · Parfumo 6.3÷2)",
+    "sourcesUsed": [
+     "Fragrantica",
+     "Parfumo"
+    ],
+    "totalCount": 10
+   },
+   "overallScore": 3.51,
+   "budget": 3,
+   "moods": [
+    "romantic",
+    "warm"
+   ],
+   "weight": "balanced",
+   "occ": [
+    "date",
+    "daily"
+   ],
+   "avoid": [],
+   "feeling": "핑크 페퍼가 톡 쏘는 장미가 선명하게 열리고, 헤이즐넛 크림이 고소하고 부드럽게 겹친 뒤 앰버우드로 따뜻하게 남는 플로럴.",
+   "moment": "가을·겨울 약속, 로맨틱한 데일리",
+   "longNote": "은은하게 4~5시간",
+   "q": "KUOCA 쿠오카 로즈 케이크 오 드 퍼퓸 50ml",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "floral",
+    "sweet"
+   ],
+   "ageGroups": [
+    "20대 후반~30대",
+    "20대 초반"
+   ],
+   "occupations": [
+    "오피스·직장인",
+    "크리에이티브·자유직"
+   ],
+   "seasonTags": [
+    "fall",
+    "winter",
+    "spring"
+   ],
+   "seasonText": "가을·겨울에 특히 좋고 봄에도 무난",
+   "dayNightTags": [
+    "day",
+    "night"
+   ],
+   "styleText": "니트 · 코트 · 로맨틱한 데일리",
+   "imageWidth": 1000,
+   "imageHeight": 1000,
+   "batch": "trend_update_20261221"
   }
  ]
 }

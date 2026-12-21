@@ -1,9 +1,9 @@
 {
   "meta": {
     "project": "SCENTCHAJA(센차자) 트렌드",
-    "version": "2.0",
+    "version": "2.1",
     "builtAt": "2026-12-21",
-    "count": 242,
+    "count": 250,
     "categories": [
       "전체",
       "핫이슈",
@@ -11,20 +11,21 @@
       "셀럽"
     ],
     "policy": "공개적으로 확인된 1차 출처(인터뷰·방송·공식 채널·매거진 보도·판매처 랭킹·브랜드 공지)가 있는 항목만 등재. 셀럽 사진·방송 캡처·브랜드 로고는 사용하지 않고 아카이브의 실제 보틀 사진만 사용. '쓰는 향수'처럼 단정하지 않고 확인 수준에 맞게 표현.",
-    "popularityNote": "popularity는 편집부 큐레이션 노출 순서(인기순 정렬용, 1~100)이며 실제 조회수 지표가 아니다. 기존 14건은 원래 점수(66~100)를 유지해 인기순 최상위에 둔다. 신규 228건은 카테고리 가중(핫이슈 34 · 셀럽 27 · 신상 22) + 최신성(기준일 2026-12-21로부터 하루 1/45씩 감소, 최대 30) + 출처 신뢰도(1차 인터뷰·공식·랭킹·어워즈 10 · 매거진·신문·발매 보도 7 · 숏폼·커뮤니티 분석 4) 합산을 12~65 범위로 환산했다. 2025~2026년 1차 출처를 우대한다.",
+    "popularityNote": "popularity는 편집부 큐레이션 노출 순서(인기순 정렬용, 1~100)이며 실제 조회수 지표가 아니다. 기존 14건은 원래 점수(66~100)를 유지해 인기순 최상위에 둔다. 신규 228건은 카테고리 가중(핫이슈 34 · 셀럽 27 · 신상 22) + 최신성(기준일 2026-12-21로부터 하루 1/45씩 감소, 최대 30) + 출처 신뢰도(1차 인터뷰·공식·랭킹·어워즈 10 · 매거진·신문·발매 보도 7 · 숏폼·커뮤니티 분석 4) 합산을 12~65 범위로 환산했다. 2025~2026년 1차 출처를 우대한다. 2026-12-21 10:30 정기 업데이트 8건(셀럽 6·신상 2)은 같은 산식(카테고리 가중 + 최신성 2026-12-21 기준 + 출처 신뢰도)으로 47~53을 부여했다.",
     "disclaimer": "공개적으로 확인된 출처만 실어요. 확인되지 않은 개인 취향은 사실처럼 쓰지 않아요. 셀럽 아이템은 공식 인터뷰·방송·매거진 등 확인된 출처를 바탕으로 정리했으며, 개인의 취향 변화나 협찬 여부에 따라 실제 사용 제품과 다를 수 있습니다. SCENTCHAJA는 연예인·브랜드와 무관한 큐레이션입니다.",
     "categoryCounts": {
       "핫이슈": 87,
-      "신상": 68,
-      "셀럽": 87
+      "신상": 70,
+      "셀럽": 93
     },
-    "uniquePerfumes": 201,
+    "uniquePerfumes": 206,
     "sources": {
       "base": 14,
       "trend_batch1_celeb": 60,
       "trend_batch2_hot": 60,
       "trend_batch3_new": 60,
-      "trend_batch4_extra": 48
+      "trend_batch4_extra": 48,
+      "trend_update_20261221_1030": 8
     }
   },
   "trends": [
@@ -6376,6 +6377,212 @@
         }
       ],
       "popularity": 14
+    },
+    {
+      "id": "celeb-scoups-saintmoritz",
+      "category": "셀럽",
+      "perfumeId": "youssoful-saintmoritz",
+      "headline": "승철이 먼저 다가가 손목 냄새를 맡은, 팬이 뿌린 그 향",
+      "line": "유쏘풀 세인트 모리츠 — 무화과·그레이프프루트에서 피오니·자스민, 화이트 머스크로. 2023년 팬사인회 영상에서 승철이 팬의 손목 향을 맡고 어떤 향이냐고 물은 뒤 화제가 됐고, 그 팬은 유쏘풀 '세인트 모리츠'를 뿌렸다고 밝혔어요.",
+      "sourceType": "해외 매거진 보도",
+      "sourceName": "POPO노트",
+      "sourceLabel": "POPO노트 · 팬사인회 기록 정리 · 2026.12.19",
+      "sourceUrl": "https://www.poponote.com/note/6b2391f98575df00073524f7",
+      "sourceDate": "2026-12-19",
+      "verifiedAt": "2026-12-21",
+      "expiresAt": "2027-01-18",
+      "evidence": [
+        {
+          "label": "POPO노트 — 10位韓星簽售會同款香水 (SEVENTEEN S.COUPS)",
+          "url": "https://www.poponote.com/note/6b2391f98575df00073524f7",
+          "date": "2026-12-19"
+        }
+      ],
+      "popularity": 53
+    },
+    {
+      "id": "celeb-karina-nectarine",
+      "category": "셀럽",
+      "perfumeId": "jomalone-nectarine",
+      "headline": "카리나가 영상통화 팬사인회에서 말한 복숭아 향",
+      "line": "조 말론 넥타린 블로썸 앤 허니 — 블랙커런트·넥타린에서 아카시아 허니, 피치·베티버로. 팬들이 공유한 영상통화 사인회 기록에서 카리나가 조 말론 '넥타린 블로썸 앤 허니'를 쓴다고 밝혔다고 전해졌어요.",
+      "sourceType": "해외 매거진 보도",
+      "sourceName": "POPO노트",
+      "sourceLabel": "POPO노트 · 팬사인회 기록 정리 · 2026.12.19",
+      "sourceUrl": "https://www.poponote.com/note/6b2391f98575df00073524f7",
+      "sourceDate": "2026-12-19",
+      "verifiedAt": "2026-12-21",
+      "expiresAt": "2027-01-18",
+      "evidence": [
+        {
+          "label": "POPO노트 — 10位韓星簽售會同款香水 (aespa Karina)",
+          "url": "https://www.poponote.com/note/6b2391f98575df00073524f7",
+          "date": "2026-12-19"
+        }
+      ],
+      "popularity": 53
+    },
+    {
+      "id": "celeb-sunghoon-santal33",
+      "category": "셀럽",
+      "perfumeId": "lelabo-santal33",
+      "headline": "엔하이픈 성훈이 요즘 쓴다는, 깊은 단향",
+      "line": "르 라보 상탈 33 — 카다멈·아이리스에서 샌달우드·시더우드, 레더·머스크로. 2026년 10월 24일 영상통화 사인회 기록에서 성훈이 최근 사용하는 향으로 상탈 33을 꼽았다고 전해졌어요.",
+      "sourceType": "해외 매거진 보도",
+      "sourceName": "POPO노트",
+      "sourceLabel": "POPO노트 · 팬사인회 기록 정리 · 2026.12.19",
+      "sourceUrl": "https://www.poponote.com/note/6b2391f98575df00073524f7",
+      "sourceDate": "2026-12-19",
+      "verifiedAt": "2026-12-21",
+      "expiresAt": "2027-01-18",
+      "evidence": [
+        {
+          "label": "POPO노트 — 10位韓星簽售會同款香水 (ENHYPEN 朴成訓)",
+          "url": "https://www.poponote.com/note/6b2391f98575df00073524f7",
+          "date": "2026-12-19"
+        }
+      ],
+      "popularity": 53
+    },
+    {
+      "id": "celeb-kimchaewon-blanche",
+      "category": "셀럽",
+      "perfumeId": "byredo-blanche",
+      "headline": "김채원이 팬사인회에서 말한, 갓 세탁한 흰 셔츠 향",
+      "line": "바이레도 블랑쉬 — 알데하이드·화이트 로즈에서 피오니·바이올렛, 머스크·샌달우드로. 2022년 6월 영상통화 사인회 기록에서 김채원이 언급한 향으로 전해졌어요.",
+      "sourceType": "해외 매거진 보도",
+      "sourceName": "POPO노트",
+      "sourceLabel": "POPO노트 · 팬사인회 기록 정리 · 2026.12.19",
+      "sourceUrl": "https://www.poponote.com/note/6b2391f98575df00073524f7",
+      "sourceDate": "2026-12-19",
+      "verifiedAt": "2026-12-21",
+      "expiresAt": "2027-01-18",
+      "evidence": [
+        {
+          "label": "POPO노트 — 10位韓星簽售會同款香水 (LE SSERAFIM 金采源)",
+          "url": "https://www.poponote.com/note/6b2391f98575df00073524f7",
+          "date": "2026-12-19"
+        }
+      ],
+      "popularity": 53
+    },
+    {
+      "id": "celeb-bibi-osmanthuslove",
+      "category": "셀럽",
+      "perfumeId": "atelierfaye-osmanthuslove",
+      "headline": "비비가 향따 하고 쿠팡으로 샀다는 금목서 향",
+      "line": "아뜰리에페이 오스만투스 러브 — 살구·복숭아에서 금목서·화이트 로즈, 아이리스·머스크로. 비비가 '실제 그 꽃향'이 좋아 팍팍 뿌린다고 한 금목서 향.",
+      "sourceType": "매거진 보도",
+      "sourceName": "코스모폴리탄 코리아",
+      "sourceLabel": "코스모폴리탄 코리아 · 2026.12.19",
+      "sourceUrl": "https://www.cosmopolitan.co.kr/article/1915092",
+      "sourceDate": "2026-12-19",
+      "verifiedAt": "2026-12-21",
+      "expiresAt": "2027-01-21",
+      "evidence": [
+        {
+          "label": "코스모폴리탄 코리아 — 태연 향수 뭐길래? … 셀럽들의 향수 (비비)",
+          "url": "https://www.cosmopolitan.co.kr/article/1915092",
+          "date": "2026-12-19"
+        },
+        {
+          "label": "아뜰리에페이 공식몰 — Osmanthus Love 30ml (노트·가격)",
+          "url": "https://atelierfaye.co.kr/product/%EA%B2%8C%EB%A6%B4%EB%9D%BC%ED%95%A0%EC%9D%B8-osmanthus-love-%EC%98%A4%EC%8A%A4%EB%A7%8C%ED%88%AC%EC%8A%A4-%EB%9F%AC%EB%B8%8C-floral-%EA%B8%88%EB%AA%A9%EC%84%9C%ED%96%A5/36/category/1/display/2/",
+          "date": "2026-12-21 확인"
+        }
+      ],
+      "popularity": 53
+    },
+    {
+      "id": "celeb-taeyeon-dove",
+      "category": "셀럽",
+      "perfumeId": "almas-dove-rollon",
+      "headline": "치과에서도 두 번이나 향따 당한 태연의 비누 향",
+      "line": "알마스 도브 스 롤온 퍼퓸 — 6ml 롤온, 갓 씻은 듯한 비누 향. <살롱드립2>에서 치과에서 두 번 향따를 당했다고 밝혔고, 이해리는 '생전 처음 맡아보는 찐비누향'이라며 제품명을 물었다고 해요. 도브 비누 브랜드와는 다른 인도 알마스 제품이에요.",
+      "sourceType": "매거진 보도",
+      "sourceName": "코스모폴리탄 코리아",
+      "sourceLabel": "코스모폴리탄 코리아 · 2026.12.19",
+      "sourceUrl": "https://www.cosmopolitan.co.kr/article/1915092",
+      "sourceDate": "2026-12-19",
+      "verifiedAt": "2026-12-21",
+      "expiresAt": "2027-01-21",
+      "evidence": [
+        {
+          "label": "코스모폴리탄 코리아 — 태연 향수 뭐길래? … 셀럽들의 향수 (태연)",
+          "url": "https://www.cosmopolitan.co.kr/article/1915092",
+          "date": "2026-12-19"
+        },
+        {
+          "label": "텐아시아 — 태연, 살롱드립2에서 향수 이야기 (2026.12.09)",
+          "url": "https://www.tenasia.co.kr/article/2026120992134",
+          "date": "2026-12-09"
+        }
+      ],
+      "popularity": 53
+    },
+    {
+      "id": "new-montblanc-explorerinfinite",
+      "category": "신상",
+      "perfumeId": "montblanc-explorerinfinite",
+      "headline": "몽블랑 익스플로러가 '인피니트'로 한 번 더 깊어졌다",
+      "line": "몽블랑 익스플로러 인피니트 EDP — 레몬·블랙커런트에서 술라웨시 패출리·세이지, 머스크·베티버로. 2026년 12월 출시된 익스플로러 컬렉션의 신작으로, 정가는 60ml 114,000원·100ml 151,000원.",
+      "sourceType": "신제품 발매 보도",
+      "sourceName": "HANPR",
+      "sourceLabel": "HANPR 뷰티뉴스 · 2026.12.01",
+      "sourceUrl": "https://www.hanpr.net/post/2026%EB%85%84-12%EC%9B%94-%EB%B7%B0%ED%8B%B0%EB%89%B4%EC%8A%A4-%EB%AA%BD%EB%B8%94%EB%9E%91-new-%EC%9D%B5%EC%8A%A4%ED%94%8C%EB%A1%9C%EB%9F%AC-%EC%9D%B8%ED%94%BC%EB%8B%88%ED%8A%B8-edp-%EC%B6%9C%EC%8B%9C",
+      "sourceDate": "2026-12-01",
+      "verifiedAt": "2026-12-21",
+      "expiresAt": "2026-12-31",
+      "evidence": [
+        {
+          "label": "HANPR — [2026년 12월 뷰티뉴스] 몽블랑 NEW 익스플로러 인피니트 EDP 출시",
+          "url": "https://www.hanpr.net/post/2026%EB%85%84-12%EC%9B%94-%EB%B7%B0%ED%8B%B0%EB%89%B4%EC%8A%A4-%EB%AA%BD%EB%B8%94%EB%9E%91-new-%EC%9D%B5%EC%8A%A4%ED%94%8C%EB%A1%9C%EB%9F%AC-%EC%9D%B8%ED%94%BC%EB%8B%88%ED%8A%B8-edp-%EC%B6%9C%EC%8B%9C",
+          "date": "2026-12-01"
+        },
+        {
+          "label": "Montblanc 공식 온라인 스토어 — Explorer Infinite Eau de Parfum 60ml",
+          "url": "https://www.montblanc.com/en-us/montblanc-explorer-infinite-eau-de-parfum-60ml-MB138802.html",
+          "date": "2026-12-21 확인"
+        },
+        {
+          "label": "Fragrantica — Explorer Infinite Montblanc (2026)",
+          "url": "https://www.fragrantica.com/perfume/Montblanc/Explorer-Infinite-137098.html",
+          "date": "2026-12-21 확인"
+        }
+      ],
+      "popularity": 47
+    },
+    {
+      "id": "new-kuoca-rosecake",
+      "category": "신상",
+      "perfumeId": "kuoca-rosecake",
+      "headline": "쿠오카가 '로즈 케이크' 바디케어 향을 오 드 퍼퓸으로",
+      "line": "쿠오카 로즈 케이크 오 드 퍼퓸 — 핑크 페퍼를 더한 장미케이크에서 헤이즐넛 크림, 앰버우드 잔향. 로즈 케이크 바디케어의 시그니처 향을 50ml 오 드 퍼퓸으로 완성했고, 국내 정가는 150,000원.",
+      "sourceType": "신제품 발매 보도",
+      "sourceName": "cocotte",
+      "sourceLabel": "cocotte · 2026.12.20",
+      "sourceUrl": "https://topics.smt.docomo.ne.jp/article/cocotte/trend/cocotte-662171",
+      "sourceDate": "2026-12-20",
+      "verifiedAt": "2026-12-21",
+      "expiresAt": "2027-01-19",
+      "evidence": [
+        {
+          "label": "cocotte — 韓国発ビューティーブランド「kuoca」の新作オードパルファム (2026.12.20)",
+          "url": "https://topics.smt.docomo.ne.jp/article/cocotte/trend/cocotte-662171",
+          "date": "2026-12-20"
+        },
+        {
+          "label": "쿠오카 공식몰 — 로즈 케이크 오 드 퍼퓸 50ml 150,000원",
+          "url": "https://kuoca.com/product/%EB%A1%9C%EC%A6%88%EC%BC%80%EC%9D%B4%ED%81%AC-%EC%98%A4-%EB%93%9C-%ED%8D%BC%ED%93%B8/389/",
+          "date": "2026-12-21 확인"
+        },
+        {
+          "label": "Fragrantica — Rose Cake by Kuoca (2026.12.11)",
+          "url": "https://www.fragrantica.com/news/Rose-Cake-by-Kuoca-K-Pop-for-Mozart-Lovers-26837.html",
+          "date": "2026-12-11"
+        }
+      ],
+      "popularity": 47
     }
   ]
 }
