@@ -2,6 +2,14 @@
 <html lang="ko">
 <head>
 <meta charset="UTF-8" />
+<!-- Google tag (gtag.js) — GA4 G-BRRQKBH35B -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-BRRQKBH35B"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-BRRQKBH35B');
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <title>SCENTCHAJA · 센차자 — 나의 향수 찾기</title>
 <meta name="description" content="SCENTCHAJA(센차자) — 300종이 넘는 향수 아카이브를 한글·영문 이름으로 검색하고, 여섯 가지 질문으로 나에게 맞는 향을 찾아보세요. 실물 보틀 사진과 확인된 평점·지속력, 요즘 뜨는 향을 모은 트렌드 탭까지." />
@@ -11,7 +19,9 @@
 <meta property="og:url" content="https://scentchaja.github.io/" />
 <meta property="og:image" content="https://scentchaja.github.io/assets/hero.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+<link rel="icon" type="image/png" href="assets/logo-icon.png" sizes="256x256" />
+<link rel="icon" type="image/png" href="assets/logo-icon-64.png" sizes="64x64" />
+<link rel="apple-touch-icon" href="assets/logo-icon-180.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;1,6..96,400&family=Cormorant+Garamond:wght@300;400;500;600&family=Noto+Serif+KR:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet" />
@@ -1586,13 +1596,59 @@
     .gcard .pbrand{font-size:12px;}
     .gcard__name-en{font-size:10.5px;}
   }
+
+  /* ============================================================
+     2026-12-21 — SC 모노그램 파비콘·헤더 심볼 · 공식 문의 창구
+     ============================================================ */
+  .brand__mark{width:26px; height:26px; flex:none; border-radius:50%; object-fit:cover; background:#F9F4EE; box-shadow:0 0 0 1px rgba(40,24,12,.10), 0 2px 6px rgba(40,24,12,.08); transition:transform .18s ease;}
+  .brand:hover .brand__mark{transform:rotate(-6deg) scale(1.05);}
+  .brand::after{display:none;}
+  @media (max-width:720px){
+    .brand__mark{width:21px; height:21px;}
+  }
+  @media (max-width:480px){
+    .brand__mark{width:20px; height:20px;}
+  }
+  @media (max-width:380px){
+    .brand__mark{width:19px; height:19px;}
+  }
+
+  .copy-btn{display:inline-flex; align-items:center; justify-content:center; min-height:30px; padding:0 11px; border:1px solid #4A4640; border-radius:999px; font-size:10.5px; font-weight:600; color:#D3CDC3; background:transparent; letter-spacing:.02em; transition:border-color .16s ease, color .16s ease, background-color .16s ease, transform .14s ease;}
+  .copy-btn:hover{border-color:var(--accent); color:#fff;}
+  .copy-btn:active{transform:scale(.96);}
+  .home-contact .copy-btn, .legal-contact .copy-btn{border-color:#D8CDBF; color:#3f3a32;}
+  .home-contact .copy-btn:hover, .legal-contact .copy-btn:hover{border-color:var(--ink); color:#000;}
+  @media (max-width:720px){ .copy-btn{min-height:44px; padding:0 15px; font-size:11.5px;} }
+
+  .foot__contact{display:flex; flex-wrap:wrap; align-items:center; gap:8px 14px; margin-top:16px; padding-top:16px; border-top:1px solid #2A2723; font-size:11.5px; color:#D3CDC3;}
+  .foot__contact-k{font-size:10px; font-weight:700; letter-spacing:1.8px; color:var(--accent);}
+  .foot__contact-row{display:flex; flex-wrap:wrap; align-items:center; gap:6px 10px;}
+  .foot__mail{display:inline-flex; align-items:center; min-height:32px; font-weight:600; color:#fff; border-bottom:1px solid #4A4640;}
+  .foot__mail:hover{border-bottom-color:var(--accent);}
+  .foot__handle{color:#B9B2A7; font-weight:500; letter-spacing:.02em;}
+
+  .home-contact{margin-top:26px; padding-top:20px; border-top:1px solid var(--line); max-width:520px;}
+  .home-contact .eyebrow{font-size:10px; letter-spacing:3px; color:var(--muted);}
+  .home-contact__row{display:flex; flex-wrap:wrap; align-items:center; gap:8px 10px; margin-top:10px; font-size:13px;}
+  .home-contact__mail{font-weight:700; color:#1a1714; border-bottom:1px solid #000; padding:4px 0;}
+  .home-contact__mail:hover{color:var(--accent-deep); border-bottom-color:var(--accent);}
+  .home-contact__handle{font-weight:600; color:#6b6459; letter-spacing:.02em;}
+  .home-contact__note{margin-top:8px; font-size:11.5px; color:#7d756a; line-height:1.7;}
+
+  .legal-contact{margin-top:26px; padding-top:18px; border-top:1px solid var(--line-soft);}
+  .legal-contact .legal-h{margin-top:0;}
+  .legal-contact__row{display:flex; flex-wrap:wrap; align-items:center; gap:8px 10px; margin-top:6px; font-size:13px;}
+  .legal-contact__row a{font-weight:700; color:#1a1714; border-bottom:1px solid #000; padding:3px 0;}
+  .legal-contact__row a:hover{color:var(--accent-deep); border-bottom-color:var(--accent);}
+  .legal-contact__handle{font-weight:600; color:#6b6459;}
+  .legal-contact__note{margin-top:8px; font-size:11.5px; color:#7d756a; line-height:1.75;}
 </style>
 </head>
 <body>
 
 <header class="site-head">
   <div class="head-inner">
-    <a class="brand" href="#finder" data-view="finder" aria-label="SCENTCHAJA 나의 향수 찾기">SCENTCHAJA <span class="brand__ko">센차자</span></a>
+    <a class="brand" href="#finder" data-view="finder" aria-label="SCENTCHAJA 나의 향수 찾기"><img class="brand__mark" src="assets/logo-icon.png" width="26" height="26" alt="" aria-hidden="true" />SCENTCHAJA <span class="brand__ko">센차자</span></a>
     <nav class="nav" aria-label="주요 메뉴">
       <button type="button" class="nav__btn" data-view="finder" aria-current="page">나의 향수 찾기</button>
       <button type="button" class="nav__btn" data-view="trend">트렌드</button>
@@ -1730,6 +1786,15 @@
             <span class="home-way__go">선물 고르기 →</span>
           </button>
         </div>
+        <div class="home-contact" aria-label="공식 문의 · 제휴">
+          <p class="eyebrow">CONTACT — 문의 · 제휴</p>
+          <p class="home-contact__row">
+            <a class="home-contact__mail" href="mailto:scentchaja@gmail.com">scentchaja@gmail.com</a>
+            <button type="button" class="copy-btn" data-copy-email="1" aria-label="공식 문의 메일 주소 복사">복사</button>
+            <span class="home-contact__handle">@scentchaja</span>
+          </p>
+          <p class="home-contact__note">사이트 내용 정정, 제휴, 오류 제보는 공식 메일이나 @scentchaja로 보내주세요.</p>
+        </div>
         <p class="home-sign">SCENTCHAJA — 센차자 · A SCENT OF YOUR OWN</p>
       </div>
       <figure class="home-hero__media">
@@ -1844,6 +1909,14 @@
         <button type="button" data-basket-open="1">시향 바구니</button>
         <button type="button" data-view="home">홈</button>
       </nav>
+    </div>
+    <div class="foot__contact" aria-label="공식 문의 · 제휴">
+      <span class="foot__contact-k">공식 문의 · 제휴</span>
+      <span class="foot__contact-row">
+        <a class="foot__mail" href="mailto:scentchaja@gmail.com">scentchaja@gmail.com</a>
+        <button type="button" class="copy-btn" data-copy-email="1" aria-label="공식 문의 메일 주소 복사">복사</button>
+        <span class="foot__handle">@scentchaja</span>
+      </span>
     </div>
     <div class="foot__legal legal-links" role="group" aria-label="법적 고지">
       <button type="button" data-legal="notice">법적 고지</button>
@@ -2063,7 +2136,7 @@
         { h:'상표권 및 비공식 안내', p:['사이트 내 모든 브랜드명 및 제품명의 상표권은 각 제조사·권리자에게 있으며, SCENTCHAJA는 각 브랜드의 공식 판매처나 대리점이 아닙니다.','보틀 이미지는 각 브랜드의 제품을 식별하기 위한 참고 이미지이며, 브랜드와의 제휴·후원 관계를 의미하지 않습니다.'] },
         { h:'정보 기준일 및 면책', p:['표시된 가격·재고·사이트별 평점·리뷰 요약은 표기된 조회일(2026-12-21) 기준 참고 정보이며, 실제 구매 시점의 가격·조건과 다를 수 있습니다. 외부 판매처에서의 결제·배송·교환·환불·가품 여부에 대한 책임은 해당 판매처에 있습니다.'] },
         { h:'안전·비의학적 고지', p:['향수 추천 및 향조 설명은 일반적 취향 참고용이며 의학적 효능이나 안전성을 보증하지 않습니다. 피부 알레르기·자극 우려 시 사용 전 패치 테스트를 권장합니다.'] },
-        { h:'문의', p:['사이트 운영 및 정보 정정 요청: GitHub @scentchaja (https://github.com/scentchaja)'] }
+        { h:'문의', p:['공식 문의 · 제휴: scentchaja@gmail.com · @scentchaja (GitHub https://github.com/scentchaja)'] }
       ]
     },
     terms: {
@@ -2075,17 +2148,18 @@
         { h:'제4조 지식재산권', p:['사이트가 직접 작성한 큐레이션 문구, 질문 설계, 화면 구성에 대한 권리는 사이트 운영자에게 있습니다. 각 브랜드명·제품명·제품 이미지에 대한 권리는 해당 권리자에게 있습니다.'] },
         { h:'제5조 정보의 정확성과 책임의 한계', p:['사이트는 정보의 정확성을 위해 확인된 출처만 표기하지만, 가격·재고·평점·리뷰는 판매처와 시점에 따라 달라질 수 있으며 그 완전성이나 최신성을 보증하지 않습니다.','사이트는 이용자가 외부 판매처에서 진행한 거래, 향수 사용 후 발생한 피부 반응 등에 대해 책임을 지지 않습니다.'] },
         { h:'제6조 약관의 변경', p:['사이트는 필요에 따라 이 약관을 변경할 수 있으며, 변경된 약관은 사이트 내 공지로 효력이 발생합니다.'] },
-        { h:'제7조 준거법', p:['이 약관은 대한민국 법률에 따라 해석되고 적용됩니다.'] }
+        { h:'제7조 준거법', p:['이 약관은 대한민국 법률에 따라 해석되고 적용됩니다.'] },
+        { h:'제8조 문의', p:['서비스 이용, 정보 정정, 제휴 문의: scentchaja@gmail.com · @scentchaja'] }
       ]
     },
     privacy: {
       num:'PRIVACY', title:'개인정보처리방침',
       blocks:[
         { h:'수집하는 개인정보', p:['현재 SCENTCHAJA는 회원가입 없이 브라우저 내에서만 동작하며, 사용자의 이름·연락처·설문 응답 등 개인정보를 별도 서버에 수집·저장하지 않습니다.','향수 찾기 설문의 응답은 추천을 계산하기 위해 사용자의 브라우저 안에서만 사용되고, 서버로 전송되거나 저장되지 않습니다.'] },
-        { h:'자동 수집 정보', p:['사이트는 별도의 방문자 분석 도구나 광고 추적 스크립트를 사용하지 않습니다. 다만 웹폰트(Google Fonts)와 정적 파일 제공을 위해 외부 서비스에 접속하며, 이 과정에서 해당 서비스가 접속 IP 등 기술적 정보를 처리할 수 있습니다.'] },
+        { h:'자동 수집 정보', p:['사이트는 방문 통계와 기능 개선을 위해 Google Analytics 4(GA4)를 사용합니다. GA4는 쿠키와 접속 기록(방문 페이지, 클릭·이용 이벤트, 기기·브라우저 정보 등)을 처리할 수 있으며, 이는 Google의 개인정보처리방침에 따라 처리됩니다.','향수 찾기 설문의 응답은 추천 계산을 위해 브라우저 안에서만 쓰이고, 통계에는 어느 화면을 눌렀는지 같은 이용 이벤트만 이름 없는 값으로 기록됩니다. 웹폰트(Google Fonts)와 정적 파일 제공을 위해 외부 서비스에 접속하며, 이 과정에서 해당 서비스가 접속 IP 등 기술적 정보를 처리할 수 있습니다.'] },
         { h:'외부 링크', p:['구매처 등 외부 링크를 누르면 해당 판매처의 사이트로 이동하며, 그 이후의 개인정보 처리는 판매처의 개인정보처리방침을 따릅니다.'] },
         { h:'이용자의 권리', p:['사이트는 개인정보를 보관하지 않으므로 열람·정정·삭제를 요청할 대상 정보가 없습니다. 문의나 정보 정정 요청은 아래 연락처로 보내주세요.'] },
-        { h:'문의처', p:['GitHub @scentchaja (https://github.com/scentchaja)'] },
+        { h:'문의처', p:['scentchaja@gmail.com · @scentchaja (GitHub https://github.com/scentchaja)'] },
         { h:'고지', p:['이 방침은 2026-12-21 기준이며, 내용이 변경되면 사이트 내에 공지합니다.'] }
       ]
     }
@@ -2106,6 +2180,17 @@
 
   function esc(s){
     return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+  }
+  /* ---------------- GA4 이벤트 헬퍼 (gtag 없으면 조용히 통과) ---------------- */
+  function trackEvent(name, params){
+    try { if (typeof gtag === 'function') gtag('event', name, params || {}); } catch(e){}
+  }
+  function gaDetailSource(src){
+    if (src === 'trend' || src === 'trendSource') return 'trend';
+    if (src === 'archive' || src === 'journal') return 'archive';
+    if (src === 'search') return 'search';
+    if (src === 'gift') return 'gift';
+    return 'finder';
   }
   function byId(id){ for (var i=0;i<PERFUMES.length;i++){ if (PERFUMES[i].id === id) return PERFUMES[i]; } return null; }
   function pct(n){ return Math.max(6, Math.min(99, Math.round(n))); }
@@ -2875,7 +2960,7 @@
     for (var i=0;i<arr.length;i++){
       var b = arr[i];
       if (b && b.url) {
-        return '<a class="pick-btn pick-btn--buy" href="' + esc(b.url) + '" target="_blank" rel="noopener noreferrer sponsored" aria-label="구매처에서 보기 — ' + esc(b.label || '구매처') + '">구매처 <span aria-hidden="true">↗</span></a>';
+        return '<a class="pick-btn pick-btn--buy" href="' + esc(b.url) + '" target="_blank" rel="noopener noreferrer sponsored" data-affiliate="' + esc(p.id) + '" data-retailer="' + esc(b.label || '') + '" data-source="result" aria-label="구매처에서 보기 — ' + esc(b.label || '구매처') + '">구매처 <span aria-hidden="true">↗</span></a>';
       }
     }
     return '';
@@ -3093,6 +3178,16 @@
     finderMode = 'result';
     resultShell();
     renderPicks();
+    trackEvent('quiz_complete', {
+      top_perfume_id: (lastResult && lastResult.picks && lastResult.picks[0]) ? lastResult.picks[0].p.id : '',
+      mood: state.moods.join('.'),
+      weight: state.weight || '',
+      occasion: state.occ.join('.'),
+      style: state.style || '',
+      lasting: state.lasting || '',
+      budget: state.budget || '',
+      season: state.season || ''
+    });
     resultSection.hidden = false;
     playEnter(resultSection);
     topScroll(false);
@@ -3394,7 +3489,7 @@
     if (buys.length) {
       html += '<section class="m-sect"><h4 class="m-sect__title">구매처</h4><div class="buys">';
       buys.slice(0, 6).forEach(function(b, bi){
-        html += '<a class="buy' + (bi === 0 ? ' buy--primary' : '') + '" href="' + esc(b.url) + '" target="_blank" rel="noopener noreferrer sponsored">' + esc(b.label)
+        html += '<a class="buy' + (bi === 0 ? ' buy--primary' : '') + '" href="' + esc(b.url) + '" target="_blank" rel="noopener noreferrer sponsored" data-affiliate="' + esc(p.id) + '" data-retailer="' + esc(b.label || '') + '" data-source="modal">' + esc(b.label)
           + (b.verified === false ? ' <small>SEARCH</small>' : ' <small>↗</small>') + '</a>';
       });
       html += '</div>';
@@ -3479,6 +3574,7 @@
       : (modalSource === 'journal' ? '읽을거리로 돌아가기'
       : (modalSource === 'trendSource' ? '트렌드로 돌아가기' : '추천 결과로 돌아가기')))));
     modalBody.innerHTML = detailHtml(p);
+    if (!fromNav) trackEvent('perfume_detail_open', { perfume_id: p.id, source: gaDetailSource(modalSource) });
     showModalUI();
     if (!fromNav) pushNav({ overlay: { type:'detail', id:p.id, source: modalSource, trendId: trendContextId || '' } });
   }
@@ -3495,6 +3591,11 @@
       b.p.forEach(function(t){ html += '<li>' + esc(t) + '</li>'; });
       html += '</ul>';
     });
+    html += '<div class="legal-contact" aria-label="공식 문의 · 제휴"><p class="legal-h">공식 문의 · 제휴</p>'
+      + '<p class="legal-contact__row"><a href="mailto:scentchaja@gmail.com">scentchaja@gmail.com</a>'
+      + '<button type="button" class="copy-btn" data-copy-email="1" aria-label="공식 문의 메일 주소 복사">복사</button>'
+      + '<span class="legal-contact__handle">@scentchaja</span></p>'
+      + '<p class="legal-contact__note">사이트 운영, 내용 정정, 제휴 문의는 위 메일이나 @scentchaja로 보내주세요.</p></div>';
     html += '</article>';
     modalBody.innerHTML = html;
     showModalUI();
@@ -3603,6 +3704,7 @@
     plan.ids.push(id);
     savePlan();
     bumpBasket();
+    trackEvent('plan_add', { perfume_id: id, count: plan.ids.length });
     if (!silent) showToast('시향 바구니에 담았어요');
     return true;
   }
@@ -3792,8 +3894,8 @@
     document.body.removeChild(ta);
     done(!!ok);
   }
-  function copyText(text){
-    var finish = function(ok){ if (ok) showToast('복사했어요 — 붙여넣기만 하면 돼요.'); else showCopyFallback(text); };
+  function copyText(text, okMsg){
+    var finish = function(ok){ if (ok) showToast(okMsg || '복사했어요 — 붙여넣기만 하면 돼요.'); else showCopyFallback(text); };
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(text).then(function(){ finish(true); }, function(){ legacyCopy(text, finish); });
     } else {
@@ -4619,7 +4721,7 @@
       var buys = [], seen = {};
       (p.buyLinks || []).forEach(function(b){ if (!b.url || seen[b.url]) return; seen[b.url] = 1; buys.push(b); });
       var buyHtml = buys.slice(0, 3).map(function(b){
-        return '<a href="' + esc(b.url) + '" target="_blank" rel="noopener noreferrer sponsored">' + esc(b.label) + ' <small>↗</small></a>';
+        return '<a href="' + esc(b.url) + '" target="_blank" rel="noopener noreferrer sponsored" data-affiliate="' + esc(p.id) + '" data-retailer="' + esc(b.label || '') + '" data-source="gift">' + esc(b.label) + ' <small>↗</small></a>';
       }).join('');
       return '<li class="gcard">'
         + '<figure class="bottle">' + bottleMedia(p, i > 0) + '</figure>'
@@ -4719,6 +4821,7 @@
       var nm = $('giftName');
       if (nm) gift.n = String(nm.value || '').slice(0, 16);
       gift.hasLink = true;
+      trackEvent('gift_link_create', { recipient: gift.n || giftRelLabel(gift.r), budget: gift.b });
       renderGiftStart();
       pushNav({ view:'gift', giftMode:'start', giftHasLink:true, giftStep:0, overlay:null, search: location.search });
       setTimeout(function(){ scrollToId('giftAskUrlText'); }, 60);
@@ -5375,6 +5478,13 @@
 
   /* ---------------- 내비 / 뷰 ---------------- */
   document.addEventListener('click', function(e){
+    var aff = e.target.closest('a[data-affiliate]');
+    if (aff) {
+      trackEvent('affiliate_click', { perfume_id: aff.getAttribute('data-affiliate'), retailer: aff.getAttribute('data-retailer') || '', source: aff.getAttribute('data-source') || '' });
+      return;
+    }
+    var ce = e.target.closest('[data-copy-email]');
+    if (ce) { copyText('scentchaja@gmail.com', '메일 주소를 복사했어요 — scentchaja@gmail.com'); return; }
     var fab = e.target.closest('#basketFab');
     if (fab) { openBasket(); return; }
     var bopen = e.target.closest('[data-basket-open]');
@@ -5405,6 +5515,10 @@
       var tdid = tdet.getAttribute('data-trend-id') || '';
       if (tdid) trendContextId = tdid;
       var tpid = tdet.getAttribute('data-trend-detail');
+      if (tdet.closest('.tcard')) {
+        var tcard = tdid ? findTrend(tdid) : null;
+        trackEvent('trend_card_click', { trend_id: tdid, category: tcard ? tcard.category : '', perfume_id: tpid || (tcard && tcard.perfumeId) || '' });
+      }
       if (tpid) openDetail(tpid, modalSource === 'search' ? 'search' : 'trend');
       return;
     }
