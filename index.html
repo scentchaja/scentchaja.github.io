@@ -175,7 +175,7 @@
   .alias{font-family:var(--display); font-size:clamp(22px,2.4vw,30px); font-weight:400; letter-spacing:.02em; margin:14px 0 4px; line-height:1.2;}
   .pbrand{font-size:11px; letter-spacing:3px; color:var(--muted); text-transform:uppercase;}
   .pname{font-family:var(--serif); font-size:clamp(22px,2.6vw,34px); font-weight:400; line-height:1.2; letter-spacing:-.01em; word-break:break-word;}
-  .pname--ko{font-family:var(--sans); font-size:12.5px; color:#555; font-weight:300; margin-top:8px; letter-spacing:.01em; word-break:keep-all;}
+  .pname--en{font-family:var(--sans); font-size:10px; font-weight:500; color:#8a8278; margin-top:3px; letter-spacing:.06em; text-transform:uppercase; line-height:1.4; word-break:break-word;}
   .badges{display:flex; flex-wrap:wrap; gap:6px; margin:18px 0 0;}
   .badge{display:inline-flex; align-items:center; min-height:26px; padding:0 9px; border:1px solid var(--line); font-size:11px; letter-spacing:.02em; color:#333; background:#fff;}
   .badge--age{border-color:#000; color:#000;}
@@ -423,7 +423,7 @@
   .pitem__bottle img{width:100%; height:100%; object-fit:contain; object-position:center; max-height:100%;}
   .pitem__id{min-width:0;}
   .pitem__name{font-family:var(--serif); font-weight:400; font-size:clamp(19px,2.2vw,25px); line-height:1.26; letter-spacing:-.005em; margin-top:4px; word-break:break-word;}
-  .pitem__name-ko{font-size:12px; color:#555; margin-top:5px; word-break:keep-all;}
+  .pitem__name-en{font-family:var(--sans); font-size:10.5px; font-weight:500; letter-spacing:.06em; text-transform:uppercase; color:#8a8278; margin-top:4px; line-height:1.45; word-break:break-word;}
   .pitem__price{font-size:11px; color:var(--muted); letter-spacing:.02em; margin-top:10px;}
   .checks{list-style:none; margin-top:16px; border-top:1px solid var(--line);}
   .checks li{display:grid; grid-template-columns:1fr; gap:2px; padding:11px 0; border-bottom:1px solid #F1F1F1; font-size:12.5px; line-height:1.8; color:#222; word-break:keep-all;}
@@ -1525,6 +1525,67 @@
     .brand{letter-spacing:0;}
     .nav__btn{padding:0 4px;}
   }
+
+  /* ============================================================
+     2026-12-21 — 결과·모달·시향 플랜·선물 모드 한국어 이름 메인 통일
+     한국어(brandKo·nameKo)를 메인으로, 영문(brand·name)은 작게 보조
+     ============================================================ */
+  .pbrand{display:flex; flex-wrap:wrap; align-items:baseline; gap:1px 6px; font-size:11.5px; font-weight:700; letter-spacing:-.01em; text-transform:none; color:#5c554c; line-height:1.45;}
+  .pbrand__ko{min-width:0; word-break:keep-all;}
+  .pbrand__en{font-size:8.5px; font-weight:600; letter-spacing:1.1px; text-transform:uppercase; color:#9a9287; white-space:nowrap;}
+  .pbrand .pick__conc{font-size:10px; font-weight:500; letter-spacing:0; color:#8a8278; text-transform:none;}
+  .pname{word-break:keep-all; overflow-wrap:anywhere;}
+  .pname--en{white-space:nowrap; overflow:hidden; text-overflow:ellipsis; max-width:100%;}
+  .best .pbrand{font-size:12px; font-weight:700; letter-spacing:-.01em; gap:2px 7px; margin-top:3px; color:#5c554c;}
+  .best .pbrand__en{font-size:9px; letter-spacing:1.2px;}
+  .best .pname--en{font-size:10.5px; margin-top:2px;}
+  .card .pbrand{font-size:10.5px; font-weight:700; letter-spacing:-.01em; gap:1px 5px; margin-top:2px; color:#5c554c;}
+  .card .pbrand__en{font-size:8px; letter-spacing:.9px;}
+  .card .pname{word-break:keep-all; overflow-wrap:anywhere;}
+  .card .pname--en{font-size:9px; letter-spacing:.05em; margin-top:1px;}
+
+  /* 상세 모달 헤더 — 한국어 브랜드·향수명 메인, 영문 보조 */
+  .m-brand{display:flex; flex-wrap:wrap; align-items:baseline; gap:2px 8px; font-size:12px; font-weight:700; letter-spacing:-.01em; text-transform:none; color:#3f3a33; line-height:1.4;}
+  .m-brand__alias{font-size:9px; font-weight:800; letter-spacing:2.2px; text-transform:uppercase; color:var(--accent-deep);}
+  .m-brand__ko{word-break:keep-all;}
+  .m-brand__en{font-size:9px; font-weight:600; letter-spacing:1.3px; text-transform:uppercase; color:#9a9287;}
+  .m-title{word-break:keep-all; overflow-wrap:anywhere;}
+  .m-title-en{font-size:10.5px; font-weight:500; letter-spacing:.07em; text-transform:uppercase; color:#8a8278; line-height:1.45; word-break:break-word;}
+
+  /* 시향 플랜 아이템 */
+  .pitem .pbrand{font-size:12px; gap:2px 7px;}
+  .pitem .pbrand__en{font-size:9px; letter-spacing:1.2px;}
+  .pitem__name{word-break:keep-all; overflow-wrap:anywhere;}
+
+  /* 선물 결과 카드 */
+  .gcard .pbrand{font-size:12.5px; gap:2px 7px;}
+  .gcard .pbrand__en{font-size:9px; letter-spacing:1.2px;}
+  .gcard .pick__conc{display:inline;}
+  .gcard .alias{font-family:var(--sans); font-size:9.5px; font-weight:800; letter-spacing:2px; color:var(--accent-deep); text-transform:uppercase; line-height:1.4; margin:8px 0 2px;}
+  .gcard__name{word-break:keep-all; overflow-wrap:anywhere;}
+  .gcard__name-en{font-family:var(--sans); font-size:11px; font-weight:500; letter-spacing:.06em; text-transform:uppercase; color:#8a8278; margin-top:2px; line-height:1.45; word-break:break-word;}
+
+  @media(max-width:720px){
+    .best .pbrand{font-size:11px; gap:1px 6px;}
+    .best .pbrand__en{font-size:8px; letter-spacing:1px;}
+    .best .pname--en{font-size:8.5px; margin-top:1px; line-height:1.25;}
+    .card .pbrand{font-size:10px;}
+    .card .pname--en{font-size:8px; margin-top:0; line-height:1.25;}
+    /* 영문 보조 줄이 더해진 만큼 모바일 결과 카드의 여백을 조금 줄여 한 화면에 유지 */
+    .picks > .best{padding:7px;}
+    .card{padding:5px 8px 6px;}
+    .card .pick__acts{margin-top:5px;}
+    .card .pick__why{margin-top:2px;}
+    .card .fit__bar{margin-top:4px;}
+    .also__grid{gap:5px;}
+    .m-brand{font-size:11.5px; gap:2px 6px;}
+    .m-title{font-size:20px;}
+    .m-title-en{font-size:9.5px;}
+    .pitem .pbrand{font-size:11.5px;}
+    .pitem__name-en{font-size:9.5px; margin-top:3px;}
+    .gcard .pbrand{font-size:12px;}
+    .gcard__name-en{font-size:10.5px;}
+  }
 </style>
 </head>
 <body>
@@ -2542,6 +2603,11 @@
     if (b && ko.indexOf(b) === 0) return ko.slice(b.length).replace(/^[\s·-]+/, '');
     return ko;
   }
+  /* 한국어 메인 + 영문 보조 표기 공통 헬퍼 — brandKo·nameKo가 비어 있으면 영문으로 폴백 */
+  function koBrand(p){ return String(p.brandKo || '').trim() || p.brand || ''; }
+  function koName(p){ return koNameOnly(p).trim() || String(p.nameKo || '').trim() || p.name || ''; }
+  function koFullName(p){ return String(p.nameKo || '').trim() || (koBrand(p) + ' ' + koName(p)).trim(); }
+  function enBrand(p){ var b = String(p.brand || '').trim(); return (b && b.toLowerCase() !== koBrand(p).toLowerCase()) ? b : ''; }
 
   function searchNorm(s){
     return String(s || '').toLowerCase().replace(/[\s\u00a0·.\-’'&(),/]+/g, '');
@@ -2836,8 +2902,9 @@
       + '<p class="eyebrow eyebrow--bar">가장 잘 맞는 향</p>'
       + '<div class="pick__fit" aria-label="취향 적합도 ' + x.fit + '점"><b data-count="' + x.fit + '">' + x.fit + '</b><span>%</span><small>취향 적합도</small></div>'
       + '</div>'
-      + '<p class="pbrand">' + esc(p.brand) + (p.concentration ? '<span class="pick__conc"> · ' + esc(p.concentration) + '</span>' : '') + '</p>'
-      + '<h3 class="pname">' + esc(p.name) + '</h3>'
+      + '<p class="pbrand"><span class="pbrand__ko">' + esc(koBrand(p)) + '</span>' + (enBrand(p) ? '<span class="pbrand__en">' + esc(enBrand(p)) + '</span>' : '') + (p.concentration ? '<span class="pick__conc"> · ' + esc(p.concentration) + '</span>' : '') + '</p>'
+      + '<h3 class="pname">' + esc(koName(p)) + '</h3>'
+      + '<p class="pname--en">' + esc(p.name) + '</p>'
       + '<p class="pick__price">' + priceHtml(p) + '</p>'
       + '<p class="pick__why"><b>왜 이 향인지</b> ' + esc(matchWhy(p)) + '</p>'
       + fitBarHtml(x)
@@ -2851,8 +2918,9 @@
       + '<figure class="bottle">' + bottleMedia(p, true) + '</figure>'
       + '<div class="card__col">'
       + '<div class="card__top"><p class="card__num">' + num + ' — 함께 볼 향</p><p class="card__fit"><b data-count="' + x.fit + '">' + x.fit + '</b><span>%</span></p></div>'
-      + '<p class="pbrand">' + esc(p.brand) + (p.concentration ? '<span class="pick__conc"> · ' + esc(p.concentration) + '</span>' : '') + '</p>'
-      + '<h3 class="pname">' + esc(p.name) + '</h3>'
+      + '<p class="pbrand"><span class="pbrand__ko">' + esc(koBrand(p)) + '</span>' + (enBrand(p) ? '<span class="pbrand__en">' + esc(enBrand(p)) + '</span>' : '') + (p.concentration ? '<span class="pick__conc"> · ' + esc(p.concentration) + '</span>' : '') + '</p>'
+      + '<h3 class="pname">' + esc(koName(p)) + '</h3>'
+      + '<p class="pname--en">' + esc(p.name) + '</p>'
       + '<p class="pick__price">' + priceHtml(p) + '</p>'
       + '<p class="pick__why"><b>왜 이 향인지</b> ' + esc(matchWhy(p, true)) + '</p>'
       + fitBarHtml(x)
@@ -3262,9 +3330,9 @@
     html += '<div class="m-top">';
     html += '<figure class="m-img">' + bottleMedia(p, false) + '</figure>';
     html += '<div class="m-head">';
-    html += '<p class="eyebrow">' + esc(p.alias) + ' · ' + esc(p.brand) + '</p>';
-    html += '<h3 class="m-title" id="modalTitle">' + esc(p.name) + '</h3>';
-    html += '<p class="m-title-ko">' + esc(p.nameKo) + ' · ' + esc(p.concentration || '') + (p.launched ? ' · ' + p.launched : '') + '</p>';
+    html += '<p class="eyebrow m-brand">' + (p.alias ? '<span class="m-brand__alias">' + esc(p.alias) + '</span>' : '') + '<span class="m-brand__ko">' + esc(koBrand(p)) + '</span>' + (enBrand(p) ? '<span class="m-brand__en">' + esc(enBrand(p)) + '</span>' : '') + '</p>';
+    html += '<h3 class="m-title" id="modalTitle">' + esc(koName(p)) + '</h3>';
+    html += '<p class="m-title-ko"><span class="m-title-en">' + esc(p.name) + '</span>' + (p.concentration ? ' · ' + esc(p.concentration) : '') + (p.launched ? ' · ' + p.launched : '') + '</p>';
     html += '<div class="badges">' + badgeHtml(p) + '</div>';
     if (p.overallScore) {
       html += '<div class="m-scoreline"><div class="m-score"><b>' + p.overallScore.toFixed(2) + '</b><span>/ 5.0</span></div></div>';
@@ -3900,9 +3968,9 @@
     html += '<div class="pitem__main">';
     html += '<figure class="pitem__bottle">' + bottleMedia(p, true) + '</figure>';
     html += '<div class="pitem__id">';
-    html += '<p class="pbrand">' + esc(p.brand) + '</p>';
-    html += '<h3 class="pitem__name">' + esc(p.name) + '</h3>';
-    html += '<p class="pitem__name-ko">' + esc(p.nameKo) + '</p>';
+    html += '<p class="pbrand"><span class="pbrand__ko">' + esc(koBrand(p)) + '</span>' + (enBrand(p) ? '<span class="pbrand__en">' + esc(enBrand(p)) + '</span>' : '') + '</p>';
+    html += '<h3 class="pitem__name">' + esc(koName(p)) + '</h3>';
+    html += '<p class="pitem__name-en">' + esc(p.name) + '</p>';
     html += '<p class="pitem__price">' + esc(priceLabel(p)) + '</p>';
     html += '</div></div>';
     html += '<div class="pitem__why"><b>왜 이 순서인지</b><p>' + esc(why) + '</p></div>';
@@ -3987,7 +4055,7 @@
     }).join('<i>→</i>');
     var lead = list.length === 1
       ? '담은 향이 하나예요. 아래 포인트만 보고 천천히 맡아보세요.'
-      : esc(first.name) + '부터 ' + esc(last.name) + '까지 ' + list.length + '개 순서예요. 앞 향이 가신 뒤에 다음 향을 맡아야 차이가 또렷해요.';
+      : esc(koFullName(first)) + '부터 ' + esc(koFullName(last)) + '까지 ' + list.length + '개 순서예요. 앞 향이 가신 뒤에 다음 향을 맡아야 차이가 또렷해요.';
     return '<div class="plan-analysis">'
       + '<p class="eyebrow eyebrow--bar">어떤 향부터 맡을까요</p>'
       + '<h3 class="plan-sect-title">가벼운 향부터, 이 순서로.</h3>'
@@ -4558,9 +4626,9 @@
         + '<div>'
         + '<div><span class="gcard__no">0' + (i + 1) + '</span>' + (i === 0 ? '<span class="gcard__tag">가장 잘 맞을 향</span>' : '') + '</div>'
         + '<p class="alias" style="margin-top:10px">' + esc(p.alias) + '</p>'
-        + '<p class="pbrand">' + esc(p.brand) + ' · ' + esc(p.concentration || '') + '</p>'
-        + '<h3 class="gcard__name">' + esc(p.name) + '</h3>'
-        + '<p class="pname--ko">' + esc(p.nameKo) + '</p>'
+        + '<p class="pbrand"><span class="pbrand__ko">' + esc(koBrand(p)) + '</span>' + (enBrand(p) ? '<span class="pbrand__en">' + esc(enBrand(p)) + '</span>' : '') + (p.concentration ? '<span class="pick__conc"> · ' + esc(p.concentration) + '</span>' : '') + '</p>'
+        + '<h3 class="gcard__name">' + esc(koName(p)) + '</h3>'
+        + '<p class="gcard__name-en">' + esc(p.name) + '</p>'
         + '<div class="badges">' + badgeHtml(p) + '</div>'
         + '<p class="gcard__why"><b>왜 이 향인지</b>' + esc(giftWhy(x, gq)) + '</p>'
         + '<p class="gcard__caution">조심할 점 — ' + esc((p.cautions || [])[0] || '아직 눈에 띄는 주의점은 없어요.') + '</p>'
