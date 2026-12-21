@@ -1004,7 +1004,15 @@
   .m-title-ko{color:#6f685e;}
   .badge{border-radius:999px; border-color:var(--line-soft); font-weight:500;}
   .badge--age{border-color:var(--ink); font-weight:600;}
-  .m-feeling{margin-top:12px; font-size:13.5px; line-height:1.8; color:#24211d; word-break:keep-all;}
+  .m-desc{margin-top:14px; padding:16px 18px 14px; border:1px solid #F5DACF; border-left:5px solid var(--accent); border-radius:4px 18px 18px 4px; background:linear-gradient(180deg,#FFF9F2 0%, #FBF1E6 100%); box-shadow:0 14px 26px -22px rgba(180,70,30,.45);}
+  .m-desc__k{display:inline-flex; align-items:center; gap:7px; font-size:11px; font-weight:800; letter-spacing:.1em; line-height:1.4; color:var(--accent);}
+  .m-desc__k::before{content:""; width:6px; height:6px; border-radius:50%; background:var(--accent); flex:none;}
+  .m-desc__sum{margin-top:7px; font-size:15px; font-weight:700; line-height:1.5; letter-spacing:-.01em; color:#1b1612; word-break:keep-all;}
+  .m-desc__body{margin-top:7px; font-size:15px; font-weight:400; line-height:1.65; color:#241f19; word-break:keep-all;}
+  .m-desc__tags{display:flex; flex-wrap:wrap; align-items:center; gap:6px 8px; margin-top:12px; padding-top:10px; border-top:1px dashed #E8D0C1;}
+  .m-desc__tag{display:inline-flex; align-items:baseline; gap:6px; min-height:28px; padding:3px 10px 4px; border:1px solid #F1D8CA; border-radius:999px; background:#fff; font-size:11.5px; font-weight:600; line-height:1.5; color:#4a3229; word-break:keep-all;}
+  .m-desc__tag b{flex:none; font-size:9px; font-weight:800; letter-spacing:.08em; color:var(--accent-deep);}
+  .m-rates-basis{margin-top:0; margin-bottom:12px; font-size:11.5px; line-height:1.65; color:#6f685e;}
   .m-why{margin-top:14px; padding:11px 14px; border-left:4px solid var(--accent); border-radius:0 14px 14px 0; background:var(--accent-soft); font-size:13px; line-height:1.7; color:#24211d; word-break:keep-all;}
   .m-why b{display:block; font-size:10px; font-weight:700; letter-spacing:1.8px; color:var(--accent-deep); margin-bottom:2px;}
   .m-scoreline{display:flex; flex-wrap:wrap; align-items:center; gap:4px 10px; margin-top:12px;}
@@ -1065,7 +1073,12 @@
     .m-title-ko{font-size:11.5px; margin-top:5px;}
     .badges{margin-top:10px; gap:5px;}
     .badge{min-height:24px; padding:0 8px; font-size:10.5px;}
-    .m-feeling{margin-top:10px; font-size:12.5px; line-height:1.7;}
+    .m-desc{margin-top:12px; padding:14px 14px 12px; border-left-width:4px; border-radius:3px 16px 16px 3px;}
+    .m-desc__k{font-size:10.5px;}
+    .m-desc__sum{font-size:14.5px; line-height:1.5;}
+    .m-desc__body{font-size:14.5px; line-height:1.65;}
+    .m-desc__tags{gap:5px 6px; margin-top:10px; padding-top:9px;}
+    .m-desc__tag{font-size:11px; min-height:26px; padding:2px 9px 3px;}
     .m-scoreline{margin-top:8px;}
     .m-spec{grid-template-columns:repeat(4,minmax(0,1fr)); margin-top:12px;}
     .m-spec div{padding:7px 8px;}
@@ -1074,6 +1087,13 @@
     .m-sect{margin-top:16px; padding-top:13px;}
     .m-fold summary{min-height:50px; font-size:12px; padding:0 14px;}
     .flow--row li{padding:10px 12px; font-size:11.5px;}
+  }
+  /* 모바일 스펙 박스 — 2×2로 정돈해 좁은 칸에 눌리지 않게 */
+  @media(max-width:720px){
+    .m-spec{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .m-spec div{padding:10px 12px;}
+    .m-spec dt{font-size:9px; letter-spacing:1.4px;}
+    .m-spec dd{font-size:12px; line-height:1.5;}
   }
 
   /* 7) 홈 · 아카이브 · 저널 · 푸터(검정 대비) */
@@ -1085,6 +1105,20 @@
   .home-cta .btn-line:first-child{background:var(--ink); border-color:var(--ink); color:#fff;}
   .home-cta .btn-line:first-child:hover{background:var(--accent); border-color:var(--accent); color:#fff;}
   .home-cta .btn-line:hover{transform:translateY(-2px);}
+  .home-ways{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin-top:26px; max-width:640px;}
+  .home-way{display:flex; flex-direction:column; align-items:flex-start; gap:3px; padding:13px 15px 11px; border:1px solid var(--line-soft); border-radius:16px; background:#fff; box-shadow:var(--shadow-sm); transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease;}
+  .home-way:hover{transform:translateY(-2px); box-shadow:var(--shadow-md); border-color:#E4D6C6;}
+  .home-way__k{font-size:9px; font-weight:800; letter-spacing:1.5px; color:var(--accent);}
+  .home-way__t{font-size:14px; font-weight:700; letter-spacing:-.01em; color:var(--ink); line-height:1.45;}
+  .home-way__d{font-size:11.5px; line-height:1.62; color:#5c564d; word-break:keep-all;}
+  .home-way__go{margin-top:5px; display:inline-flex; align-items:center; min-height:26px; font-size:11.5px; font-weight:700; color:var(--ink); border-bottom:2px solid var(--accent); line-height:1.3;}
+  .home-way--primary{background:var(--ink); border-color:var(--ink);}
+  .home-way--primary:hover{border-color:var(--accent);}
+  .home-way--primary .home-way__k{color:#FFA189;}
+  .home-way--primary .home-way__t{color:#fff;}
+  .home-way--primary .home-way__d{color:#D2CBC1;}
+  .home-way--primary .home-way__go{color:#fff; border-bottom-color:var(--accent);}
+  @media(max-width:600px){ .home-ways{grid-template-columns:1fr;} }
   .archive-title{font-weight:500;}
   .archive-search{border-bottom:2px solid var(--ink);}
   .archive-grid{gap:clamp(14px,2vw,22px) clamp(12px,1.6vw,20px); margin-top:30px;}
@@ -1121,7 +1155,9 @@
   .plan-banner{border:0; border-radius:26px; background:linear-gradient(135deg,#111010 0%, #241C16 58%, #4A1F10 100%); padding:clamp(22px,3vw,36px); box-shadow:var(--shadow-md);}
   .plan-banner__stamp{background:var(--accent); color:#fff; border-radius:999px; padding:0 14px; font-weight:800; letter-spacing:.08em;}
   .plan-banner__title{font-weight:500;}
+  .plan-banner__lede{margin:2px 0 10px; padding:10px 14px; border-left:4px solid var(--accent); border-radius:0 12px 12px 0; background:rgba(255,255,255,.08); font-size:15px; font-weight:600; line-height:1.65; color:#fff; max-width:700px; word-break:keep-all;}
   .plan-banner__sub{color:#CFC8BE;}
+  @media(max-width:720px){ .plan-banner__lede{font-size:14px; padding:9px 12px;} }
   .plan-steps{border:1px solid var(--line-soft); border-radius:18px; background:#fff; box-shadow:var(--shadow-sm); padding:14px clamp(14px,2vw,20px);}
   .plan-steps li b{background:var(--accent); border-radius:50%; width:26px; height:26px; font-weight:700; font-size:13px;}
   .plan-steps li.plan-steps__arw{color:#C9B9AE;}
@@ -1163,9 +1199,19 @@
   .gift{background:radial-gradient(800px 420px at 94% 0%, rgba(232,69,44,.09), transparent 65%), #fff;}
   .gift-title{font-weight:500;}
   .gift-title em{border-bottom:3px solid var(--accent);}
-  .gift-steps{border:1px solid var(--line-soft); border-top:1px solid var(--line-soft); border-bottom:1px solid var(--line-soft); border-radius:18px; box-shadow:var(--shadow-sm); padding:2px 14px; background:#fff;}
-  .gift-steps li{border-bottom-color:#F4EFE8;}
-  .gift-steps b{color:var(--accent-deep); font-weight:600;}
+  .gift-lede{margin-top:14px; padding:13px 16px; border-left:5px solid var(--accent); border-radius:0 16px 16px 0; background:var(--accent-soft); font-size:15px; font-weight:700; line-height:1.62; color:#241c17; max-width:700px; word-break:keep-all;}
+  .gift-steps{list-style:none; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px 24px; margin-top:clamp(20px,2.6vw,30px); border:0; border-radius:0; box-shadow:none; padding:0; background:none;}
+  .gift-steps li{position:relative; display:grid; grid-template-columns:28px minmax(0,1fr); grid-template-rows:auto auto; gap:1px 10px; align-items:start; padding:14px 14px 13px 12px; border:1px solid var(--line-soft); border-radius:16px; background:#fff; box-shadow:var(--shadow-sm); font-size:11.5px; line-height:1.62; color:#5c564d; word-break:keep-all;}
+  .gift-steps li:last-child{border-bottom:1px solid var(--line-soft);}
+  .gift-steps__no{grid-row:1 / span 2; display:inline-flex; align-items:center; justify-content:center; width:26px; height:26px; border-radius:50%; background:var(--accent); color:#fff; font-family:var(--sans); font-size:12px; font-weight:800; line-height:1; letter-spacing:0;}
+  .gift-steps__t{display:block; font-size:13.5px; font-weight:700; color:var(--ink); line-height:1.45; letter-spacing:-.01em;}
+  .gift-steps__d{display:block; font-size:11.5px; line-height:1.6; color:#6b6459;}
+  .gift-steps li:not(:last-child)::after{content:"→"; position:absolute; right:-19px; top:50%; transform:translateY(-50%); font-size:14px; font-weight:800; color:var(--accent); line-height:1;}
+  @media(max-width:720px){
+    .gift-lede{font-size:14px; padding:12px 14px;}
+    .gift-steps{grid-template-columns:1fr; gap:7px;}
+    .gift-steps li:not(:last-child)::after{display:none;}
+  }
   .gift-input{border-radius:14px; border-color:var(--line-soft); font-weight:500;}
   .gift-input:focus{outline:none; border-color:var(--accent); box-shadow:0 0 0 3px rgba(232,69,44,.14);}
   .gift-make{border-radius:999px;}
@@ -1459,10 +1505,31 @@
           <p class="home-body">어려운 향수 용어나 브랜드 이름표가 아니라, 지금 당신이 끌리는 공기와 장면에서 당신다운 향을 찾아준다는 뜻이에요.</p>
         </div>
         <p class="home-body" style="margin-top:20px">사기 전에는 매장에서 한 번 맡아보고 정하세요.</p>
-        <div class="home-cta">
-          <button type="button" class="btn-line" data-view="finder">나의 향수 찾기 →</button>
-          <button type="button" class="btn-line" data-view="trend">트렌드 보기 →</button>
-          <button type="button" class="btn-line" data-view="gift">선물 고르기 · 선물 모드 →</button>
+        <div class="home-ways" aria-label="센차자에서 할 수 있는 것">
+          <button type="button" class="home-way home-way--primary" data-view="finder">
+            <span class="home-way__k">01 · FINDER</span>
+            <span class="home-way__t">나의 향수 찾기</span>
+            <span class="home-way__d">향수 이름 없이 여섯 가지 질문만 고르면, 어울리는 향 세 가지를 골라 드려요.</span>
+            <span class="home-way__go">시작하기 →</span>
+          </button>
+          <button type="button" class="home-way" data-view="trend">
+            <span class="home-way__k">02 · TREND</span>
+            <span class="home-way__t">트렌드</span>
+            <span class="home-way__d">요즘 사람들이 찾는 향과 새로 나온 향을 확인된 출처와 함께 모았어요.</span>
+            <span class="home-way__go">트렌드 보기 →</span>
+          </button>
+          <button type="button" class="home-way" data-basket-open="1">
+            <span class="home-way__k">03 · BASKET</span>
+            <span class="home-way__t">시향 바구니</span>
+            <span class="home-way__d">올리브영·백화점에 가기 전 후보를 담아 두고, 어떤 향부터 맡을지 순서를 짜 드려요.</span>
+            <span class="home-way__go">바구니 열기 →</span>
+          </button>
+          <button type="button" class="home-way" data-view="gift">
+            <span class="home-way__k">04 · GIFT</span>
+            <span class="home-way__t">선물 모드</span>
+            <span class="home-way__d">받는 분이 직접 4가지만 고르면, 취향에 딱 맞는 선물 3가지를 골라 드려요.</span>
+            <span class="home-way__go">선물 고르기 →</span>
+          </button>
         </div>
         <p class="home-sign">SCENTCHAJA — 센차자 · A SCENT OF YOUR OWN</p>
       </div>
@@ -2677,6 +2744,74 @@
     return out;
   }
 
+  var DESC_MOOD = {clean:'깨끗', warm:'따뜻', calm:'차분', fresh:'산뜻', intense:'강렬', romantic:'로맨틱', sweet:'달콤'};
+  var DESC_WEIGHT = {light:'가벼운', balanced:'균형 잡힌', heavy:'묵직한'};
+  var DESC_OCC = {daily:'매일', work:'출근·학교', date:'데이트', special:'특별한 날'};
+  function descMoodLine(p){
+    var ms = [];
+    (p.moods || []).forEach(function(m){ if (DESC_MOOD[m] && ms.indexOf(DESC_MOOD[m]) < 0 && ms.length < 2) ms.push(DESC_MOOD[m]); });
+    var w = DESC_WEIGHT[p.weight] || '';
+    if (ms.length === 2) return ms[0] + '하고 ' + ms[1] + '한 ' + w + ' 향';
+    if (ms.length === 1) return ms[0] + '한 ' + w + ' 향';
+    return w + ' 향';
+  }
+  function shortNoteList(str, n){
+    return String(str || '').split('—')[0].split('·').map(function(s){ return s.trim(); }).filter(Boolean).slice(0, n).join('·');
+  }
+  function josaRo(word){
+    var s = String(word || '').trim();
+    for (var i = s.length - 1; i >= 0; i--) {
+      var c = s.charCodeAt(i);
+      if (c >= 0xAC00 && c <= 0xD7A3) {
+        var jong = (c - 0xAC00) % 28;
+        return (jong === 0 || jong === 8) ? '로' : '으로';
+      }
+    }
+    return '으로';
+  }
+  function descSummary(p){
+    var out = descMoodLine(p);
+    var fam = String(p.family || '').trim();
+    if (fam) out += ' — ' + fam;
+    var np = p.notesPyramid || {};
+    var top = shortNoteList(np.top, 2), base = shortNoteList(np.base, 1);
+    if (top && base) out += ', ' + top + '에서 ' + base + josaRo(base);
+    else if (top) out += ', ' + top + '에서 시작해';
+    return out;
+  }
+  function descSeasonLabel(p){
+    var st = p.seasonTags || [];
+    var ko = {spring:'봄', summer:'여름', fall:'가을', winter:'겨울'};
+    var ss = ['spring','summer','fall','winter'].filter(function(t){ return st.indexOf(t) >= 0; }).map(function(t){ return ko[t]; });
+    var all = st.indexOf('all') >= 0;
+    if (ss.length >= 4 || (all && !ss.length)) return '사계절';
+    if (all) return ss.join('·') + ' · 사계절 무난';
+    if (ss.length) return ss.join('·');
+    return String(p.seasonText || '').split(/[,(]/)[0].trim();
+  }
+  function descSituationLabel(p){
+    var out = [];
+    (p.occ || []).forEach(function(o){ if (DESC_OCC[o]) out.push(DESC_OCC[o]); });
+    var dn = p.dayNightTags || [];
+    if (dn.indexOf('day') >= 0 && dn.indexOf('night') >= 0) out.push('낮·밤');
+    else if (dn.indexOf('night') >= 0) out.push('밤');
+    else if (dn.indexOf('day') >= 0) out.push('낮');
+    return out.join(' · ');
+  }
+  function descCardHtml(p){
+    if (!p.feeling && !p.family) return '';
+    var season = descSeasonLabel(p), sit = descSituationLabel(p);
+    var html = '<section class="m-desc" aria-label="어떤 향인가요">'
+      + '<p class="m-desc__k">어떤 향인가요</p>'
+      + '<p class="m-desc__sum">' + esc(descSummary(p)) + '</p>'
+      + (p.feeling ? '<p class="m-desc__body">' + esc(p.feeling) + '</p>' : '')
+      + '<div class="m-desc__tags" aria-label="어울리는 계절과 상황">';
+    if (season) html += '<span class="m-desc__tag"><b>어울리는 계절</b>' + esc(season) + '</span>';
+    if (sit) html += '<span class="m-desc__tag"><b>어울리는 상황</b>' + esc(sit) + '</span>';
+    html += '</div></section>';
+    return html;
+  }
+
   function detailHtml(p){
     var rows = ratingRows(p);
     var rev = p.reviewSummary || [];
@@ -2706,12 +2841,10 @@
     html += '<p class="m-title-ko">' + esc(p.nameKo) + ' · ' + esc(p.concentration || '') + (p.launched ? ' · ' + p.launched : '') + '</p>';
     html += '<div class="badges">' + badgeHtml(p) + '</div>';
     if (p.overallScore) {
-      html += '<div class="m-scoreline"><div class="m-score"><b>' + p.overallScore.toFixed(2) + '</b><span>/ 5.0</span></div>'
-        + '<p class="m-score-note">' + esc((p.overall && p.overall.basis) || '확인된 출처 평점의 단순 평균')
-        + (p.overall && p.overall.totalCount ? ' · 총 ' + Number(p.overall.totalCount).toLocaleString('ko-KR') + '건' : '') + '</p></div>';
+      html += '<div class="m-scoreline"><div class="m-score"><b>' + p.overallScore.toFixed(2) + '</b><span>/ 5.0</span></div></div>';
     }
-    if (p.feeling) html += '<p class="m-feeling">' + esc(p.feeling) + '</p>';
     html += '</div></div>';
+    html += descCardHtml(p);
     if (modalSource === 'result') html += '<div class="m-why"><b>왜 이 향인지</b>' + esc(matchWhy(p)) + '</div>';
 
     /* 2) 스펙 스트립 · 가격 */
@@ -2796,6 +2929,10 @@
 
     /* 8) 접어둔 상세 — 평점 표 · 리뷰 요약 */
     html += '<details class="m-fold"><summary><span>평점 자세히 — 확인된 곳 ' + rows.length + '곳' + (rev.length ? ' · 리뷰 요약' : '') + '</span><i aria-hidden="true">+</i></summary><div class="m-fold__body">';
+    if (p.overallScore || rows.length) {
+      html += '<p class="rates-cap m-rates-basis">' + esc((p.overall && p.overall.basis) || '확인된 출처 평점을 5점 만점으로 환산한 단순 평균')
+        + (p.overall && p.overall.totalCount ? ' · 총 ' + Number(p.overall.totalCount).toLocaleString('ko-KR') + '건' : '') + '</p>';
+    }
     if (rows.length) {
       html += '<table class="rates"><thead><tr><th>사이트</th><th class="num">평점</th><th class="num">평가 수</th></tr></thead><tbody>';
       rows.forEach(function(r){
@@ -3322,6 +3459,7 @@
     var html = '<div class="plan-banner">'
       + '<span class="plan-banner__stamp">올리브영 · 백화점 향수 코너에서</span>'
       + '<h2 class="plan-banner__title">이 순서대로<br />맡아보세요.</h2>'
+      + '<p class="plan-banner__lede">올리브영·백화점 가기 전 후보를 담아 두세요. 후각이 지치지 않게 어떤 향부터 맡을지 순서를 짜 드려요.</p>'
       + '<p class="plan-banner__sub">센차자는 매장이 없어요. 올리브영이나 백화점 향수 코너에서 이 화면을 보며 01번부터 차례로 따라 해요.</p>'
       + '<div class="plan-tools"><button type="button" class="btn-plan btn-plan--line" data-plan-back="1">← ' + esc(backLabel) + '</button></div>'
       + '</div>';
@@ -3620,12 +3758,12 @@
     var html = '<div class="gift-head">'
       + '<p class="eyebrow eyebrow--bar">GIFT MODE · 선물 모드</p>'
       + '<h2 class="gift-title">향수 선물, 서프라이즈는 지키고<br /><em>취향만 먼저</em> 몰래 받아봐요.</h2>'
-      + '<p class="gift-sub">받는 분에겐 30초 질문 링크만. 돌아온 취향과 예산에 맞는 향 세 가지를 골라 드려요.</p>'
+      + '<p class="gift-lede">받는 분이 직접 4가지만 고르면, 취향에 딱 맞는 선물 3가지를 골라 드려요.</p>'
       + '</div>'
-      + '<ol class="gift-steps">'
-      + '<li><b>01</b><span>받는 분 호칭·관계·예산을 골라요.</span></li>'
-      + '<li><b>02</b><span>링크를 카톡으로 보내요. 받는 분은 질문 4개만 탭하고, 향수 이름은 못 봐요.</span></li>'
-      + '<li><b>03</b><span>돌아온 취향 링크를 열면, 향 세 가지가 사진·구매처와 함께 떠요.</span></li>'
+      + '<ol class="gift-steps" aria-label="선물 모드 이용 순서">'
+      + '<li><span class="gift-steps__no">1</span><span class="gift-steps__t">질문 링크 만들기</span><span class="gift-steps__d">아래에서 호칭·관계·예산만 고르면 링크가 바로 만들어져요.</span></li>'
+      + '<li><span class="gift-steps__no">2</span><span class="gift-steps__t">카톡으로 보내기</span><span class="gift-steps__d">받는 분은 질문 4개만 탭하고, 향수 이름은 못 봐요.</span></li>'
+      + '<li><span class="gift-steps__no">3</span><span class="gift-steps__t">답변 보고 선물 고르기</span><span class="gift-steps__d">돌아온 답변 링크를 열면 어울리는 선물 세 가지가 떠요.</span></li>'
       + '</ol>'
       + '<div class="gift-form">'
       + '<div class="gift-field"><label class="gift-field__k" for="giftName">받는 분 호칭 <span>· 선택</span></label>'
