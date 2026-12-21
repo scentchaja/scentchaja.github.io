@@ -3452,19 +3452,19 @@
       right = (next.w === 2 ? '무게감 있는 ' : '한 단계 무거운 ') + fb + josaRo(fb) + ' 넘어가요';
     } else if (dw < 0) {
       left = '무거운 향';
-      right = '더 가벼운 ' + fb + josaRo(fb) + ' 돌아가요';
+      right = '더 가벼운 ' + fb + josaRo(fb) + ' 넘어가요';
     } else if (ds > 0) {
-      left = '같은 무게';
-      right = '확산이 더 넓은 ' + fb + josaRo(fb) + ' 넘어가요';
+      left = fa === fb ? '같은 ' + fb + ' 계열' : '같은 무게';
+      right = fa === fb ? '확산이 더 넓은 쪽으로 넘어가요' : '확산이 더 넓은 ' + fb + josaRo(fb) + ' 넘어가요';
     } else if (ds === 0 && dh >= 2) {
-      left = '같은 무게';
-      right = '잔향이 더 긴 ' + fb + josaRo(fb) + ' 넘어가요';
+      left = fa === fb ? '같은 ' + fb + ' 계열' : '같은 무게';
+      right = fa === fb ? '잔향이 더 긴 쪽으로 넘어가요' : '잔향이 더 긴 ' + fb + josaRo(fb) + ' 넘어가요';
     } else if (ds < 0) {
-      left = '같은 무게';
-      right = '확산이 더 은은한 ' + fb + josaRo(fb) + ' 돌아가요';
+      left = fa === fb ? '같은 ' + fb + ' 계열' : '같은 무게';
+      right = fa === fb ? '확산이 더 은은한 쪽으로 넘어가요' : '확산이 더 은은한 ' + fb + josaRo(fb) + ' 넘어가요';
     } else if (dh <= -2) {
-      left = '같은 무게';
-      right = '잔향이 더 가벼운 ' + fb + josaRo(fb) + ' 돌아가요';
+      left = fa === fb ? '같은 ' + fb + ' 계열' : '같은 무게';
+      right = fa === fb ? '잔향이 더 가벼운 쪽으로 넘어가요' : '잔향이 더 가벼운 ' + fb + josaRo(fb) + ' 넘어가요';
     } else if (fa === fb) {
       left = '같은 ' + fb + ' 계열';
       right = '잔향으로 차이를 비교해 보세요';
