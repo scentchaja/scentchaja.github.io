@@ -1166,6 +1166,13 @@
   .plan-analysis__flow span{border-radius:999px; border-color:var(--line-soft); background:#fff; font-weight:600;}
   .plan-analysis__flow span:first-child{background:var(--accent); border-color:var(--accent); color:#fff;}
   .plan-list{border-top:0; display:grid; gap:12px; margin-top:14px;}
+  .plan-range{display:flex; flex-wrap:wrap; align-items:baseline; gap:2px 12px; margin-top:14px; padding:14px 16px 13px; border:1px solid #F4D8CD; border-left:5px solid var(--accent); border-radius:0 16px 16px 0; background:var(--accent-soft);}
+  .plan-range__k{font-size:11.5px; font-weight:700; letter-spacing:.01em; color:var(--accent-deep);}
+  .plan-range__v{font-family:var(--serif); font-size:clamp(21px,2.5vw,27px); font-weight:600; line-height:1.25; letter-spacing:-.01em; color:var(--ink); white-space:nowrap;}
+  .plan-range__n{flex-basis:100%; font-size:11px; line-height:1.55; color:#6b6459; word-break:keep-all;}
+  .psep{list-style:none; display:flex; justify-content:center; margin:-3px 0;}
+  .psep span{display:inline-flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:2px 8px; padding:6px 14px; border:1px solid var(--line-soft); border-radius:999px; background:#FAF7F1; font-size:12px; font-weight:700; line-height:1.5; color:#5c463d; text-align:center; word-break:keep-all;}
+  .psep i{font-style:normal; font-weight:800; color:var(--accent);}
   .pitem{border:1px solid var(--line-soft); border-radius:22px; padding:clamp(18px,2.4vw,26px); background:#fff; box-shadow:var(--shadow-sm);}
   .pitem__no{background:linear-gradient(135deg,var(--accent),var(--amber)); border-radius:15px; font-weight:600;}
   .pitem__spot{border:0; border-radius:999px; background:var(--accent-soft); color:var(--accent-deep); font-weight:700; padding:0 14px;}
@@ -1286,6 +1293,8 @@
     .plan-cta, .gift-cta{border-radius:18px;}
     .avoid-box{border-radius:18px; padding:16px 14px 14px;}
     .pitem{border-radius:18px;}
+    .psep span{font-size:11.5px; padding:6px 12px;}
+    .plan-range{padding:12px 14px 11px;}
     .gcard{border-radius:18px;}
     .gcard:first-child{border-radius:18px;}
     .archive-grid{gap:10px;}
@@ -1377,6 +1386,11 @@
   .tcard__name{font-size:11.5px; font-weight:700; color:#1a1714; line-height:1.45; word-break:keep-all;}
   .tcard__line{font-size:11.5px; line-height:1.62; color:#5c564d; word-break:keep-all; display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden;}
   .tcard__source{font-size:10px; line-height:1.5; color:#8a8278; word-break:keep-all;}
+  .tcard__date{display:flex; flex-wrap:wrap; align-items:center; gap:2px 8px; margin-top:1px; font-size:9.5px; line-height:1.45; color:#8a8278; letter-spacing:.01em;}
+  .tcard__date span{display:inline-flex; align-items:center; gap:4px; white-space:nowrap;}
+  .tcard__date span::before{content:""; width:4px; height:4px; border-radius:50%; background:#C9B9AE; flex:none;}
+  .tcard__date .tcard__date-v{color:#6b6459; font-weight:700;}
+  .tcard__date .tcard__date-v::before{background:var(--accent);}
   .tcard__price{font-size:11px; font-weight:700; color:#1a1714; line-height:1.45; word-break:keep-all;}
   .tcard__acts{display:flex; gap:5px; margin-top:auto; padding:0 12px 12px;}
   .tcard__btn{flex:1 1 0; display:inline-flex; align-items:center; justify-content:center; min-height:40px; padding:0 6px; border:1px solid var(--line-soft); border-radius:999px; background:#FAF7F1; color:#1a1714; font-size:11px; font-weight:700; white-space:nowrap; transition:border-color .18s ease, background-color .18s ease, color .18s ease, transform .16s ease;}
@@ -1385,8 +1399,8 @@
   .tcard__btn--line:hover{border-color:var(--accent); color:var(--accent-deep);}
   @media(max-width:420px){
     .trend-chips{gap:5px;}
-    .tchip{min-height:38px; padding:0 13px; font-size:12px;}
-    .tsort{min-height:36px; padding:0 8px; font-size:11px;}
+    .tchip{min-height:44px; padding:0 13px; font-size:12px;}
+    .tsort{min-height:44px; padding:0 8px; font-size:11px;}
     .tcard{border-radius:16px;}
     .tcard__media{padding:10px;}
     .tcard__cat{left:8px; top:8px; min-height:22px; font-size:9.5px; padding:0 7px;}
@@ -1395,9 +1409,10 @@
     .tcard__name{font-size:10.5px;}
     .tcard__line{font-size:10.5px; -webkit-line-clamp:4;}
     .tcard__source{font-size:9.5px;}
+    .tcard__date{font-size:9px; gap:1px 6px;}
     .tcard__price{font-size:10px;}
     .tcard__acts{padding:0 10px 10px;}
-    .tcard__btn{min-height:38px; font-size:10.5px;}
+    .tcard__btn{min-height:44px; font-size:10.5px;}
   }
   .trend-empty{margin:34px 0; padding:40px 16px; border:1px dashed var(--line-soft); border-radius:18px; text-align:center; font-size:13px; color:#6b6459; background:#FAF7F1;}
   .trend-empty strong{display:block; font-size:15px; font-weight:700; color:#1a1714;}
@@ -1408,6 +1423,7 @@
     .trend-search{flex:1 1 100%;}
     .trend-search input{font-size:12.5px;}
     .trend-more button{min-height:48px;}
+    .tchip, .tsort, .tcard__btn{min-height:44px;}
   }
   .trend-notice{margin-top:clamp(28px,4vw,48px); padding:18px 20px; border:1px solid var(--line-soft); border-radius:18px; background:#FAF7F1;}
   .trend-notice__k{font-size:10px; font-weight:800; letter-spacing:.16em; color:var(--accent-deep); margin-bottom:6px;}
@@ -3368,6 +3384,97 @@
     document.body.style.overflow = '';
   }
 
+  /* 예상 가격대 — 카드에 보이는 price 표기('319,000원', '30만~50만 원대' 등)를 숫자 범위로 풀어 쓴다 */
+  function fmtMan(v){
+    v = Math.round(v);
+    if (v <= 0) return '0원';
+    if (v < 10000) return v.toLocaleString('ko-KR') + '원';
+    var man = Math.floor(v / 10000);
+    var cheon = Math.round((v % 10000) / 1000);
+    if (cheon === 10) { man += 1; cheon = 0; }
+    if (cheon > 0) return man + '만 ' + cheon + '천';
+    return man + '만';
+  }
+  function priceLineNums(p){
+    var out = [];
+    var lines = p.priceLines || [];
+    for (var i=0;i<lines.length;i++){
+      var m = String(lines[i]).match(/(\d{1,3}(?:,\d{3}){1,})\s*원/);
+      if (m) { var n = parseInt(m[1].replace(/,/g, ''), 10); if (n >= 10000) out.push(n); }
+    }
+    return out;
+  }
+  function planPriceBounds(p){
+    var s = String(p.price || '').replace(/\s+/g, ' ').trim();
+    var m, nums = priceLineNums(p);
+    if (s) {
+      m = s.match(/^(\d{1,3}(?:,\d{3})*)\s*원\s*$/);
+      if (m) { var n = parseInt(m[1].replace(/,/g, ''), 10); return { low:n, high:n }; }
+      m = s.match(/(\d+(?:\.\d+)?)\s*만?\s*[~～]\s*(\d+(?:\.\d+)?)\s*만/);
+      if (m) return { low:Math.round(parseFloat(m[1]) * 10000), high:Math.round(parseFloat(m[2]) * 10000) };
+      m = s.match(/(\d+(?:\.\d+)?)\s*만[^0-9]*이하/);
+      if (m) { var under = Math.round(parseFloat(m[1]) * 10000); return { low:(nums.length ? Math.min.apply(null, nums) : under), high:under }; }
+      m = s.match(/(\d+(?:\.\d+)?)\s*만[^0-9]*이상/);
+      if (m) { var over = Math.round(parseFloat(m[1]) * 10000); return { low:over, high:(nums.length ? Math.max.apply(null, nums) : over) }; }
+      m = s.match(/(\d+(?:\.\d+)?)\s*만\s*원?\s*대/);
+      if (m) { var unit = Math.round(parseFloat(m[1]) * 10000); return { low:unit, high:unit }; }
+    }
+    if (nums.length) return { low:Math.min.apply(null, nums), high:Math.max.apply(null, nums) };
+    return null;
+  }
+  function planPriceRangeHtml(list){
+    var low = null, high = null, banded = false;
+    for (var i=0;i<list.length;i++){
+      var b = planPriceBounds(list[i].p);
+      if (!b) continue;
+      if (low === null || b.low < low) low = b.low;
+      if (high === null || b.high > high) high = b.high;
+      if (/원대|[~～]/.test(String(list[i].p.price || ''))) banded = true;
+    }
+    if (low === null) return '';
+    var range = (low === high)
+      ? fmtMan(low) + (banded ? ' 원대' : ' 원')
+      : fmtMan(low) + '~' + fmtMan(high) + ' 원대';
+    return '<div class="plan-range">'
+      + '<span class="plan-range__k">담은 ' + list.length + '종 예상 가격대</span>'
+      + '<b class="plan-range__v">' + esc(range) + '</b>'
+      + '<span class="plan-range__n">각 향 카드에 적힌 용량 기준 가격이에요. 기준 용량이 향마다 다르고, 매장 가격과 다를 수 있어요.</span>'
+      + '</div>';
+  }
+  function planFam(p){ return String(p.family || '').split(/\s+/)[0] || '향'; }
+  /* 이전 향 → 다음 향 비교 포인트 한 줄 */
+  function planCompareHtml(prev, next){
+    var fa = planFam(prev.p), fb = planFam(next.p);
+    var dw = next.w - prev.w, ds = next.sil - prev.sil, dh = next.hours - prev.hours;
+    var left, right;
+    if (dw > 0) {
+      left = prev.w === 0 ? '더 산뜻한 향' : '중간 무게 향';
+      right = (next.w === 2 ? '무게감 있는 ' : '한 단계 무거운 ') + fb + josaRo(fb) + ' 넘어가요';
+    } else if (dw < 0) {
+      left = '무거운 향';
+      right = '더 가벼운 ' + fb + josaRo(fb) + ' 돌아가요';
+    } else if (ds > 0) {
+      left = '같은 무게';
+      right = '확산이 더 넓은 ' + fb + josaRo(fb) + ' 넘어가요';
+    } else if (ds === 0 && dh >= 2) {
+      left = '같은 무게';
+      right = '잔향이 더 긴 ' + fb + josaRo(fb) + ' 넘어가요';
+    } else if (ds < 0) {
+      left = '같은 무게';
+      right = '확산이 더 은은한 ' + fb + josaRo(fb) + ' 돌아가요';
+    } else if (dh <= -2) {
+      left = '같은 무게';
+      right = '잔향이 더 가벼운 ' + fb + josaRo(fb) + ' 돌아가요';
+    } else if (fa === fb) {
+      left = '같은 ' + fb + ' 계열';
+      right = '잔향으로 차이를 비교해 보세요';
+    } else {
+      left = fa + ' 향';
+      right = fb + josaRo(fb) + ' 넘어가며 결이 달라져요';
+    }
+    return '<li class="psep"><span><b>' + esc(left) + '</b><i aria-hidden="true">→</i><b>' + esc(right) + '</b></span></li>';
+  }
+
   function planItemHtml(p, i, list){
     var lines = checkLines(p);
     var v = plan.verdicts[p.id] || '';
@@ -3476,6 +3583,7 @@
       + '<h3 class="plan-sect-title">가벼운 향부터, 이 순서로.</h3>'
       + '<div class="plan-analysis__flow" aria-label="시향 순서">' + flow + '</div>'
       + '<p class="plan-analysis__note">' + lead + '</p>'
+      + planPriceRangeHtml(list)
       + '</div>';
   }
 
@@ -3513,7 +3621,10 @@
 
     html += planSummaryHtml(list);
     html += '<ol class="plan-list">';
-    list.forEach(function(x, i){ html += planItemHtml(x.p, i, list); });
+    list.forEach(function(x, i){
+      if (i > 0) html += planCompareHtml(list[i - 1], x);
+      html += planItemHtml(x.p, i, list);
+    });
     html += '</ol>';
 
     html += '<section class="plan-staff" aria-label="직원에게 할 말">'
@@ -4182,12 +4293,29 @@
     var sorts = document.querySelectorAll('.tsort[data-tsort]');
     for (var j=0;j<sorts.length;j++) sorts[j].setAttribute('aria-pressed', sorts[j].getAttribute('data-tsort') === trendState.sort ? 'true' : 'false');
   }
+  function dotDate(s){
+    var m = String(s || '').match(/^(\d{4})-(\d{2})-(\d{2})/);
+    return m ? m[1] + '.' + m[2] + '.' + m[3] : String(s || '');
+  }
+  /* 카드 하단 정보 확인일 — 출처 줄에 이미 같은 시점이 적혀 있으면 원문 날짜는 생략 */
+  function trendDateHtml(t){
+    var v = dotDate(t.verifiedAt);
+    var sd = dotDate(t.sourceDate);
+    if (!v && !sd) return '';
+    var label = String(t.sourceLabel || '').replace(/-/g, '.');
+    var hasSourceDate = !!(sd && (label.indexOf(sd.slice(0, 7)) >= 0 || label.indexOf(sd) >= 0));
+    var parts = '';
+    if (sd && !hasSourceDate) parts += '<span>원문 ' + esc(sd) + '</span>';
+    if (v) parts += '<span class="tcard__date-v">확인 ' + esc(v) + '</span>';
+    return parts ? '<span class="tcard__date">' + parts + '</span>' : '';
+  }
   function trendCardHtml(t){
     var p = t.perfumeId ? byId(t.perfumeId) : null;
     var brand = p ? (p.brandKo || p.brand) : '';
     var name = p ? koNameOnly(p) : '';
     var media = p ? bottleMedia(p, true) : '<span class="bottle__empty">Bottle<br>image<br>preparing</span>';
     var priceTxt = p ? priceShort(p) : '';
+    var dateHtml = trendDateHtml(t);
     var aria = (brand ? brand + ' ' : '') + name + ' 자세히 보기';
     return '<article class="tcard">'
       + '<button type="button" class="tcard__main" data-trend-detail="' + esc(p ? p.id : '') + '" data-trend-id="' + esc(t.id) + '" aria-label="' + esc(aria) + '">'
@@ -4197,6 +4325,7 @@
       + '<span class="tcard__name">' + esc(brand ? brand + ' · ' + name : (t.sourceName || '')) + '</span>'
       + '<span class="tcard__line">' + esc(t.line) + '</span>'
       + '<span class="tcard__source">' + esc(t.sourceLabel) + '</span>'
+      + dateHtml
       + '<span class="tcard__price">' + esc(priceTxt) + '</span>'
       + '</span></button>'
       + '<div class="tcard__acts">'
