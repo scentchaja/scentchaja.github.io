@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "SCENTCHAJA(센차자) 트렌드",
-    "version": "2.1",
+    "version": "2.2",
     "builtAt": "2026-12-21",
     "count": 250,
     "categories": [
@@ -11,7 +11,7 @@
       "셀럽"
     ],
     "policy": "공개적으로 확인된 1차 출처(인터뷰·방송·공식 채널·매거진 보도·판매처 랭킹·브랜드 공지)가 있는 항목만 등재. 셀럽 사진·방송 캡처·브랜드 로고는 사용하지 않고 아카이브의 실제 보틀 사진만 사용. '쓰는 향수'처럼 단정하지 않고 확인 수준에 맞게 표현.",
-    "popularityNote": "popularity는 편집부 큐레이션 노출 순서(인기순 정렬용, 1~100)이며 실제 조회수 지표가 아니다. 기존 14건은 원래 점수(66~100)를 유지해 인기순 최상위에 둔다. 신규 228건은 카테고리 가중(핫이슈 34 · 셀럽 27 · 신상 22) + 최신성(기준일 2026-12-21로부터 하루 1/45씩 감소, 최대 30) + 출처 신뢰도(1차 인터뷰·공식·랭킹·어워즈 10 · 매거진·신문·발매 보도 7 · 숏폼·커뮤니티 분석 4) 합산을 12~65 범위로 환산했다. 2025~2026년 1차 출처를 우대한다. 2026-12-21 10:30 정기 업데이트 8건(셀럽 6·신상 2)은 같은 산식(카테고리 가중 + 최신성 2026-12-21 기준 + 출처 신뢰도)으로 47~53을 부여했다.",
+    "popularityNote": "popularity(1~100)는 외부 실제 지표(최대 55) + 최신성 보정(최대 45)으로 재계산한 인기순 정렬 점수이며 실제 조회수 지표가 아니다. ① 외부 지표: 랭킹·판매 순위 신호(카드 헤드라인·본문·출처명에서 탐지한 구체적 순위 — 1위 25, 2~3위 21, 4~10위 16, 11~20위 12, 그 외 랭킹·급상승·베스트·어워즈 언급 8, 최대 25) + 공식 출처 수(중복 매체 제거 — 1곳 8, 2곳 14, 3곳 이상 18) + 매체 공신력·화제성(주요 패션지·대형 리테일·공식 브랜드·주요 언론 8 / 기타 매체 5 / 커뮤니티·분석 3 + 셀럽 4·신상 2, 최대 12). ② 최신성 보정(기준일 2026-12-21, sourceDate 경과일 기준): 0~7일 40~45, 8~30일 30~39, 31~90일 18~29, 91~180일 10~17, 181일 이상 2~9 선형 감쇠. 합산 후 1~100 클램프. 계산 스크립트 .work/recalc_trend_popularity.py.",
     "disclaimer": "공개적으로 확인된 출처만 실어요. 확인되지 않은 개인 취향은 사실처럼 쓰지 않아요. 셀럽 아이템은 공식 인터뷰·방송·매거진 등 확인된 출처를 바탕으로 정리했으며, 개인의 취향 변화나 협찬 여부에 따라 실제 사용 제품과 다를 수 있습니다. SCENTCHAJA는 연예인·브랜드와 무관한 큐레이션입니다.",
     "categoryCounts": {
       "핫이슈": 87,
@@ -69,7 +69,7 @@
           "date": "2026.12 확인"
         }
       ],
-      "popularity": 100
+      "popularity": 35
     },
     {
       "id": "celeb-karina-angelsshare",
@@ -106,7 +106,7 @@
           "date": "2025-04-19"
         }
       ],
-      "popularity": 88
+      "popularity": 35
     },
     {
       "id": "celeb-jungkook-no5leau",
@@ -128,7 +128,7 @@
           "date": "2026-11-27"
         }
       ],
-      "popularity": 92
+      "popularity": 52
     },
     {
       "id": "celeb-hyunjin-philosykos",
@@ -155,7 +155,7 @@
           "date": "2026.12 확인"
         }
       ],
-      "popularity": 85
+      "popularity": 31
     },
     {
       "id": "celeb-jaehyun-ningning-whitesuede",
@@ -182,7 +182,7 @@
           "date": "2026-09-05"
         }
       ],
-      "popularity": 78
+      "popularity": 31
     },
     {
       "id": "celeb-rm-santal33",
@@ -204,7 +204,7 @@
           "date": "2025-11-16"
         }
       ],
-      "popularity": 84
+      "popularity": 25
     },
     {
       "id": "hot-chloe-edp-oliveyoung",
@@ -226,7 +226,7 @@
           "date": "2026-12-13"
         }
       ],
-      "popularity": 96
+      "popularity": 80
     },
     {
       "id": "hot-cottonhug-oliveyoung",
@@ -248,7 +248,7 @@
           "date": "2026-12-13"
         }
       ],
-      "popularity": 90
+      "popularity": 80
     },
     {
       "id": "hot-lazysunday-musinsa",
@@ -275,7 +275,7 @@
           "date": "2026-12-15"
         }
       ],
-      "popularity": 94
+      "popularity": 88
     },
     {
       "id": "hot-cleanwarmcotton-oliveyoung",
@@ -297,7 +297,7 @@
           "date": "2026-12-13"
         }
       ],
-      "popularity": 80
+      "popularity": 67
     },
     {
       "id": "new-tamburins-eveningglow",
@@ -319,7 +319,7 @@
           "date": "2026-03-02"
         }
       ],
-      "popularity": 72
+      "popularity": 22
     },
     {
       "id": "new-tamburins-bottari",
@@ -346,7 +346,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 70
+      "popularity": 26
     },
     {
       "id": "new-nonfiction-irisconcrete",
@@ -378,7 +378,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 68
+      "popularity": 30
     },
     {
       "id": "new-tamburins-sunshine",
@@ -415,7 +415,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 66
+      "popularity": 28
     },
     {
       "id": "celeb-kazuha-mojaveghost",
@@ -442,7 +442,7 @@
           "date": "2026-10-09"
         }
       ],
-      "popularity": 55
+      "popularity": 49
     },
     {
       "id": "celeb-yujin-soleilblanc",
@@ -469,7 +469,7 @@
           "date": "2026-09-17"
         }
       ],
-      "popularity": 55
+      "popularity": 49
     },
     {
       "id": "celeb-ningning-silvermountain",
@@ -501,7 +501,7 @@
           "date": "2025-06-24"
         }
       ],
-      "popularity": 41
+      "popularity": 32
     },
     {
       "id": "celeb-yunjin-yumpistachio33",
@@ -523,7 +523,7 @@
           "date": "2026-01-07"
         }
       ],
-      "popularity": 44
+      "popularity": 23
     },
     {
       "id": "celeb-cortismartin-blackberrybay",
@@ -545,7 +545,7 @@
           "date": "2026-01-07"
         }
       ],
-      "popularity": 44
+      "popularity": 23
     },
     {
       "id": "celeb-kimwoobin-mirto",
@@ -567,7 +567,7 @@
           "date": "2026-01-07"
         }
       ],
-      "popularity": 44
+      "popularity": 23
     },
     {
       "id": "celeb-leedahee-melograno",
@@ -599,7 +599,7 @@
           "date": "2026-12-06"
         }
       ],
-      "popularity": 56
+      "popularity": 65
     },
     {
       "id": "celeb-leedahee-ombreleather",
@@ -631,7 +631,7 @@
           "date": "2026-12-06"
         }
       ],
-      "popularity": 56
+      "popularity": 65
     },
     {
       "id": "celeb-ansohee-latulipe",
@@ -653,7 +653,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 53
+      "popularity": 64
     },
     {
       "id": "celeb-jeonsomi-br540",
@@ -675,7 +675,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 53
+      "popularity": 64
     },
     {
       "id": "celeb-ryuhyeyoung-rose31",
@@ -697,7 +697,7 @@
           "date": "2026-03-18"
         }
       ],
-      "popularity": 46
+      "popularity": 27
     },
     {
       "id": "celeb-annie-lostcherry",
@@ -719,7 +719,7 @@
           "date": "2026-10-09"
         }
       ],
-      "popularity": 51
+      "popularity": 41
     },
     {
       "id": "celeb-leechaeyoung-lys41",
@@ -741,7 +741,7 @@
           "date": "2025-09-11"
         }
       ],
-      "popularity": 45
+      "popularity": 21
     },
     {
       "id": "celeb-leeminjung-colonia",
@@ -768,7 +768,7 @@
           "date": "2025-07-04"
         }
       ],
-      "popularity": 39
+      "popularity": 28
     },
     {
       "id": "celeb-leechunga-blancnoir",
@@ -790,7 +790,7 @@
           "date": "2025-07-04"
         }
       ],
-      "popularity": 39
+      "popularity": 22
     },
     {
       "id": "celeb-riku-woodsage",
@@ -812,7 +812,7 @@
           "date": "2025-07-04"
         }
       ],
-      "popularity": 39
+      "popularity": 22
     },
     {
       "id": "celeb-riku-chancetendre",
@@ -834,7 +834,7 @@
           "date": "2025-07-04"
         }
       ],
-      "popularity": 39
+      "popularity": 22
     },
     {
       "id": "celeb-gd-muscravageur",
@@ -856,7 +856,7 @@
           "date": "2025-07-04"
         }
       ],
-      "popularity": 39
+      "popularity": 22
     },
     {
       "id": "celeb-chajungwon-portraitofalady",
@@ -878,7 +878,7 @@
           "date": "2025-04-04"
         }
       ],
-      "popularity": 37
+      "popularity": 19
     },
     {
       "id": "celeb-joo-woojae-paradoxe",
@@ -900,7 +900,7 @@
           "date": "2025-09-10"
         }
       ],
-      "popularity": 41
+      "popularity": 24
     },
     {
       "id": "celeb-yooneunhye-scarletpoppy",
@@ -922,7 +922,7 @@
           "date": "2025-08-24"
         }
       ],
-      "popularity": 41
+      "popularity": 20
     },
     {
       "id": "celeb-yooneunhye-millesimeimperial",
@@ -944,7 +944,7 @@
           "date": "2025-08-24"
         }
       ],
-      "popularity": 41
+      "popularity": 20
     },
     {
       "id": "celeb-seonghwa-artisan",
@@ -966,7 +966,7 @@
           "date": "2025-05-01"
         }
       ],
-      "popularity": 41
+      "popularity": 22
     },
     {
       "id": "celeb-seonghwa-artisanblack",
@@ -988,7 +988,7 @@
           "date": "2025-05-01"
         }
       ],
-      "popularity": 41
+      "popularity": 22
     },
     {
       "id": "celeb-kangmingkyung-fleurdepeau",
@@ -1010,7 +1010,7 @@
           "date": "2024-12-24"
         }
       ],
-      "popularity": 34
+      "popularity": 19
     },
     {
       "id": "celeb-jangwonyoung-monparis",
@@ -1032,7 +1032,7 @@
           "date": "2024-01-10"
         }
       ],
-      "popularity": 25
+      "popularity": 19
     },
     {
       "id": "celeb-arin-chamo",
@@ -1054,7 +1054,7 @@
           "date": "2024-01-10"
         }
       ],
-      "popularity": 25
+      "popularity": 19
     },
     {
       "id": "celeb-doyoung-another13",
@@ -1076,7 +1076,7 @@
           "date": "2024-01-08"
         }
       ],
-      "popularity": 25
+      "popularity": 22
     },
     {
       "id": "celeb-scoups-aventus",
@@ -1098,7 +1098,7 @@
           "date": "2024-01-03"
         }
       ],
-      "popularity": 25
+      "popularity": 22
     },
     {
       "id": "celeb-minnie-burberryher",
@@ -1120,7 +1120,7 @@
           "date": "2024-01-03"
         }
       ],
-      "popularity": 25
+      "popularity": 22
     },
     {
       "id": "celeb-hwangminhyun-orpheon",
@@ -1142,7 +1142,7 @@
           "date": "2023-07-31"
         }
       ],
-      "popularity": 24
+      "popularity": 22
     },
     {
       "id": "celeb-doyoung-neroli36",
@@ -1164,7 +1164,7 @@
           "date": "2023-07-31"
         }
       ],
-      "popularity": 21
+      "popularity": 22
     },
     {
       "id": "celeb-limjiyeon-englishpear",
@@ -1186,7 +1186,7 @@
           "date": "2023-07-31"
         }
       ],
-      "popularity": 21
+      "popularity": 30
     },
     {
       "id": "celeb-joowoozai-gypsywater",
@@ -1208,7 +1208,7 @@
           "date": "2023-07-31"
         }
       ],
-      "popularity": 21
+      "popularity": 22
     },
     {
       "id": "celeb-nohjungui-mixedemotions",
@@ -1230,7 +1230,7 @@
           "date": "2023-10-25"
         }
       ],
-      "popularity": 23
+      "popularity": 22
     },
     {
       "id": "celeb-noze-ombre",
@@ -1252,7 +1252,7 @@
           "date": "2023-10-25"
         }
       ],
-      "popularity": 23
+      "popularity": 22
     },
     {
       "id": "celeb-moongayoung-hommeintense",
@@ -1274,7 +1274,7 @@
           "date": "2022-08-29"
         }
       ],
-      "popularity": 21
+      "popularity": 22
     },
     {
       "id": "celeb-leejiyah-blanche",
@@ -1296,7 +1296,7 @@
           "date": "2022-08-29"
         }
       ],
-      "popularity": 21
+      "popularity": 22
     },
     {
       "id": "celeb-gongmyung-oudwood",
@@ -1318,7 +1318,7 @@
           "date": "2022-11-23"
         }
       ],
-      "popularity": 21
+      "popularity": 22
     },
     {
       "id": "celeb-jaehyun-baldafrique",
@@ -1345,7 +1345,7 @@
           "date": "2021-03-23"
         }
       ],
-      "popularity": 18
+      "popularity": 28
     },
     {
       "id": "celeb-hwangminhyun-bythefireplace",
@@ -1367,7 +1367,7 @@
           "date": "2021-03-23"
         }
       ],
-      "popularity": 18
+      "popularity": 22
     },
     {
       "id": "celeb-solar-peony",
@@ -1389,7 +1389,7 @@
           "date": "2021-03-23"
         }
       ],
-      "popularity": 18
+      "popularity": 22
     },
     {
       "id": "celeb-joy-sw19-3pm",
@@ -1411,7 +1411,7 @@
           "date": "2021-03-23"
         }
       ],
-      "popularity": 18
+      "popularity": 22
     },
     {
       "id": "celeb-jimin-orangeblossom",
@@ -1433,7 +1433,7 @@
           "date": "2021-04-20"
         }
       ],
-      "popularity": 18
+      "popularity": 22
     },
     {
       "id": "celeb-dio-tamdao",
@@ -1455,7 +1455,7 @@
           "date": "2021-04-20"
         }
       ],
-      "popularity": 18
+      "popularity": 22
     },
     {
       "id": "celeb-charlixcx-bibliotheque",
@@ -1482,7 +1482,7 @@
           "date": "2026-08-18"
         }
       ],
-      "popularity": 41
+      "popularity": 29
     },
     {
       "id": "celeb-haileybieber-fleurnarcotique",
@@ -1514,7 +1514,7 @@
           "date": "2025-06-05"
         }
       ],
-      "popularity": 41
+      "popularity": 33
     },
     {
       "id": "celeb-meghanmarkle-wildbluebell",
@@ -1546,7 +1546,7 @@
           "date": "2026-08-18"
         }
       ],
-      "popularity": 41
+      "popularity": 33
     },
     {
       "id": "celeb-rihanna-jadore",
@@ -1568,7 +1568,7 @@
           "date": "2026-08-18"
         }
       ],
-      "popularity": 50
+      "popularity": 34
     },
     {
       "id": "celeb-simonebiles-chanceeaufraiche",
@@ -1590,7 +1590,7 @@
           "date": "2026-07-27"
         }
       ],
-      "popularity": 49
+      "popularity": 30
     },
     {
       "id": "celeb-madisonbailey-delina",
@@ -1612,7 +1612,7 @@
           "date": "2025-01-28"
         }
       ],
-      "popularity": 39
+      "popularity": 22
     },
     {
       "id": "celeb-rosiehuntington-limebasil",
@@ -1634,7 +1634,7 @@
           "date": "2025-06-05"
         }
       ],
-      "popularity": 38
+      "popularity": 22
     },
     {
       "id": "celeb-vittoriaceretti-lightblue",
@@ -1656,7 +1656,7 @@
           "date": "2025-06-23"
         }
       ],
-      "popularity": 42
+      "popularity": 22
     },
     {
       "id": "celeb-charlieputh-bitterpeach",
@@ -1678,7 +1678,7 @@
           "date": "2026-01-06"
         }
       ],
-      "popularity": 48
+      "popularity": 26
     },
     {
       "id": "celeb-vanessahudgens-tobaccovanille",
@@ -1700,7 +1700,7 @@
           "date": "2026-01-06"
         }
       ],
-      "popularity": 48
+      "popularity": 26
     },
     {
       "id": "celeb-johnlegend-blackorchid",
@@ -1722,7 +1722,7 @@
           "date": "2026-01-06"
         }
       ],
-      "popularity": 48
+      "popularity": 26
     },
     {
       "id": "celeb-winnieharlow-aquauniversalis",
@@ -1744,7 +1744,7 @@
           "date": "2026-01-06"
         }
       ],
-      "popularity": 48
+      "popularity": 26
     },
     {
       "id": "celeb-leonbridges-tacit",
@@ -1766,7 +1766,7 @@
           "date": "2026-01-06"
         }
       ],
-      "popularity": 48
+      "popularity": 26
     },
     {
       "id": "celeb-cynthiaerivo-myrrhtonka",
@@ -1793,7 +1793,7 @@
           "date": "2025-06-05"
         }
       ],
-      "popularity": 48
+      "popularity": 32
     },
     {
       "id": "celeb-janellejames-donnaborninroma",
@@ -1815,7 +1815,7 @@
           "date": "2026-01-06"
         }
       ],
-      "popularity": 48
+      "popularity": 26
     },
     {
       "id": "hot-narciso-puremusc-oliveyoung",
@@ -1847,7 +1847,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 65
+      "popularity": 91
     },
     {
       "id": "hot-grafen-onewood-oliveyoung",
@@ -1869,7 +1869,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 65
+      "popularity": 81
     },
     {
       "id": "hot-lanvin-modernprincess-oliveyoung",
@@ -1901,7 +1901,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 65
+      "popularity": 87
     },
     {
       "id": "hot-forment-cottonbaby-oliveyoung",
@@ -1928,7 +1928,7 @@
           "date": "2026-12-13"
         }
       ],
-      "popularity": 65
+      "popularity": 76
     },
     {
       "id": "hot-chloe-nomade-oliveyoung",
@@ -1950,7 +1950,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 65
+      "popularity": 76
     },
     {
       "id": "hot-versace-eros-oliveyoung",
@@ -1977,7 +1977,7 @@
           "date": "2026-12-13"
         }
       ],
-      "popularity": 65
+      "popularity": 76
     },
     {
       "id": "hot-ck-one-oliveyoung",
@@ -2014,7 +2014,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 65
+      "popularity": 78
     },
     {
       "id": "hot-sennok-afterbath-oliveyoung",
@@ -2046,7 +2046,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 65
+      "popularity": 78
     },
     {
       "id": "hot-versace-brightcrystal-oliveyoung",
@@ -2073,7 +2073,7 @@
           "date": "2026-12-13"
         }
       ],
-      "popularity": 65
+      "popularity": 72
     },
     {
       "id": "hot-lanvin-eclat-oliveyoung",
@@ -2110,7 +2110,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 65
+      "popularity": 74
     },
     {
       "id": "hot-jv-artisan-oliveyoung",
@@ -2142,7 +2142,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 65
+      "popularity": 74
     },
     {
       "id": "hot-ea-greentea-oliveyoung",
@@ -2179,7 +2179,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 65
+      "popularity": 74
     },
     {
       "id": "hot-addct-peach-oliveyoung",
@@ -2206,7 +2206,7 @@
           "date": "2026-12-13"
         }
       ],
-      "popularity": 65
+      "popularity": 68
     },
     {
       "id": "hot-jv-artisanblack-oliveyoung",
@@ -2233,7 +2233,7 @@
           "date": "2026-12-13"
         }
       ],
-      "popularity": 65
+      "popularity": 68
     },
     {
       "id": "hot-issey-sel-edt-oliveyoung",
@@ -2255,7 +2255,7 @@
           "date": "2026-12-13"
         }
       ],
-      "popularity": 65
+      "popularity": 71
     },
     {
       "id": "hot-montblanc-starwalker-oliveyoung",
@@ -2282,7 +2282,7 @@
           "date": "2026-12-13"
         }
       ],
-      "popularity": 65
+      "popularity": 68
     },
     {
       "id": "hot-musinsa-sheer-musinsa",
@@ -2309,7 +2309,7 @@
           "date": "2026-12-14"
         }
       ],
-      "popularity": 65
+      "popularity": 79
     },
     {
       "id": "hot-bibiang-walnutcreek-awards",
@@ -2341,7 +2341,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 65
+      "popularity": 91
     },
     {
       "id": "hot-musinsa-aftershower-musinsa",
@@ -2368,7 +2368,7 @@
           "date": "2026-12-14"
         }
       ],
-      "popularity": 64
+      "popularity": 68
     },
     {
       "id": "hot-exnihilo-bluetalisman-kakao",
@@ -2400,7 +2400,7 @@
           "date": "2026-12-21"
         }
       ],
-      "popularity": 56
+      "popularity": 34
     },
     {
       "id": "hot-diptyque-fleurdepeau-shinsegae",
@@ -2442,7 +2442,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 65
+      "popularity": 89
     },
     {
       "id": "hot-byredo-blanche-shinsegae",
@@ -2479,7 +2479,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 65
+      "popularity": 85
     },
     {
       "id": "hot-loewe-airesutileza-shinsegae",
@@ -2511,7 +2511,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 65
+      "popularity": 84
     },
     {
       "id": "hot-dior-bloomingbouquet-lotte",
@@ -2553,7 +2553,7 @@
           "date": "2026-11-27"
         }
       ],
-      "popularity": 64
+      "popularity": 85
     },
     {
       "id": "hot-hermes-terre-lottedfs",
@@ -2575,7 +2575,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 65
+      "popularity": 82
     },
     {
       "id": "hot-adp-mirto-lottedfs",
@@ -2597,7 +2597,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 65
+      "popularity": 77
     },
     {
       "id": "hot-diptyque-orpheon-glowpick",
@@ -2629,7 +2629,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 65
+      "popularity": 92
     },
     {
       "id": "hot-chanel-bleudechanel-parfum-glowpick",
@@ -2651,7 +2651,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 65
+      "popularity": 82
     },
     {
       "id": "hot-aesop-tacit-glowpick",
@@ -2678,7 +2678,7 @@
           "date": "2026-12-17"
         }
       ],
-      "popularity": 65
+      "popularity": 92
     },
     {
       "id": "hot-jomalone-blackberrybay-glowpick",
@@ -2705,7 +2705,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 65
+      "popularity": 86
     },
     {
       "id": "hot-chanel-cocomademoiselle-glowpick",
@@ -2727,7 +2727,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 65
+      "popularity": 82
     },
     {
       "id": "hot-sennok-soapcleansoap-glowpick",
@@ -2749,7 +2749,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 65
+      "popularity": 82
     },
     {
       "id": "hot-woodsage-glowpick",
@@ -2781,7 +2781,7 @@
           "date": "2026-05-11"
         }
       ],
-      "popularity": 65
+      "popularity": 88
     },
     {
       "id": "hot-jomalone-englishpear-glowpick",
@@ -2813,7 +2813,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 61
+      "popularity": 87
     },
     {
       "id": "hot-dior-missdior-glowpick",
@@ -2840,7 +2840,7 @@
           "date": "2026-12-11"
         }
       ],
-      "popularity": 61
+      "popularity": 82
     },
     {
       "id": "hot-diptyque-ombre-reddit",
@@ -2862,7 +2862,7 @@
           "date": "2026-03-26"
         }
       ],
-      "popularity": 51
+      "popularity": 18
     },
     {
       "id": "hot-dg-lightblue-interview",
@@ -2889,7 +2889,7 @@
           "date": "2026-02-12"
         }
       ],
-      "popularity": 61
+      "popularity": 51
     },
     {
       "id": "hot-sauvage-tiktok",
@@ -2916,7 +2916,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 57
+      "popularity": 42
     },
     {
       "id": "hot-byredo-mojaveghost-tiktok",
@@ -2938,7 +2938,7 @@
           "date": "2026-11-01"
         }
       ],
-      "popularity": 57
+      "popularity": 36
     },
     {
       "id": "hot-ysl-libre-tiktok",
@@ -2965,7 +2965,7 @@
           "date": "2026-09-01"
         }
       ],
-      "popularity": 57
+      "popularity": 36
     },
     {
       "id": "hot-valentino-donnaborninroma-tiktok",
@@ -2987,7 +2987,7 @@
           "date": "2026-11-01"
         }
       ],
-      "popularity": 57
+      "popularity": 36
     },
     {
       "id": "hot-soldejaneiro-cheirosa62-tiktok",
@@ -3014,7 +3014,7 @@
           "date": "2026-11-11"
         }
       ],
-      "popularity": 57
+      "popularity": 42
     },
     {
       "id": "hot-pdm-delina-threads",
@@ -3041,7 +3041,7 @@
           "date": "2026-11-01"
         }
       ],
-      "popularity": 50
+      "popularity": 28
     },
     {
       "id": "hot-kayali-vanilla28-tiktok",
@@ -3063,7 +3063,7 @@
           "date": "2026-12-08"
         }
       ],
-      "popularity": 61
+      "popularity": 50
     },
     {
       "id": "hot-diptyque-leaupapier-tiktok",
@@ -3085,7 +3085,7 @@
           "date": "2026-12-08"
         }
       ],
-      "popularity": 61
+      "popularity": 50
     },
     {
       "id": "hot-mfk-br540-tiktok",
@@ -3112,7 +3112,7 @@
           "date": "2026-02-12"
         }
       ],
-      "popularity": 61
+      "popularity": 56
     },
     {
       "id": "hot-ysl-blackopium-tiktok",
@@ -3134,7 +3134,7 @@
           "date": "2026-12-08"
         }
       ],
-      "popularity": 61
+      "popularity": 50
     },
     {
       "id": "hot-tf-lostcherry-tiktok",
@@ -3161,7 +3161,7 @@
           "date": "2026-11-01"
         }
       ],
-      "popularity": 61
+      "popularity": 56
     },
     {
       "id": "hot-mmm-bythefireplace-threads",
@@ -3188,7 +3188,7 @@
           "date": "2026-11-11"
         }
       ],
-      "popularity": 50
+      "popularity": 28
     },
     {
       "id": "hot-dsdurga-debaser-threads",
@@ -3210,7 +3210,7 @@
           "date": "2026-02-12"
         }
       ],
-      "popularity": 50
+      "popularity": 22
     },
     {
       "id": "hot-sw19-midnight-winter",
@@ -3237,7 +3237,7 @@
           "date": "2026-11-12"
         }
       ],
-      "popularity": 61
+      "popularity": 57
     },
     {
       "id": "hot-issey-sel-edp-winter",
@@ -3259,7 +3259,7 @@
           "date": "2026-12-16"
         }
       ],
-      "popularity": 61
+      "popularity": 57
     },
     {
       "id": "hot-mmm-jazzclub-winter",
@@ -3281,7 +3281,7 @@
           "date": "2026-11-12"
         }
       ],
-      "popularity": 60
+      "popularity": 44
     },
     {
       "id": "hot-diptyque-doson-interview",
@@ -3303,7 +3303,7 @@
           "date": "2026-04-17"
         }
       ],
-      "popularity": 55
+      "popularity": 21
     },
     {
       "id": "hot-armani-acquadigioprofondo-interview",
@@ -3325,7 +3325,7 @@
           "date": "2026-11-27"
         }
       ],
-      "popularity": 61
+      "popularity": 45
     },
     {
       "id": "hot-coach-man-interview",
@@ -3347,7 +3347,7 @@
           "date": "2026-11-19"
         }
       ],
-      "popularity": 61
+      "popularity": 42
     },
     {
       "id": "hot-nishane-ani-winter",
@@ -3369,7 +3369,7 @@
           "date": "2026-10-26"
         }
       ],
-      "popularity": 60
+      "popularity": 37
     },
     {
       "id": "hot-dg-theonehom-gift",
@@ -3391,7 +3391,7 @@
           "date": "2026-12-18"
         }
       ],
-      "popularity": 61
+      "popularity": 59
     },
     {
       "id": "hot-byredo-latulipe-glowpick",
@@ -3413,7 +3413,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 61
+      "popularity": 72
     },
     {
       "id": "hot-lutens-chergui-reddit",
@@ -3435,7 +3435,7 @@
           "date": "2026-03-26"
         }
       ],
-      "popularity": 51
+      "popularity": 18
     },
     {
       "id": "new-byredo-mojave-absolu",
@@ -3467,7 +3467,7 @@
           "date": "2024-10-03"
         }
       ],
-      "popularity": 27
+      "popularity": 30
     },
     {
       "id": "new-nonfiction-citrus-simplegarden",
@@ -3499,7 +3499,7 @@
           "date": "2024-07-12"
         }
       ],
-      "popularity": 14
+      "popularity": 30
     },
     {
       "id": "new-musinsa-standard-mossyhaze",
@@ -3531,7 +3531,7 @@
           "date": "2026-12-17"
         }
       ],
-      "popularity": 27
+      "popularity": 48
     },
     {
       "id": "new-musinsa-standard-cocomo",
@@ -3558,7 +3558,7 @@
           "date": "2026-12-18"
         }
       ],
-      "popularity": 27
+      "popularity": 23
     },
     {
       "id": "new-musinsa-standard-aftershower",
@@ -3585,7 +3585,7 @@
           "date": "2026-02-19"
         }
       ],
-      "popularity": 27
+      "popularity": 23
     },
     {
       "id": "new-musinsa-standard-smokeoud",
@@ -3607,7 +3607,7 @@
           "date": "2024-11-19"
         }
       ],
-      "popularity": 27
+      "popularity": 41
     },
     {
       "id": "new-musinsa-standard-sheer",
@@ -3634,7 +3634,7 @@
           "date": "2026-12-18"
         }
       ],
-      "popularity": 43
+      "popularity": 24
     },
     {
       "id": "new-musinsa-standard-midnightrambler",
@@ -3666,7 +3666,7 @@
           "date": "2026-09-14"
         }
       ],
-      "popularity": 43
+      "popularity": 30
     },
     {
       "id": "new-musinsa-standard-luckyguy",
@@ -3688,7 +3688,7 @@
           "date": "2025-09-22"
         }
       ],
-      "popularity": 35
+      "popularity": 22
     },
     {
       "id": "new-musinsa-standard-ruler",
@@ -3720,7 +3720,7 @@
           "date": "2026-12-17"
         }
       ],
-      "popularity": 42
+      "popularity": 37
     },
     {
       "id": "new-issey-sel-edt",
@@ -3752,7 +3752,7 @@
           "date": "2024-09-02"
         }
       ],
-      "popularity": 25
+      "popularity": 27
     },
     {
       "id": "new-issey-sel-edp",
@@ -3779,7 +3779,7 @@
           "date": "2026-12-21"
         }
       ],
-      "popularity": 34
+      "popularity": 24
     },
     {
       "id": "new-burberry-goddess",
@@ -3806,7 +3806,7 @@
           "date": "2023-07-31"
         }
       ],
-      "popularity": 16
+      "popularity": 23
     },
     {
       "id": "new-diptyque-leaupapier",
@@ -3838,7 +3838,7 @@
           "date": "2024-08-16"
         }
       ],
-      "popularity": 12
+      "popularity": 27
     },
     {
       "id": "new-ea-greentea-pistachio",
@@ -3870,7 +3870,7 @@
           "date": "2025-01-22"
         }
       ],
-      "popularity": 32
+      "popularity": 30
     },
     {
       "id": "new-jv-artisan-forest",
@@ -3902,7 +3902,7 @@
           "date": "2025-09-10"
         }
       ],
-      "popularity": 34
+      "popularity": 28
     },
     {
       "id": "new-afterblow-pistachio",
@@ -3929,7 +3929,7 @@
           "date": "2026-05-01"
         }
       ],
-      "popularity": 41
+      "popularity": 29
     },
     {
       "id": "new-afterblow-woodyfig",
@@ -3951,7 +3951,7 @@
           "date": "2025-11-01"
         }
       ],
-      "popularity": 36
+      "popularity": 22
     },
     {
       "id": "new-afterblow-sugarfloral",
@@ -3973,7 +3973,7 @@
           "date": "2024-05-31"
         }
       ],
-      "popularity": 23
+      "popularity": 25
     },
     {
       "id": "new-sennok-afterbath",
@@ -4000,7 +4000,7 @@
           "date": "2024-02-29"
         }
       ],
-      "popularity": 20
+      "popularity": 48
     },
     {
       "id": "new-sennok-slowseptember",
@@ -4027,7 +4027,7 @@
           "date": "2024-02-29"
         }
       ],
-      "popularity": 20
+      "popularity": 23
     },
     {
       "id": "new-sennok-soapcleansoap",
@@ -4059,7 +4059,7 @@
           "date": "2024-05-03"
         }
       ],
-      "popularity": 25
+      "popularity": 27
     },
     {
       "id": "new-grafen-nicevil",
@@ -4086,7 +4086,7 @@
           "date": "2023-09-20"
         }
       ],
-      "popularity": 18
+      "popularity": 26
     },
     {
       "id": "new-grafen-leather",
@@ -4113,7 +4113,7 @@
           "date": "2023-09-20"
         }
       ],
-      "popularity": 16
+      "popularity": 20
     },
     {
       "id": "new-sw19-8am",
@@ -4145,7 +4145,7 @@
           "date": "2025-04-16"
         }
       ],
-      "popularity": 31
+      "popularity": 27
     },
     {
       "id": "new-sw19-twilight",
@@ -4172,7 +4172,7 @@
           "date": "2024-09-02"
         }
       ],
-      "popularity": 25
+      "popularity": 23
     },
     {
       "id": "new-sw19-5pm",
@@ -4204,7 +4204,7 @@
           "date": "2026-08-07"
         }
       ],
-      "popularity": 42
+      "popularity": 30
     },
     {
       "id": "new-forment-cottonbath",
@@ -4231,7 +4231,7 @@
           "date": "2023-10-31"
         }
       ],
-      "popularity": 17
+      "popularity": 26
     },
     {
       "id": "new-forment-cottonbaby",
@@ -4258,7 +4258,7 @@
           "date": "2025-10-17"
         }
       ],
-      "popularity": 36
+      "popularity": 22
     },
     {
       "id": "new-addct-warmafternoon",
@@ -4285,7 +4285,7 @@
           "date": "2024-08-01"
         }
       ],
-      "popularity": 25
+      "popularity": 26
     },
     {
       "id": "new-tamburins-hair-whitedarjeeling",
@@ -4317,7 +4317,7 @@
           "date": "2026-12-21"
         }
       ],
-      "popularity": 41
+      "popularity": 36
     },
     {
       "id": "new-tamburins-hair-chamo",
@@ -4344,7 +4344,7 @@
           "date": "2026-04-06"
         }
       ],
-      "popularity": 41
+      "popularity": 32
     },
     {
       "id": "new-bibiang-walnutcreek",
@@ -4371,7 +4371,7 @@
           "date": "2026-12-21"
         }
       ],
-      "popularity": 27
+      "popularity": 51
     },
     {
       "id": "new-slowhumming-tepidsunset",
@@ -4447,7 +4447,7 @@
           "date": "2026-12-03"
         }
       ],
-      "popularity": 46
+      "popularity": 50
     },
     {
       "id": "new-tf-neroliportofino-parfum",
@@ -4474,7 +4474,7 @@
           "date": "2024-04-02"
         }
       ],
-      "popularity": 24
+      "popularity": 26
     },
     {
       "id": "new-tf-oudwood-parfum",
@@ -4501,7 +4501,7 @@
           "date": "2024-02-29"
         }
       ],
-      "popularity": 24
+      "popularity": 26
     },
     {
       "id": "new-prada-beauty-korea-launch",
@@ -4528,7 +4528,7 @@
           "date": "2025-01-22"
         }
       ],
-      "popularity": 25
+      "popularity": 26
     },
     {
       "id": "new-pdm-althair",
@@ -4555,7 +4555,7 @@
           "date": "2023-09-28"
         }
       ],
-      "popularity": 16
+      "popularity": 23
     },
     {
       "id": "new-kayali-yum-pistachio",
@@ -4582,7 +4582,7 @@
           "date": "2026-12-21"
         }
       ],
-      "popularity": 12
+      "popularity": 23
     },
     {
       "id": "new-loewe-aire-sutileza-elixir",
@@ -4604,7 +4604,7 @@
           "date": "2026-04-17"
         }
       ],
-      "popularity": 41
+      "popularity": 26
     },
     {
       "id": "new-dg-devotion",
@@ -4641,7 +4641,7 @@
           "date": "2023-12-26"
         }
       ],
-      "popularity": 17
+      "popularity": 30
     },
     {
       "id": "new-ysl-blackopium-overred",
@@ -4673,7 +4673,7 @@
           "date": "2024-06-05"
         }
       ],
-      "popularity": 21
+      "popularity": 27
     },
     {
       "id": "new-creed-absolu-aventus",
@@ -4732,7 +4732,7 @@
           "date": "2024-07-29"
         }
       ],
-      "popularity": 25
+      "popularity": 26
     },
     {
       "id": "new-youssoful-japan-qoo10",
@@ -4754,7 +4754,7 @@
           "date": "2024-07-11"
         }
       ],
-      "popularity": 24
+      "popularity": 20
     },
     {
       "id": "new-lancome-idole-edt",
@@ -4781,7 +4781,7 @@
           "date": "2026-12-21"
         }
       ],
-      "popularity": 21
+      "popularity": 26
     },
     {
       "id": "new-valentino-donna-gold",
@@ -4813,7 +4813,7 @@
           "date": "2024-07-20"
         }
       ],
-      "popularity": 26
+      "popularity": 30
     },
     {
       "id": "new-valentino-uomo-gold",
@@ -4867,7 +4867,7 @@
           "date": "2024-01-05"
         }
       ],
-      "popularity": 19
+      "popularity": 26
     },
     {
       "id": "new-dior-minimiss-missdior",
@@ -4894,7 +4894,7 @@
           "date": "2024-01-05"
         }
       ],
-      "popularity": 19
+      "popularity": 26
     },
     {
       "id": "new-dior-jadore-lor",
@@ -4921,7 +4921,7 @@
           "date": "2023-11-10"
         }
       ],
-      "popularity": 16
+      "popularity": 20
     },
     {
       "id": "new-armani-myway-nectar",
@@ -4948,7 +4948,7 @@
           "date": "2024-02-22"
         }
       ],
-      "popularity": 19
+      "popularity": 23
     },
     {
       "id": "new-narciso-musc-nude",
@@ -4980,7 +4980,7 @@
           "date": "2024-04-03"
         }
       ],
-      "popularity": 20
+      "popularity": 27
     },
     {
       "id": "new-chanel-holiday-coco",
@@ -5002,7 +5002,7 @@
           "date": "2024-10-18"
         }
       ],
-      "popularity": 27
+      "popularity": 20
     },
     {
       "id": "new-chanel-holiday-bleu",
@@ -5024,7 +5024,7 @@
           "date": "2024-10-18"
         }
       ],
-      "popularity": 27
+      "popularity": 20
     },
     {
       "id": "new-armani-acquadigio-renewal",
@@ -5046,7 +5046,7 @@
           "date": "2024-05-15"
         }
       ],
-      "popularity": 22
+      "popularity": 20
     },
     {
       "id": "new-armani-acquadigioprofondo-renewal",
@@ -5073,7 +5073,7 @@
           "date": "2026-12-21"
         }
       ],
-      "popularity": 22
+      "popularity": 26
     },
     {
       "id": "new-ferragamo-redleather",
@@ -5100,7 +5100,7 @@
           "date": "2024-02-26"
         }
       ],
-      "popularity": 20
+      "popularity": 23
     },
     {
       "id": "celeb-teyana-roseprick",
@@ -5127,7 +5127,7 @@
           "date": "2025-04-30"
         }
       ],
-      "popularity": 44
+      "popularity": 31
     },
     {
       "id": "celeb-jiwoo-cottonmemory",
@@ -5159,7 +5159,7 @@
           "date": "2025-10-23"
         }
       ],
-      "popularity": 42
+      "popularity": 30
     },
     {
       "id": "celeb-dualipa-libreintense",
@@ -5186,7 +5186,7 @@
           "date": "2026-06-01"
         }
       ],
-      "popularity": 49
+      "popularity": 30
     },
     {
       "id": "celeb-ningning-roseofnoman",
@@ -5208,7 +5208,7 @@
           "date": "2025-04-10"
         }
       ],
-      "popularity": 37
+      "popularity": 22
     },
     {
       "id": "celeb-ivy-bergasandal",
@@ -5235,7 +5235,7 @@
           "date": "2023-04-28"
         }
       ],
-      "popularity": 21
+      "popularity": 28
     },
     {
       "id": "celeb-kimyuyeon-lale",
@@ -5257,7 +5257,7 @@
           "date": "2024-08-28"
         }
       ],
-      "popularity": 35
+      "popularity": 19
     },
     {
       "id": "celeb-bandotaro-loewe001man",
@@ -5284,7 +5284,7 @@
           "date": "2026-12-21"
         }
       ],
-      "popularity": 21
+      "popularity": 22
     },
     {
       "id": "celeb-imsuhyang-pomeloparadis",
@@ -5316,7 +5316,7 @@
           "date": "2018-04-23"
         }
       ],
-      "popularity": 18
+      "popularity": 29
     },
     {
       "id": "celeb-juliaroberts-greenirishtweed",
@@ -5338,7 +5338,7 @@
           "date": "2000-08-29"
         }
       ],
-      "popularity": 18
+      "popularity": 22
     },
     {
       "id": "celeb-joowoojae-zaraebonywood",
@@ -5365,7 +5365,7 @@
           "date": "2022-09-29"
         }
       ],
-      "popularity": 18
+      "popularity": 28
     },
     {
       "id": "celeb-jungsomin-nuitdecellophane",
@@ -5387,7 +5387,7 @@
           "date": "2016-05-18"
         }
       ],
-      "popularity": 18
+      "popularity": 22
     },
     {
       "id": "celeb-yoona-issey",
@@ -5419,7 +5419,7 @@
           "date": "2018-05-18"
         }
       ],
-      "popularity": 18
+      "popularity": 29
     },
     {
       "id": "celeb-kanghyejung-miracle",
@@ -5441,7 +5441,7 @@
           "date": "2013-06-11"
         }
       ],
-      "popularity": 18
+      "popularity": 19
     },
     {
       "id": "celeb-joy-sw19-6am",
@@ -5473,7 +5473,7 @@
           "date": "2024-05-27"
         }
       ],
-      "popularity": 18
+      "popularity": 32
     },
     {
       "id": "celeb-chanyeol-bergamote22",
@@ -5495,7 +5495,7 @@
           "date": "2025-08-31"
         }
       ],
-      "popularity": 41
+      "popularity": 23
     },
     {
       "id": "celeb-ranveersingh-tuscanleather",
@@ -5517,7 +5517,7 @@
           "date": "2025-11-27"
         }
       ],
-      "popularity": 43
+      "popularity": 22
     },
     {
       "id": "celeb-sondambi-supercedar",
@@ -5539,7 +5539,7 @@
           "date": "2021-03-12"
         }
       ],
-      "popularity": 18
+      "popularity": 22
     },
     {
       "id": "celeb-iu-gucci-bloom",
@@ -5561,7 +5561,7 @@
           "date": "2021-04-23"
         }
       ],
-      "popularity": 21
+      "popularity": 22
     },
     {
       "id": "celeb-giselle-ficodiamalfi",
@@ -5583,7 +5583,7 @@
           "date": "2022-04-25"
         }
       ],
-      "popularity": 18
+      "popularity": 22
     },
     {
       "id": "celeb-barbieferreira-cheirosa68",
@@ -5610,7 +5610,7 @@
           "date": "2024-07-15"
         }
       ],
-      "popularity": 24
+      "popularity": 28
     },
     {
       "id": "celeb-joshua-mimosa",
@@ -5637,7 +5637,7 @@
           "date": "2023-01-28"
         }
       ],
-      "popularity": 27
+      "popularity": 28
     },
     {
       "id": "hot-aesop-hwyl-glowpick",
@@ -5669,7 +5669,7 @@
           "date": "2025-11-19"
         }
       ],
-      "popularity": 55
+      "popularity": 52
     },
     {
       "id": "hot-ferragamo-incantocharms-glowpick",
@@ -5701,7 +5701,7 @@
           "date": "2025-11-19"
         }
       ],
-      "popularity": 55
+      "popularity": 52
     },
     {
       "id": "hot-issey-pourhomme-oliveyoung",
@@ -5723,7 +5723,7 @@
           "date": "2026-12-13"
         }
       ],
-      "popularity": 65
+      "popularity": 71
     },
     {
       "id": "hot-lanvin-jeanne-oliveyoung",
@@ -5755,7 +5755,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 65
+      "popularity": 63
     },
     {
       "id": "hot-lanvin-marryme-oliveyoung",
@@ -5782,7 +5782,7 @@
           "date": "2026-12-13"
         }
       ],
-      "popularity": 64
+      "popularity": 62
     },
     {
       "id": "hot-montblanc-legend-oliveyoung",
@@ -5809,7 +5809,7 @@
           "date": "2026-11-30"
         }
       ],
-      "popularity": 65
+      "popularity": 63
     },
     {
       "id": "hot-montblanc-legendspirit-oliveyoung",
@@ -5836,7 +5836,7 @@
           "date": "2026-11-30"
         }
       ],
-      "popularity": 65
+      "popularity": 63
     },
     {
       "id": "hot-montblanc-explorer-oliveyoung",
@@ -5863,7 +5863,7 @@
           "date": "2026-11-30"
         }
       ],
-      "popularity": 65
+      "popularity": 63
     },
     {
       "id": "hot-jimmychoo-blossom-oliveyoung",
@@ -5890,7 +5890,7 @@
           "date": "2026-11-30"
         }
       ],
-      "popularity": 65
+      "popularity": 63
     },
     {
       "id": "hot-jv-artisanblu-oliveyoung",
@@ -5917,7 +5917,7 @@
           "date": "2026-11-30"
         }
       ],
-      "popularity": 65
+      "popularity": 63
     },
     {
       "id": "hot-jv-artisan-pure-oliveyoung",
@@ -5944,7 +5944,7 @@
           "date": "2026-11-30"
         }
       ],
-      "popularity": 65
+      "popularity": 63
     },
     {
       "id": "hot-mj-daisyeausofresh-oliveyoung",
@@ -5971,7 +5971,7 @@
           "date": "2026-11-30"
         }
       ],
-      "popularity": 65
+      "popularity": 63
     },
     {
       "id": "hot-ck-be-oliveyoung",
@@ -5998,7 +5998,7 @@
           "date": "2026-11-30"
         }
       ],
-      "popularity": 65
+      "popularity": 63
     },
     {
       "id": "hot-ralphlauren-poloblue-oliveyoung",
@@ -6020,7 +6020,7 @@
           "date": "2026-11-30"
         }
       ],
-      "popularity": 64
+      "popularity": 58
     },
     {
       "id": "hot-bodyshop-whitemusk-oliveyoung",
@@ -6042,7 +6042,7 @@
           "date": "2026-11-30"
         }
       ],
-      "popularity": 64
+      "popularity": 58
     },
     {
       "id": "hot-xerjoff-naxos-fragrantica",
@@ -6069,7 +6069,7 @@
           "date": "2026-01-19"
         }
       ],
-      "popularity": 56
+      "popularity": 53
     },
     {
       "id": "hot-kayali-burningcherry48-fragrantica",
@@ -6096,7 +6096,7 @@
           "date": "2026-01-19"
         }
       ],
-      "popularity": 56
+      "popularity": 44
     },
     {
       "id": "hot-pdm-layton-fragrantica",
@@ -6123,7 +6123,7 @@
           "date": "2026-01-19"
         }
       ],
-      "popularity": 56
+      "popularity": 44
     },
     {
       "id": "hot-nishane-hacivat-fragrantica",
@@ -6150,7 +6150,7 @@
           "date": "2026-01-19"
         }
       ],
-      "popularity": 56
+      "popularity": 44
     },
     {
       "id": "hot-lelabo-patchouli24-gq",
@@ -6177,7 +6177,7 @@
           "date": "2019-04-15"
         }
       ],
-      "popularity": 46
+      "popularity": 32
     },
     {
       "id": "hot-aesop-rozu-gq",
@@ -6199,7 +6199,7 @@
           "date": "2025-04-30"
         }
       ],
-      "popularity": 46
+      "popularity": 26
     },
     {
       "id": "hot-diptyque-eaucapitale-lotte",
@@ -6226,7 +6226,7 @@
           "date": "2020-01-21"
         }
       ],
-      "popularity": 30
+      "popularity": 49
     },
     {
       "id": "hot-youssoful-berrysexy-marieclaire",
@@ -6248,7 +6248,7 @@
           "date": "2023-09-04"
         }
       ],
-      "popularity": 30
+      "popularity": 18
     },
     {
       "id": "new-addct-first-oliveyoung",
@@ -6280,7 +6280,7 @@
           "date": "2026-12-13"
         }
       ],
-      "popularity": 40
+      "popularity": 54
     },
     {
       "id": "new-sw19-9pm-insight",
@@ -6307,7 +6307,7 @@
           "date": "2026-12-21"
         }
       ],
-      "popularity": 12
+      "popularity": 31
     },
     {
       "id": "new-mmm-whentherainstops-hypebeast",
@@ -6344,7 +6344,7 @@
           "date": "2022-06-01"
         }
       ],
-      "popularity": 12
+      "popularity": 30
     },
     {
       "id": "new-bibiang-lostwood",
@@ -6376,7 +6376,7 @@
           "date": "2026-12-21"
         }
       ],
-      "popularity": 14
+      "popularity": 25
     },
     {
       "id": "celeb-scoups-saintmoritz",
@@ -6398,7 +6398,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 53
+      "popularity": 61
     },
     {
       "id": "celeb-karina-nectarine",
@@ -6420,7 +6420,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 53
+      "popularity": 61
     },
     {
       "id": "celeb-sunghoon-santal33",
@@ -6442,7 +6442,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 53
+      "popularity": 61
     },
     {
       "id": "celeb-kimchaewon-blanche",
@@ -6464,7 +6464,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 53
+      "popularity": 61
     },
     {
       "id": "celeb-bibi-osmanthuslove",
@@ -6491,7 +6491,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 53
+      "popularity": 70
     },
     {
       "id": "celeb-taeyeon-dove",
@@ -6518,7 +6518,7 @@
           "date": "2026-12-09"
         }
       ],
-      "popularity": 53
+      "popularity": 70
     },
     {
       "id": "new-montblanc-explorerinfinite",
@@ -6550,7 +6550,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 47
+      "popularity": 59
     },
     {
       "id": "new-kuoca-rosecake",
@@ -6582,7 +6582,7 @@
           "date": "2026-12-11"
         }
       ],
-      "popularity": 47
+      "popularity": 69
     }
   ]
 }
