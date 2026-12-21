@@ -4303,10 +4303,11 @@
     var sd = dotDate(t.sourceDate);
     if (!v && !sd) return '';
     var label = String(t.sourceLabel || '').replace(/-/g, '.');
+    var labelHasCheck = /확인/.test(label) && !!(v && label.indexOf(v.slice(0, 7)) >= 0);
     var hasSourceDate = !!(sd && (label.indexOf(sd.slice(0, 7)) >= 0 || label.indexOf(sd) >= 0));
     var parts = '';
     if (sd && !hasSourceDate) parts += '<span>원문 ' + esc(sd) + '</span>';
-    if (v) parts += '<span class="tcard__date-v">확인 ' + esc(v) + '</span>';
+    if (v && !labelHasCheck) parts += '<span class="tcard__date-v">확인 ' + esc(v) + '</span>';
     return parts ? '<span class="tcard__date">' + parts + '</span>' : '';
   }
   function trendCardHtml(t){
