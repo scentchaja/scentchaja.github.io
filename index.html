@@ -2113,8 +2113,12 @@
     lastNav = n;
     return n;
   }
-  function syncInitialNav(over){
-    return replaceNav(over || {}, { depth: 0 });
+  function syncInitialNav(over, keepUrl){
+    var n = buildNav(over || {});
+    n.depth = 0;
+    try { history.replaceState(n, '', keepUrl ? location.href : navUrl(n)); } catch(e){}
+    lastNav = n;
+    return n;
   }
 
   /* ---------------- 뷰 전환 ---------------- */
@@ -4986,7 +4990,7 @@
     if (currentView === 'trend') renderTrend();
     if (applyUrlGift()) return;
     if (applyUrlPlan()) return;
-    syncInitialNav({ view: currentView, finder: finderMode, overlay: null });
+    syncInitialNav({ view: currentView, finder: finderMode, overlay: null }, true);
   }
 
   Promise.all([
@@ -5050,7 +5054,8 @@
     initOver.quiz = captureQuiz();
     var n = buildNav(initOver);
     n.depth = 0;
-    try { history.replaceState(n, '', navUrl(n)); } catch(err){}
+    /* 주소의 ?gift=…·?plan=… 같은 쿼리를 데이터 로드 전에 지우지 않도록 현재 주소를 그대로 둔다 */
+    try { history.replaceState(n, '', location.href); } catch(err){}
     lastNav = n;
   })();
 
