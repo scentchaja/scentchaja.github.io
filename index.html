@@ -13,15 +13,24 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <title>SCENTCHAJA · 센차자 — 나의 향수 찾기</title>
 <meta name="description" content="SCENTCHAJA(센차자) — 300종이 넘는 향수 아카이브를 한글·영문 이름으로 검색하고, 여섯 가지 질문으로 나에게 맞는 향을 찾아보세요. 실물 보틀 사진과 확인된 평점·지속력, 요즘 뜨는 향을 모은 트렌드 탭까지." />
-<meta property="og:title" content="SCENTCHAJA · 센차자 — 나의 향수 찾기" />
-<meta property="og:description" content="향수 이름 없이, 분위기로 향을 찾는 30초. 300종이 넘는 향수 아카이브를 한글·영문으로 검색하고, 트렌드 탭에서 요즘 뜨는 향도 확인해 보세요." />
+<meta property="og:title" content="SCENTCHAJA · 센차자 — 어려운 설명은 빼고, 딱 어울리는 향만." />
+<meta property="og:description" content="향수 이름 몰라도 30초 여섯 질문으로 내 향 찾기 · 실물 보틀 308종 · 요즘 뜨는 트렌드 &amp; 비밀 선물 모드" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://scentchaja.github.io/" />
-<meta property="og:image" content="https://scentchaja.github.io/assets/hero.jpg" />
+<meta property="og:image" content="https://scentchaja.github.io/assets/og-share.jpg?v=20261221" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="SCENTCHAJA · 센차자 — 어려운 설명은 빼고, 딱 어울리는 향만." />
 <meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="SCENTCHAJA · 센차자 — 어려운 설명은 빼고, 딱 어울리는 향만." />
+<meta name="twitter:description" content="향수 이름 몰라도 30초 여섯 질문으로 내 향 찾기 · 실물 보틀 308종 · 요즘 뜨는 트렌드 &amp; 비밀 선물 모드" />
+<meta name="twitter:image" content="https://scentchaja.github.io/assets/og-share.jpg?v=20261221" />
 <link rel="icon" type="image/png" href="assets/logo-icon.png" sizes="256x256" />
 <link rel="icon" type="image/png" href="assets/logo-icon-64.png" sizes="64x64" />
 <link rel="apple-touch-icon" href="assets/logo-icon-180.png" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;1,6..96,400&family=Cormorant+Garamond:wght@300;400;500;600&family=Noto+Serif+KR:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet" />
@@ -40,9 +49,9 @@
     --line-soft:#ECE5D9;
     --shadow-sm:0 2px 6px rgba(40,24,12,.04), 0 12px 26px -16px rgba(40,24,12,.16);
     --shadow-md:0 6px 14px rgba(40,24,12,.05), 0 28px 54px -26px rgba(40,24,12,.30);
-    --serif:'Bodoni Moda','Noto Serif KR',Georgia,serif;
-    --display:'Cormorant Garamond','Noto Serif KR',Georgia,serif;
-    --sans:'Inter','Noto Sans KR',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+    --serif:'Bodoni Moda','Pretendard Variable','Pretendard',Georgia,serif;
+    --display:'Cormorant Garamond','Pretendard Variable','Pretendard',Georgia,serif;
+    --sans:'Pretendard Variable','Pretendard','Inter','Noto Sans KR',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
     --pad:clamp(20px,3vw,40px);
     --head:68px;
   }
@@ -856,7 +865,7 @@
   .fintro__media{border-radius:28px; box-shadow:0 44px 80px -44px rgba(60,30,10,.5), 0 10px 24px -12px rgba(60,30,10,.18); background:#EFE7DA;}
   .fintro__badge{position:absolute; left:18px; bottom:18px; z-index:2; display:inline-flex; align-items:center; gap:8px; min-height:36px; padding:0 16px 0 14px; border-radius:999px; background:#fff; color:#141210; font-size:12px; font-weight:600; letter-spacing:.01em; box-shadow:0 14px 30px -12px rgba(40,20,10,.42);}
   .fintro__badge::before{content:""; width:8px; height:8px; border-radius:50%; background:var(--accent); box-shadow:0 0 0 4px rgba(232,69,44,.16); flex:none;}
-  .fintro__title{font-weight:500; letter-spacing:-.04em;}
+  .fintro__title{font-weight:700; letter-spacing:-.03em;}
   .fintro__title .tdot{color:var(--accent);}
   .fintro__lede{font-size:16px; font-weight:500; color:#23201c; letter-spacing:.005em; line-height:1.75; max-width:420px; margin-bottom:26px;}
   .btn-start{min-height:64px; padding:0 12px 0 30px; border-radius:999px; border-color:var(--ink); background:var(--ink); font-size:15px; font-weight:700; letter-spacing:.03em; gap:26px; box-shadow:0 20px 34px -18px rgba(232,69,44,.85);}
@@ -889,7 +898,7 @@
   .gask .quiz__meta > span:first-child{background:var(--accent);}
   .quiz__tag{color:var(--accent-deep); font-weight:700; letter-spacing:1.6px; font-size:10.5px;}
   .quiz.is-avoid .quiz__tag{color:var(--alert);}
-  .qtitle{font-weight:500; letter-spacing:-.02em; margin:20px 0 8px;}
+  .qtitle{font-weight:700; letter-spacing:-.025em; margin:20px 0 8px;}
   .qhint{color:#6b6459; font-weight:500; margin-bottom:22px;}
   .opts{border-top:0; display:grid; gap:8px;}
   .opt{border:1px solid var(--line-soft); border-radius:16px; background:#fff; padding:13px 16px; min-height:62px; box-shadow:0 1px 0 rgba(60,40,20,.03);}
@@ -916,7 +925,7 @@
 
   /* 4) 결과 — 입체 카드, 큰 포인트 적합도, 포인트 담기 버튼 */
   .result{background:radial-gradient(900px 420px at 88% 0%, rgba(232,69,44,.07), transparent 65%);}
-  .result .result-title{font-weight:500; letter-spacing:-.025em;}
+  .result .result-title{font-weight:700; letter-spacing:-.03em;}
   .result .result-sub{color:#5c564d;}
   .filters{margin-top:10px; border-top:0; border-bottom:0; padding:0;}
   .filters__bar{background:#fff; border:1px solid var(--line-soft); border-radius:999px; padding:5px 10px; box-shadow:var(--shadow-sm); gap:2px 12px;}
@@ -943,7 +952,7 @@
   .pick__fit span{color:var(--accent-deep); font-weight:700; font-size:13px;}
   .pick__fit small{color:#9a6a5c; font-weight:600;}
   .best .pbrand, .card .pbrand{color:#7d756a; font-weight:600;}
-  .best .pname{font-weight:500; letter-spacing:-.015em;}
+  .best .pname{font-weight:650; letter-spacing:-.025em;}
   .pick__price b{font-weight:700;}
   .pick__price span{color:#7d756a;}
   .pick__why{color:#3f3a33;}
@@ -971,13 +980,13 @@
   /* 5) 결과 하단 — 시향 바구니(크림+포인트), 선물(검정 대비) */
   .plan-cta{border:1px solid #F4D8CD; border-left:6px solid var(--accent); border-radius:22px; background:var(--accent-soft); box-shadow:var(--shadow-sm);}
   .plan-cta .eyebrow{color:var(--accent-deep);}
-  .plan-cta__title{font-weight:500;}
+  .plan-cta__title{font-weight:700;}
   .plan-cta__sub{color:#5c463d;}
   .btn-plan{border-radius:999px; font-weight:700;}
   .btn-plan--line{background:#fff;}
   .gift-cta{border:0; border-radius:22px; background:linear-gradient(135deg,#121110 0%, #241d17 62%, #4a2113 100%); color:#fff; box-shadow:var(--shadow-md);}
   .gift-cta .eyebrow{color:#FFA189;}
-  .gift-cta__title{color:#fff; font-weight:500;}
+  .gift-cta__title{color:#fff; font-weight:700;}
   .gift-cta__sub{color:#C9C2B8;}
   .gift-cta .btn-plan{background:#fff; border-color:#fff; color:var(--ink);}
   .gift-cta .btn-plan:hover{background:var(--accent); border-color:var(--accent); color:#fff;}
@@ -1010,7 +1019,7 @@
   .m-top{grid-template-columns:minmax(0,190px) minmax(0,1fr); gap:clamp(16px,2.2vw,30px); align-items:start;}
   .m-head{min-width:0;}
   .m-img{border-radius:18px; border:1px solid var(--line-soft); background:#FAF7F1; padding:clamp(12px,1.8vw,22px);}
-  .m-title{font-weight:500; letter-spacing:-.02em;}
+  .m-title{font-weight:700; letter-spacing:-.025em;}
   .m-title-ko{color:#6f685e;}
   .badge{border-radius:999px; border-color:var(--line-soft); font-weight:500;}
   .badge--age{border-color:var(--ink); font-weight:600;}
@@ -1109,7 +1118,7 @@
   /* 7) 홈 · 아카이브 · 저널 · 푸터(검정 대비) */
   .home-hero{background:radial-gradient(800px 460px at 90% 10%, rgba(232,69,44,.11), transparent 62%), #F8F3EA;}
   .home-hero__media{border-radius:28px; overflow:hidden; box-shadow:var(--shadow-md);}
-  .home-title{font-weight:500; letter-spacing:-.02em;}
+  .home-title{font-weight:700; letter-spacing:-.025em;}
   .home-origin__lead em{border-bottom:3px solid var(--accent);}
   .btn-line{border-radius:999px; font-weight:700; padding:0 26px;}
   .home-cta .btn-line:first-child{background:var(--ink); border-color:var(--ink); color:#fff;}
@@ -1129,7 +1138,7 @@
   .home-way--primary .home-way__d{color:#D2CBC1;}
   .home-way--primary .home-way__go{color:#fff; border-bottom-color:var(--accent);}
   @media(max-width:600px){ .home-ways{grid-template-columns:1fr;} }
-  .archive-title{font-weight:500;}
+  .archive-title{font-weight:700;}
   .archive-search{border-bottom:2px solid var(--ink);}
   .archive-grid{gap:clamp(14px,2vw,22px) clamp(12px,1.6vw,20px); margin-top:30px;}
   .acard{border:1px solid var(--line-soft); border-top:1px solid var(--line-soft); padding:8px 8px 10px; border-radius:18px; background:#fff; box-shadow:var(--shadow-sm); transition:transform .2s ease, box-shadow .2s ease, border-color .2s ease;}
@@ -1164,7 +1173,7 @@
   .plan{background:radial-gradient(900px 460px at 92% 0%, rgba(232,69,44,.08), transparent 65%), #fff;}
   .plan-banner{border:0; border-radius:26px; background:linear-gradient(135deg,#111010 0%, #241C16 58%, #4A1F10 100%); padding:clamp(22px,3vw,36px); box-shadow:var(--shadow-md);}
   .plan-banner__stamp{background:var(--accent); color:#fff; border-radius:999px; padding:0 14px; font-weight:800; letter-spacing:.08em;}
-  .plan-banner__title{font-weight:500;}
+  .plan-banner__title{font-weight:700;}
   .plan-banner__lede{margin:2px 0 10px; padding:10px 14px; border-left:4px solid var(--accent); border-radius:0 12px 12px 0; background:rgba(255,255,255,.08); font-size:15px; font-weight:600; line-height:1.65; color:#fff; max-width:700px; word-break:keep-all;}
   .plan-banner__sub{color:#CFC8BE;}
   @media(max-width:720px){ .plan-banner__lede{font-size:14px; padding:9px 12px;} }
@@ -1184,11 +1193,11 @@
   .psep span{display:inline-flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:2px 8px; padding:6px 14px; border:1px solid var(--line-soft); border-radius:999px; background:#FAF7F1; font-size:12px; font-weight:700; line-height:1.5; color:#5c463d; text-align:center; word-break:keep-all;}
   .psep i{font-style:normal; font-weight:800; color:var(--accent);}
   .pitem{border:1px solid var(--line-soft); border-radius:22px; padding:clamp(18px,2.4vw,26px); background:#fff; box-shadow:var(--shadow-sm);}
-  .pitem__no{background:linear-gradient(135deg,var(--accent),var(--amber)); border-radius:15px; font-weight:600;}
+  .pitem__no{background:linear-gradient(135deg,var(--accent),var(--amber)); border-radius:15px; font-weight:700;}
   .pitem__spot{border:0; border-radius:999px; background:var(--accent-soft); color:var(--accent-deep); font-weight:700; padding:0 14px;}
   .pitem__weight{color:#8a8278; font-weight:600;}
   .pitem__bottle{border-radius:14px; background:#FAF7F1; border-color:var(--line-soft);}
-  .pitem__name{font-weight:500;}
+  .pitem__name{font-weight:650;}
   .pitem__why{border-left:4px solid var(--accent); border-radius:0 14px 14px 0; background:var(--accent-soft);}
   .pfacts{border-radius:14px; overflow:hidden; border-color:var(--line-soft); background:var(--line-soft);}
   .pfacts div{background:#FAF7F1;}
@@ -1214,7 +1223,7 @@
 
   /* 9) 선물 모드 */
   .gift{background:radial-gradient(800px 420px at 94% 0%, rgba(232,69,44,.09), transparent 65%), #fff;}
-  .gift-title{font-weight:500;}
+  .gift-title{font-weight:700;}
   .gift-title em{border-bottom:3px solid var(--accent);}
   .gift-lede{margin-top:14px; padding:13px 16px; border-left:5px solid var(--accent); border-radius:0 16px 16px 0; background:var(--accent-soft); font-size:15px; font-weight:700; line-height:1.62; color:#241c17; max-width:700px; word-break:keep-all;}
   .gift-steps{list-style:none; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px 24px; margin-top:clamp(20px,2.6vw,30px); border:0; border-radius:0; box-shadow:none; padding:0; background:none;}
@@ -1233,10 +1242,10 @@
   .gift-input:focus{outline:none; border-color:var(--accent); box-shadow:0 0 0 3px rgba(232,69,44,.14);}
   .gift-make{border-radius:999px;}
   .gift-linkbox{border:1px solid #F4D8CD; border-left:6px solid var(--accent); border-radius:22px; background:var(--accent-soft); box-shadow:var(--shadow-sm);}
-  .gift-linkbox__t{font-weight:500;}
+  .gift-linkbox__t{font-weight:700;}
   .gift-msg{border-radius:12px; border-color:var(--line-soft);}
   .gask__done{border:1px solid #F4D8CD; border-left:6px solid var(--accent); border-radius:22px; background:var(--accent-soft);}
-  .gask__done-t{font-weight:500;}
+  .gask__done-t{font-weight:700;}
   .gask__chips span{border-radius:999px; border-color:var(--line-soft); font-weight:600;}
   .gres-head{border-bottom-color:var(--line-soft);}
   .gres-taste b{color:var(--accent-deep);}
@@ -1244,9 +1253,9 @@
   .gcard{border:1px solid var(--line-soft); border-top:1px solid var(--line-soft); border-radius:22px; padding:clamp(14px,2vw,20px); background:#fff; box-shadow:var(--shadow-sm);}
   .gcard:first-child{border:2px solid var(--accent); border-top:2px solid var(--accent); box-shadow:0 26px 50px -26px rgba(232,69,44,.45);}
   .gcard .bottle{border-radius:14px; background:#FAF7F1; border-color:var(--line-soft);}
-  .gcard__no{color:var(--accent-deep); font-weight:600;}
+  .gcard__no{color:var(--accent-deep); font-weight:700;}
   .gcard__tag{background:var(--accent); border-radius:999px; padding:0 12px; letter-spacing:1.4px;}
-  .gcard__name{font-weight:500;}
+  .gcard__name{font-weight:650;}
   .gcard__why{border-left:4px solid var(--accent); border-radius:0 14px 14px 0; background:var(--accent-soft);}
   .gcard__buys a{border-radius:999px; font-weight:600;}
   .gcard__more{border-bottom-color:var(--accent); font-weight:600;}
@@ -1317,7 +1326,7 @@
     .acard__meta{font-size:12px; column-gap:6px; margin-top:5px;}
     .acard__price{flex-basis:100%;}
     .home-hero__media{border-radius:20px;}
-    .fintro__title{letter-spacing:-.045em;}
+    .fintro__title{letter-spacing:-.032em;}
   }
 
   /* ============ v9 — 읽을거리 카드 · 트렌드 탭 · 가격 용량 기준 ============ */
@@ -1386,7 +1395,7 @@
   .tcard:hover{transform:translateY(-4px); box-shadow:var(--shadow-md); border-color:#E4D6C6;}
   .tcard__main{display:flex; flex-direction:column; width:100%; min-width:0; text-align:left;}
   .tcard__media{position:relative; display:flex; align-items:center; justify-content:center; aspect-ratio:1/1; padding:14px; background:#FAF7F1; border-bottom:1px solid var(--line-soft); overflow:hidden;}
-  .tcard__media img{width:100%; height:100%; object-fit:contain;}
+  .tcard__bottle img, .tcard__solo img{width:100%; height:100%; object-fit:contain;}
   .tcard__cat{position:absolute; left:10px; top:10px; z-index:2; display:inline-flex; align-items:center; min-height:24px; padding:0 9px; border-radius:999px; background:var(--ink); color:#fff; font-size:10px; font-weight:800; letter-spacing:.02em; line-height:1;}
   .tcard__cat[data-cat="핫이슈"]{background:var(--accent); color:#fff;}
   .tcard__cat[data-cat="신상"]{background:var(--ink); color:#fff;}
@@ -1647,6 +1656,68 @@
   .legal-contact__row a:hover{color:var(--accent-deep); border-bottom-color:var(--accent);}
   .legal-contact__handle{font-weight:600; color:#6b6459;}
   .legal-contact__note{margin-top:8px; font-size:11.5px; color:#7d756a; line-height:1.75;}
+
+  /* ============================================================
+     2026-12-21 저녁 — 한국어 서체(Pretendard) · 트렌드 무드 화보(방법 A)
+     AI 팀(제임스·제미나이·ChatGPT) 의견 반영:
+     - 제목 700 / 향수명 650 / 자간 큰제목 -0.03em · 향수명 -0.02~-0.025em · 본문 -0.01em
+     - 보틀 뱃지 우측 하단, 카드 너비 ~30%, 흰 카드 + 은은한 그림자
+     - 무드 컷은 저채도 + 카피 가독성용 옅은 그라데이션
+     ============================================================ */
+  body{font-family:var(--sans); font-weight:400; letter-spacing:-.005em; font-variant-numeric:tabular-nums;}
+  .fintro__title{font-family:var(--sans); font-weight:700; letter-spacing:-.03em; line-height:1.06;}
+  .fquiz__title{font-family:var(--sans); font-weight:700; letter-spacing:-.025em; line-height:1.3;}
+  .qtitle{font-family:var(--sans); font-weight:700; letter-spacing:-.025em; line-height:1.32;}
+  .result-title{font-family:var(--sans); font-weight:700; letter-spacing:-.03em; line-height:1.3;}
+  .pname{font-family:var(--sans); font-weight:650; letter-spacing:-.025em; line-height:1.22; word-break:keep-all; overflow-wrap:anywhere;}
+  .home-title{font-family:var(--sans); font-weight:700; letter-spacing:-.025em;}
+  .home-origin__lead{font-family:var(--sans); font-weight:500; letter-spacing:-.015em;}
+  .archive-title{font-family:var(--sans); font-weight:700; letter-spacing:-.025em;}
+  .journal__title{font-family:var(--sans); font-weight:700; letter-spacing:-.025em;}
+  .m-title{font-family:var(--sans); font-weight:700; letter-spacing:-.025em; word-break:keep-all; overflow-wrap:anywhere;}
+  .flow li::before{font-family:var(--sans); font-weight:600;}
+  .m-article h3{font-family:var(--sans); font-weight:700; letter-spacing:-.02em; word-break:keep-all;}
+  .plan-cta__title, .plan-title, .plan-banner__title, .gift-title, .gift-cta__title{font-family:var(--sans); font-weight:700; letter-spacing:-.025em;}
+  .plan-sect-title, .verdict-pick__t, .gift-linkbox__t, .gask__done-t{font-family:var(--sans); font-weight:700; letter-spacing:-.02em;}
+  .pitem__name, .gcard__name{font-family:var(--sans); font-weight:650; letter-spacing:-.02em; word-break:keep-all; overflow-wrap:anywhere;}
+  .plan-guide li b, .plan-guide--row b, .gift-steps b{font-family:var(--sans); font-weight:700; letter-spacing:-.015em;}
+  .pitem__no, .gcard__no, .plan-steps li b{font-family:var(--sans); font-weight:700; font-variant-numeric:tabular-nums;}
+  .timer__num, .plan-range__v{font-family:var(--sans); font-weight:700; letter-spacing:-.02em; font-variant-numeric:tabular-nums;}
+  .jcard__title{font-family:var(--sans); font-weight:700; letter-spacing:-.02em;}
+  .trend-title{font-family:var(--sans); font-weight:700; letter-spacing:-.03em; line-height:1.2;}
+  .brand__ko{font-family:var(--sans); font-weight:500; letter-spacing:.16em;}
+  .tcard__headline{font-weight:700; letter-spacing:-.02em;}
+  .card .rating b, .fit__num b{font-weight:600;}
+
+  /* 트렌드 카드 — 방법 A: 감성 무드 화보 + 실제 보틀 플로팅 뱃지 */
+  .tcard__media{display:block; padding:0; background:#EDE7DC; border-bottom:1px solid var(--line-soft);}
+  .tcard__mood{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transition:transform .7s cubic-bezier(.2,.7,.2,1);}
+  .tcard:hover .tcard__mood{transform:scale(1.04);}
+  .tcard__shade{position:absolute; inset:0; z-index:1; pointer-events:none; background:linear-gradient(180deg, rgba(22,16,10,.16) 0%, rgba(22,16,10,0) 26%, rgba(22,16,10,0) 58%, rgba(22,16,10,.38) 100%);}
+  .tcard__cat{z-index:3; box-shadow:0 2px 8px rgba(20,12,6,.14);}
+  .tcard__cat[data-cat="셀럽"]{box-shadow:0 2px 8px rgba(20,12,6,.16), inset 0 0 0 1.5px var(--ink);}
+  .tcard__moodtag{position:absolute; left:12px; bottom:13px; z-index:3; font-size:10px; font-weight:700; letter-spacing:.02em; color:#fff; text-shadow:0 1px 6px rgba(0,0,0,.5); line-height:1.2;}
+  .tcard__moodtag::before{content:""; display:inline-block; width:5px; height:5px; margin-right:5px; border-radius:50%; background:var(--accent); vertical-align:1px;}
+  .tcard__moodtag--ink{color:#1a1714; text-shadow:none;}
+  .tcard__bottle{position:absolute; right:12px; bottom:12px; z-index:4; width:30%; aspect-ratio:1/1; display:flex; align-items:center; justify-content:center; padding:7px; border-radius:16px; background:#fff; box-shadow:0 10px 22px rgba(30,20,10,.20), 0 2px 6px rgba(30,20,10,.10), 0 0 0 1px rgba(30,20,10,.05); transition:transform .25s ease, box-shadow .25s ease;}
+  .tcard:hover .tcard__bottle{transform:translateY(-3px) rotate(-1.2deg); box-shadow:0 16px 28px rgba(30,20,10,.24), 0 3px 8px rgba(30,20,10,.12), 0 0 0 1px rgba(30,20,10,.05);}
+  .tcard__bottle img{width:100%; height:100%; object-fit:contain; display:block;}
+  .tcard__media--solo{display:flex; align-items:center; justify-content:center; background:radial-gradient(120% 100% at 50% 18%, #FFFFFF 0%, #FAF5EC 58%, #EFE6D8 100%);}
+  .tcard__solo{position:relative; display:flex; align-items:center; justify-content:center; width:74%; height:84%;}
+  .tcard__solo img{width:100%; height:100%; object-fit:contain; mix-blend-mode:multiply;}
+  .tcard__media--solo .tcard__cat, .tcard__media--solo .tcard__moodtag{z-index:4;}
+  @media (max-width:720px){
+    .fintro__title{letter-spacing:-.032em;}
+    .result-title{letter-spacing:-.025em;}
+    .pname, .m-title, .pitem__name, .gcard__name{letter-spacing:-.02em;}
+  }
+  @media (max-width:420px){
+    .tcard__bottle{right:8px; bottom:8px; width:34%; padding:5px; border-radius:12px;}
+    .tcard__moodtag{left:9px; bottom:9px; font-size:9px;}
+    .tcard__moodtag::before{width:4px; height:4px; margin-right:4px;}
+    .tcard__solo{width:76%; height:84%;}
+  }
+
 </style>
 </head>
 <body>
@@ -1983,6 +2054,7 @@
 
   /* ---------------- 상태 ---------------- */
   var ASSET_V = '?v=20261221c';   /* 보틀 이미지 교체 시 올리면 캐시가 갱신됩니다 */
+  var MOOD_V = '?v=20261221a';    /* 무드 화보 컷 교체 시 올리면 캐시가 갱신됩니다 */
   var PERFUMES = [];
   var READY = false;
   var state = {
@@ -4939,17 +5011,256 @@
     if (v && !labelHasCheck) parts += '<span class="tcard__date-v">확인 ' + esc(v) + '</span>';
     return parts ? '<span class="tcard__date">' + parts + '</span>' : '';
   }
-  function trendCardHtml(t){
+  /* ---- 트렌드 카드 무드 화보 매핑 (방법 A) ----
+     향수 데이터(family · moods · styleText · seasonTags · dayNightTags · occ · priceBand)와
+     트렌드 카테고리를 점수화해 10종 무드 컷 중 하나로 자동 매핑한다.
+     새 향수·새 트렌드가 추가되어도 별도 태그 없이 동작하며, 신호가 약하면 기본값 'daily'. */
+  var TREND_MOODS = {
+    linen:{ ko:'화이트 리넨' },
+    woody:{ ko:'다크 우디' },
+    citrus:{ ko:'선샤인 시트러스' },
+    floral:{ ko:'로즈 실크' },
+    amber:{ ko:'나이트 앰버' },
+    office:{ ko:'시티 오피스' },
+    winter:{ ko:'윈터 니트' },
+    daily:{ ko:'데일리' },
+    aqua:{ ko:'아쿠아틱' },
+    gourmand:{ ko:'스위트 구르망' }
+  };
+  var TREND_MOOD_CACHE = {};
+  var TREND_MOOD_SCORES = {};
+  function moodField(p, keys){
+    var out = [];
+    for (var i=0;i<keys.length;i++){
+      var v = p[keys[i]];
+      if (v == null) continue;
+      if (Object.prototype.toString.call(v) === '[object Array]') out.push(v.join(' '));
+      else if (typeof v === 'object') { for (var k in v) { if (v[k]) out.push(String(v[k])); } }
+      else out.push(String(v));
+    }
+    return out.join(' ');
+  }
+  function trendMoodHash(str){
+    var h = 0;
+    str = String(str || '');
+    for (var i=0;i<str.length;i++) h = (h * 31 + str.charCodeAt(i)) | 0;
+    return Math.abs(h);
+  }
+  function trendMoodKey(t, p){
+    if (!p) return 'daily';
+    if (TREND_MOOD_CACHE[t.id]) return TREND_MOOD_CACHE[t.id];
+    var fam = String(p.family || '');
+    var moods = {};
+    var ma = p.moods || [];
+    for (var mi=0; mi<ma.length; mi++) moods[ma[mi]] = true;
+    var style = moodField(p, ['styleText','style']);
+    var day = moodField(p, ['dayNightTags','dayNight']);
+    var seasonArr = p.seasonTags || [];
+    var season = ' ' + seasonArr.join(' ') + ' ';
+    var occArr = p.occ || [];
+    var occStr = ' ' + (Object.prototype.toString.call(occArr) === '[object Array]' ? occArr.join(' ') : String(occArr)) + ' ';
+    var pb = String(p.priceBand || '');
+    var pm = pb.match(/(\d+)\s*만/);
+    var lowprice = (pm && parseInt(pm[1], 10) <= 8) || pb.indexOf('이하') >= 0;
+    var enName = String(p.name || '').toUpperCase();
+    var has = function(str, k){ return str.indexOf(k) >= 0; };
+    var sc = {};
+
+    // 1) 화이트 리넨 · 비누 — 깨끗한 머스크·코튼·알데하이드
+    var s = 0;
+    if (has(fam,'클린')) s += 7;
+    if (has(fam,'코튼')) s += 8;
+    if (has(fam,'머스크')) s += 2;
+    if (has(fam,'알데하이드')) s += 5;
+    if (has(fam,'파우더리')) s += 2;
+    if (has(fam,'앰브레트')) s += 1;
+    if (has(fam,'크리미')) s += 2;
+    if (moods.clean) s += 5;
+    if (moods.fresh) s += 1;
+    if (moods.calm) s += 2;
+    if (has(style,'린넨')) s += 2;
+    if (has(style,'갓 샤워')) s += 5;
+    if (has(style,'화이트')) s += 3;
+    if (has(style,'코튼')) s += 2;
+    sc.linen = s;
+
+    // 2) 다크 우디 · 레더 — 우디·레더·스모키·시프레
+    s = 0;
+    if (has(fam,'우디')) s += 6;
+    if (has(fam,'레더')) s += 9;
+    if (has(fam,'스모키')) s += 7;
+    if (has(fam,'스파이시')) s += 2;
+    if (has(fam,'패출리')) s += 3;
+    if (has(fam,'시프레')) s += 3;
+    if (has(fam,'인센스')) s += 3;
+    if (has(fam,'베티버')) s += 4;
+    if (has(fam,'샌달우드')) s += 4;
+    if (has(fam,'우디 아로마틱')) s += ((moods.fresh || moods.clean) && !moods.warm) ? 0 : 4;
+    if (moods.intense) s += 4;
+    if (moods.warm) s += 2;
+    if (moods.calm) s += 1;
+    if (has(style,'가죽')) s += 5;
+    if (has(style,'블랙')) s += 3;
+    if (has(style,'코트')) s += 2;
+    if (has(style,'저녁')) s += 2;
+    if (has(day,'night')) s += 2;
+    sc.woody = s;
+
+    // 3) 선샤인 시트러스 — 시트러스·그린·아로마틱·프레시
+    s = 0;
+    var citMap = [['시트러스',7],['아로마틱',4],['그린',5],['프레시',4],['허브',5],['그린티',4],['우롱차',4],['홍차',3],['네롤리',3],['베르가못',4],['레몬',4],['라임',4],['오렌지',3],['자몽',4],['민트',3],['유자',3],['만다린',4],['피그',3],['무화과',2],['사과',2],['배',2]];
+    for (var i=0;i<citMap.length;i++) if (has(fam,citMap[i][0])) s += citMap[i][1];
+    if (moods.fresh) s += 5;
+    if (moods.clean) s += 2;
+    if (has(season,'summer')) s += 2;
+    if (has(season,'spring')) s += 1;
+    if (has(style,'리조트')) s += 2;
+    if (has(style,'여름')) s += 2;
+    sc.citrus = s;
+
+    // 4) 로즈 실크 — 플로럴·로즈·피오니·자스민
+    s = 0;
+    var flMap = [['플로럴',7],['로즈',7],['장미',7],['피오니',6],['자스민',6],['튜베로즈',6],['라벤더',5],['아이리스',5],['오스만투스',5],['미모사',4],['가드니아',5],['프리지아',4],['꽃',5],['블루밍',2],['목련',3],['바이올렛',3],['금목서',5],['수선화',4]];
+    for (i=0;i<flMap.length;i++) if (has(fam,flMap[i][0])) s += flMap[i][1];
+    if (moods.romantic) s += 4;
+    if (moods.clean) s += 1;
+    if (moods.calm) s += 1;
+    if (has(style,'실크')) s += 2;
+    if (has(style,'원피스')) s += 2;
+    if (has(style,'봄')) s += 2;
+    if (has(style,'파스텔')) s += 2;
+    if (has(season,'spring')) s += 2;
+    sc.floral = s;
+
+    // 5) 나이트 앰버 — 앰버·오리엔탈·인센스·바닐라
+    s = 0;
+    var amMap = [['앰버',6],['오리엔탈',5],['인센스',5],['통카',5],['바닐라',4],['스파이시',2],['머스크',1],['우디',1],['레진',4],['프랑킨센스',4]];
+    for (i=0;i<amMap.length;i++) if (has(fam,amMap[i][0])) s += amMap[i][1];
+    if (moods.warm) s += 4;
+    if (moods.intense) s += 4;
+    if (moods.romantic) s += 2;
+    if (has(day,'night')) s += 4;
+    if (has(day,'evening')) s += 2;
+    if (has(style,'벨벳')) s += 2;
+    if (has(style,'저녁')) s += 2;
+    sc.amber = s;
+
+    // 6) 시티 오피스 — 출근·오피스·셔츠·미니멀
+    s = 0;
+    var ofMap = [['아로마틱',1],['우디',1],['시트러스',1],['프레시',1],['클린',1],['알데하이드',2]];
+    for (i=0;i<ofMap.length;i++) if (has(fam,ofMap[i][0])) s += ofMap[i][1];
+    if (moods.clean) s += 1;
+    if (moods.fresh) s += 1;
+    if (moods.calm) s += 1;
+    var ofStyle = [['출근',10],['오피스',10],['면접',10],['정장',8],['직장',9],['테일러드',7],['비즈니스',8]];
+    for (i=0;i<ofStyle.length;i++) if (has(style,ofStyle[i][0])) s += ofStyle[i][1];
+    if (has(occStr,'work')) s += 1;
+    if (has(day,'day')) s += 1;
+    sc.office = s;
+
+    // 7) 윈터 니트 — 머스크·파우더리·스웨이드·니트
+    s = 0;
+    var wiMap = [['머스크',4],['파우더리',6],['앰브레트',4],['스웨이드',8],['크리미',4]];
+    for (i=0;i<wiMap.length;i++) if (has(fam,wiMap[i][0])) s += wiMap[i][1];
+    if (moods.warm) s += 3;
+    if (moods.calm) s += 1;
+    var wiStyle = [['니트',5],['코트',3],['패딩',5],['터틀넥',6],['겨울',7],['트위드',6],['벨벳',5],['머플러',4]];
+    for (i=0;i<wiStyle.length;i++) if (has(style,wiStyle[i][0])) s += wiStyle[i][1];
+    if (has(season,'winter')) s += 4;
+    if (has(season,'fall')) s += 1;
+    sc.winter = s;
+
+    // 8) 데일리 — 프루티·스위트·가성비·캐주얼 (기본값)
+    s = 0;
+    var daMap = [['프루티',4],['스위트',4],['플로럴',1],['시트러스',1],['머스크',1],['구르망',1],['코튼',2],['프레시',2]];
+    for (i=0;i<daMap.length;i++) if (has(fam,daMap[i][0])) s += daMap[i][1];
+    if (moods.fresh) s += 2;
+    if (moods.clean) s += 2;
+    if (moods.sweet) s += 4;
+    if (moods.romantic) s += 1;
+    if (lowprice) s += 4;
+    var daStyle = [['데일리',5],['캐주얼',5],['데님',2],['파자마',3],['티셔츠',3]];
+    for (i=0;i<daStyle.length;i++) if (has(style,daStyle[i][0])) s += daStyle[i][1];
+    var daBrands = ['ZARA','MUSINSA STANDARD','FORMENT','AFTER BLOW','SENNOK','OBGE','NONFICTION','TAMBURINS','ADDCT','SW19','GRANHAND','W.DRESSROOM','SLOW HUMMING'];
+    for (i=0;i<daBrands.length;i++) if (p.brand === daBrands[i]) { s += 3; break; }
+    if (t.category === '핫이슈') s += 1;
+    sc.daily = s;
+
+    // 9) 아쿠아틱 — 아쿠아·솔트·마린·워터
+    s = 0;
+    var aqFam = [['아쿠아틱',7],['솔트',5],['마린',6],['워터',5],['오션',6],['미네랄',4],['멜론',2],['모스',2],['비 온 뒤',3],['마운틴',6],['실버',2]];
+    for (i=0;i<aqFam.length;i++) if (has(fam,aqFam[i][0]) || has(enName,aqFam[i][0])) s += aqFam[i][1];
+    if (has(enName,'WATER')) s += 6;
+    if (has(enName,'AQUA') || has(enName,'OCEAN') || has(enName,'MARINE')) s += 5;
+    if (moods.fresh) s += 4;
+    if (moods.clean) s += 2;
+    if (has(season,'summer')) s += 3;
+    sc.aqua = s;
+
+    // 10) 스위트 구르망 — 구르망·바닐라·피스타치오·캐러멜
+    s = 0;
+    var goMap = [['구르망',8],['스위트',3],['바닐라',4],['코코넛',5],['피스타치오',5],['체리',4],['허니',4],['카라멜',5],['커피',4],['밀크',4],['럼',4],['사탕',4],['초코',5],['복숭아',2],['베리',2],['아몬드',4],['브륄레',4],['토피',4]];
+    for (i=0;i<goMap.length;i++) if (has(fam,goMap[i][0])) s += goMap[i][1];
+    if (moods.sweet) s += 6;
+    if (moods.warm) s += 2;
+    if (moods.romantic) s += 1;
+    sc.gourmand = s;
+
+    var best = 'daily', bestScore = 0;
+    for (var k in sc) { if (sc[k] > bestScore) { bestScore = sc[k]; best = k; } }
+    if (bestScore < 3) best = 'daily';
+    TREND_MOOD_SCORES[t.id] = sc;
+    TREND_MOOD_CACHE[t.id] = best;
+    return best;
+  }
+  /* 같은 무드 컷이 가까운 카드에 연달아 나오지 않게, 최근 4장과 겹치면 차선책으로 돌린다 */
+  function trendMoodPick(t, p, recent){
+    if (!p) return 'daily';
+    var top = trendMoodKey(t, p);
+    if (!recent || !recent.length) return top;
+    var sc = TREND_MOOD_SCORES[t.id] || {};
+    var arr = [];
+    for (var k in sc) arr.push([k, sc[k]]);
+    arr.sort(function(a, b){ return b[1] - a[1]; });
+    if (!arr.length) return top;
+    if (recent.indexOf(top) < 0) return top;
+    for (var i = 1; i < arr.length; i++) {
+      if (recent.indexOf(arr[i][0]) < 0 && arr[i][1] >= 5) return arr[i][0];
+    }
+    return top;
+  }
+  function trendCardHtml(t, forcedMoodKey, noSolo){
     var p = t.perfumeId ? byId(t.perfumeId) : null;
     var brand = p ? (p.brandKo || p.brand) : '';
     var name = p ? koNameOnly(p) : '';
-    var media = p ? bottleMedia(p, true) : '<span class="bottle__empty">Bottle<br>image<br>preparing</span>';
     var priceTxt = p ? priceShort(p) : '';
     var dateHtml = trendDateHtml(t);
     var aria = (brand ? brand + ' ' : '') + name + ' 자세히 보기';
-    return '<article class="tcard">'
+    var cat = '<span class="tcard__cat" data-cat="' + esc(t.category) + '">' + esc(t.category) + '</span>';
+    var moodKey = forcedMoodKey || (p ? trendMoodKey(t, p) : 'daily');
+    var mood = TREND_MOODS[moodKey] || TREND_MOODS.daily;
+    /* 8장 중 1장은 깔끔한 단독 보틀 컷으로 섞어 크림(KREAM) 피드처럼 리듬을 준다 */
+    var solo = !!(p && !noSolo && (trendMoodHash(t.id) % 8 === 0));
+    var mediaHtml;
+    if (!p) {
+      mediaHtml = '<span class="tcard__media tcard__media--mood">'
+        + '<img class="tcard__mood" src="assets/moods/' + moodKey + '.png' + MOOD_V + '" alt="" loading="lazy" />'
+        + '<span class="tcard__shade" aria-hidden="true"></span>' + cat
+        + '<span class="tcard__moodtag">' + esc(mood.ko) + '</span></span>';
+    } else if (solo) {
+      mediaHtml = '<span class="tcard__media tcard__media--solo">' + cat
+        + '<span class="tcard__solo">' + bottleMedia(p, true) + '</span>'
+        + '<span class="tcard__moodtag tcard__moodtag--ink">' + esc(mood.ko) + '</span></span>';
+    } else {
+      mediaHtml = '<span class="tcard__media tcard__media--mood">'
+        + '<img class="tcard__mood" src="assets/moods/' + moodKey + '.png' + MOOD_V + '" alt="" loading="lazy" />'
+        + '<span class="tcard__shade" aria-hidden="true"></span>' + cat
+        + '<span class="tcard__bottle">' + bottleMedia(p, true) + '</span>'
+        + '<span class="tcard__moodtag">' + esc(mood.ko) + '</span></span>';
+    }
+    return '<article class="tcard" data-mood="' + moodKey + '">'
       + '<button type="button" class="tcard__main" data-trend-detail="' + esc(p ? p.id : '') + '" data-trend-id="' + esc(t.id) + '" aria-label="' + esc(aria) + '">'
-      + '<span class="tcard__media"><span class="tcard__cat" data-cat="' + esc(t.category) + '">' + esc(t.category) + '</span>' + media + '</span>'
+      + mediaHtml
       + '<span class="tcard__body">'
       + '<span class="tcard__headline">' + esc(t.headline) + '</span>'
       + '<span class="tcard__name">' + esc(brand ? brand + ' · ' + name : (t.sourceName || '')) + '</span>'
@@ -4963,6 +5274,7 @@
       + '<button type="button" class="tcard__btn tcard__btn--line" data-trend-source="' + esc(t.id) + '">출처 보기</button>'
       + '</div></article>';
   }
+
   function trendHay(t){
     var p = t.perfumeId ? byId(t.perfumeId) : null;
     return [t.headline, t.line, t.category, t.sourceName, t.sourceLabel, t.sourceType,
@@ -5019,7 +5331,16 @@
       return String(b.sourceDate || '').localeCompare(String(a.sourceDate || ''));
     });
     var shown = list.slice(0, trendState.limit);
-    trendGrid.innerHTML = shown.map(trendCardHtml).join('');
+    var recentMoods = [], prevSolo = false;
+    trendGrid.innerHTML = shown.map(function(t){
+      var p = t.perfumeId ? byId(t.perfumeId) : null;
+      var mk = p ? trendMoodPick(t, p, recentMoods) : 'daily';
+      var html = trendCardHtml(t, mk, prevSolo);
+      prevSolo = html.indexOf('tcard__media--solo') >= 0;
+      recentMoods.push(mk);
+      if (recentMoods.length > 4) recentMoods.shift();
+      return html;
+    }).join('');
     if (trendEmpty) {
       trendEmpty.hidden = list.length > 0;
       if (!list.length) trendEmpty.innerHTML = trendEmptyHtml(q);
