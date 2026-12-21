@@ -1334,7 +1334,12 @@
   .jcard__more:hover{background:var(--accent); transform:translateY(-1px);}
   /* 트렌드 탭 */
   .trend{padding:calc(var(--head) + clamp(26px,4vw,48px)) 0 clamp(60px,8vw,100px); background:radial-gradient(800px 420px at 92% 0%, rgba(232,69,44,.09), transparent 62%), #fff; min-height:100svh;}
-  .trend-head{max-width:760px;}
+  .trend-head{display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:16px 24px;}
+  .trend-head__t{max-width:760px; min-width:0;}
+  .trend-search{display:flex; align-items:center; gap:10px; flex:0 1 380px; min-width:min(320px,100%); border-bottom:2px solid var(--ink); padding-bottom:8px;}
+  .trend-search input{flex:1; min-width:0; border:0; outline:0; font:inherit; font-size:13px; background:transparent; height:36px;}
+  .trend-search input::placeholder{color:#8a8278;}
+  .trend-search span{flex:none; font-size:11px; letter-spacing:2px; color:var(--muted);}
   .trend-title{font-family:var(--serif); font-weight:500; font-size:clamp(30px,4vw,50px); line-height:1.16; letter-spacing:-.03em; margin:12px 0 12px; word-break:keep-all;}
   .trend-title .tdot{color:var(--accent);}
   .trend-sub{font-size:13.5px; line-height:1.8; color:#4c463d; max-width:560px; word-break:keep-all;}
@@ -1344,6 +1349,8 @@
   .tchip:hover{border-color:var(--ink); color:#000;}
   .tchip:active{transform:scale(.97);}
   .tchip[aria-pressed="true"]{background:var(--ink); border-color:var(--ink); color:#fff; font-weight:700;}
+  .tchip__n{margin-left:5px; font-size:10.5px; font-weight:700; letter-spacing:0; opacity:.5; font-variant-numeric:tabular-nums;}
+  .tchip[aria-pressed="true"] .tchip__n{opacity:.85;}
   .trend-sort{display:flex; align-items:center; gap:4px;}
   .tsort{min-height:40px; padding:0 10px; font-size:11.5px; font-weight:600; letter-spacing:.02em; color:#8a8278; border-radius:999px;}
   .tsort:hover{color:#000;}
@@ -1351,6 +1358,9 @@
   .trend-status{margin-top:12px; font-size:11.5px; color:#7d756a;}
   .trend-status b{color:var(--accent-deep); font-weight:700;}
   .trend-grid{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; margin-top:14px;}
+  .trend-more{display:flex; justify-content:center; margin-top:26px;}
+  .trend-more button{min-width:220px; min-height:50px; padding:0 26px; border:1px solid var(--ink); border-radius:999px; background:#fff; color:#000; font-size:12.5px; font-weight:700; letter-spacing:.02em; transition:background-color .18s ease, color .18s ease;}
+  .trend-more button:hover{background:var(--ink); color:#fff;}
   @media(min-width:760px){ .trend-grid{grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px;} }
   @media(min-width:1180px){ .trend-grid{grid-template-columns:repeat(4,minmax(0,1fr)); gap:20px;} }
   .tcard{display:flex; flex-direction:column; min-width:0; border:1px solid var(--line-soft); border-radius:20px; background:#fff; box-shadow:var(--shadow-sm); overflow:hidden; transition:transform .2s ease, box-shadow .2s ease, border-color .2s ease;}
@@ -1389,7 +1399,16 @@
     .tcard__acts{padding:0 10px 10px;}
     .tcard__btn{min-height:38px; font-size:10.5px;}
   }
-  .trend-empty{margin:34px 0; padding:26px; border:1px dashed var(--line-soft); border-radius:18px; text-align:center; font-size:13px; color:#6b6459;}
+  .trend-empty{margin:34px 0; padding:40px 16px; border:1px dashed var(--line-soft); border-radius:18px; text-align:center; font-size:13px; color:#6b6459; background:#FAF7F1;}
+  .trend-empty strong{display:block; font-size:15px; font-weight:700; color:#1a1714;}
+  .trend-empty span{display:block; margin-top:6px; font-size:12.5px; color:#6b6459; word-break:keep-all;}
+  .trend-empty button{margin-top:16px; min-height:44px; padding:0 20px; border:1px solid var(--ink); border-radius:999px; background:var(--ink); color:#fff; font-size:12.5px; font-weight:600;}
+  @media(max-width:720px){
+    .trend-head{gap:14px;}
+    .trend-search{flex:1 1 100%;}
+    .trend-search input{font-size:12.5px;}
+    .trend-more button{min-height:48px;}
+  }
   .trend-notice{margin-top:clamp(28px,4vw,48px); padding:18px 20px; border:1px solid var(--line-soft); border-radius:18px; background:#FAF7F1;}
   .trend-notice__k{font-size:10px; font-weight:800; letter-spacing:.16em; color:var(--accent-deep); margin-bottom:6px;}
   .trend-notice p + p{font-size:11.5px; line-height:1.8; color:#5c564d; word-break:keep-all;}
@@ -1597,16 +1616,22 @@
 <main id="viewTrend" class="view trend" hidden>
   <div class="wrap">
     <header class="trend-head">
-      <p class="eyebrow eyebrow--bar">TREND · 지금의 향</p>
-      <h1 class="trend-title">요즘 사람들이 찾는 향<span class="tdot">.</span></h1>
-      <p class="trend-sub">핫이슈부터 신상, 셀럽이 꺼낸 향까지. 실제 보틀 사진과 확인된 출처만 모았어요.</p>
+      <div class="trend-head__t">
+        <p class="eyebrow eyebrow--bar">TREND · 지금의 향</p>
+        <h1 class="trend-title">요즘 사람들이 찾는 향<span class="tdot">.</span></h1>
+        <p class="trend-sub">핫이슈부터 신상, 셀럽이 꺼낸 향까지. 실제 보틀 사진과 확인된 출처만 모았어요. 셀럽·브랜드·키워드로 바로 찾아보세요.</p>
+      </div>
+      <label class="trend-search">
+        <span>SEARCH</span>
+        <input type="search" id="trendSearch" placeholder="셀럽·향수명·키워드 검색 (예: 카리나, 올리브영)" aria-label="트렌드 검색" autocomplete="off" />
+      </label>
     </header>
     <div class="trend-bar">
       <div class="trend-chips" role="group" aria-label="트렌드 필터">
-        <button type="button" class="tchip" data-tcat="전체" aria-pressed="true">전체</button>
-        <button type="button" class="tchip" data-tcat="핫이슈" aria-pressed="false">핫이슈</button>
-        <button type="button" class="tchip" data-tcat="신상" aria-pressed="false">신상</button>
-        <button type="button" class="tchip" data-tcat="셀럽" aria-pressed="false">셀럽</button>
+        <button type="button" class="tchip" data-tcat="전체" aria-pressed="true">전체<span class="tchip__n" data-tcount="전체"></span></button>
+        <button type="button" class="tchip" data-tcat="핫이슈" aria-pressed="false">핫이슈<span class="tchip__n" data-tcount="핫이슈"></span></button>
+        <button type="button" class="tchip" data-tcat="신상" aria-pressed="false">신상<span class="tchip__n" data-tcount="신상"></span></button>
+        <button type="button" class="tchip" data-tcat="셀럽" aria-pressed="false">셀럽<span class="tchip__n" data-tcount="셀럽"></span></button>
       </div>
       <div class="trend-sort" role="group" aria-label="정렬">
         <button type="button" class="tsort" data-tsort="pop" aria-pressed="true">인기순</button>
@@ -1615,7 +1640,8 @@
     </div>
     <p class="trend-status" id="trendStatus"></p>
     <div class="trend-grid" id="trendGrid"></div>
-    <p class="trend-empty" id="trendEmpty" hidden>해당하는 트렌드가 아직 없어요.</p>
+    <div class="trend-empty" id="trendEmpty" hidden></div>
+    <div class="trend-more" id="trendMore" hidden><button type="button" id="trendMoreBtn">더 보기</button></div>
     <section class="trend-notice" aria-label="트렌드 정보 안내">
       <p class="trend-notice__k">안내</p>
       <p>공개적으로 확인된 출처만 실어요. 확인되지 않은 개인 취향은 사실처럼 쓰지 않아요. 셀럽 아이템은 공식 인터뷰·방송·매거진 등 확인된 출처를 바탕으로 정리했으며, 개인의 취향 변화나 협찬 여부에 따라 실제 사용 제품과 다를 수 있습니다. SCENTCHAJA는 연예인·브랜드와 무관한 큐레이션입니다.</p>
@@ -1711,7 +1737,7 @@
   var currentView = 'finder';
   var TRENDS = [];
   var TRENDS_META = {};
-  var trendState = { cat:'전체', sort:'pop' };
+  var trendState = { cat:'전체', sort:'pop', q:'', limit:36 };
   var trendContextId = '';
   var currentTrend = null;
 
@@ -4144,6 +4170,7 @@
   }
 
   /* ---------------- 트렌드 탭 ---------------- */
+  var TREND_PAGE = 36;
   function findTrend(id){ for (var i=0;i<TRENDS.length;i++){ if (TRENDS[i].id === id) return TRENDS[i]; } return null; }
   function findTrendByPerfume(pid){
     for (var i=0;i<TRENDS.length;i++){ if (TRENDS[i].perfumeId === pid) return TRENDS[i]; }
@@ -4177,10 +4204,52 @@
       + '<button type="button" class="tcard__btn tcard__btn--line" data-trend-source="' + esc(t.id) + '">출처 보기</button>'
       + '</div></article>';
   }
+  function trendHay(t){
+    var p = t.perfumeId ? byId(t.perfumeId) : null;
+    return [t.headline, t.line, t.category, t.sourceName, t.sourceLabel, t.sourceType,
+      p ? p.brand : '', p ? (p.brandKo || '') : '', p ? p.name : '', p ? (p.nameKo || '') : '', p ? (p.alias || '') : ''
+    ].join(' ');
+  }
+  function trendFold(s){
+    s = String(s || '');
+    return s.normalize ? s.normalize('NFD').replace(/[\u0300-\u036f]/g, '') : s;
+  }
+  function trendMatched(qLow, qNorm){
+    if (!qLow) return TRENDS.slice();
+    var out = [];
+    for (var i=0;i<TRENDS.length;i++){
+      var t = TRENDS[i];
+      var hay = trendFold(trendHay(t));
+      if (hay.toLowerCase().indexOf(qLow) >= 0 || (qNorm && searchNorm(hay).indexOf(qNorm) >= 0)) out.push(t);
+    }
+    return out;
+  }
+  function updateTrendChipCounts(searched){
+    var counts = { '전체': searched.length };
+    for (var i=0;i<searched.length;i++){ counts[searched[i].category] = (counts[searched[i].category] || 0) + 1; }
+    var els = document.querySelectorAll('.tchip[data-tcat] .tchip__n');
+    for (var j=0;j<els.length;j++){
+      var k = els[j].getAttribute('data-tcount');
+      els[j].textContent = counts[k] || 0;
+    }
+  }
+  function trendEmptyHtml(q){
+    var bits = [];
+    if (q) bits.push('‘' + esc(q) + '’');
+    if (trendState.cat !== '전체') bits.push(trendState.cat);
+    return '<strong>해당하는 트렌드가 없어요.</strong>'
+      + '<span>' + (bits.length ? bits.join(' · ') + ' 조건에 맞는 카드를 찾지 못했어요. ' : '') + '다른 셀럽·향수명·키워드로 검색하거나 조건을 초기화해 보세요.</span>'
+      + '<button type="button" data-tf-reset="1">필터 초기화</button>';
+  }
   function renderTrend(){
     if (!trendGrid) return;
     syncTrendControls();
-    var list = TRENDS.filter(function(t){ return trendState.cat === '전체' || t.category === trendState.cat; });
+    var q = String(trendState.q || '').trim();
+    var qLow = trendFold(q).toLowerCase();
+    var qNorm = qLow ? searchNorm(qLow) : '';
+    var searched = trendMatched(qLow, qNorm);
+    updateTrendChipCounts(searched);
+    var list = searched.filter(function(t){ return trendState.cat === '전체' || t.category === trendState.cat; });
     list = list.slice().sort(function(a, b){
       if (trendState.sort === 'new') {
         var d = String(b.sourceDate || '').localeCompare(String(a.sourceDate || ''));
@@ -4190,13 +4259,40 @@
       if (dp !== 0) return dp;
       return String(b.sourceDate || '').localeCompare(String(a.sourceDate || ''));
     });
-    trendGrid.innerHTML = list.map(trendCardHtml).join('');
-    if (trendEmpty) trendEmpty.hidden = list.length > 0;
+    var shown = list.slice(0, trendState.limit);
+    trendGrid.innerHTML = shown.map(trendCardHtml).join('');
+    if (trendEmpty) {
+      trendEmpty.hidden = list.length > 0;
+      if (!list.length) trendEmpty.innerHTML = trendEmptyHtml(q);
+    }
+    var more = $('trendMore');
+    var remain = list.length - shown.length;
+    if (more) {
+      more.hidden = remain <= 0;
+      var mBtn = $('trendMoreBtn');
+      if (mBtn) mBtn.textContent = '더 보기 (남은 ' + remain + '개)';
+    }
     if (trendStatus) {
       var total = TRENDS.length;
-      var catTxt = trendState.cat === '전체' ? '전체' : trendState.cat;
-      trendStatus.innerHTML = '<b>' + esc(catTxt) + '</b> ' + list.length + '개 · 총 ' + total + '개 · 기준 ' + esc((TRENDS_META.builtAt || '2026-12-21').replace(' (KST)', '')) + (trendState.sort === 'new' ? ' · 최신 출처순' : ' · 인기순');
+      var bits = [];
+      if (q) {
+        bits.push('‘' + esc(q) + '’ ' + list.length + '개');
+        if (trendState.cat !== '전체') bits.push(trendState.cat);
+        bits.push('전체 ' + total + '개');
+      } else {
+        bits.push('<b>' + esc(trendState.cat) + '</b> ' + list.length + '개');
+        if (trendState.cat !== '전체') bits.push('전체 ' + total + '개');
+      }
+      bits.push('기준 ' + esc(String(TRENDS_META.builtAt || '2026-12-21').replace(' (KST)', '')));
+      bits.push(trendState.sort === 'new' ? '최신 출처순' : '인기순');
+      trendStatus.innerHTML = bits.join(' · ');
     }
+  }
+  function resetTrendFilters(){
+    trendState.q = ''; trendState.cat = '전체'; trendState.sort = 'pop'; trendState.limit = TREND_PAGE;
+    var inp = document.getElementById('trendSearch');
+    if (inp) inp.value = '';
+    renderTrend();
   }
   function openTrendSource(tid){
     var t = findTrend(tid);
@@ -4344,6 +4440,16 @@
     clearTimeout(searchTimer);
     searchTimer = setTimeout(function(){ archiveState.limit = ARCHIVE_PAGE; renderArchive(v); }, 120);
   });
+  var trendSearchTimer = null;
+  var trendSearchEl = document.getElementById('trendSearch');
+  if (trendSearchEl) {
+    trendSearchEl.addEventListener('input', function(e){
+      var v = e.target.value;
+      trendState.q = v; trendState.limit = TREND_PAGE;
+      clearTimeout(trendSearchTimer);
+      trendSearchTimer = setTimeout(renderTrend, 120);
+    });
+  }
 
   /* ---------------- 토스트 ---------------- */
   var toastTimer = null;
@@ -4365,9 +4471,11 @@
     var lg = e.target.closest('[data-legal]');
     if (lg && !modalBody.contains(lg)) { openLegal(lg.dataset.legal); return; }
     var tchip = e.target.closest('[data-tcat]');
-    if (tchip) { trendState.cat = tchip.getAttribute('data-tcat'); renderTrend(); return; }
+    if (tchip) { trendState.cat = tchip.getAttribute('data-tcat'); trendState.limit = TREND_PAGE; renderTrend(); return; }
     var tsort = e.target.closest('[data-tsort]');
-    if (tsort) { trendState.sort = tsort.getAttribute('data-tsort'); renderTrend(); return; }
+    if (tsort) { trendState.sort = tsort.getAttribute('data-tsort'); trendState.limit = TREND_PAGE; renderTrend(); return; }
+    if (e.target.closest('#trendMoreBtn')) { trendState.limit += TREND_PAGE; renderTrend(); return; }
+    if (e.target.closest('[data-tf-reset]')) { resetTrendFilters(); return; }
     var tsrc = e.target.closest('[data-trend-source]');
     if (tsrc) { openTrendSource(tsrc.getAttribute('data-trend-source')); return; }
     var tgo = e.target.closest('[data-trend-go-finder]');
