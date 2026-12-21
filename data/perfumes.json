@@ -19,7 +19,16 @@
    "checkedAt": "2026-12-18",
    "mismatchedPlaceholders": 0,
    "fixedPlaceholders": 31,
-   "note": "보틀 이미지 오매칭 31종을 공식몰·Parfumo·Fragrantica 실물 컷으로 전량 교체하고 콘택트시트 육안 검수 후 imagePlaceholder를 해제. 2026-12-18 SPA 브랜드(MUSINSA STANDARD 3종·ZARA 3종) 6종 신규 추가."
+   "note": "보틀 이미지 오매칭 31종을 공식몰·Parfumo·Fragrantica 실물 컷으로 전량 교체하고 콘택트시트 육안 검수 후 imagePlaceholder를 해제. 2026-12-18 SPA 브랜드(MUSINSA STANDARD 3종·ZARA 3종) 6종 신규 추가.",
+   "trendBottleReview20261221": {
+    "reviewed": 175,
+    "reviewedAt": "2026-12-21",
+    "replaced": [
+     "chanel-cocomademoiselle",
+     "dior-hommeintense"
+    ],
+    "note": "트렌드 고유 201종 중 직전 26종 제외 175종을 4x5 라벨 콘택트시트 9장으로 전수 육안 대조. chanel-cocomademoiselle(한정판 박스 컷)과 dior-hommeintense(타 브랜드 Dar Al Musc 어타르)을 Parfumo 공식 보틀 이미지로 교체."
+   }
   },
   "koreanNames": "brandKo·nameKo 304종 전수 한국어 표기 완비(2026-12-21). nameKo = 한국어 브랜드명 + 한국어 향수명.",
   "priceVolumeNote": "priceVolume은 price 가격대가 어느 용량을 기준으로 한 것인지 priceLines·brand sizes에서 확인한 값. 근거가 없으면 빈 문자열. price에서 끝의 용량 주석은 priceVolume으로 옮겼다.",
@@ -12015,7 +12024,7 @@
    "launched": 2001,
    "perfumer": null,
    "image": "assets/perfumes/chanel-cocomademoiselle.jpg",
-   "imageSource": "브랜드·유통사 제품컷(Parfumo·글로우픽·브랜드 공식몰)",
+   "imageSource": "Parfumo 공식 보틀 이미지(COCO MADEMOISELLE EDP, media.parfumo.com · 2026-12-21 확인)",
    "imageWidth": 480,
    "imageHeight": 480,
    "sizes": [
@@ -12462,7 +12471,7 @@
    "launched": 2011,
    "perfumer": null,
    "image": "assets/perfumes/dior-hommeintense.jpg",
-   "imageSource": "브랜드·유통사 제품컷(Parfumo·글로우픽·브랜드 공식몰)",
+   "imageSource": "Parfumo 공식 보틀 이미지(Dior Homme Intense 2011, media.parfumo.com · 2026-12-21 확인)",
    "imageWidth": 720,
    "imageHeight": 720,
    "sizes": [
