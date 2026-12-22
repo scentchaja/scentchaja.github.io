@@ -12,9 +12,9 @@
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <title>SCENTCHAJA · 센차자 — 나의 향수 찾기</title>
-<meta name="description" content="SCENTCHAJA(센차자) — 300종이 넘는 향수 아카이브를 한글·영문 이름으로 검색하고, 여섯 가지 질문으로 나에게 맞는 향을 찾아보세요. 실물 보틀 사진과 확인된 평점·지속력, 요즘 뜨는 향을 모은 트렌드 탭까지." />
+<meta name="description" content="SCENTCHAJA(센차자) — 향수 아카이브를 한글·영문 이름으로 검색하고, 여섯 가지 질문으로 나에게 맞는 향을 찾아보세요. 실물 보틀 사진과 확인된 평점·지속력, 요즘 뜨는 향을 모은 트렌드 탭까지." />
 <meta property="og:title" content="SCENTCHAJA · 센차자 — 어려운 설명은 빼고, 딱 어울리는 향만." />
-<meta property="og:description" content="향수 이름 몰라도 30초 여섯 질문으로 내 향 찾기 · 실물 보틀 308종 · 요즘 뜨는 트렌드 &amp; 비밀 선물 모드" />
+<meta property="og:description" content="향수 이름 몰라도 30초 여섯 질문으로 내 향 찾기 · 실물 보틀 아카이브 · 요즘 뜨는 트렌드 &amp; 비밀 선물 모드" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://scentchaja.github.io/" />
 <meta property="og:image" content="https://scentchaja.github.io/assets/og-share.jpg?v=20261221" />
@@ -24,7 +24,7 @@
 <meta property="og:image:alt" content="SCENTCHAJA · 센차자 — 어려운 설명은 빼고, 딱 어울리는 향만." />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="SCENTCHAJA · 센차자 — 어려운 설명은 빼고, 딱 어울리는 향만." />
-<meta name="twitter:description" content="향수 이름 몰라도 30초 여섯 질문으로 내 향 찾기 · 실물 보틀 308종 · 요즘 뜨는 트렌드 &amp; 비밀 선물 모드" />
+<meta name="twitter:description" content="향수 이름 몰라도 30초 여섯 질문으로 내 향 찾기 · 실물 보틀 아카이브 · 요즘 뜨는 트렌드 &amp; 비밀 선물 모드" />
 <meta name="twitter:image" content="https://scentchaja.github.io/assets/og-share.jpg?v=20261221" />
 <link rel="icon" type="image/png" href="assets/logo-icon.png" sizes="256x256" />
 <link rel="icon" type="image/png" href="assets/logo-icon-64.png" sizes="64x64" />
@@ -1459,7 +1459,7 @@
   .m-price .m-price__base{background:var(--accent-soft); color:var(--accent-deep); font-weight:700; display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 8px;}
   .m-price__base small{font-size:10px; font-weight:700; letter-spacing:.08em; opacity:.85;}
 
-  /* ============ v10 — 상단 헤더 통합 검색 (아카이브 308종 + 트렌드 250건) ============ */
+  /* ============ v10 — 상단 헤더 통합 검색 (아카이브 + 트렌드) ============ */
   .hsearch-btn{display:inline-flex; align-items:center; justify-content:center; gap:7px; flex:none; min-height:38px; margin-left:6px; padding:0 15px 0 13px; border:1px solid var(--line-soft); border-radius:999px; background:#FAF7F1; color:#3f3a32; font-size:11.5px; font-weight:600; letter-spacing:.01em; white-space:nowrap; transition:background-color .18s ease, border-color .18s ease, color .18s ease, transform .16s ease;}
   .hsearch-btn:hover{background:#fff; border-color:var(--ink); color:#000;}
   .hsearch-btn:active{transform:scale(.96);}
@@ -1827,7 +1827,7 @@
   </div>
 </header>
 
-<!-- ============ 헤더 통합 검색 드롭다운 (아카이브 308 + 트렌드 250) ============ -->
+<!-- ============ 헤더 통합 검색 드롭다운 (아카이브 + 트렌드) ============ -->
 <div class="hsearch-panel" id="hsearchPanel" hidden>
   <div class="hsearch-scrim" id="hsearchScrim"></div>
   <div class="hsearch-card" role="dialog" aria-label="향수·트렌드 통합 검색">
@@ -2563,7 +2563,7 @@
       btns[i].setAttribute('aria-current', btns[i].getAttribute('data-view') === name ? 'page' : 'false');
     }
     document.title = name === 'home'
-      ? 'SCENTCHAJA · 센차자 — ' + (PERFUMES.length ? PERFUMES.length + ' SCENTS 아카이브' : 'SCENTS 아카이브')
+      ? 'SCENTCHAJA · 센차자 — SCENTS 아카이브'
       : (name === 'gift' ? 'SCENTCHAJA · 센차자 — 선물 모드' : (name === 'trend' ? 'SCENTCHAJA · 센차자 — 트렌드' : 'SCENTCHAJA · 센차자 — 나의 향수 찾기'));
     if (name === 'trend') renderTrend();
     updateBasketFab();
@@ -2882,8 +2882,8 @@
     var els = document.querySelectorAll('[data-perfume-count]');
     for (var i=0;i<els.length;i++) els[i].textContent = n;
     var arch = document.getElementById('archive');
-    if (arch) arch.setAttribute('aria-label', n + '종 향수 아카이브');
-    if (currentView === 'home') document.title = 'SCENTCHAJA · 센차자 — ' + n + ' SCENTS 아카이브';
+    if (arch) arch.setAttribute('aria-label', '향수 아카이브');
+    if (currentView === 'home') document.title = 'SCENTCHAJA · 센차자 — SCENTS 아카이브';
   }
 
   /* ---------------- 추천 로직 ---------------- */
@@ -3251,7 +3251,7 @@
     html += '<div class="owned-wrap"><button type="button" class="link-btn" id="ownedToggle" aria-expanded="false">이미 가진 향수 제외 <span id="ownedCount">' + state.owned.size + '</span></button></div>';
     html += '</div>';
     html += '<div class="owned-panel" id="ownedPanel" hidden>'
-      + '<select id="ownedSelect" aria-label="가진 향수 선택"><option value="">향수를 선택하세요 (' + PERFUMES.length + '종)</option>'
+      + '<select id="ownedSelect" aria-label="가진 향수 선택"><option value="">향수를 선택하세요</option>'
       + PERFUMES.slice().sort(function(a,b){ return (a.brandKo || a.brand).localeCompare(b.brandKo || b.brand, 'ko'); }).map(function(p){
           return '<option value="' + esc(p.id) + '">' + esc(p.nameKo || (p.brand + ' — ' + p.name)) + '</option>';
         }).join('')
@@ -3289,7 +3289,7 @@
       + '</section>';
 
     html += '<div class="result-actions"><button type="button" class="retry-btn" id="retryBtn" data-retry="bottom"><span class="retry-btn__ico" aria-hidden="true">↺</span>다시 찾기</button>'
-      + '<button type="button" class="text-btn archive-jump" id="archiveJump">' + PERFUMES.length + '종 전체 보기 →</button></div>';
+      + '<button type="button" class="text-btn archive-jump" id="archiveJump">아카이브 전체 보기 →</button></div>';
 
     html += '<div class="result-legal">'
       + '<p>일부 외부 구매 링크는 제휴 마케팅 활동의 일환으로 수수료를 제공받을 수 있습니다. 가격·평점은 2026-12-21 조회 기준이며 판매처·프로모션에 따라 달라질 수 있습니다.</p>'
@@ -3320,7 +3320,7 @@
     var status = $('poolStatus');
     if (status) {
       var bits = [];
-      bits.push(PERFUMES.length + '종 중 <b>' + lastResult.okCount + '종</b>이 취향에 가까워요');
+      bits.push('향수 아카이브 중 <b>' + lastResult.okCount + '개</b>가 취향에 가까워요');
       bits.push('평점은 참고용');
       status.innerHTML = bits.join(' · ');
       if (lastResult.relaxed) status.innerHTML += '<br>딱 맞는 향이 세 개가 안 돼서, 결이 비슷한 향으로 채웠어요.';
@@ -3359,13 +3359,13 @@
     if (state.lastNote) html += '<p class="avoid-status">' + esc(state.lastNote) + '</p>';
     if (state.traits.length) {
       var excluded = lastResult ? lastResult.scored.filter(function(x){ return x.bad > 0; }).length : 0;
-      html += '<p class="avoid-excluded">이번에 걸러낸 향 ' + excluded + '종'
-        + (state.notForMe.size ? ' · 내 취향 아님으로 남긴 향 ' + state.notForMe.size + '종' : '') + '</p>';
+      html += '<p class="avoid-excluded">이번에 걸러낸 향 ' + excluded + '개'
+        + (state.notForMe.size ? ' · 내 취향 아님으로 남긴 향 ' + state.notForMe.size + '개' : '') + '</p>';
       html += '<p class="avoid-excluded"><button type="button" class="link-btn" id="avoidClear">오답 노트 비우기</button></p>';
     } else if (state.notForMe.size) {
-      html += '<p class="avoid-excluded">내 취향 아님으로 남긴 향 ' + state.notForMe.size + '종은 빼고 골랐어요. <button type="button" class="link-btn" id="avoidClear">초기화</button></p>';
+      html += '<p class="avoid-excluded">내 취향 아님으로 남긴 향 ' + state.notForMe.size + '개는 빼고 골랐어요. <button type="button" class="link-btn" id="avoidClear">초기화</button></p>';
     } else {
-      html += '<p class="avoid-excluded">아직 거른 향이 없어요 — ' + PERFUMES.length + '종 모두 열려 있어요.</p>';
+      html += '<p class="avoid-excluded">아직 거른 향이 없어요 — 향수 아카이브가 모두 열려 있어요.</p>';
     }
     statusEl.innerHTML = html;
   }
@@ -4401,7 +4401,7 @@
 
   function renderPlan(){
     var list = planRanked();
-    var backLabel = planSource === 'archive' ? (PERFUMES.length + '종 아카이브로')
+    var backLabel = planSource === 'archive' ? '아카이브로'
       : (planSource === 'gift' ? '선물 결과로'
       : (planSource === 'trend' ? '트렌드로'
       : (planSource === 'search' ? '검색한 향으로'
@@ -4426,10 +4426,10 @@
     if (!list.length) {
       html += '<div class="plan-empty">'
         + '<h3 class="plan-sect-title">아직 시향 바구니가 비어 있어요.</h3>'
-        + '<p class="plan-sub">추천 결과에서 마음에 드는 향을 담거나, ' + PERFUMES.length + '종 아카이브에서 하나씩 담아보세요. 가벼운 향부터 순서를 정해 드려요.</p>'
+        + '<p class="plan-sub">추천 결과에서 마음에 드는 향을 담거나, 향수 아카이브에서 하나씩 담아보세요. 가벼운 향부터 순서를 정해 드려요.</p>'
         + '<div class="plan-tools">'
-        + (lastResult && lastResult.picks && lastResult.picks.length ? '<button type="button" class="btn-plan" data-plan-start="result">추천 3종 담고 순서 짜기 →</button>' : '')
-        + '<button type="button" class="btn-plan btn-plan--line" data-plan-archive="1">' + PERFUMES.length + '종 아카이브에서 고르기 →</button>'
+        + (lastResult && lastResult.picks && lastResult.picks.length ? '<button type="button" class="btn-plan" data-plan-start="result">추천 3개 담고 순서 짜기 →</button>' : '')
+        + '<button type="button" class="btn-plan btn-plan--line" data-plan-archive="1">아카이브에서 고르기 →</button>'
         + '</div></div>';
       planBodyEl.innerHTML = html;
       syncPlanButtons();
@@ -5169,7 +5169,7 @@
   }
   /* ---- 트렌드 카드 무드 화보 매핑 (방법 A) ----
      향수 데이터(family · moods · styleText · seasonTags · dayNightTags · occ · priceBand)와
-     트렌드 카테고리를 점수화해 10종 무드 컷 중 하나로 자동 매핑한다.
+     트렌드 카테고리를 점수화해 10개 무드 컷 중 하나로 자동 매핑한다.
      새 향수·새 트렌드가 추가되어도 별도 태그 없이 동작하며, 신호가 약하면 기본값 'daily'. */
   var TREND_MOODS = {
     linen:{ ko:'화이트 리넨' },
@@ -5689,7 +5689,7 @@
     });
   }
 
-  /* ---------------- 헤더 통합 검색 (아카이브 308종 + 트렌드 250건) ---------------- */
+  /* ---------------- 헤더 통합 검색 (아카이브 + 트렌드) ---------------- */
   var hsearchBtn = $('hsearchBtn'), hsearchPanel = $('hsearchPanel'), hsearchForm = $('hsearchForm'),
       hsearchInput = $('hsearchInput'), hsearchClose = $('hsearchClose'), hsearchBody = $('hsearchBody'),
       hsearchScrim = $('hsearchScrim');
@@ -5793,7 +5793,7 @@
   }
   function hsSuggestHtml(){
     return '<div class="hs-sugbox"><p class="hs-sug-t">이렇게 찾아보세요</p><div class="hs-sugs" role="group" aria-label="추천 검색어">' + hsSugsHtml() + '</div></div>'
-      + '<div class="hs-tip"><p>향수 <b>' + PERFUMES.length + '종</b>과 트렌드 <b>' + TRENDS.length + '건</b>을 한 번에 찾아요.</p>'
+      + '<div class="hs-tip"><p>향수 아카이브와 트렌드 <b>' + TRENDS.length + '건</b>을 한 번에 찾아요.</p>'
       + '<p>브랜드 · 향수명 · 셀럽 · 향조 어느 것으로 검색해도 돼요.</p></div>';
   }
   function hsPerfumeRow(p, rawTokens){
@@ -5867,7 +5867,7 @@
       if (tlist.length > tShown.length) html += '<button type="button" class="hs-more" data-hs-more="trend">트렌드 더 보기 +' + Math.min(HSEARCH_TPAGE, tlist.length - tShown.length) + '</button>';
       html += '</section>';
     }
-    html += '<p class="hs-foot">아카이브 ' + PERFUMES.length + '종 · 트렌드 ' + TRENDS.length + '건에서 찾았어요</p>';
+    html += '<p class="hs-foot">향수 아카이브 · 트렌드 ' + TRENDS.length + '건에서 찾았어요</p>';
     hsearchBody.innerHTML = html;
   }
 
