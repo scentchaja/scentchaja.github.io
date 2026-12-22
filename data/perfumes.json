@@ -1,9 +1,9 @@
 {
  "meta": {
   "project": "SCENTCHAJA(센차자) 향수 아카이브",
-  "version": "3.9",
-  "builtAt": "2026-12-21 (KST)",
-  "count": 308,
+  "version": "4.0",
+  "builtAt": "2026-12-22 (KST)",
+  "count": 311,
   "sources": [
    "projects/sayu/perfumes-detail-data.json (14종)",
    "projects/sayu/perfumes-detail-extra.json (30종)",
@@ -12,7 +12,8 @@
    "projects/scentchaja/.work/batch3_classic_korean/batch3.json (50종)",
    "projects/scentchaja/.work/batch2_designer_niche/batch2.json (50종)",
    "projects/scentchaja/.work/batch4_global_niche/batch4.json (50종)",
-   "projects/scentchaja/.work/update_trends_20261221_1030.py (4종)"
+   "projects/scentchaja/.work/update_trends_20261221_1030.py (4종)",
+   "projects/scentchaja/.work/update_trends_20261222_1030.py (3종)"
   ],
   "tagBasis": "moods·weight·occ·budget은 수집 데이터 그대로, 나이대(ageGroups)·직업군(occupations)은 향조·무게감·가격대·상황을 규칙으로 파생.",
   "ratingPolicy": "overall.score는 확인된 출처 평점의 단순 평균. 순위는 취향 적합도 기준이며 평점은 구매 참고 지표.",
@@ -105,6 +106,16 @@
     "kuoca-rosecake"
    ],
    "note": "트렌드 정기 업데이트(2026-12-21 10:30)에서 신규 향수 4종 추가(304→308). 모두 실물 보틀 이미지·가격·출처 확인 후 등재. 알마스 도브 롤온(네이버 쇼핑 14,700원·평점 4.8), 아뜰리에페이 오스만투스 러브(올리브영 32,000원), 몽블랑 익스플로러 인피니트(정가 60ml 114,000원), 쿠오카 로즈 케이크(공식몰 150,000원)."
+  },
+  "trendUpdate20261222": {
+   "addedAt": "2026-12-22 10:30 (KST)",
+   "added": 3,
+   "ids": [
+    "shiro-warm-eden",
+    "kuoca-matchalatte",
+    "mfk-oudsatinmood"
+   ],
+   "note": "트렌드 정기 업데이트(2026-12-22 10:30)에서 신규 향수 3종 추가(308→311). 모두 실물 보틀 이미지·가격·출처 확인 후 등재. 시로 웜 에덴(공식몰 122,000원·한정 품절), 쿠오카 말차 라떼(공식몰 150,000원·2026 얼루어 어워드), 메종 프란시스 커정 오우드 사틴 무드(Fragrantica 4.20). 기존 sw19-midnight에 100ml(189,000원) 반영."
   }
  },
  "perfumes": [
@@ -8861,14 +8872,16 @@
    "imageWidth": 720,
    "imageHeight": 720,
    "sizes": [
-    "50ml"
+    "50ml",
+    "100ml"
    ],
    "priceLines": [
-    "50ml · 119,000원 (SW19 공식몰)"
+    "50ml · 119,000원 (SW19 공식몰)",
+    "100ml · 189,000원 (SW19 공식몰·무신사, 2026-12-22 확인)"
    ],
-   "price": "8만~12만 원대",
+   "price": "8만~19만 원대",
    "priceKrw": "50ml · 119,000원 (SW19 공식몰)",
-   "priceNote": null,
+   "priceNote": "50ml 119,000원(공식몰) · 100ml 189,000원(SW19 공식몰 2026-12-22 확인). 무신사 100ml 189,000원·5% 할인가 179,550원(2026-12-21~2027-01-03 단독 런칭 기획전). 30ml 89,000원·12ml 39,000원은 공식몰 표기 기준.",
    "longevity": "리뷰 기준 5~7시간 — 커뮤니티 투표 부족, 리뷰 체감 기준",
    "longevityBasis": "출처별 리뷰 서술 정리(수치 미확인)",
    "sillage": "은은~중간 — 수치 미확인",
@@ -8930,7 +8943,7 @@
     "totalCount": 59
    },
    "budget": 2,
-   "priceBand": "8만~12만 원대",
+   "priceBand": "8만~19만 원대(50~100ml)",
    "moods": [
     "clean",
     "romantic"
@@ -45835,6 +45848,519 @@
    "imageWidth": 1000,
    "imageHeight": 1000,
    "batch": "trend_update_20261221"
+  },
+  {
+   "id": "shiro-warm-eden",
+   "brand": "SHIRO",
+   "brandKo": "시로",
+   "name": "WARM EDEN EAU DE PARFUM",
+   "nameKo": "시로 웜 에덴 오 드 퍼퓸",
+   "alias": "THE WARM MEMORY",
+   "concentration": "오 드 퍼퓸(EDP)",
+   "gender": "unisex",
+   "family": "스파이시 마린 우디",
+   "launched": 2026,
+   "image": "assets/perfumes/shiro-warm-eden.jpg",
+   "imageSource": "SHIRO 공식 온라인 스토어 제품 이미지(shiro-shiro.kr, 2026-12-22 확인)",
+   "sizes": [
+    "50ml"
+   ],
+   "priceLines": [
+    "50ml · 122,000원 (SHIRO 공식몰, 2026-12-22 확인)",
+    "50ml · 11,220엔(세금 포함) (미츠코시 이세탄, 2026-11-27 발매)"
+   ],
+   "price": "122,000원",
+   "priceKrw": "50ml · 122,000원(공식몰)",
+   "priceNote": "SHIRO 공식몰 50ml 122,000원(2026-12-22 확인). 2026-12-10 국내 발매, 2026-12-22 현재 공식몰 품절(매진). 일본 미츠코시 이세탄 50ml 11,220엔(2026-11-27 발매).",
+   "priceBand": "12만 원대(50ml)",
+   "priceVolume": "50ml 기준",
+   "longevity": "약 5~6시간 — SHIRO 공식몰 표기",
+   "longevityBasis": "SHIRO 공식몰 제품 페이지 '향의 지속 시간 약 5~6시간' 표기(2026-12-22 확인). 개인차 있음.",
+   "sillage": "은은~중간 — 후기 1건 기준(표본 적음)",
+   "notes": "핑크 페퍼 · 카르다몸 / 마린 · 장미 / 시더우드 · 머스크",
+   "notesPyramid": {
+    "top": "핑크 페퍼 · 카르다몸",
+    "middle": "마린 · 장미",
+    "base": "시더우드 · 머스크"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 핑크 페퍼와 카르다몸이 산뜻하고 스파이시하게 올라옵니다.",
+    "30분 뒤: 맑고 투명한 마린·아쿠아에 장미가 우아하게 겹칩니다.",
+    "남는 잔향(5~6시간): 시더우드와 머스크가 따뜻하게 가라앉습니다."
+   ],
+   "season": "사계절 무난 — 겨울에도 가볍게 쓰는 마린 우디",
+   "dayNight": "낮·밤 모두",
+   "style": "니트 · 셔츠 · 데일리",
+   "likes": [
+    "무겁고 달콤한 겨울 향에서 벗어나 맑은 마린·우디를 찾는 분",
+    "가족 여행·바다 기억 같은 스토리 있는 향을 좋아하는 분",
+    "한정판 홀리데이 퍼퓸을 모으는 분"
+   ],
+   "cautions": [
+    "2026 홀리데이 한정 수량 제품으로, 2026-12-22 현재 SHIRO 공식몰은 품절 상태입니다.",
+    "마린·아쿠아 계열이라 무겁고 달콤한 겨울 향을 기대하면 가볍게 느껴질 수 있습니다.",
+    "공식몰 리뷰가 1건뿐이라 평점 표본이 적습니다."
+   ],
+   "ratings": [
+    {
+     "site": "SHIRO 공식몰",
+     "score": 5.0,
+     "count": 1,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://shiro-shiro.kr/products/2026-warm-eden-eau-de-parfum",
+     "verified": true,
+     "note": "공식몰 리뷰 1건, 5.0/5(2026-12-22 확인). 표본이 적어 참고용."
+    }
+   ],
+   "reviewSummary": [
+    "SHIRO 공식몰 리뷰 1건(5.0/5)뿐이라 수치는 참고용입니다.",
+    "리뷰는 '겨울에 떠올린 여름 바다 추억 같다', '이번 겨울 잘 쓸 것 같다'며 계절감 있는 사용감을 언급했습니다.",
+    "매거진은 무겁고 달콤한 겨울 향에서 벗어나고 싶을 때 추천한다고 소개했습니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "SHIRO 공식몰",
+     "url": "https://shiro-shiro.kr/products/2026-warm-eden-eau-de-parfum",
+     "type": "store",
+     "verified": true,
+     "note": "50ml 122,000원 — 2026-12-22 확인 시 품절(매진)."
+    },
+    {
+     "label": "미츠코시 이세탄(일본)",
+     "url": "https://meeco.mistore.jp/meeco/product/7780900000000000000003853759.html",
+     "type": "store",
+     "verified": false,
+     "note": "50ml 11,220엔(세금 포함), 2026-11-27 발매 — 재고 없음 표시."
+    }
+   ],
+   "overall": {
+    "score": 5.0,
+    "scale": 5,
+    "basis": "확인된 출처 평점을 5점 만점으로 환산한 단순 평균 (SHIRO 공식몰 리뷰 1건)",
+    "sourcesUsed": [
+     "SHIRO 공식몰"
+    ],
+    "totalCount": 1
+   },
+   "overallScore": 5.0,
+   "budget": 2,
+   "moods": [
+    "fresh",
+    "calm"
+   ],
+   "weight": "balanced",
+   "occ": [
+    "daily",
+    "work"
+   ],
+   "avoid": [],
+   "feeling": "핑크 페퍼와 카르다몸이 산뜻하게 열리고, 맑은 마린과 장미가 투명하게 번진 뒤 시더우드·머스크로 포근하게 남는 마린 우디.",
+   "moment": "겨울 데일리, 여행의 기억을 꺼내고 싶은 날",
+   "longNote": "은은하게 5~6시간",
+   "q": "SHIRO 시로 웜 에덴 오 드 퍼퓸",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "fresh",
+    "woody"
+   ],
+   "ageGroups": [
+    "20대 초반",
+    "20대 후반~30대"
+   ],
+   "occupations": [
+    "오피스·직장인",
+    "학생·캠퍼스"
+   ],
+   "seasonTags": [
+    "spring",
+    "summer",
+    "fall",
+    "winter"
+   ],
+   "seasonText": "사계절 무난 — 겨울에도 가볍게 쓰는 마린 우디",
+   "dayNightTags": [
+    "day",
+    "night"
+   ],
+   "styleText": "니트 · 셔츠 · 데일리",
+   "imageWidth": 960,
+   "imageHeight": 960,
+   "batch": "trend_update_20261222"
+  },
+  {
+   "id": "kuoca-matchalatte",
+   "brand": "KUOCA",
+   "brandKo": "쿠오카",
+   "name": "MATCHA LATTE EAU DE PARFUM",
+   "nameKo": "쿠오카 말차 라떼 오 드 퍼퓸",
+   "alias": "THE MATCHA LATTE",
+   "concentration": "오 드 퍼퓸(EDP)",
+   "gender": "unisex",
+   "family": "우디 머스크",
+   "launched": 2026,
+   "image": "assets/perfumes/kuoca-matchalatte.jpg",
+   "imageSource": "쿠오카 공식 스토어(en.kuoca.com) 제품 이미지 — 투명 배경을 흰색으로 합성한 1000×1000 컷(2026-12-22 확인)",
+   "sizes": [
+    "50ml",
+    "10ml"
+   ],
+   "priceLines": [
+    "50ml · 150,000원 (쿠오카 공식몰·무신사, 2026-12-22 확인)",
+    "10ml · 42,000원 (쿠오카 공식몰, 2026-12-22 확인)"
+   ],
+   "price": "150,000원",
+   "priceKrw": "50ml · 150,000원(공식몰)",
+   "priceNote": "쿠오카 공식몰·무신사 모두 50ml 150,000원(2026-12-22 확인). 10ml 42,000원. 해외 공식 스토어(en.kuoca.com) $130.",
+   "priceBand": "15만 원대(50ml)",
+   "priceVolume": "50ml 기준",
+   "longevity": "4~6시간 안팎 — 해외 리뷰 기준(개인차 큼)",
+   "longevityBasis": "브랜드 표기 없음. 해외 향수 리뷰 사이트에서 4~6시간 안팎으로 언급(표본 적음). 2026-12-22 확인.",
+   "sillage": "중간 — 크리미한 말차 향이 팔 길이 안쪽으로 퍼짐",
+   "notes": "말차 · 민트 · 밀크 · 샌달우드 · 머스크",
+   "notesPyramid": {
+    "top": "말차 · 민트",
+    "middle": "밀크(크림)",
+    "base": "샌달우드 · 머스크"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 쌉싸름한 말차와 민트가 산뜻하게 올라옵니다.",
+    "30분 뒤: 밀키한 크림 노트가 말차를 감싸며 부드러워집니다.",
+    "남는 잔향(4~6시간): 샌달우드와 머스크가 포근하게 남습니다."
+   ],
+   "season": "사계절 무난 — 가을·겨울에 특히 포근하게 어울림",
+   "dayNight": "낮·밤 모두",
+   "style": "니트 · 셔츠 · 데일리",
+   "likes": [
+    "말차·밀크 같은 밀키 구르망 향을 좋아하는 분",
+    "쌉싸름한 차 향을 은은하게 데일리로 쓰고 싶은 분",
+    "2026 얼루어 베스트 오브 뷰티 퍼퓸 부문 수상 향을 찾는 분"
+   ],
+   "cautions": [
+    "공식 노트는 피라미드 구분 없이 MATCHA·MINT·MILK·SANDALWOOD·MUSK로 표기됩니다.",
+    "Fragrantica 평점 3.47(49표)로 호불호가 갈리는 편입니다.",
+    "50ml 150,000원으로 가격대가 있습니다."
+   ],
+   "ratings": [
+    {
+     "site": "Fragrantica",
+     "score": 3.47,
+     "count": 49,
+     "unit": "표",
+     "scale": 5,
+     "url": "https://www.fragrantica.kr/perfumes/Kuoca/Matcha-Latte-134603.html",
+     "verified": true,
+     "note": "Fragrantica 평점 3.47/5 · 49표(2026-12-22 확인)."
+    },
+    {
+     "site": "Parfumo",
+     "score": 7.2,
+     "count": 10,
+     "unit": "표",
+     "scale": 10,
+     "url": "https://www.parfumo.com/Perfumes/kuoca/matcha-latte",
+     "verified": true,
+     "note": "Parfumo 향 평가 7.2/10 · 10표(2026-12-22 확인)."
+    },
+    {
+     "site": "글로우픽",
+     "score": 4.0,
+     "count": 1,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://www.glowpick.com/products/192071",
+     "verified": true,
+     "note": "글로우픽 평점 4.0/5 · 리뷰 1건(2026-12-22 확인)."
+    },
+    {
+     "site": "무신사",
+     "score": 5.0,
+     "count": 6,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://www.musinsa.com/products/6261161",
+     "verified": true,
+     "note": "무신사 후기 평점 5.0 · 6건(2026-12-22 확인). 표본이 적어 전체 평균에서는 제외."
+    }
+   ],
+   "reviewSummary": [
+    "Fragrantica 3.47/5(49표)·Parfumo 7.2/10(10표)로 향 자체 평가는 갈리는 편입니다.",
+    "글로우픽 4.0(1건)·무신사 5.0(6건)으로 국내 후기는 아직 적지만 긍정적입니다.",
+    "쿠오카 공식몰은 '2026 얼루어 어워드 퍼퓸 부문 1위', '한 잔의 말차 라떼를 그대로 담아낸 향'으로 소개합니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "쿠오카 공식몰",
+     "url": "https://www.kuoca.com/product/%EB%A7%90%EC%B0%A8-%EB%9D%BC%EB%96%BC-%EC%98%A4-%EB%93%9C-%ED%8D%BC%ED%93%B8/379/category/155/display/1/",
+     "type": "store",
+     "verified": true,
+     "note": "50ml 150,000원(2026-12-22 확인)."
+    },
+    {
+     "label": "무신사",
+     "url": "https://www.musinsa.com/products/6261161",
+     "type": "store",
+     "verified": true,
+     "note": "50ml 150,000원 · 후기 평점 5(6건), '2026년 8월 24일 신상 프레그런스 3위' 표기."
+    },
+    {
+     "label": "Fragrantica",
+     "url": "https://www.fragrantica.kr/perfumes/Kuoca/Matcha-Latte-134603.html",
+     "type": "review",
+     "verified": true,
+     "note": "평점 3.47 · 49표."
+    },
+    {
+     "label": "Parfumo",
+     "url": "https://www.parfumo.com/Perfumes/kuoca/matcha-latte",
+     "type": "review",
+     "verified": true,
+     "note": "7.2/10 · 10표."
+    }
+   ],
+   "overall": {
+    "score": 3.69,
+    "scale": 5,
+    "basis": "확인된 출처 평점을 5점 만점으로 환산한 단순 평균 (Fragrantica 3.47 · Parfumo 7.2÷2 · 글로우픽 4.0)",
+    "sourcesUsed": [
+     "Fragrantica",
+     "Parfumo",
+     "글로우픽"
+    ],
+    "totalCount": 60
+   },
+   "overallScore": 3.69,
+   "budget": 3,
+   "moods": [
+    "sweet",
+    "warm",
+    "calm"
+   ],
+   "weight": "balanced",
+   "occ": [
+    "daily",
+    "date"
+   ],
+   "avoid": [],
+   "feeling": "쌉싸름한 말차와 밀키한 크림이 부드럽게 번지고, 샌달우드와 머스크가 포근하게 남는 우디 머스크.",
+   "moment": "가을·겨울 데일리, 카페 약속",
+   "longNote": "은은하게 4~6시간",
+   "q": "KUOCA 쿠오카 말차 라떼 오 드 퍼퓸 50ml",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "woody",
+    "sweet"
+   ],
+   "ageGroups": [
+    "20대 초반",
+    "20대 후반~30대"
+   ],
+   "occupations": [
+    "학생·캠퍼스",
+    "오피스·직장인"
+   ],
+   "seasonTags": [
+    "spring",
+    "summer",
+    "fall",
+    "winter"
+   ],
+   "seasonText": "사계절 무난 — 가을·겨울에 특히 포근하게 어울림",
+   "dayNightTags": [
+    "day",
+    "night"
+   ],
+   "styleText": "니트 · 셔츠 · 데일리",
+   "imageWidth": 1000,
+   "imageHeight": 1000,
+   "batch": "trend_update_20261222"
+  },
+  {
+   "id": "mfk-oudsatinmood",
+   "brand": "MAISON FRANCIS KURKDJIAN",
+   "brandKo": "메종 프란시스 커정",
+   "name": "OUD SATIN MOOD",
+   "nameKo": "메종 프란시스 커정 오우드 사틴 무드 오 드 퍼퓸",
+   "alias": "THE SATIN OUD",
+   "concentration": "오 드 퍼퓸(EDP)",
+   "gender": "unisex",
+   "family": "앰버 우디 플로럴",
+   "launched": 2015,
+   "perfumer": "Francis Kurkdjian",
+   "image": "assets/perfumes/mfk-oudsatinmood.jpg",
+   "imageSource": "Fragrantica 공식 보틀 이미지(fimgs.net, 2026-12-22 확인)",
+   "sizes": [
+    "70ml"
+   ],
+   "priceLines": [
+    "70ml · 368,000원 (글로우픽 표기 정가, 2026-12-21 업데이트)",
+    "70ml · 백화점 418,690원~475,000원 (에누리 가격비교, 2026-12-22 갱신)",
+    "70ml · 신라면세점 $288(약 386,179원) · KREAM 최근 거래가 335,000원"
+   ],
+   "price": "36만~47만 원대(70ml)",
+   "priceKrw": "70ml · 368,000원(글로우픽 표기) / 백화점 418,690원~",
+   "priceNote": "글로우픽 표기 70ml 368,000원(2026-12-21 업데이트). 에누리 가격비교 기준 신세계백화점 418,690원, 롯데백화점 451,250원~475,000원(2026-12-22 갱신). 신라면세점 $288(약 386,179원). KREAM은 발매가 542,100원·최근 거래가 335,000원으로 표시. 판매처별 차이가 큽니다. 2026-12-22 확인.",
+   "priceBand": "35만~45만 원대(70ml)",
+   "priceVolume": "70ml 기준",
+   "longevity": "7시간 이상 — 리뷰 다수가 '하루 종일' 언급",
+   "longevityBasis": "Fragrantica 리뷰에서 반복되는 체감 시간대 정리(브랜드 표기 아님, 개인차 큼). 에누리 카탈로그 '지속시간 약 7시간 전후'. 2026-12-22 확인.",
+   "sillage": "강 — 지나간 자리에 향이 남는 수준",
+   "notes": "제비꽃 / 튀르키예·불가리안 장미 / 라오스 오우드 · 시암 벤조인 · 바닐라 · 앰버",
+   "notesPyramid": {
+    "top": "제비꽃 (Fragrantica는 장미·딸기 추가 언급)",
+    "middle": "튀르키예 로즈 앱솔루트 · 불가리안 로즈 에센스",
+    "base": "라오스 오우드 · 시암 벤조인 · 바닐라 · 앰버"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 제비꽃과 장미가 달콤하면서도 파우더리하게 올라옵니다.",
+    "30분 뒤: 장미와 오우드가 새틴처럼 부드럽게 겹치며 묵직해집니다.",
+    "남는 잔향(7시간~): 오우드·벤조인·바닐라·앰버가 달콤하고 깊게 남습니다."
+   ],
+   "season": "가을·겨울 중심, 저녁·특별한 날에 특히 어울림",
+   "dayNight": "밤 위주 · 낮 약속에도 무리 없음",
+   "style": "코트 · 재킷 · 저녁 약속",
+   "likes": [
+    "장미와 오우드가 어우러진 달콤한 앰버 우디를 좋아하는 분",
+    "메종 프란시스 커정 오우드 컬렉션 중 로즈 계열을 찾는 분",
+    "존재감 있고 오래 남는 향을 원하는 분"
+   ],
+   "cautions": [
+    "달고 강한 앰버 우디 플로럴이라 호불호가 갈립니다. 많이 뿌리면 주변에 부담이 될 수 있어요.",
+    "공식 표기는 '앰버 우디 플로럴', Fragrantica는 '오리엔탈 우디'로 분류합니다.",
+    "판매처별 가격 차이가 커서(368,000원~475,000원) 구매 전 확인이 필요합니다."
+   ],
+   "ratings": [
+    {
+     "site": "Fragrantica",
+     "score": 4.2,
+     "count": 10908,
+     "unit": "표",
+     "scale": 5,
+     "url": "https://www.fragrantica.kr/perfumes/Maison-Francis-Kurkdjian/Oud-Satin-Mood-30352.html",
+     "verified": true,
+     "note": "Fragrantica 평점 4.20/5 · 10,908표(2026-12-22 확인)."
+    },
+    {
+     "site": "글로우픽",
+     "score": 4.19,
+     "count": 29,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://www.glowpick.com/products/52225",
+     "verified": true,
+     "note": "글로우픽 평점 4.19/5 · 리뷰 29건(2026-12-21 업데이트). 70ml 368,000원 표기."
+    },
+    {
+     "site": "KREAM",
+     "score": 4.8,
+     "count": 15,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://kream.co.kr/products/90041",
+     "verified": true,
+     "note": "KREAM 거래 리뷰 4.8/5 · 15건(2026-12-22 확인). 표본이 적어 전체 평균에서는 제외."
+    }
+   ],
+   "reviewSummary": [
+    "Fragrantica 4.20/5(10,908표)·글로우픽 4.19/5(29건)로 평균 이상의 평가입니다.",
+    "장미와 오우드가 달콤하고 파우더리하게 번지며 지속력·확산력이 강하다는 평이 많습니다.",
+    "글로우픽 리뷰에는 '실크 무드 사려다 잘못 산 사틴 무드'처럼 인접 향과 비교하는 반응도 있습니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "글로우픽",
+     "url": "https://www.glowpick.com/products/52225",
+     "type": "review",
+     "verified": true,
+     "note": "평점 4.19 · 리뷰 29건 · 70ml 368,000원 표기."
+    },
+    {
+     "label": "Fragrantica",
+     "url": "https://www.fragrantica.kr/perfumes/Maison-Francis-Kurkdjian/Oud-Satin-Mood-30352.html",
+     "type": "review",
+     "verified": true,
+     "note": "평점 4.20 · 10,908표."
+    },
+    {
+     "label": "에누리 가격비교",
+     "url": "https://price.enuri.com/catalog/12739888",
+     "type": "compare",
+     "verified": true,
+     "note": "백화점 최저 418,690원(신세계백화점)~475,000원(롯데백화점), 2026-12-22 갱신."
+    },
+    {
+     "label": "KREAM",
+     "url": "https://kream.co.kr/products/90041",
+     "type": "store",
+     "verified": true,
+     "note": "최근 거래가 335,000원 · 리뷰 4.8(15건)."
+    }
+   ],
+   "overall": {
+    "score": 4.2,
+    "scale": 5,
+    "basis": "확인된 출처 평점을 5점 만점으로 환산한 단순 평균 (Fragrantica 4.20 · 글로우픽 4.19)",
+    "sourcesUsed": [
+     "Fragrantica",
+     "글로우픽"
+    ],
+    "totalCount": 10937
+   },
+   "overallScore": 4.2,
+   "budget": 4,
+   "moods": [
+    "warm",
+    "intense",
+    "romantic"
+   ],
+   "weight": "heavy",
+   "occ": [
+    "date",
+    "special"
+   ],
+   "avoid": [],
+   "feeling": "제비꽃과 장미가 달콤하게 열리고, 오우드와 벤조인·바닐라·앰버가 새틴처럼 깊게 감싸는 앰버 우디 플로럴.",
+   "moment": "저녁 약속, 추운 겨울, 특별한 날",
+   "longNote": "오래 남음 — 7시간 이상",
+   "q": "MAISON FRANCIS KURKDJIAN 메종 프란시스 커정 오우드 사틴 무드 오 드 퍼퓸 70ml",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "woody",
+    "strong"
+   ],
+   "ageGroups": [
+    "20대 후반~30대",
+    "40대+"
+   ],
+   "occupations": [
+    "오피스·직장인",
+    "크리에이티브·자유직"
+   ],
+   "seasonTags": [
+    "fall",
+    "winter"
+   ],
+   "seasonText": "가을·겨울 중심, 저녁·특별한 날에 특히 어울림",
+   "dayNightTags": [
+    "night",
+    "day"
+   ],
+   "styleText": "코트 · 재킷 · 저녁 약속",
+   "imageWidth": 750,
+   "imageHeight": 1000,
+   "batch": "trend_update_20261222"
   }
  ]
 }

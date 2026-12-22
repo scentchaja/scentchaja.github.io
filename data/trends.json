@@ -2,8 +2,8 @@
   "meta": {
     "project": "SCENTCHAJA(센차자) 트렌드",
     "version": "2.2",
-    "builtAt": "2026-12-21",
-    "count": 250,
+    "builtAt": "2026-12-22",
+    "count": 255,
     "categories": [
       "전체",
       "핫이슈",
@@ -11,21 +11,22 @@
       "셀럽"
     ],
     "policy": "공개적으로 확인된 1차 출처(인터뷰·방송·공식 채널·매거진 보도·판매처 랭킹·브랜드 공지)가 있는 항목만 등재. 셀럽 사진·방송 캡처·브랜드 로고는 사용하지 않고 아카이브의 실제 보틀 사진만 사용. '쓰는 향수'처럼 단정하지 않고 확인 수준에 맞게 표현.",
-    "popularityNote": "popularity(1~100)는 외부 실제 지표(최대 55) + 최신성 보정(최대 45)으로 재계산한 인기순 정렬 점수이며 실제 조회수 지표가 아니다. ① 외부 지표: 랭킹·판매 순위 신호(카드 헤드라인·본문·출처명에서 탐지한 구체적 순위 — 1위 25, 2~3위 21, 4~10위 16, 11~20위 12, 그 외 랭킹·급상승·베스트·어워즈 언급 8, 최대 25) + 공식 출처 수(중복 매체 제거 — 1곳 8, 2곳 14, 3곳 이상 18) + 매체 공신력·화제성(주요 패션지·대형 리테일·공식 브랜드·주요 언론 8 / 기타 매체 5 / 커뮤니티·분석 3 + 셀럽 4·신상 2, 최대 12). ② 최신성 보정(기준일 2026-12-21, sourceDate 경과일 기준): 0~7일 40~45, 8~30일 30~39, 31~90일 18~29, 91~180일 10~17, 181일 이상 2~9 선형 감쇠. 합산 후 1~100 클램프. 계산 스크립트 .work/recalc_trend_popularity.py.",
+    "popularityNote": "popularity(1~100)는 외부 실제 지표(최대 55) + 최신성 보정(최대 45)으로 재계산한 인기순 정렬 점수이며 실제 조회수 지표가 아니다. ① 외부 지표: 랭킹·판매 순위 신호(카드 헤드라인·본문·출처명에서 탐지한 구체적 순위 — 1위 25, 2~3위 21, 4~10위 16, 11~20위 12, 그 외 랭킹·급상승·베스트·어워즈 언급 8, 최대 25) + 공식 출처 수(중복 매체 제거 — 1곳 8, 2곳 14, 3곳 이상 18) + 매체 공신력·화제성(주요 패션지·대형 리테일·공식 브랜드·주요 언론 8 / 기타 매체 5 / 커뮤니티·분석 3 + 셀럽 4·신상 2, 최대 12). ② 최신성 보정(기준일 2026-12-22, sourceDate 경과일 기준): 0~7일 40~45, 8~30일 30~39, 31~90일 18~29, 91~180일 10~17, 181일 이상 2~9 선형 감쇠. 합산 후 1~100 클램프. 계산 스크립트 .work/recalc_trend_popularity.py.",
     "disclaimer": "공개적으로 확인된 출처만 실어요. 확인되지 않은 개인 취향은 사실처럼 쓰지 않아요. 셀럽 아이템은 공식 인터뷰·방송·매거진 등 확인된 출처를 바탕으로 정리했으며, 개인의 취향 변화나 협찬 여부에 따라 실제 사용 제품과 다를 수 있습니다. SCENTCHAJA는 연예인·브랜드와 무관한 큐레이션입니다.",
     "categoryCounts": {
-      "핫이슈": 87,
-      "신상": 70,
-      "셀럽": 93
+      "핫이슈": 89,
+      "신상": 72,
+      "셀럽": 94
     },
-    "uniquePerfumes": 206,
+    "uniquePerfumes": 209,
     "sources": {
       "base": 14,
       "trend_batch1_celeb": 60,
       "trend_batch2_hot": 60,
       "trend_batch3_new": 60,
       "trend_batch4_extra": 48,
-      "trend_update_20261221_1030": 8
+      "trend_update_20261221_1030": 8,
+      "trend_update_20261222_1030": 5
     }
   },
   "trends": [
@@ -275,7 +276,7 @@
           "date": "2026-12-15"
         }
       ],
-      "popularity": 88
+      "popularity": 87
     },
     {
       "id": "hot-cleanwarmcotton-oliveyoung",
@@ -442,7 +443,7 @@
           "date": "2026-10-09"
         }
       ],
-      "popularity": 49
+      "popularity": 48
     },
     {
       "id": "celeb-yujin-soleilblanc",
@@ -469,7 +470,7 @@
           "date": "2026-09-17"
         }
       ],
-      "popularity": 49
+      "popularity": 48
     },
     {
       "id": "celeb-ningning-silvermountain",
@@ -599,7 +600,7 @@
           "date": "2026-12-06"
         }
       ],
-      "popularity": 65
+      "popularity": 64
     },
     {
       "id": "celeb-leedahee-ombreleather",
@@ -631,7 +632,7 @@
           "date": "2026-12-06"
         }
       ],
-      "popularity": 65
+      "popularity": 64
     },
     {
       "id": "celeb-ansohee-latulipe",
@@ -653,7 +654,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 64
+      "popularity": 63
     },
     {
       "id": "celeb-jeonsomi-br540",
@@ -675,7 +676,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 64
+      "popularity": 63
     },
     {
       "id": "celeb-ryuhyeyoung-rose31",
@@ -741,7 +742,7 @@
           "date": "2025-09-11"
         }
       ],
-      "popularity": 21
+      "popularity": 20
     },
     {
       "id": "celeb-leeminjung-colonia",
@@ -900,7 +901,7 @@
           "date": "2025-09-10"
         }
       ],
-      "popularity": 24
+      "popularity": 23
     },
     {
       "id": "celeb-yooneunhye-scarletpoppy",
@@ -2309,7 +2310,7 @@
           "date": "2026-12-14"
         }
       ],
-      "popularity": 79
+      "popularity": 78
     },
     {
       "id": "hot-bibiang-walnutcreek-awards",
@@ -2341,7 +2342,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 91
+      "popularity": 90
     },
     {
       "id": "hot-musinsa-aftershower-musinsa",
@@ -2511,7 +2512,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 84
+      "popularity": 83
     },
     {
       "id": "hot-dior-bloomingbouquet-lotte",
@@ -2575,7 +2576,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 82
+      "popularity": 81
     },
     {
       "id": "hot-adp-mirto-lottedfs",
@@ -2597,7 +2598,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 77
+      "popularity": 76
     },
     {
       "id": "hot-diptyque-orpheon-glowpick",
@@ -2629,7 +2630,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 92
+      "popularity": 91
     },
     {
       "id": "hot-chanel-bleudechanel-parfum-glowpick",
@@ -2651,7 +2652,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 82
+      "popularity": 81
     },
     {
       "id": "hot-aesop-tacit-glowpick",
@@ -2678,7 +2679,7 @@
           "date": "2026-12-17"
         }
       ],
-      "popularity": 92
+      "popularity": 91
     },
     {
       "id": "hot-jomalone-blackberrybay-glowpick",
@@ -2705,7 +2706,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 86
+      "popularity": 85
     },
     {
       "id": "hot-chanel-cocomademoiselle-glowpick",
@@ -2727,7 +2728,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 82
+      "popularity": 81
     },
     {
       "id": "hot-sennok-soapcleansoap-glowpick",
@@ -2749,7 +2750,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 82
+      "popularity": 81
     },
     {
       "id": "hot-woodsage-glowpick",
@@ -2781,7 +2782,7 @@
           "date": "2026-05-11"
         }
       ],
-      "popularity": 88
+      "popularity": 87
     },
     {
       "id": "hot-jomalone-englishpear-glowpick",
@@ -3281,7 +3282,7 @@
           "date": "2026-11-12"
         }
       ],
-      "popularity": 44
+      "popularity": 43
     },
     {
       "id": "hot-diptyque-doson-interview",
@@ -3391,7 +3392,7 @@
           "date": "2026-12-18"
         }
       ],
-      "popularity": 59
+      "popularity": 58
     },
     {
       "id": "hot-byredo-latulipe-glowpick",
@@ -4317,7 +4318,7 @@
           "date": "2026-12-21"
         }
       ],
-      "popularity": 36
+      "popularity": 35
     },
     {
       "id": "new-tamburins-hair-chamo",
@@ -4344,7 +4345,7 @@
           "date": "2026-04-06"
         }
       ],
-      "popularity": 32
+      "popularity": 31
     },
     {
       "id": "new-bibiang-walnutcreek",
@@ -4447,7 +4448,7 @@
           "date": "2026-12-03"
         }
       ],
-      "popularity": 50
+      "popularity": 49
     },
     {
       "id": "new-tf-neroliportofino-parfum",
@@ -5186,7 +5187,7 @@
           "date": "2026-06-01"
         }
       ],
-      "popularity": 30
+      "popularity": 29
     },
     {
       "id": "celeb-ningning-roseofnoman",
@@ -5782,7 +5783,7 @@
           "date": "2026-12-13"
         }
       ],
-      "popularity": 62
+      "popularity": 61
     },
     {
       "id": "hot-montblanc-legend-oliveyoung",
@@ -6020,7 +6021,7 @@
           "date": "2026-11-30"
         }
       ],
-      "popularity": 58
+      "popularity": 57
     },
     {
       "id": "hot-bodyshop-whitemusk-oliveyoung",
@@ -6042,7 +6043,7 @@
           "date": "2026-11-30"
         }
       ],
-      "popularity": 58
+      "popularity": 57
     },
     {
       "id": "hot-xerjoff-naxos-fragrantica",
@@ -6398,7 +6399,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 61
+      "popularity": 60
     },
     {
       "id": "celeb-karina-nectarine",
@@ -6420,7 +6421,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 61
+      "popularity": 60
     },
     {
       "id": "celeb-sunghoon-santal33",
@@ -6442,7 +6443,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 61
+      "popularity": 60
     },
     {
       "id": "celeb-kimchaewon-blanche",
@@ -6464,7 +6465,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 61
+      "popularity": 60
     },
     {
       "id": "celeb-bibi-osmanthuslove",
@@ -6491,7 +6492,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 70
+      "popularity": 69
     },
     {
       "id": "celeb-taeyeon-dove",
@@ -6518,7 +6519,7 @@
           "date": "2026-12-09"
         }
       ],
-      "popularity": 70
+      "popularity": 69
     },
     {
       "id": "new-montblanc-explorerinfinite",
@@ -6583,6 +6584,161 @@
         }
       ],
       "popularity": 69
+    },
+    {
+      "id": "new-sw19-midnight-100ml",
+      "category": "신상",
+      "perfumeId": "sw19-midnight",
+      "headline": "SW19 미드나잇, 100ml 대용량으로 새로 나왔다",
+      "line": "SW19 미드나잇 오 드 퍼퓸 100ml — 은방울꽃·화이트 로터스에서 화이트 머스크·샌달우드로. 12월 21일부터 무신사 단독 런칭 기획전(12.21~1.3)을 열고 100ml를 정가 189,000원에서 5% 할인한 179,550원에 선보여요. SW19 공식몰 정가도 189,000원.",
+      "sourceType": "브랜드·유통 공지",
+      "sourceName": "무신사",
+      "sourceLabel": "무신사 · 2026.12.21",
+      "sourceUrl": "https://www.musinsa.com/content/1574369696806001888",
+      "sourceDate": "2026-12-21",
+      "verifiedAt": "2026-12-22",
+      "expiresAt": "2027-01-20",
+      "evidence": [
+        {
+          "label": "무신사 — Midnight 오 드 퍼퓸 론칭 (무신사 단독 런칭 및 할인 2026.12.21–2027.01.03)",
+          "url": "https://www.musinsa.com/content/1574369696806001888",
+          "date": "2026-12-21"
+        },
+        {
+          "label": "무신사 — 에스더블유나인틴(SW19) Midnight 오 드 퍼퓸 100ml 189,000원 / 5% 179,550원",
+          "url": "https://www.musinsa.com/products/7695903",
+          "date": "2026-12-22 확인"
+        },
+        {
+          "label": "SW19 공식몰 — Midnight 오 드 퍼퓸 (100ml) 189,000원",
+          "url": "https://sw19official.com/product/midnight-%EC%98%A4-%EB%93%9C-%ED%8D%BC%ED%93%B8-100ml/482/",
+          "date": "2026-12-22 확인"
+        }
+      ],
+      "popularity": 68
+    },
+    {
+      "id": "new-shiro-warm-eden",
+      "category": "신상",
+      "perfumeId": "shiro-warm-eden",
+      "headline": "하퍼스바자 크리스마스 선물 5선에 오른 시로 '웜 에덴'",
+      "line": "시로 웜 에덴 오 드 퍼퓸 — 핑크 페퍼·카르다몸에서 마린·장미, 시더우드·머스크로. 2026 홀리데이 한정 3종 가운데 '기억'을 스파이시 마린 우디로 풀어낸 향으로, 50ml 122,000원이에요.",
+      "sourceType": "매거진 보도",
+      "sourceName": "하퍼스 바자 코리아",
+      "sourceLabel": "하퍼스 바자 코리아 · 2026.12.21",
+      "sourceUrl": "https://www.harpersbazaar.co.kr/article/1915291",
+      "sourceDate": "2026-12-21",
+      "verifiedAt": "2026-12-22",
+      "expiresAt": "2027-01-20",
+      "evidence": [
+        {
+          "label": "하퍼스바자 코리아 — 크리스마스 선물 리스트에 꼭 넣고 싶은 향수 5 (시로 웜 에덴)",
+          "url": "https://www.harpersbazaar.co.kr/article/1915291",
+          "date": "2026-12-21"
+        },
+        {
+          "label": "SHIRO 공식몰 — 웜 에덴 오 드 퍼퓸 50ml 122,000원 (노트·지속시간)",
+          "url": "https://shiro-shiro.kr/products/2026-warm-eden-eau-de-parfum",
+          "date": "2026-12-22 확인"
+        },
+        {
+          "label": "머니투데이 — 시로, 여행 테마 홀리데이 퍼퓸 3종 한정 출시 (2026.12.11)",
+          "url": "https://www.mt.co.kr/living/2026/12/11/2026121122521560355",
+          "date": "2026-12-11"
+        }
+      ],
+      "popularity": 72
+    },
+    {
+      "id": "hot-spate-matcha-trend",
+      "category": "핫이슈",
+      "perfumeId": "kuoca-matchalatte",
+      "headline": "한국인이 요즘 가장 찾는 향은 '말차' — 1년 새 1000% 넘게 늘었다",
+      "line": "스페이트(Spate)가 구글·틱톡·인스타그램 데이터로 분석한 한국 향 소비 트렌드 — 말차가 월평균 인기도 지수 15만 9,500포인트(전년비 1000%↑)로 가장 큰 폭으로 늘었고, 생강(77.1%)·무화과(36.0%)·바닐라(53.2%)가 뒤를 이었어요. 우유·두유·쌀 같은 밀키 구르망도 1000% 넘게 올랐고 바디미스트(+374.7%)·헤어미스트(+221.5%)가 함께 커졌습니다. 쿠오카는 '말차 라떼' 향을 핸드크림·바디로션·워시로 확장했어요.",
+      "sourceType": "업계 분석 보도",
+      "sourceName": "약업신문",
+      "sourceLabel": "약업신문 · 2026.12.15",
+      "sourceUrl": "https://www.yakup.com/news/index.html?mode=view&nid=336609",
+      "sourceDate": "2026-12-15",
+      "verifiedAt": "2026-12-22",
+      "expiresAt": "2027-01-14",
+      "evidence": [
+        {
+          "label": "약업신문 — 향수 시장에 말차 열풍…우유 향도 뜬다 (스페이트 한국 향기 소비 트렌드)",
+          "url": "https://www.yakup.com/news/index.html?mode=view&nid=336609",
+          "date": "2026-12-15"
+        },
+        {
+          "label": "쿠오카 공식몰 — 말차 라떼 오 드 퍼퓸 50ml 150,000원",
+          "url": "https://www.kuoca.com/product/%EB%A7%90%EC%B0%A8-%EB%9D%BC%EB%96%BC-%EC%98%A4-%EB%93%9C-%ED%8D%BC%ED%93%B8/379/category/155/display/1/",
+          "date": "2026-12-22 확인"
+        },
+        {
+          "label": "얼루어 코리아 — 2026 베스트 오브 뷰티 수상작: 쿠오카 말차 라떼 (2026.09.28)",
+          "url": "https://www.allurekorea.com/2026/09/28/%ed%96%a5%ec%9c%bc%eb%a1%9c-%ec%a6%90%ea%b8%b0%eb%8a%94-%ec%83%88%eb%a1%9c%ec%9a%b4-%eb%af%b8%ec%8b%9d-%ea%b2%bd%ed%97%98/",
+          "date": "2026-09-28"
+        }
+      ],
+      "popularity": 61
+    },
+    {
+      "id": "celeb-juhun-oudsatinmood",
+      "category": "셀럽",
+      "perfumeId": "mfk-oudsatinmood",
+      "headline": "코르티스 주훈이 위버스 라이브에서 꺼낸 향은 '오우드 사틴 무드'",
+      "line": "메종 프란시스 커정 오우드 사틴 무드 오 드 퍼퓸 — 제비꽃에서 장미, 오우드·벤조인·바닐라·앰버로. 위버스 라이브에서 새로 산 향수를 소개하며 한참 맡아본 뒤 '여자가 사용해도 나쁘지 않겠다'고 한 향이에요.",
+      "sourceType": "매거진 보도",
+      "sourceName": "코스모폴리탄 코리아",
+      "sourceLabel": "코스모폴리탄 코리아 · 2026.12.13",
+      "sourceUrl": "https://www.cosmopolitan.co.kr/article/1914679",
+      "sourceDate": "2026-12-13",
+      "verifiedAt": "2026-12-22",
+      "expiresAt": "2027-01-12",
+      "evidence": [
+        {
+          "label": "코스모폴리탄 코리아 — 코르티스 주훈과 전소미가 공답한 찐향수, 정체 공개",
+          "url": "https://www.cosmopolitan.co.kr/article/1914679",
+          "date": "2026-12-13"
+        },
+        {
+          "label": "Fragrantica — Oud Satin Mood Maison Francis Kurkdjian (평점 4.20 · 10,908표)",
+          "url": "https://www.fragrantica.kr/perfumes/Maison-Francis-Kurkdjian/Oud-Satin-Mood-30352.html",
+          "date": "2026-12-22 확인"
+        },
+        {
+          "label": "글로우픽 — 메종 프란시스 커정 우드 사틴 무드 오 드 퍼퓸 (4.19 · 리뷰 29)",
+          "url": "https://www.glowpick.com/products/52225",
+          "date": "2026-12-21 확인"
+        }
+      ],
+      "popularity": 69
+    },
+    {
+      "id": "hot-kream-orpheon-rising",
+      "category": "핫이슈",
+      "perfumeId": "diptyque-orpheon",
+      "headline": "KREAM 급상승 뷰티 2위 — 딥티크 오르페옹 75ml, 42% 올라 190,000원",
+      "line": "12월 22일 09:48 기준 KREAM 급상승 뷰티 랭킹에서 딥티크 오르페옹 오 드 퍼퓸 75ml가 2위(190,000원, 42% 상승)에 올랐어요. 같은 랭킹 11위에는 딥티크 플레르 드 뽀 75ml가 230,000원으로 함께 보였습니다.",
+      "sourceType": "리셀 플랫폼 랭킹",
+      "sourceName": "KREAM",
+      "sourceLabel": "KREAM 급상승 뷰티 랭킹 · 2026.12.22 09:48",
+      "sourceUrl": "https://kream.co.kr/content/ranking_31-rising",
+      "sourceDate": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "expiresAt": "2027-01-21",
+      "evidence": [
+        {
+          "label": "KREAM — 급상승 뷰티 랭킹 (12.22 09:48 기준): 2위 딥티크 오르페옹 오 드 퍼퓸 75ml 190,000원",
+          "url": "https://kream.co.kr/content/ranking_31-rising",
+          "date": "2026-12-22"
+        },
+        {
+          "label": "KREAM — 딥티크 오르페옹 오 드 퍼퓸 75ml 상품 페이지",
+          "url": "https://kream.co.kr/products/61035",
+          "date": "2026-12-22 확인"
+        }
+      ],
+      "popularity": 77
     }
   ]
 }
