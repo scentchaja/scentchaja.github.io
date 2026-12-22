@@ -1737,6 +1737,33 @@
     .maker-note__body{font-size:12.5px; line-height:1.78;}
   }
 
+  /* ============================================================
+     2026-12-22 — 결과 '다시 찾기' 버튼 시인성 개선
+     - 하단: 버밀리언 솔리드 pill(54px) + ↺ 아이콘, '전체 보기'는 조용한 밑줄 링크로 위계 분리
+     - 상단: 결과 헤더 eyebrow 줄 오른쪽에 가벼운 pill(44px) — 스크롤 없이 바로 재시작
+     - 결과 화면은 resultBody.innerHTML 재렌더이므로 클릭은 resultBody 위임([data-retry])으로 처리
+     ============================================================ */
+  .result-top{display:flex; align-items:center; justify-content:space-between; gap:8px 14px; flex-wrap:wrap;}
+  .retry-btn{display:inline-flex; align-items:center; justify-content:center; gap:8px; flex:none; min-height:44px; padding:0 19px 0 16px; border:1.5px solid var(--accent); border-radius:999px; background:var(--accent); color:#fff; font-family:var(--sans); font-size:13px; font-weight:700; letter-spacing:.01em; line-height:1; white-space:nowrap; box-shadow:0 12px 24px -14px rgba(232,69,44,.85); transition:background-color .18s ease, border-color .18s ease, transform .16s ease, box-shadow .18s ease;}
+  .retry-btn:hover{background:#D63D23; border-color:#D63D23; color:#fff; transform:translateY(-1px); box-shadow:0 14px 26px -12px rgba(200,52,26,.8);}
+  .retry-btn:active{transform:scale(.97);}
+  .retry-btn:focus-visible{outline:2px solid var(--ink); outline-offset:3px;}
+  .retry-btn__ico{display:inline-block; font-size:16px; line-height:1; transition:transform .35s cubic-bezier(.3,1.3,.5,1);}
+  .retry-btn:hover .retry-btn__ico{transform:rotate(-180deg);}
+  .retry-btn--top{min-height:44px; padding:0 16px 0 13px; font-size:12px; box-shadow:0 8px 18px -12px rgba(232,69,44,.8);}
+  .retry-btn--top .retry-btn__ico{font-size:15px;}
+  .result-actions{display:flex; flex-wrap:wrap; align-items:center; gap:12px 22px; margin-top:clamp(44px,5vw,64px);}
+  .result-actions .retry-btn{min-height:54px; padding:0 28px 0 24px; gap:9px; font-size:14px;}
+  .result-actions .retry-btn__ico{font-size:18px;}
+  .result-actions .text-btn.archive-jump{display:inline-flex; align-items:center; min-height:44px; padding:0 2px; border:0; border-bottom:1px solid #B7AFA3; border-radius:0; background:none; color:#5c554c; font-size:12px; font-weight:600; letter-spacing:.05em; white-space:nowrap;}
+  .result-actions .text-btn.archive-jump:hover{color:#000; border-bottom-color:#000;}
+  @media (max-width:720px){
+    .result-top{gap:6px 10px;}
+    .retry-btn--top{min-height:44px; padding:0 15px 0 12px; font-size:12px;}
+    .result-actions{gap:12px 18px;}
+    .result-actions .retry-btn{min-height:52px; padding:0 24px 0 20px; font-size:13.5px;}
+  }
+
 </style>
 </head>
 <body>
@@ -3125,7 +3152,8 @@
   function resultShell(){
     var html = '';
     html += '<div class="result-head">'
-      + '<p class="eyebrow eyebrow--bar">나의 향 프로필</p>'
+      + '<div class="result-top"><p class="eyebrow eyebrow--bar">나의 향 프로필</p>'
+      + '<button type="button" class="retry-btn retry-btn--top" data-retry="top" aria-label="처음부터 다시 찾기"><span class="retry-btn__ico" aria-hidden="true">↺</span>다시 찾기</button></div>'
       + '<h2 class="result-title" id="resultTitle">' + summaryHeadline(state.moods) + '</h2>'
       + '<p class="result-sub">' + summaryBody() + '</p>'
       + '</div>';
@@ -3182,8 +3210,8 @@
       + '<div id="avoidStatus"></div>'
       + '</section>';
 
-    html += '<div class="result-actions"><button type="button" class="text-btn" id="retryBtn">다시 찾기 ↺</button>'
-      + '<button type="button" class="text-btn" id="archiveJump">' + PERFUMES.length + '종 전체 보기 →</button></div>';
+    html += '<div class="result-actions"><button type="button" class="retry-btn" id="retryBtn" data-retry="bottom"><span class="retry-btn__ico" aria-hidden="true">↺</span>다시 찾기</button>'
+      + '<button type="button" class="text-btn archive-jump" id="archiveJump">' + PERFUMES.length + '종 전체 보기 →</button></div>';
 
     html += '<div class="result-legal">'
       + '<p>일부 외부 구매 링크는 제휴 마케팅 활동의 일환으로 수수료를 제공받을 수 있습니다. 가격·평점은 2026-12-21 조회 기준이며 판매처·프로모션에 따라 달라질 수 있습니다.</p>'
@@ -3377,7 +3405,7 @@
       renderAvoid(); renderPicks();
       return;
     }
-    if (e.target.closest('#retryBtn')) { resetQuiz(); return; }
+    if (e.target.closest('#retryBtn') || e.target.closest('[data-retry]')) { resetQuiz(); return; }
     if (e.target.closest('#archiveJump')) { setView('home', {scroll:'archive'}); return; }
   });
 
