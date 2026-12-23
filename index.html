@@ -1807,6 +1807,23 @@
     .modal__foot .btn-detail{font-size:11px; padding:0 6px;}
   }
 
+  /* ============================================================
+     2026-12-23 — 퀴즈 진행 중 '시향 바구니' FAB가 이전/다음 버튼을 가리지 않도록
+     · 01~06 질문 화면에서는 우하단 플로팅 FAB를 띄우지 않는다(updateBasketFab)
+     · 바구니에 1개 이상 담겨 있을 때만 질문 상단 줄 오른쪽에 인라인 바구니 칩을 보여 준다
+     ============================================================ */
+  .fquiz__top{display:flex; align-items:center; justify-content:space-between; gap:10px 12px; flex-wrap:wrap; margin-bottom:clamp(18px,4vw,30px);}
+  .fquiz__top .fquiz__back{margin-bottom:0;}
+  .quiz-basket{display:inline-flex; align-items:center; gap:8px; min-height:40px; padding:0 6px 0 15px; border:1px solid var(--ink); border-radius:999px; background:var(--ink); color:#fff; font-size:11.5px; font-weight:600; letter-spacing:.04em; white-space:nowrap; box-shadow:0 12px 24px -16px rgba(20,12,6,.7); transition:background-color .18s ease, color .18s ease, border-color .18s ease, transform .16s ease;}
+  .quiz-basket:hover{background:var(--accent); border-color:var(--accent); color:#fff; transform:translateY(-1px);}
+  .quiz-basket:active{transform:scale(.97);}
+  .quiz-basket__n{display:inline-flex; align-items:center; justify-content:center; min-width:28px; height:28px; padding:0 6px; border-radius:50%; background:var(--accent); color:#fff; font-size:12px; font-weight:800; font-variant-numeric:tabular-nums;}
+  .quiz-basket:hover .quiz-basket__n{background:#fff; color:var(--accent-deep);}
+  @media (max-width:380px){
+    .quiz-basket{min-height:38px; padding:0 5px 0 13px; font-size:11px;}
+    .quiz-basket__n{min-width:26px; height:26px; font-size:11.5px;}
+  }
+
 </style>
 </head>
 <body>
@@ -1873,7 +1890,10 @@
   <section class="fquiz" id="fquiz" hidden aria-label="향 찾기 질문">
     <div class="wrap">
       <div class="fquiz__head">
-        <button type="button" class="fquiz__back" id="backIntro">← 처음으로</button>
+        <div class="fquiz__top">
+          <button type="button" class="fquiz__back" id="backIntro">← 처음으로</button>
+          <button type="button" class="quiz-basket" id="quizBasket" hidden aria-label="시향 바구니 열기"><span>시향 바구니</span><span class="quiz-basket__n" id="quizBasketCount">0</span></button>
+        </div>
         <p class="eyebrow">SCENT TEST · 01 — 06</p>
         <h2 class="fquiz__title">나의 향수 찾기</h2>
       </div>
@@ -2354,6 +2374,7 @@
       modal = $('modal'), modalBody = $('modalBody'), modalClose = $('modalClose'),
       modalBack = $('modalBack'), modalBuy = $('modalBuy'), modalScroll = $('modalScroll'), toastEl = $('toast'),
       giftView = $('viewGift'), giftBody = $('giftBody'), basketFab = $('basketFab'), basketCount = $('basketCount'),
+      quizBasket = $('quizBasket'), quizBasketCount = $('quizBasketCount'),
       viewTrend = $('viewTrend'), journalGrid = $('journalGrid'), trendGrid = $('trendGrid'),
       trendStatus = $('trendStatus'), trendEmpty = $('trendEmpty');
 
@@ -3965,8 +3986,16 @@
   }
   function updateBasketFab(){
     if (!basketFab) return;
-    if (basketCount) basketCount.textContent = plan.ids.length;
-    basketFab.hidden = !!((currentView === 'gift') || !planSection.hidden);
+    var n = plan.ids.length;
+    if (basketCount) basketCount.textContent = n;
+    /* 질문(01~06) 화면에서는 우하단 FAB가 '이전/다음' 버튼을 가리므로 띄우지 않는다.
+       바구니에 담긴 향이 있을 때만 질문 상단 줄의 인라인 칩으로 열 수 있다. */
+    var inQuiz = (currentView === 'finder' && finderMode === 'quiz' && !fquiz.hidden && resultSection.hidden && planSection.hidden);
+    basketFab.hidden = !!((currentView === 'gift') || !planSection.hidden || inQuiz);
+    if (quizBasket) {
+      quizBasket.hidden = !(inQuiz && n > 0);
+      if (quizBasketCount) quizBasketCount.textContent = n;
+    }
   }
 
   /* 가벼운 향 → 무거운 향: 무게·확산력·노트·지속력을 함께 본다 */
@@ -5970,6 +5999,8 @@
     if (ce) { copyText('scentchaja@gmail.com', '메일 주소를 복사했어요 — scentchaja@gmail.com'); return; }
     var fab = e.target.closest('#basketFab');
     if (fab) { openBasket(); return; }
+    var qfb = e.target.closest('#quizBasket');
+    if (qfb) { openBasket(); return; }
     var bopen = e.target.closest('[data-basket-open]');
     if (bopen) { openBasket(); return; }
     var pt = e.target.closest('[data-plan-toggle]');
