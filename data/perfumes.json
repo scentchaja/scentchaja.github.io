@@ -1,9 +1,9 @@
 {
  "meta": {
   "project": "SCENTCHAJA(센차자) 향수 아카이브",
-  "version": "4.0",
-  "builtAt": "2026-12-22 (KST)",
-  "count": 311,
+  "version": "4.1",
+  "builtAt": "2026-12-23 (KST)",
+  "count": 313,
   "sources": [
    "projects/sayu/perfumes-detail-data.json (14종)",
    "projects/sayu/perfumes-detail-extra.json (30종)",
@@ -13,7 +13,8 @@
    "projects/scentchaja/.work/batch2_designer_niche/batch2.json (50종)",
    "projects/scentchaja/.work/batch4_global_niche/batch4.json (50종)",
    "projects/scentchaja/.work/update_trends_20261221_1030.py (4종)",
-   "projects/scentchaja/.work/update_trends_20261222_1030.py (3종)"
+   "projects/scentchaja/.work/update_trends_20261222_1030.py (3종)",
+   "projects/scentchaja/.work/update_trends_20261223_1030.py (2종)"
   ],
   "tagBasis": "moods·weight·occ·budget은 수집 데이터 그대로, 나이대(ageGroups)·직업군(occupations)은 향조·무게감·가격대·상황을 규칙으로 파생.",
   "ratingPolicy": "overall.score는 확인된 출처 평점의 단순 평균. 순위는 취향 적합도 기준이며 평점은 구매 참고 지표.",
@@ -116,6 +117,15 @@
     "mfk-oudsatinmood"
    ],
    "note": "트렌드 정기 업데이트(2026-12-22 10:30)에서 신규 향수 3종 추가(308→311). 모두 실물 보틀 이미지·가격·출처 확인 후 등재. 시로 웜 에덴(공식몰 122,000원·한정 품절), 쿠오카 말차 라떼(공식몰 150,000원·2026 얼루어 어워드), 메종 프란시스 커정 오우드 사틴 무드(Fragrantica 4.20). 기존 sw19-midnight에 100ml(189,000원) 반영."
+  },
+  "trendUpdate20261223": {
+   "addedAt": "2026-12-23 10:30 (KST)",
+   "added": 2,
+   "ids": [
+    "memo-odeon",
+    "daniel-truths-bombshell"
+   ],
+   "note": "트렌드 정기 업데이트(2026-12-23 10:30)에서 신규 향수 2종 추가(311→313). 모두 실물 보틀 이미지·가격·출처 확인 후 등재. 메모 파리 오데옹 X 장 줄리앙 한정판(75ml 420,000원·신세계인터내셔날 시향 행사 12.23~1.5), 다니엘 트루스 오일 퍼퓸 시그니처 밤쉘루스(10ml 63,000원·글로우픽 3위·롤온향수 1위)."
   }
  },
  "perfumes": [
@@ -46361,6 +46371,368 @@
    "imageWidth": 750,
    "imageHeight": 1000,
    "batch": "trend_update_20261222"
+  },
+  {
+   "id": "memo-odeon",
+   "brand": "MEMO PARIS",
+   "brandKo": "메모 파리",
+   "name": "ODÉON X JEAN JULLIEN EAU DE PARFUM",
+   "nameKo": "메모 파리 오데옹 X 장 줄리앙 오 드 퍼퓸",
+   "alias": "ODEON X JEAN JULLIEN",
+   "concentration": "오 드 퍼퓸(EDP)",
+   "gender": "unisex",
+   "family": "플로럴 우디 앰버 · 장미",
+   "launched": 2026,
+   "perfumer": "Aliénor Massenet",
+   "image": "assets/perfumes/memo-odeon.jpg",
+   "imageSource": "메모 파리 공식 온라인 스토어(memoparis.com) 한정판 보틀 이미지 1200×1200(2026-12-23 확인)",
+   "sizes": [
+    "75ml"
+   ],
+   "priceLines": [
+    "75ml · 정가 420,000원 (신세계인터내셔날·신세계V·29CM, 2026-12-23 확인)",
+    "75ml · 364,000원 (29CM 13% 할인, 2026-12-23 확인)",
+    "75ml · 378,000원 (카카오 선물하기 10% 할인, 2026-12-23 확인)",
+    "75ml · 255유로 (메모 파리 공식몰, 2026-12-23 확인)"
+   ],
+   "price": "420,000원",
+   "priceKrw": "75ml · 420,000원 (신세계V·29CM 정가)",
+   "priceNote": "국내 정가 75ml 420,000원(신세계V 410,000원, 29CM 364,000원·13% 할인, 카카오 선물하기 378,000원·10% 할인, 2026-12-23 확인). 해외 공식몰 255유로·미국 공식몰 $350. 신세계인터내셔날 수입·판매. 장 줄리앙 협업 글로벌 한정판.",
+   "priceBand": "42만 원대(75ml)",
+   "priceVolume": "75ml 기준",
+   "longevity": "5~7시간 안팎 — 사용자 리뷰 기준(개인차 큼)",
+   "longevityBasis": "Fragrantica 리뷰 평가가 '평균적'~'은은해 오래 머문다'로 갈림. 사용자 투표 지속력 5.7/10(742표, Scentsation 집계·2026-12-23 확인). 정규 오데옹 기준.",
+   "sillage": "은은~중간 — 장미와 패출리가 팔 길이 안쪽에서 차분하게 번짐",
+   "notes": "로즈 앱솔루트 · 캔디드 로즈 / 샌달우드 에센스 · 캐시미란 · 패출리 에센스 / 통카빈 앱솔루트 · 드라이 앰버 · 머스크",
+   "notesPyramid": {
+    "top": "로즈 앱솔루트 · 캔디드 로즈",
+    "middle": "샌달우드 에센스 · 캐시미란 · 패출리 에센스",
+    "base": "통카빈 앱솔루트 · 드라이 앰버 · 머스크"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 설탕에 절인 장미(캔디드 로즈)와 로즈 앱솔루트가 달콤하고 진하게 올라옵니다.",
+    "30분 뒤: 크리미한 샌달우드와 캐시미란이 장미를 감싸고, 패출리가 흙과 나무의 무게를 더합니다.",
+    "남는 잔향(5~7시간): 통카빈·드라이 앰버·머스크가 따뜻하고 파우더리하게 가라앉습니다."
+   ],
+   "season": "가을·겨울 중심 — 저녁·연말 선물에 잘 어울림",
+   "dayNight": "밤 위주 · 저녁 약속에도",
+   "style": "울코트 · 니트 · 저녁 약속",
+   "likes": [
+    "달콤한 장미 + 우디·앰버 조합을 좋아하는 분",
+    "장 줄리앙의 파리 하늘 보틀을 소장하고 싶은 분",
+    "파리지앵 감성의 니치 장미 향을 찾는 분"
+   ],
+   "cautions": [
+    "75ml 42만 원대로 가격대가 높습니다.",
+    "리뷰마다 '달콤한 장미'와 '우디 위주'로 평가가 갈립니다.",
+    "글로벌 한정판이라 재고가 한정적입니다."
+   ],
+   "ratings": [
+    {
+     "site": "Fragrantica",
+     "score": 4.04,
+     "count": 844,
+     "unit": "표",
+     "scale": 5,
+     "url": "https://www.fragrantica.kr/perfumes/Memo-Paris/Odeon-62839.html",
+     "verified": true,
+     "note": "정규 오데옹 오 드 퍼퓸 기준 평점 4.04/5 · 844표(2026-12-23 확인). 장 줄리앙 한정판과 같은 향."
+    },
+    {
+     "site": "글로우픽",
+     "score": 5.0,
+     "count": 2,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://www.glowpick.com/products/184410",
+     "verified": true,
+     "note": "정규 오데옹 기준 5.00/5 · 리뷰 2건(2026-12-23 확인). 표본이 적어 전체 평균에서는 제외."
+    },
+    {
+     "site": "MEMO PARIS 공식몰",
+     "score": null,
+     "count": 107,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://www.memoparis.com/products/odeon-x-jean-jullien-eau-de-parfum-75ml",
+     "verified": true,
+     "note": "공식몰 고객 리뷰 107건 중 93%가 별점 5점(2026-12-23 확인)."
+    }
+   ],
+   "reviewSummary": [
+    "Fragrantica 4.04/5(844표)로 '달콤한 장미 + 패출리·샌달우드 우디'라는 평이 많습니다.",
+    "글로우픽 리뷰 2건(5.00)은 '은은하게 달달한 장미인데 우디하고 중성적인 느낌', '잔향이 스모키하면서 달콤하다'고 썼습니다.",
+    "메모 파리 공식몰 리뷰 107건 중 93%가 별점 5점입니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "MEMO PARIS 공식몰",
+     "url": "https://www.memoparis.com/products/odeon-x-jean-jullien-eau-de-parfum-75ml",
+     "type": "store",
+     "verified": true,
+     "note": "75ml 255유로 · 공식 리뷰 107건(93% 5점). 2026-12-23 확인."
+    },
+    {
+     "label": "29CM",
+     "url": "https://www.29cm.co.kr/products/3536665",
+     "type": "store",
+     "verified": true,
+     "note": "75ml 정가 420,000원 → 364,000원(13% 할인). 2026-12-23 확인."
+    },
+    {
+     "label": "카카오 선물하기",
+     "url": "https://gift.kakao.com/product/12302891",
+     "type": "store",
+     "verified": true,
+     "note": "75ml 정가 420,000원 → 378,000원(10% 할인). 2026-12-23 확인."
+    },
+    {
+     "label": "뉴스핌 — 시향 행사 보도",
+     "url": "https://newspim.com/news/view/20261223000200",
+     "type": "search",
+     "verified": true,
+     "note": "분더샵 청담, 2027-01-05까지 장 줄리앙 전시 관람객 대상 1.5ml 시향 샘플."
+    }
+   ],
+   "overall": {
+    "score": 4.04,
+    "scale": 5,
+    "basis": "확인된 출처 평점을 5점 만점으로 환산한 단순 평균 (Fragrantica 4.04 · 정규 오데옹 기준)",
+    "sourcesUsed": [
+     "Fragrantica"
+    ],
+    "totalCount": 844
+   },
+   "overallScore": 4.04,
+   "budget": 4,
+   "moods": [
+    "warm",
+    "romantic",
+    "intense"
+   ],
+   "weight": "balanced",
+   "occ": [
+    "date",
+    "special"
+   ],
+   "avoid": [],
+   "feeling": "설탕에 절인 장미가 달콤하게 열리고, 샌달우드와 패출리가 우디한 무게를 받친 뒤 통카빈·앰버·머스크로 포근하게 가라앉는 장미 우디.",
+   "moment": "연말 저녁 약속, 특별한 날",
+   "longNote": "5~7시간 안팎",
+   "q": "MEMO PARIS 메모 파리 오데옹 X 장 줄리앙 오 드 퍼퓸 75ml",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "floral",
+    "woody",
+    "sweet"
+   ],
+   "ageGroups": [
+    "20대 후반~30대",
+    "40대+"
+   ],
+   "occupations": [
+    "오피스·직장인",
+    "크리에이티브·자유직"
+   ],
+   "seasonTags": [
+    "fall",
+    "winter"
+   ],
+   "seasonText": "가을·겨울 중심 — 저녁·연말 선물에 잘 어울림",
+   "dayNightTags": [
+    "night",
+    "day"
+   ],
+   "styleText": "울코트 · 니트 · 저녁 약속",
+   "imageWidth": 1200,
+   "imageHeight": 1200,
+   "batch": "trend_update_20261223"
+  },
+  {
+   "id": "daniel-truths-bombshell",
+   "brand": "DANIEL'S TRUTH",
+   "brandKo": "다니엘 트루스",
+   "name": "OIL PERFUME SIGNATURE BOMBSHELLUTH",
+   "nameKo": "다니엘 트루스 오일 퍼퓸 시그니처 밤쉘루스",
+   "alias": "SIGNATURE BOMBSHELL",
+   "concentration": "오일 퍼퓸(롤온·퓨어 오일)",
+   "gender": "unisex",
+   "family": "플로럴 프루티 머스크 · 작약",
+   "launched": 2021,
+   "image": "assets/perfumes/daniel-truths-bombshell.jpg",
+   "imageSource": "글로우픽 제품 이미지(dn5hzapyfrpio.cloudfront.net 500×500, 2026-12-23 확인)",
+   "sizes": [
+    "10ml"
+   ],
+   "priceLines": [
+    "10ml · 정가 63,000원 (다니엘 트루스 공식몰·현대Hmall·컬리, 2026-12-23 확인)",
+    "10ml · 59,850원 (올리브영·컬리 5% 할인, 2026-12-23 확인)",
+    "10ml · 43,000원~50,000원 (KREAM 호가 43,000원·최근 거래 49,000원, 2026-12-23 확인)"
+   ],
+   "price": "63,000원",
+   "priceKrw": "10ml · 63,000원 (공식 정가)",
+   "priceNote": "브랜드 공식몰·현대Hmall·컬리 정가 63,000원(2026-12-23 확인). 올리브영·컬리 5% 할인 59,850원. KREAM 발매가 63,000원·최근 거래 49,000원·호가 43,000원(2026-12-23 확인).",
+   "priceBand": "6만 원대(10ml)",
+   "priceVolume": "10ml 기준",
+   "longevity": "4~10시간 안팎 — 오일 타입, 브랜드 안내 14시간·후기 편차 큼",
+   "longevityBasis": "브랜드 공식 안내는 피부에 흡수된 뒤 약 14시간 발향(안티엔터테인먼트 이터널 저니 소개). 글로우픽 후기는 4시간~10시간 이상으로 갈림(2026-12-23 확인).",
+   "sillage": "은은~중간 — 피부에 밀착돼 내 주변에서 조용히 번짐",
+   "notes": "작약 · 작약 열매 / 무화과 · 아로니아 · 블루베리 / 화이트 머스크",
+   "notesPyramid": {
+    "top": "작약 · 작약 열매",
+    "middle": "무화과 · 아로니아 · 블루베리",
+    "base": "화이트 머스크"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 맑고 사랑스러운 작약과 작약 열매가 화사하게 올라옵니다.",
+    "30분 뒤: 무화과·아로니아·블루베리의 달콤한 과즙이 꽃향에 부드럽게 겹칩니다.",
+    "남는 잔향(4~10시간): 화이트 머스크가 갓 씻은 듯 깨끗하고 파우더리하게 남습니다."
+   ],
+   "season": "사계절 무난 — 봄·가을에 특히 화사함",
+   "dayNight": "낮·밤 모두",
+   "style": "블라우스 · 니트 · 데일리",
+   "likes": [
+    "화사한 작약·프루티 플로럴을 좋아하는 분",
+    "가방에 넣고 덧바르는 롤온 오일 향을 찾는 분",
+    "알코올 없이 은은하게 스미는 향을 원하는 분"
+   ],
+   "cautions": [
+    "10ml 63,000원으로 용량 대비 가격이 있습니다.",
+    "롤온 오일 타입이라 분사형처럼 넓게 퍼지지 않습니다.",
+    "'쨍한 꽃 샴푸향', '달콤함이 느끼해질 수 있다'는 후기도 있습니다."
+   ],
+   "ratings": [
+    {
+     "site": "Fragrantica",
+     "score": 4.21,
+     "count": 19,
+     "unit": "표",
+     "scale": 5,
+     "url": "https://www.fragrantica.kr/perfumes/Daniel-s-Truth/Signature-Bombshelluth-132132.html",
+     "verified": true,
+     "note": "Fragrantica 평점 4.21/5 · 19표(2026-12-23 확인)."
+    },
+    {
+     "site": "글로우픽",
+     "score": 4.58,
+     "count": 63,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://www.glowpick.com/products/184502",
+     "verified": true,
+     "note": "글로우픽 평점 4.58/5 · 리뷰 63건 · 롤온향수 1위(2026-12-23 확인)."
+    },
+    {
+     "site": "KREAM",
+     "score": 5.0,
+     "count": 73,
+     "unit": "건",
+     "scale": 5,
+     "url": "https://kream.co.kr/products/558783",
+     "verified": true,
+     "note": "KREAM 리뷰 5.0/5 · 73건(2026-12-23 확인). 거래 플랫폼 특성상 후기가 높아 전체 평균에서는 제외."
+    }
+   ],
+   "reviewSummary": [
+    "글로우픽 4.58/5(63건)·Fragrantica 4.21/5(19표)로 '은은하고 고급스러운 꽃향', '지속력이 좋다'는 평이 많습니다.",
+    "글로우픽 리뷰는 '파우더리한 작약·머스크', '색조 없이 깨끗한 꽃 샴푸향' 쪽과 '달콤함이 느끼하다'는 의견으로 갈립니다.",
+    "2026 리뉴얼 '밤쉘루스'는 지속력이 보강됐다는 평이 많고, KREAM 5.0점(73건)입니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "다니엘 트루스 공식몰",
+     "url": "https://danielstruth.com/shop/shopdetail.html?branduid=11925374",
+     "type": "store",
+     "verified": true,
+     "note": "10ml 63,000원 · 노트: 작약·작약 열매 / 무화과·아로니아·블루베리 / 화이트 머스크. 2026-12-23 확인."
+    },
+    {
+     "label": "글로우픽",
+     "url": "https://www.glowpick.com/products/184502",
+     "type": "review",
+     "verified": true,
+     "note": "평점 4.58 · 리뷰 63건 · 롤온향수 1위."
+    },
+    {
+     "label": "KREAM",
+     "url": "https://kream.co.kr/products/558783",
+     "type": "store",
+     "verified": true,
+     "note": "발매가 63,000원 · 최근 거래 49,000원 · 호가 43,000원 · 리뷰 5.0(73건)."
+    },
+    {
+     "label": "올리브영",
+     "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?dispCatNo=100000100050013&goodsNo=A000001003106",
+     "type": "store",
+     "verified": true,
+     "note": "정가 63,000원 → 5% 할인 59,850원. 2026-12-23 확인."
+    }
+   ],
+   "overall": {
+    "score": 4.4,
+    "scale": 5,
+    "basis": "확인된 출처 평점을 5점 만점으로 환산한 단순 평균 (Fragrantica 4.21 · 글로우픽 4.58)",
+    "sourcesUsed": [
+     "Fragrantica",
+     "글로우픽"
+    ],
+    "totalCount": 82
+   },
+   "overallScore": 4.4,
+   "budget": 2,
+   "moods": [
+    "sweet",
+    "romantic",
+    "clean"
+   ],
+   "weight": "balanced",
+   "occ": [
+    "daily",
+    "work",
+    "date"
+   ],
+   "avoid": [],
+   "feeling": "사랑스러운 작약이 화사하게 열리고, 블루베리·무화과의 달콤한 과즙이 겹친 뒤 화이트 머스크로 갓 씻은 듯 깨끗하게 남는 프루티 플로럴.",
+   "moment": "데일리, 봄·가을 나들이와 약속",
+   "longNote": "4~10시간 안팎",
+   "q": "다니엘 트루스 오일 퍼퓸 시그니처 밤쉘루스 10ml",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "floral",
+    "sweet",
+    "powdery"
+   ],
+   "ageGroups": [
+    "20대 초반",
+    "20대 후반~30대"
+   ],
+   "occupations": [
+    "학생·캠퍼스",
+    "오피스·직장인"
+   ],
+   "seasonTags": [
+    "spring",
+    "summer",
+    "fall",
+    "winter"
+   ],
+   "seasonText": "사계절 무난 — 봄·가을에 특히 화사함",
+   "dayNightTags": [
+    "day",
+    "night"
+   ],
+   "styleText": "블라우스 · 니트 · 데일리",
+   "imageWidth": 500,
+   "imageHeight": 500,
+   "batch": "trend_update_20261223"
   }
  ]
 }

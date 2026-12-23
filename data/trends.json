@@ -2,8 +2,8 @@
   "meta": {
     "project": "SCENTCHAJA(센차자) 트렌드",
     "version": "2.2",
-    "builtAt": "2026-12-22",
-    "count": 255,
+    "builtAt": "2026-12-23",
+    "count": 259,
     "categories": [
       "전체",
       "핫이슈",
@@ -11,14 +11,14 @@
       "셀럽"
     ],
     "policy": "공개적으로 확인된 1차 출처(인터뷰·방송·공식 채널·매거진 보도·판매처 랭킹·브랜드 공지)가 있는 항목만 등재. 셀럽 사진·방송 캡처·브랜드 로고는 사용하지 않고 아카이브의 실제 보틀 사진만 사용. '쓰는 향수'처럼 단정하지 않고 확인 수준에 맞게 표현.",
-    "popularityNote": "popularity(1~100)는 외부 실제 지표(최대 55) + 최신성 보정(최대 45)으로 재계산한 인기순 정렬 점수이며 실제 조회수 지표가 아니다. ① 외부 지표: 랭킹·판매 순위 신호(카드 헤드라인·본문·출처명에서 탐지한 구체적 순위 — 1위 25, 2~3위 21, 4~10위 16, 11~20위 12, 그 외 랭킹·급상승·베스트·어워즈 언급 8, 최대 25) + 공식 출처 수(중복 매체 제거 — 1곳 8, 2곳 14, 3곳 이상 18) + 매체 공신력·화제성(주요 패션지·대형 리테일·공식 브랜드·주요 언론 8 / 기타 매체 5 / 커뮤니티·분석 3 + 셀럽 4·신상 2, 최대 12). ② 최신성 보정(기준일 2026-12-22, sourceDate 경과일 기준): 0~7일 40~45, 8~30일 30~39, 31~90일 18~29, 91~180일 10~17, 181일 이상 2~9 선형 감쇠. 합산 후 1~100 클램프. 계산 스크립트 .work/recalc_trend_popularity.py.",
+    "popularityNote": "popularity(1~100)는 외부 실제 지표(최대 55) + 최신성 보정(최대 45)으로 재계산한 인기순 정렬 점수이며 실제 조회수 지표가 아니다. ① 외부 지표: 랭킹·판매 순위 신호(카드 헤드라인·본문·출처명에서 탐지한 구체적 순위 — 1위 25, 2~3위 21, 4~10위 16, 11~20위 12, 그 외 랭킹·급상승·베스트·어워즈 언급 8, 최대 25) + 공식 출처 수(중복 매체 제거 — 1곳 8, 2곳 14, 3곳 이상 18) + 매체 공신력·화제성(주요 패션지·대형 리테일·공식 브랜드·주요 언론 8 / 기타 매체 5 / 커뮤니티·분석 3 + 셀럽 4·신상 2, 최대 12). ② 최신성 보정(기준일 2026-12-23, sourceDate 경과일 기준): 0~7일 40~45, 8~30일 30~39, 31~90일 18~29, 91~180일 10~17, 181일 이상 2~9 선형 감쇠. 합산 후 1~100 클램프. 계산 스크립트 .work/recalc_trend_popularity.py.",
     "disclaimer": "공개적으로 확인된 출처만 실어요. 확인되지 않은 개인 취향은 사실처럼 쓰지 않아요. 셀럽 아이템은 공식 인터뷰·방송·매거진 등 확인된 출처를 바탕으로 정리했으며, 개인의 취향 변화나 협찬 여부에 따라 실제 사용 제품과 다를 수 있습니다. SCENTCHAJA는 연예인·브랜드와 무관한 큐레이션입니다.",
     "categoryCounts": {
-      "핫이슈": 89,
-      "신상": 72,
+      "핫이슈": 92,
+      "신상": 73,
       "셀럽": 94
     },
-    "uniquePerfumes": 209,
+    "uniquePerfumes": 211,
     "sources": {
       "base": 14,
       "trend_batch1_celeb": 60,
@@ -26,7 +26,8 @@
       "trend_batch3_new": 60,
       "trend_batch4_extra": 48,
       "trend_update_20261221_1030": 8,
-      "trend_update_20261222_1030": 5
+      "trend_update_20261222_1030": 5,
+      "trend_update_20261223_1030": 4
     }
   },
   "trends": [
@@ -227,7 +228,7 @@
           "date": "2026-12-13"
         }
       ],
-      "popularity": 80
+      "popularity": 79
     },
     {
       "id": "hot-cottonhug-oliveyoung",
@@ -249,7 +250,7 @@
           "date": "2026-12-13"
         }
       ],
-      "popularity": 80
+      "popularity": 79
     },
     {
       "id": "hot-lazysunday-musinsa",
@@ -276,7 +277,7 @@
           "date": "2026-12-15"
         }
       ],
-      "popularity": 87
+      "popularity": 86
     },
     {
       "id": "hot-cleanwarmcotton-oliveyoung",
@@ -298,7 +299,7 @@
           "date": "2026-12-13"
         }
       ],
-      "popularity": 67
+      "popularity": 66
     },
     {
       "id": "new-tamburins-eveningglow",
@@ -654,7 +655,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 63
+      "popularity": 62
     },
     {
       "id": "celeb-jeonsomi-br540",
@@ -676,7 +677,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 63
+      "popularity": 62
     },
     {
       "id": "celeb-ryuhyeyoung-rose31",
@@ -1591,7 +1592,7 @@
           "date": "2026-07-27"
         }
       ],
-      "popularity": 30
+      "popularity": 29
     },
     {
       "id": "celeb-madisonbailey-delina",
@@ -1848,7 +1849,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 91
+      "popularity": 90
     },
     {
       "id": "hot-grafen-onewood-oliveyoung",
@@ -1870,7 +1871,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 81
+      "popularity": 80
     },
     {
       "id": "hot-lanvin-modernprincess-oliveyoung",
@@ -1902,7 +1903,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 87
+      "popularity": 86
     },
     {
       "id": "hot-forment-cottonbaby-oliveyoung",
@@ -1929,7 +1930,7 @@
           "date": "2026-12-13"
         }
       ],
-      "popularity": 76
+      "popularity": 75
     },
     {
       "id": "hot-chloe-nomade-oliveyoung",
@@ -1951,7 +1952,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 76
+      "popularity": 75
     },
     {
       "id": "hot-versace-eros-oliveyoung",
@@ -1978,7 +1979,7 @@
           "date": "2026-12-13"
         }
       ],
-      "popularity": 76
+      "popularity": 75
     },
     {
       "id": "hot-ck-one-oliveyoung",
@@ -2015,7 +2016,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 78
+      "popularity": 77
     },
     {
       "id": "hot-sennok-afterbath-oliveyoung",
@@ -2047,7 +2048,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 78
+      "popularity": 77
     },
     {
       "id": "hot-versace-brightcrystal-oliveyoung",
@@ -2074,7 +2075,7 @@
           "date": "2026-12-13"
         }
       ],
-      "popularity": 72
+      "popularity": 71
     },
     {
       "id": "hot-lanvin-eclat-oliveyoung",
@@ -2111,7 +2112,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 74
+      "popularity": 73
     },
     {
       "id": "hot-jv-artisan-oliveyoung",
@@ -2143,7 +2144,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 74
+      "popularity": 73
     },
     {
       "id": "hot-ea-greentea-oliveyoung",
@@ -2180,7 +2181,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 74
+      "popularity": 73
     },
     {
       "id": "hot-addct-peach-oliveyoung",
@@ -2207,7 +2208,7 @@
           "date": "2026-12-13"
         }
       ],
-      "popularity": 68
+      "popularity": 67
     },
     {
       "id": "hot-jv-artisanblack-oliveyoung",
@@ -2234,7 +2235,7 @@
           "date": "2026-12-13"
         }
       ],
-      "popularity": 68
+      "popularity": 67
     },
     {
       "id": "hot-issey-sel-edt-oliveyoung",
@@ -2256,7 +2257,7 @@
           "date": "2026-12-13"
         }
       ],
-      "popularity": 71
+      "popularity": 70
     },
     {
       "id": "hot-montblanc-starwalker-oliveyoung",
@@ -2283,7 +2284,7 @@
           "date": "2026-12-13"
         }
       ],
-      "popularity": 68
+      "popularity": 67
     },
     {
       "id": "hot-musinsa-sheer-musinsa",
@@ -2310,7 +2311,7 @@
           "date": "2026-12-14"
         }
       ],
-      "popularity": 78
+      "popularity": 77
     },
     {
       "id": "hot-bibiang-walnutcreek-awards",
@@ -2443,7 +2444,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 89
+      "popularity": 88
     },
     {
       "id": "hot-byredo-blanche-shinsegae",
@@ -2480,7 +2481,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 85
+      "popularity": 84
     },
     {
       "id": "hot-loewe-airesutileza-shinsegae",
@@ -2554,7 +2555,7 @@
           "date": "2026-11-27"
         }
       ],
-      "popularity": 85
+      "popularity": 84
     },
     {
       "id": "hot-hermes-terre-lottedfs",
@@ -2814,7 +2815,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 87
+      "popularity": 86
     },
     {
       "id": "hot-dior-missdior-glowpick",
@@ -2841,7 +2842,7 @@
           "date": "2026-12-11"
         }
       ],
-      "popularity": 82
+      "popularity": 81
     },
     {
       "id": "hot-diptyque-ombre-reddit",
@@ -3064,7 +3065,7 @@
           "date": "2026-12-08"
         }
       ],
-      "popularity": 50
+      "popularity": 49
     },
     {
       "id": "hot-diptyque-leaupapier-tiktok",
@@ -3086,7 +3087,7 @@
           "date": "2026-12-08"
         }
       ],
-      "popularity": 50
+      "popularity": 49
     },
     {
       "id": "hot-mfk-br540-tiktok",
@@ -3113,7 +3114,7 @@
           "date": "2026-02-12"
         }
       ],
-      "popularity": 56
+      "popularity": 55
     },
     {
       "id": "hot-ysl-blackopium-tiktok",
@@ -3135,7 +3136,7 @@
           "date": "2026-12-08"
         }
       ],
-      "popularity": 50
+      "popularity": 49
     },
     {
       "id": "hot-tf-lostcherry-tiktok",
@@ -3162,7 +3163,7 @@
           "date": "2026-11-01"
         }
       ],
-      "popularity": 56
+      "popularity": 55
     },
     {
       "id": "hot-mmm-bythefireplace-threads",
@@ -3238,7 +3239,7 @@
           "date": "2026-11-12"
         }
       ],
-      "popularity": 57
+      "popularity": 56
     },
     {
       "id": "hot-issey-sel-edp-winter",
@@ -3260,7 +3261,7 @@
           "date": "2026-12-16"
         }
       ],
-      "popularity": 57
+      "popularity": 56
     },
     {
       "id": "hot-mmm-jazzclub-winter",
@@ -3348,7 +3349,7 @@
           "date": "2026-11-19"
         }
       ],
-      "popularity": 42
+      "popularity": 41
     },
     {
       "id": "hot-nishane-ani-winter",
@@ -3392,7 +3393,7 @@
           "date": "2026-12-18"
         }
       ],
-      "popularity": 58
+      "popularity": 57
     },
     {
       "id": "hot-byredo-latulipe-glowpick",
@@ -3414,7 +3415,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 72
+      "popularity": 71
     },
     {
       "id": "hot-lutens-chergui-reddit",
@@ -5724,7 +5725,7 @@
           "date": "2026-12-13"
         }
       ],
-      "popularity": 71
+      "popularity": 70
     },
     {
       "id": "hot-lanvin-jeanne-oliveyoung",
@@ -5756,7 +5757,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 63
+      "popularity": 62
     },
     {
       "id": "hot-lanvin-marryme-oliveyoung",
@@ -5810,7 +5811,7 @@
           "date": "2026-11-30"
         }
       ],
-      "popularity": 63
+      "popularity": 62
     },
     {
       "id": "hot-montblanc-legendspirit-oliveyoung",
@@ -5837,7 +5838,7 @@
           "date": "2026-11-30"
         }
       ],
-      "popularity": 63
+      "popularity": 62
     },
     {
       "id": "hot-montblanc-explorer-oliveyoung",
@@ -5864,7 +5865,7 @@
           "date": "2026-11-30"
         }
       ],
-      "popularity": 63
+      "popularity": 62
     },
     {
       "id": "hot-jimmychoo-blossom-oliveyoung",
@@ -5891,7 +5892,7 @@
           "date": "2026-11-30"
         }
       ],
-      "popularity": 63
+      "popularity": 62
     },
     {
       "id": "hot-jv-artisanblu-oliveyoung",
@@ -5918,7 +5919,7 @@
           "date": "2026-11-30"
         }
       ],
-      "popularity": 63
+      "popularity": 62
     },
     {
       "id": "hot-jv-artisan-pure-oliveyoung",
@@ -5945,7 +5946,7 @@
           "date": "2026-11-30"
         }
       ],
-      "popularity": 63
+      "popularity": 62
     },
     {
       "id": "hot-mj-daisyeausofresh-oliveyoung",
@@ -5972,7 +5973,7 @@
           "date": "2026-11-30"
         }
       ],
-      "popularity": 63
+      "popularity": 62
     },
     {
       "id": "hot-ck-be-oliveyoung",
@@ -5999,7 +6000,7 @@
           "date": "2026-11-30"
         }
       ],
-      "popularity": 63
+      "popularity": 62
     },
     {
       "id": "hot-ralphlauren-poloblue-oliveyoung",
@@ -6399,7 +6400,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 60
+      "popularity": 59
     },
     {
       "id": "celeb-karina-nectarine",
@@ -6421,7 +6422,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 60
+      "popularity": 59
     },
     {
       "id": "celeb-sunghoon-santal33",
@@ -6443,7 +6444,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 60
+      "popularity": 59
     },
     {
       "id": "celeb-kimchaewon-blanche",
@@ -6465,7 +6466,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 60
+      "popularity": 59
     },
     {
       "id": "celeb-bibi-osmanthuslove",
@@ -6492,7 +6493,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 69
+      "popularity": 68
     },
     {
       "id": "celeb-taeyeon-dove",
@@ -6519,7 +6520,7 @@
           "date": "2026-12-09"
         }
       ],
-      "popularity": 69
+      "popularity": 68
     },
     {
       "id": "new-montblanc-explorerinfinite",
@@ -6551,7 +6552,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 59
+      "popularity": 58
     },
     {
       "id": "new-kuoca-rosecake",
@@ -6583,7 +6584,7 @@
           "date": "2026-12-11"
         }
       ],
-      "popularity": 69
+      "popularity": 68
     },
     {
       "id": "new-sw19-midnight-100ml",
@@ -6679,7 +6680,7 @@
           "date": "2026-09-28"
         }
       ],
-      "popularity": 61
+      "popularity": 60
     },
     {
       "id": "celeb-juhun-oudsatinmood",
@@ -6711,7 +6712,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 69
+      "popularity": 68
     },
     {
       "id": "hot-kream-orpheon-rising",
@@ -6738,7 +6739,155 @@
           "date": "2026-12-22 확인"
         }
       ],
-      "popularity": 77
+      "popularity": 76
+    },
+    {
+      "id": "new-memo-odeon-jeanjullien",
+      "category": "신상",
+      "perfumeId": "memo-odeon",
+      "headline": "장 줄리앙이 파리 하늘을 입힌 메모 파리 '오데옹' 한정판",
+      "line": "메모 파리 오데옹 X 장 줄리앙 오 드 퍼퓸 — 로즈 앱솔루트·캔디드 로즈에서 샌달우드·캐시미란·패출리, 통카빈·드라이 앰버·머스크로. 75ml 420,000원. 신세계인터내셔날은 12월 23일부터 내년 1월 5일까지 신세계갤러리 장 줄리앙 개인전 'LUGO' 관람객을 분더샵 청담 라페르바 매장으로 안내해, 시향 후 매일 선착순 10명에게 1.5ml 샘플을 줍니다.",
+      "sourceType": "유통사 발표·브랜드 협업",
+      "sourceName": "뉴스핌",
+      "sourceLabel": "뉴스핌 · 2026.12.23",
+      "sourceUrl": "https://newspim.com/news/view/20261223000200",
+      "sourceDate": "2026-12-23",
+      "verifiedAt": "2026-12-23",
+      "expiresAt": "2027-01-22",
+      "evidence": [
+        {
+          "label": "뉴스핌 — 신세계인터내셔날, 메모파리 시향 행사…전시 관람객에 샘플 증정 (2026.12.23)",
+          "url": "https://newspim.com/news/view/20261223000200",
+          "date": "2026-12-23"
+        },
+        {
+          "label": "MEMO PARIS 공식몰 — Odéon X Jean Jullien Eau de Parfum 75ml (노트·조향사·리뷰 107건)",
+          "url": "https://www.memoparis.com/products/odeon-x-jean-jullien-eau-de-parfum-75ml",
+          "date": "2026-12-23 확인"
+        },
+        {
+          "label": "29CM — 메모파리 오데옹 X 장 줄리앙 오드퍼퓸 75ml 420,000원 → 364,000원 (13%)",
+          "url": "https://www.29cm.co.kr/products/3536665",
+          "date": "2026-12-23 확인"
+        },
+        {
+          "label": "카카오 선물하기 — [선물포장] 오데옹 X 장 줄리앙 오드퍼퓸 75ml 420,000원 → 378,000원 (10%)",
+          "url": "https://gift.kakao.com/product/12302891",
+          "date": "2026-12-23 확인"
+        }
+      ],
+      "popularity": 73
+    },
+    {
+      "id": "hot-lottedfs-jeju-niche",
+      "category": "핫이슈",
+      "perfumeId": "fm-portraitofalady",
+      "headline": "롯데면세점 제주공항점에 프레데릭 말·킬리안 향수 매장 열렸다",
+      "line": "롯데면세점이 제주공항점에 12월 17일 '에디션 드 퍼퓸 프레데릭 말'과 '킬리안' 매장, 18일 샤넬 화장품 매장을 열었어요. 프레데릭 말은 제주 지역 면세점 중 처음 입점해 '포트레이트 오브 어 레이디'·'뮤스크 라바줴' 등을, 킬리안은 '엔젤스 셰어'·'러브 돈 비 샤이' 등을 선보입니다. 두 매장 모두 오픈 기념 구매 사은품을 줍니다.",
+      "sourceType": "유통업계 보도",
+      "sourceName": "전자신문",
+      "sourceLabel": "전자신문 · 2026.12.22",
+      "sourceUrl": "https://www.etnews.com/20261222000068",
+      "sourceDate": "2026-12-22",
+      "verifiedAt": "2026-12-23",
+      "expiresAt": "2027-01-21",
+      "evidence": [
+        {
+          "label": "전자신문 — 롯데면세점, 제주공항점에 샤넬·니치 향수 매장 오픈 (2026.12.22)",
+          "url": "https://www.etnews.com/20261222000068",
+          "date": "2026-12-22"
+        },
+        {
+          "label": "뉴스1 — 롯데免 제주공항점에 샤넬 화장품 입점…니치 향수도 확대 (2026.12.22)",
+          "url": "https://www.news1.kr/industry/distribution/6394654",
+          "date": "2026-12-22"
+        },
+        {
+          "label": "뉴시스 — 제주공항에 샤넬·프레데릭 말…롯데면세점, 프리미엄 뷰티 강화 (2026.12.22)",
+          "url": "https://www.newsis.com/view/NISX20261222_0003918767",
+          "date": "2026-12-22"
+        },
+        {
+          "label": "ZDNet korea — 롯데면세점 제주공항점에 샤넬·프레데릭 말 입점 (2026.12.22)",
+          "url": "https://zdnet.co.kr/view/?no=20261222085810",
+          "date": "2026-12-22"
+        }
+      ],
+      "popularity": 70
+    },
+    {
+      "id": "hot-kream-jazzclub-rising",
+      "category": "핫이슈",
+      "perfumeId": "mmm-jazzclub",
+      "headline": "KREAM 급상승 뷰티 4위 — 메종 마르지엘라 재즈 클럽 100ml, 55% 올라 106,000원",
+      "line": "12월 23일 09:46 기준 KREAM 급상승 뷰티 랭킹에서 메종 마르지엘라 레플리카 재즈 클럽 오 드 뚜왈렛 100ml가 4위(106,000원, 55% 상승)에 올랐어요. 발매가는 240,000원이고, 같은 랭킹 5위에는 레이지 선데이 모닝 100ml가 95,000원(60% 상승)으로 함께 보였습니다. 재즈 클럽 100ml는 KREAM 주간 럭셔리 1위(4.9점·리뷰 181건) 제품이에요.",
+      "sourceType": "리셀 플랫폼 랭킹",
+      "sourceName": "KREAM",
+      "sourceLabel": "KREAM 급상승 뷰티 랭킹 · 2026.12.23 09:46",
+      "sourceUrl": "https://kream.co.kr/content/ranking_31-rising",
+      "sourceDate": "2026-12-23",
+      "verifiedAt": "2026-12-23",
+      "expiresAt": "2027-01-22",
+      "evidence": [
+        {
+          "label": "KREAM — 급상승 뷰티 랭킹 (12.23 09:46 기준): 4위 메종 마르지엘라 레플리카 재즈 클럽 오 드 뚜왈렛 100ml 106,000원 (55%)",
+          "url": "https://kream.co.kr/content/ranking_31-rising",
+          "date": "2026-12-23"
+        },
+        {
+          "label": "KREAM — 메종 마르지엘라 레플리카 재즈 클럽 오 드 뚜왈렛 100ml 상품 페이지 (발매가 240,000원·주간 럭셔리 1위·4.9/181건)",
+          "url": "https://kream.co.kr/products/134577",
+          "date": "2026-12-23 확인"
+        }
+      ],
+      "popularity": 72
+    },
+    {
+      "id": "hot-danieltruths-bombshell",
+      "category": "핫이슈",
+      "perfumeId": "daniel-truths-bombshell",
+      "headline": "글로우픽 향수 3위 — 다니엘 트루스 '밤쉘루스', KREAM 급상승도 10위",
+      "line": "글로우픽 향수 랭킹(12월 20일 업데이트)에서 다니엘 트루스 오일 퍼퓸 시그니처 밤쉘루스가 4.58점·리뷰 63건으로 3위, 롤온향수 1위에 올랐어요. 12월 23일 09:46 KREAM 급상승 뷰티 랭킹에서도 10위(43,000원, 31% 상승·발매가 63,000원)에 이름을 올렸고, 올리브영 주간 향수 베스트(12.14~20)에서는 5종 택1 상품이 14위(59,850원)로 뽑혔습니다.",
+      "sourceType": "뷰티 랭킹·리셀 랭킹",
+      "sourceName": "글로우픽 향수 랭킹",
+      "sourceLabel": "글로우픽 향수 랭킹(2026.12.20) · KREAM 급상승(2026.12.23 09:46) · 올리브영 주간(12.14~20)",
+      "sourceUrl": "https://www.glowpick.com/categories/83",
+      "sourceDate": "2026-12-20",
+      "verifiedAt": "2026-12-23",
+      "expiresAt": "2027-01-19",
+      "evidence": [
+        {
+          "label": "글로우픽 — 향수 카테고리 랭킹 2026.12.20 업데이트: 3위 다니엘 트루스 오일 퍼퓸 시그니처 밤쉘루스 (4.58·리뷰 63)",
+          "url": "https://www.glowpick.com/categories/83",
+          "date": "2026-12-20"
+        },
+        {
+          "label": "글로우픽 — 오일 퍼퓸 시그니처 밤쉘루스 제품 페이지 (4.58·리뷰 63·롤온향수 1위·63,000원/10ml)",
+          "url": "https://www.glowpick.com/products/184502",
+          "date": "2026-12-23 확인"
+        },
+        {
+          "label": "KREAM — 급상승 뷰티 랭킹 (12.23 09:46 기준): 10위 다니엘 트루스 오일 퍼퓸 시그니처 밤쉘루스 10ml 43,000원 (31%)",
+          "url": "https://kream.co.kr/content/ranking_31-rising",
+          "date": "2026-12-23"
+        },
+        {
+          "label": "KREAM — 다니엘 트루스 오일 퍼퓸 시그니처 밤쉘루스 10ml 상품 페이지 (발매가 63,000원·5.0/73건·급상승 뷰티 10위)",
+          "url": "https://kream.co.kr/products/558783",
+          "date": "2026-12-23 확인"
+        },
+        {
+          "label": "뷰틱스랩 — 올리브영 주간 베스트 향수 2026.12.14~20: 14위 다니엘트루스 오일 퍼퓸 10ml 5종 (59,850원)",
+          "url": "https://beauticslab.com/marketing/weekly-rankings/2026/51/perfume",
+          "date": "2026-12-20"
+        },
+        {
+          "label": "다니엘 트루스 공식몰 — 오일 퍼퓸 시그니처 밤쉘루스 63,000원 (노트: 작약·작약 열매 / 무화과·아로니아·블루베리 / 화이트 머스크)",
+          "url": "https://danielstruth.com/shop/shopdetail.html?branduid=11925374",
+          "date": "2026-12-23 확인"
+        }
+      ],
+      "popularity": 90
     }
   ]
 }
