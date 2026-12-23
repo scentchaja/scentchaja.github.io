@@ -1368,8 +1368,11 @@
   .journal__sub{font-size:12.5px; color:#6b6459; margin:-16px 0 24px;}
   .journal__grid{display:grid; grid-template-columns:1fr; gap:14px;}
   @media(min-width:900px){ .journal__grid{grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px;} }
-  .jcard{display:flex; flex-direction:column; gap:12px; padding:clamp(18px,2vw,24px); border:1px solid var(--line-soft); border-radius:22px; background:#fff; box-shadow:var(--shadow-sm); transition:transform .2s ease, box-shadow .2s ease, border-color .2s ease;}
+  .jcard{display:flex; flex-direction:column; gap:12px; padding:clamp(18px,2vw,24px); border:1px solid var(--line-soft); border-radius:22px; background:#fff; box-shadow:var(--shadow-sm); overflow:hidden; transition:transform .2s ease, box-shadow .2s ease, border-color .2s ease;}
   .jcard:hover{transform:translateY(-3px); box-shadow:var(--shadow-md); border-color:#E4D6C6;}
+  .jcard__media{margin:calc(clamp(18px,2vw,24px) * -1) calc(clamp(18px,2vw,24px) * -1) 2px; aspect-ratio:3/2; border-radius:21px 21px 0 0; overflow:hidden; background:#EFE9DD;}
+  .jcard__media img{display:block; width:100%; height:100%; object-fit:cover; transition:transform .7s cubic-bezier(.2,.7,.2,1);}
+  .jcard:hover .jcard__media img{transform:scale(1.035);}
   .jcard__top{display:flex; align-items:center; gap:8px;}
   .jcard__num{display:inline-flex; align-items:center; justify-content:center; min-width:34px; height:26px; padding:0 9px; border-radius:999px; background:var(--accent); color:#fff; font-size:11px; font-weight:800; letter-spacing:.04em;}
   .jcard__tag{font-size:10.5px; font-weight:700; letter-spacing:.06em; color:var(--accent-deep);}
@@ -2323,6 +2326,8 @@
   var GUIDES = [
     {
       num:'01', tag:'처음 쓸 때', title:'향수 처음이면, 어디에 몇 번 뿌려요?',
+      img:'assets/journal/tip-01-first-spray.jpg',
+      alt:'손목 안쪽에 향수를 뿌린 뒤 햇살 드는 리넨 위에 놓인 투명한 향수 보틀',
       conclusion:'처음엔 손목 안쪽에 한 번, 가볍게. 마음에 들면 한 번 더 뿌려요.',
       tips:[
         '손목 안쪽, 옷 안쪽, 무릎 뒤처럼 몸이 따뜻한 곳에 뿌려요.',
@@ -2337,6 +2342,8 @@
     },
     {
       num:'02', tag:'기피할 때', title:'머리 아픈 향, 어떻게 피해요?',
+      img:'assets/journal/tip-02-fresh-air.jpg',
+      alt:'바람에 흔들리는 리넨 커튼 너머 창가에 놓인 향수 보틀과 로즈메리·라임',
       conclusion:'강한 향은 처음부터 덜 뿌리고, 두통이 오면 바로 환기해요.',
       tips:[
         '‘나의 향수 찾기’ 6번째 질문에서 ‘머리 아픈 강한 향’을 고르면 그런 향은 빼고 골라요.',
@@ -2351,6 +2358,8 @@
     },
     {
       num:'03', tag:'선물할 때', title:'선물용 향수, 실패 안 하려면?',
+      img:'assets/journal/tip-03-gift.jpg',
+      alt:'크림색 리본으로 묶은 크라프트 선물 포장과 티슈 페이퍼에 담긴 향수 보틀',
       conclusion:'상대가 좋아하는 분위기 하나만 알아도 실패 확률이 확 줄어요.',
       tips:[
         '포근한지, 깨끗한지, 차분한지만 몰래 물어보세요.',
@@ -5316,6 +5325,7 @@
         + '<span class="jrel__go">바로 보기 →</span></button>';
     }).join('');
     return '<article class="jcard">'
+      + (g.img ? '<div class="jcard__media"><img src="' + esc(g.img) + '" alt="' + esc(g.alt || '') + '" width="960" height="640" loading="lazy" decoding="async" /></div>' : '')
       + '<div class="jcard__top"><span class="jcard__num">' + esc(g.num) + '</span><span class="jcard__tag">' + esc(g.tag) + '</span></div>'
       + '<h3 class="jcard__title">' + esc(g.title) + '</h3>'
       + '<p class="jcard__concl">' + esc(g.conclusion) + '</p>'
