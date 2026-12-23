@@ -1213,9 +1213,11 @@
     },
     {
      "label": "쿠팡",
-     "url": "https://www.coupang.com/np/search?q=%EC%9D%B4%EC%86%9D%20%ED%85%8C%EC%8B%AF",
-     "type": "search",
-     "verified": false
+     "url": "https://link.coupang.com/a/jILjwDgMtU",
+     "type": "partner",
+     "verified": true,
+     "partner": "coupang",
+     "note": "2026-12-24 쿠팡 파트너스 간편 링크(partners.coupang.com) 발급·등록. 추적 파라미터 lptag=AF8521336로 이솝 테싯 검색 결과 이동 확인."
     }
    ],
    "imageWidth": 296,

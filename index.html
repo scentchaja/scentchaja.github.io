@@ -718,6 +718,7 @@
   .pick-btn--add[aria-pressed="true"]:hover{background:#F3F3F3;}
   .pick-btn--buy{border-color:var(--line); color:#000;}
   .pick-btn--buy:hover{border-color:#000; background:#fff;}
+  .pick__aff{flex:1 0 100%; margin-top:2px; font-size:10.5px; line-height:1.55; color:#1b1612; font-weight:600; word-break:keep-all;}
   .fit__bar i{width:0; animation:fitFill .9s cubic-bezier(.22,.7,.2,1) .12s both;}
   .best .fit__bar{height:3px; margin-top:10px; width:100%;}
   .also{margin-top:14px;}
@@ -3198,7 +3199,8 @@
     for (var i=0;i<arr.length;i++){
       var b = arr[i];
       if (b && b.url) {
-        return '<a class="pick-btn pick-btn--buy" href="' + esc(b.url) + '" target="_blank" rel="noopener noreferrer sponsored" data-affiliate="' + esc(p.id) + '" data-retailer="' + esc(b.label || '') + '" data-source="result" aria-label="구매처에서 보기 — ' + esc(b.label || '구매처') + '">구매처 <span aria-hidden="true">↗</span></a>';
+        return '<a class="pick-btn pick-btn--buy" href="' + esc(b.url) + '" target="_blank" rel="noopener noreferrer sponsored" data-affiliate="' + esc(p.id) + '" data-retailer="' + esc(b.label || '') + '" data-source="result" aria-label="구매처에서 보기 — ' + esc(b.label || '구매처') + '">구매처 <span aria-hidden="true">↗</span></a>'
+          + (isCoupangPartner(b) ? '<span class="pick__aff">' + esc(COUPANG_PARTNERS_NOTE) + '</span>' : '');
       }
     }
     return '';
