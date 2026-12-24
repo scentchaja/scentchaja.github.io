@@ -2,8 +2,8 @@
   "meta": {
     "project": "SCENTCHAJA(센차자) 트렌드",
     "version": "2.2",
-    "builtAt": "2026-12-23",
-    "count": 259,
+    "builtAt": "2026-12-24",
+    "count": 262,
     "categories": [
       "전체",
       "핫이슈",
@@ -11,14 +11,14 @@
       "셀럽"
     ],
     "policy": "공개적으로 확인된 1차 출처(인터뷰·방송·공식 채널·매거진 보도·판매처 랭킹·브랜드 공지)가 있는 항목만 등재. 셀럽 사진·방송 캡처·브랜드 로고는 사용하지 않고 아카이브의 실제 보틀 사진만 사용. '쓰는 향수'처럼 단정하지 않고 확인 수준에 맞게 표현.",
-    "popularityNote": "popularity(1~100)는 외부 실제 지표(최대 55) + 최신성 보정(최대 45)으로 재계산한 인기순 정렬 점수이며 실제 조회수 지표가 아니다. ① 외부 지표: 랭킹·판매 순위 신호(카드 헤드라인·본문·출처명에서 탐지한 구체적 순위 — 1위 25, 2~3위 21, 4~10위 16, 11~20위 12, 그 외 랭킹·급상승·베스트·어워즈 언급 8, 최대 25) + 공식 출처 수(중복 매체 제거 — 1곳 8, 2곳 14, 3곳 이상 18) + 매체 공신력·화제성(주요 패션지·대형 리테일·공식 브랜드·주요 언론 8 / 기타 매체 5 / 커뮤니티·분석 3 + 셀럽 4·신상 2, 최대 12). ② 최신성 보정(기준일 2026-12-23, sourceDate 경과일 기준): 0~7일 40~45, 8~30일 30~39, 31~90일 18~29, 91~180일 10~17, 181일 이상 2~9 선형 감쇠. 합산 후 1~100 클램프. 계산 스크립트 .work/recalc_trend_popularity.py.",
+    "popularityNote": "popularity(1~100)는 외부 실제 지표(최대 55) + 최신성 보정(최대 45)으로 재계산한 인기순 정렬 점수이며 실제 조회수 지표가 아니다. ① 외부 지표: 랭킹·판매 순위 신호(카드 헤드라인·본문·출처명에서 탐지한 구체적 순위 — 1위 25, 2~3위 21, 4~10위 16, 11~20위 12, 그 외 랭킹·급상승·베스트·어워즈 언급 8, 최대 25) + 공식 출처 수(중복 매체 제거 — 1곳 8, 2곳 14, 3곳 이상 18) + 매체 공신력·화제성(주요 패션지·대형 리테일·공식 브랜드·주요 언론 8 / 기타 매체 5 / 커뮤니티·분석 3 + 셀럽 4·신상 2, 최대 12). ② 최신성 보정(기준일 2026-12-24, sourceDate 경과일 기준): 0~7일 40~45, 8~30일 30~39, 31~90일 18~29, 91~180일 10~17, 181일 이상 2~9 선형 감쇠. 합산 후 1~100 클램프. 계산 스크립트 .work/recalc_trend_popularity.py.",
     "disclaimer": "공개적으로 확인된 출처만 실어요. 확인되지 않은 개인 취향은 사실처럼 쓰지 않아요. 셀럽 아이템은 공식 인터뷰·방송·매거진 등 확인된 출처를 바탕으로 정리했으며, 개인의 취향 변화나 협찬 여부에 따라 실제 사용 제품과 다를 수 있습니다. SCENTCHAJA는 연예인·브랜드와 무관한 큐레이션입니다.",
     "categoryCounts": {
-      "핫이슈": 92,
-      "신상": 73,
-      "셀럽": 94
+      "핫이슈": 93,
+      "신상": 74,
+      "셀럽": 95
     },
-    "uniquePerfumes": 211,
+    "uniquePerfumes": 212,
     "sources": {
       "base": 14,
       "trend_batch1_celeb": 60,
@@ -27,7 +27,8 @@
       "trend_batch4_extra": 48,
       "trend_update_20261221_1030": 8,
       "trend_update_20261222_1030": 5,
-      "trend_update_20261223_1030": 4
+      "trend_update_20261223_1030": 4,
+      "trend_update_20261224_1030": 3
     }
   },
   "trends": [
@@ -130,7 +131,7 @@
           "date": "2026-11-27"
         }
       ],
-      "popularity": 52
+      "popularity": 51
     },
     {
       "id": "celeb-hyunjin-philosykos",
@@ -655,7 +656,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 62
+      "popularity": 61
     },
     {
       "id": "celeb-jeonsomi-br540",
@@ -677,7 +678,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 62
+      "popularity": 61
     },
     {
       "id": "celeb-ryuhyeyoung-rose31",
@@ -1849,7 +1850,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 90
+      "popularity": 89
     },
     {
       "id": "hot-grafen-onewood-oliveyoung",
@@ -1871,7 +1872,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 80
+      "popularity": 79
     },
     {
       "id": "hot-lanvin-modernprincess-oliveyoung",
@@ -1903,7 +1904,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 86
+      "popularity": 85
     },
     {
       "id": "hot-forment-cottonbaby-oliveyoung",
@@ -1930,7 +1931,7 @@
           "date": "2026-12-13"
         }
       ],
-      "popularity": 75
+      "popularity": 74
     },
     {
       "id": "hot-chloe-nomade-oliveyoung",
@@ -1952,7 +1953,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 75
+      "popularity": 74
     },
     {
       "id": "hot-versace-eros-oliveyoung",
@@ -1979,7 +1980,7 @@
           "date": "2026-12-13"
         }
       ],
-      "popularity": 75
+      "popularity": 74
     },
     {
       "id": "hot-ck-one-oliveyoung",
@@ -2016,7 +2017,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 77
+      "popularity": 76
     },
     {
       "id": "hot-sennok-afterbath-oliveyoung",
@@ -2048,7 +2049,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 77
+      "popularity": 76
     },
     {
       "id": "hot-versace-brightcrystal-oliveyoung",
@@ -2075,7 +2076,7 @@
           "date": "2026-12-13"
         }
       ],
-      "popularity": 71
+      "popularity": 70
     },
     {
       "id": "hot-lanvin-eclat-oliveyoung",
@@ -2112,7 +2113,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 73
+      "popularity": 72
     },
     {
       "id": "hot-jv-artisan-oliveyoung",
@@ -2144,7 +2145,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 73
+      "popularity": 72
     },
     {
       "id": "hot-ea-greentea-oliveyoung",
@@ -2181,7 +2182,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 73
+      "popularity": 72
     },
     {
       "id": "hot-addct-peach-oliveyoung",
@@ -2208,7 +2209,7 @@
           "date": "2026-12-13"
         }
       ],
-      "popularity": 67
+      "popularity": 66
     },
     {
       "id": "hot-jv-artisanblack-oliveyoung",
@@ -2235,7 +2236,7 @@
           "date": "2026-12-13"
         }
       ],
-      "popularity": 67
+      "popularity": 66
     },
     {
       "id": "hot-issey-sel-edt-oliveyoung",
@@ -2284,7 +2285,7 @@
           "date": "2026-12-13"
         }
       ],
-      "popularity": 67
+      "popularity": 66
     },
     {
       "id": "hot-musinsa-sheer-musinsa",
@@ -2343,7 +2344,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 90
+      "popularity": 89
     },
     {
       "id": "hot-musinsa-aftershower-musinsa",
@@ -2513,7 +2514,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 83
+      "popularity": 82
     },
     {
       "id": "hot-dior-bloomingbouquet-lotte",
@@ -2577,7 +2578,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 81
+      "popularity": 80
     },
     {
       "id": "hot-adp-mirto-lottedfs",
@@ -2599,7 +2600,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 76
+      "popularity": 75
     },
     {
       "id": "hot-diptyque-orpheon-glowpick",
@@ -2631,7 +2632,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 91
+      "popularity": 90
     },
     {
       "id": "hot-chanel-bleudechanel-parfum-glowpick",
@@ -2653,7 +2654,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 81
+      "popularity": 80
     },
     {
       "id": "hot-aesop-tacit-glowpick",
@@ -2680,7 +2681,7 @@
           "date": "2026-12-17"
         }
       ],
-      "popularity": 91
+      "popularity": 90
     },
     {
       "id": "hot-jomalone-blackberrybay-glowpick",
@@ -2707,7 +2708,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 85
+      "popularity": 84
     },
     {
       "id": "hot-chanel-cocomademoiselle-glowpick",
@@ -2729,7 +2730,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 81
+      "popularity": 80
     },
     {
       "id": "hot-sennok-soapcleansoap-glowpick",
@@ -2751,7 +2752,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 81
+      "popularity": 80
     },
     {
       "id": "hot-woodsage-glowpick",
@@ -2783,7 +2784,7 @@
           "date": "2026-05-11"
         }
       ],
-      "popularity": 87
+      "popularity": 86
     },
     {
       "id": "hot-jomalone-englishpear-glowpick",
@@ -2815,7 +2816,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 86
+      "popularity": 85
     },
     {
       "id": "hot-dior-missdior-glowpick",
@@ -2842,7 +2843,7 @@
           "date": "2026-12-11"
         }
       ],
-      "popularity": 81
+      "popularity": 80
     },
     {
       "id": "hot-diptyque-ombre-reddit",
@@ -2891,7 +2892,7 @@
           "date": "2026-02-12"
         }
       ],
-      "popularity": 51
+      "popularity": 50
     },
     {
       "id": "hot-sauvage-tiktok",
@@ -3239,7 +3240,7 @@
           "date": "2026-11-12"
         }
       ],
-      "popularity": 56
+      "popularity": 55
     },
     {
       "id": "hot-issey-sel-edp-winter",
@@ -3261,7 +3262,7 @@
           "date": "2026-12-16"
         }
       ],
-      "popularity": 56
+      "popularity": 55
     },
     {
       "id": "hot-mmm-jazzclub-winter",
@@ -3327,7 +3328,7 @@
           "date": "2026-11-27"
         }
       ],
-      "popularity": 45
+      "popularity": 44
     },
     {
       "id": "hot-coach-man-interview",
@@ -3415,7 +3416,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 71
+      "popularity": 70
     },
     {
       "id": "hot-lutens-chergui-reddit",
@@ -5784,7 +5785,7 @@
           "date": "2026-12-13"
         }
       ],
-      "popularity": 61
+      "popularity": 60
     },
     {
       "id": "hot-montblanc-legend-oliveyoung",
@@ -6022,7 +6023,7 @@
           "date": "2026-11-30"
         }
       ],
-      "popularity": 57
+      "popularity": 56
     },
     {
       "id": "hot-bodyshop-whitemusk-oliveyoung",
@@ -6044,7 +6045,7 @@
           "date": "2026-11-30"
         }
       ],
-      "popularity": 57
+      "popularity": 56
     },
     {
       "id": "hot-xerjoff-naxos-fragrantica",
@@ -6400,7 +6401,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 59
+      "popularity": 58
     },
     {
       "id": "celeb-karina-nectarine",
@@ -6422,7 +6423,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 59
+      "popularity": 58
     },
     {
       "id": "celeb-sunghoon-santal33",
@@ -6444,7 +6445,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 59
+      "popularity": 58
     },
     {
       "id": "celeb-kimchaewon-blanche",
@@ -6466,7 +6467,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 59
+      "popularity": 58
     },
     {
       "id": "celeb-bibi-osmanthuslove",
@@ -6493,7 +6494,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 68
+      "popularity": 67
     },
     {
       "id": "celeb-taeyeon-dove",
@@ -6520,7 +6521,7 @@
           "date": "2026-12-09"
         }
       ],
-      "popularity": 68
+      "popularity": 67
     },
     {
       "id": "new-montblanc-explorerinfinite",
@@ -6584,7 +6585,7 @@
           "date": "2026-12-11"
         }
       ],
-      "popularity": 68
+      "popularity": 67
     },
     {
       "id": "new-sw19-midnight-100ml",
@@ -6616,7 +6617,7 @@
           "date": "2026-12-22 확인"
         }
       ],
-      "popularity": 68
+      "popularity": 67
     },
     {
       "id": "new-shiro-warm-eden",
@@ -6648,7 +6649,7 @@
           "date": "2026-12-11"
         }
       ],
-      "popularity": 72
+      "popularity": 71
     },
     {
       "id": "hot-spate-matcha-trend",
@@ -6776,7 +6777,7 @@
           "date": "2026-12-23 확인"
         }
       ],
-      "popularity": 73
+      "popularity": 72
     },
     {
       "id": "hot-lottedfs-jeju-niche",
@@ -6840,7 +6841,7 @@
           "date": "2026-12-23 확인"
         }
       ],
-      "popularity": 72
+      "popularity": 71
     },
     {
       "id": "hot-danieltruths-bombshell",
@@ -6887,7 +6888,133 @@
           "date": "2026-12-23 확인"
         }
       ],
-      "popularity": 90
+      "popularity": 89
+    },
+    {
+      "id": "new-chanel-aubazine",
+      "category": "신상",
+      "perfumeId": "chanel-aubazine",
+      "headline": "샤넬 레 제크스클뤼시프 20번째 향 '오바진' — 2027년 1월 5일 출시",
+      "line": "샤넬이 12월 22일 레 제크스클뤼시프 드 샤넬 컬렉션의 20번째 향 '오바진(Aubazine)'을 공개했어요. 가브리엘 샤넬이 11살 때부터 머문 코레즈의 시토회 수도원 이름에서 따왔고, 하우스 조향사 올리비에 폴즈가 3년에 걸쳐 완성했습니다. 핑크 페퍼·장미·스파이스·시더우드·타임이 어우러진 우디 스파이시 향으로, 오 드 퍼퓸 75ml·200ml가 2027년 1월 5일 출시됩니다(영국 75ml £240·대만은 1월 6일). 국내 출시 일정과 가격은 아직 공지되지 않았어요.",
+      "sourceType": "브랜드 공식 발표·해외 매체 보도",
+      "sourceName": "하퍼스 바자 홍콩",
+      "sourceLabel": "하퍼스 바자 홍콩 · 2026.12.22",
+      "sourceUrl": "https://www.harpersbazaar.com.hk/beauty/CHANEL-AUBAZINE-Interview",
+      "sourceDate": "2026-12-22",
+      "verifiedAt": "2026-12-24",
+      "expiresAt": "2027-01-23",
+      "evidence": [
+        {
+          "label": "하퍼스 바자 홍콩 — CHANEL 全新香水 AUBAZINE 誕生！專訪調香師 Olivier Polge (2026.12.22)",
+          "url": "https://www.harpersbazaar.com.hk/beauty/CHANEL-AUBAZINE-Interview",
+          "date": "2026-12-22"
+        },
+        {
+          "label": "CHANEL 공식(영국) — AUBAZINE EAU DE PARFUM, Les Exclusifs 'Coming Soon' (2026-12-24 확인)",
+          "url": "https://www.chanel.com/gb/fragrance/exceptional-fragrances/aubazine-eau-de-parfum-new/",
+          "date": "2026-12-24 확인"
+        },
+        {
+          "label": "10 Magazine — Chanel's Aubazine Perfume is Sensual and Spicy (2026.12.22)",
+          "url": "https://usa.10magazine.com/chanel-aubazine-les-exclusifs/",
+          "date": "2026-12-22"
+        },
+        {
+          "label": "파이낸셜 타임스 — Capturing Coco: the mysterious monastery behind Chanel's new scent (2026.12.11)",
+          "url": "https://www.ft.com/content/3b2c3abf-8670-4f93-8fb1-805c602961b8",
+          "date": "2026-12-11"
+        },
+        {
+          "label": "Fragrantica — Chanel Aubazine 뉴스: 레 제크스클뤼시프 20번째 향, 2027-01-05 출시·75ml £240 (2026.12.13)",
+          "url": "https://www.fragrantica.kr/news/Chanel-Aubazine-giwon-euloui-hoegwi-2337.html",
+          "date": "2026-12-13"
+        },
+        {
+          "label": "Fragrantica — Aubazine 제품 페이지: 평점 4.75(12표)·노트 핑크 페퍼·로즈·스파이스·시더우드·타임 (2026-12-24 확인)",
+          "url": "https://www.fragrantica.com/perfume/Chanel/Aubazine-150046.html",
+          "date": "2026-12-24 확인"
+        },
+        {
+          "label": "ATELIER MB — 고아원의 수도원을 향으로: 샤넬 '오바진', 레 제크스클뤼시프 20번째 향 (2026.12.24)",
+          "url": "https://ateliermbent.com/article/chanel-aubazine-les-exclusifs/",
+          "date": "2026-12-24"
+        },
+        {
+          "label": "UDN — 香奈兒全新精品香水「奧巴辛」亮相: 2027-01-06 대만 출시, 75ml NT$9,890·200ml NT$17,220 (2026.12.23)",
+          "url": "https://udn.com/news/story/7270/9957764",
+          "date": "2026-12-23"
+        }
+      ],
+      "popularity": 72
+    },
+    {
+      "id": "hot-fredericmalle-popup-tradecenter",
+      "category": "핫이슈",
+      "perfumeId": "fm-portraitofalady",
+      "headline": "현대백화점 무역센터점에 프레데릭 말 팝업 — 12월 26~31일",
+      "line": "현대백화점 무역센터점 2층 본매장에서 12월 26일부터 31일까지 '에디션 드 퍼퓸 프레데릭 말' 팝업이 열려요. 대표작 '포트레이트 오브 어 레이디'(100ml 610,000원)와 아크네 스튜디오 향수(50ml 450,000원)를 선보이고, 40만·60만 원 이상 구매 시 5% 상품권을, 향수 50ml 이상 구매 시 1.2ml 샘플 1종을 더 줍니다(한정 수량). 예약 없이 방문하면 됩니다.",
+      "sourceType": "백화점 공식 행사 안내",
+      "sourceName": "현대백화점",
+      "sourceLabel": "현대백화점 무역센터점 공식 행사 · 2026.12.24 확인",
+      "sourceUrl": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00122000&category=event&evntCrdCd=E2202611518370",
+      "sourceDate": "2026-12-24",
+      "verifiedAt": "2026-12-24",
+      "expiresAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "현대백화점 — [POP-UP] 프레데릭 말, 12.26(토)~12.31(목) 2층 본매장 (2026-12-24 확인)",
+          "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00122000&category=event&evntCrdCd=E2202611518370",
+          "date": "2026-12-24 확인"
+        },
+        {
+          "label": "팝업나우 — 프레데릭 말 팝업스토어 현대백화점 무역센터점: 12.26~12.31, 예약 없이 방문, 40/60만원 5% 상품권·50ml 이상 구매 시 1.2ml 증정 (2026-12-24 갱신)",
+          "url": "https://popupnow.plentyer.com/p/%ED%94%84%EB%A0%88%EB%8D%B0%EB%A6%AD-%EB%A7%90/",
+          "date": "2026-12-24"
+        },
+        {
+          "label": "Spotts — 2026 프레데릭 말 팝업 현대백화점 무역센터점: 운영 시간 월~목 10:30~20:00·금~일 10:30~20:30 (2026-12-22 확인)",
+          "url": "https://spotts.kr/f/popup-2026-frederic-malle-pop-up-hyundai-trade-center",
+          "date": "2026-12-22"
+        },
+        {
+          "label": "Seoulstart — 프레데릭 말 팝업 현대백화점 무역센터점 2층 (2026-12-23 확인)",
+          "url": "https://seoulstart.com/ko/popups/frederic-malle-pop-up-f23a5b",
+          "date": "2026-12-23"
+        }
+      ],
+      "popularity": 66
+    },
+    {
+      "id": "celeb-zendaya-paradoxe",
+      "category": "셀럽",
+      "perfumeId": "prada-paradoxe",
+      "headline": "젠다야가 '오디세이'·'듄 3' 촬영 내내 쓴 향은 프라다 패러독스",
+      "line": "프라다 뷰티 글로벌 앰버서더 젠다야가 12월 23일 인스타일 인터뷰에서 2025 메트 갈라에서 처음 프라다 패러독스를 써 보고 '내 새 시그니처 향을 찾았다'고 느꼈다고 밝혔어요. 그 뒤 1년 내내 썼고, 영화 '오디세이'와 '듄: 파트 3' 촬영장에서도 함께했다고 합니다. 최신 확장판 '패러독스 스위트 케미스트리'는 블랙커런트 시럽·오렌지 블로썸·네롤리 밀크 어코드로 만든 프루티 플로럴이고, 그녀는 '따뜻하고 성숙한 섹시함'이라고 표현했어요.",
+      "sourceType": "해외 매거진 인터뷰",
+      "sourceName": "InStyle",
+      "sourceLabel": "InStyle · 2026.12.23",
+      "sourceUrl": "https://www.instyle.com/zendaya-signature-fragrance-prada-beauty-12163543",
+      "sourceDate": "2026-12-23",
+      "verifiedAt": "2026-12-24",
+      "expiresAt": "2027-01-23",
+      "evidence": [
+        {
+          "label": "InStyle — Zendaya Reveals the 'Grown Woman' Fragrance She Wore While Filming 'The Odyssey' and 'Dune: Part Three' (2026.12.23)",
+          "url": "https://www.instyle.com/zendaya-signature-fragrance-prada-beauty-12163543",
+          "date": "2026-12-23"
+        },
+        {
+          "label": "PRADA 대한민국 — Paradoxe: 젠다야가 얼굴인 라인, Paradoxe Sweet Chemistry (블랙커런트 시럽·오렌지 블로썸·네롤리 밀크) (2026-12-24 확인)",
+          "url": "https://www.prada.com/kr/ko/pradasphere/fragrances/paradoxe.html",
+          "date": "2026-12-24 확인"
+        },
+        {
+          "label": "Fragrantica — Prada Paradoxe Sweet Chemistry: 2026년 출시, 평점 4.09(952표) (2026-12-24 확인)",
+          "url": "https://www.fragrantica.com/perfume/Prada/Prada-Paradoxe-Sweet-Chemistry-138068.html",
+          "date": "2026-12-24 확인"
+        }
+      ],
+      "popularity": 69
     }
   ]
 }

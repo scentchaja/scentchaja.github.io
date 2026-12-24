@@ -1,9 +1,9 @@
 {
  "meta": {
   "project": "SCENTCHAJA(센차자) 향수 아카이브",
-  "version": "4.1",
-  "builtAt": "2026-12-23 (KST)",
-  "count": 313,
+  "version": "4.2",
+  "builtAt": "2026-12-24 (KST)",
+  "count": 314,
   "sources": [
    "projects/sayu/perfumes-detail-data.json (14종)",
    "projects/sayu/perfumes-detail-extra.json (30종)",
@@ -14,7 +14,8 @@
    "projects/scentchaja/.work/batch4_global_niche/batch4.json (50종)",
    "projects/scentchaja/.work/update_trends_20261221_1030.py (4종)",
    "projects/scentchaja/.work/update_trends_20261222_1030.py (3종)",
-   "projects/scentchaja/.work/update_trends_20261223_1030.py (2종)"
+   "projects/scentchaja/.work/update_trends_20261223_1030.py (2종)",
+   "projects/scentchaja/.work/update_trends_20261224_1030.py (1종)"
   ],
   "tagBasis": "moods·weight·occ·budget은 수집 데이터 그대로, 나이대(ageGroups)·직업군(occupations)은 향조·무게감·가격대·상황을 규칙으로 파생.",
   "ratingPolicy": "overall.score는 확인된 출처 평점의 단순 평균. 순위는 취향 적합도 기준이며 평점은 구매 참고 지표.",
@@ -133,6 +134,14 @@
    "glossaryTerms": 211,
    "glossaryAliases": 461,
    "josaFixed": 125
+  },
+  "trendUpdate20261224": {
+   "addedAt": "2026-12-24 10:30 (KST)",
+   "added": 1,
+   "ids": [
+    "chanel-aubazine"
+   ],
+   "note": "트렌드 정기 업데이트(2026-12-24 10:30)에서 신규 향수 1종 추가(313→314). 샤넬 레 제크스클뤼시프 드 샤넬 20번째 향 오바진(Aubazine, 올리비에 폴즈·2027-01-05 출시·75ml/200ml·영국 £240·대만 NT$9,890/17,220·Fragrantica 4.75/12표·실물 보틀 이미지 375×500). 국내 출시 일정·가격은 미공지."
   }
  },
  "perfumes": [
@@ -47707,6 +47716,166 @@
    "imageWidth": 500,
    "imageHeight": 500,
    "batch": "trend_update_20261223"
+  },
+  {
+   "id": "chanel-aubazine",
+   "brand": "CHANEL",
+   "brandKo": "샤넬",
+   "name": "AUBAZINE",
+   "nameKo": "샤넬 오바진 오 드 퍼퓸",
+   "alias": "LES EXCLUSIFS 20TH",
+   "concentration": "오 드 퍼퓸(EDP)",
+   "gender": "unisex",
+   "family": "우디 스파이시 · 시더우드",
+   "launched": 2027,
+   "perfumer": "Olivier Polge",
+   "image": "assets/perfumes/chanel-aubazine.jpg",
+   "imageSource": "Fragrantica 공식 보틀 이미지(fimgs.net 375×500, 2026-12-24 확인)",
+   "sizes": [
+    "75ml",
+    "200ml"
+   ],
+   "priceLines": [
+    "75ml · 영국 £240 (2027-01-05 출시, 파이낸셜 타임스·Fragrantica, 2026-12-24 확인)",
+    "75ml · 대만 NT$9,890 / 200ml · NT$17,220 (2027-01-06 출시, UDN 2026-12-23)",
+    "국내 출시 일정·가격 미공지 (2026-12-24 확인)"
+   ],
+   "price": "£240 (75ml, 영국)",
+   "priceKrw": "75ml · 영국 £240 (국내 가격 미공지)",
+   "priceNote": "2027-01-05 출시 예정. 영국 판매가 75ml £240(파이낸셜 타임스 2026-12-11·Fragrantica), 대만은 2027-01-06 출시에 75ml NT$9,890·200ml NT$17,220(Udn 2026-12-23). 샤넬 코리아의 국내 출시 일정·가격은 아직 공지되지 않았습니다(2026-12-24 확인).",
+   "priceBand": "해외 £240(75ml) · 국내 미공지",
+   "priceVolume": "75ml 기준",
+   "longevity": "출시 전 — 차분하게 오래 머무는 우디라는 초기 후기 (수치 미확인)",
+   "longevityBasis": "Fragrantica 초기 리뷰 기준(2026-12-24 확인). 정식 출시 전이라 투표·후기가 적음. 개인차 큼.",
+   "sillage": "중간 — 연기·아로마틱 허브가 은은하게 번짐 (초기 리뷰 기준)",
+   "notes": "핑크 페퍼 · 로즈 · 스파이스 · 시더우드 · 타임",
+   "notesPyramid": {
+    "top": "핑크 페퍼",
+    "middle": "로즈 · 스파이스 · 타임",
+    "base": "시더우드"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 핑크 페퍼의 맑고 향신료 같은 신선함이 먼저 올라옵니다.",
+    "30분 뒤: 장미의 관능과 타임 같은 허브의 아로마틱한 결이 겹칩니다.",
+    "남는 잔향: 건조한 시더우드가 연기처럼 스모키하게 가라앉습니다."
+   ],
+   "season": "가을·겨울 중심 — 차분한 우디",
+   "dayNight": "낮·밤 모두",
+   "style": "울코트 · 니트 · 차분한 미니멀",
+   "likes": [
+    "연기·아로마틱한 허브가 도는 건조한 우디를 좋아하는 분",
+    "레 제크스클뤼시프 컬렉션을 모으는 분",
+    "장미가 앞에 나서지 않는 중성적 우디를 찾는 분"
+   ],
+   "cautions": [
+    "정식 출시 전(2027-01-05)이라 국내 구매·시향 일정이 정해지지 않았습니다.",
+    "이미 채널 부티크에서 시향해 본 해외 리뷰어들은 '장미보다 향·연기가 중심'이라고 말합니다.",
+    "평점 투표가 12표뿐이라 신뢰도가 낮습니다."
+   ],
+   "ratings": [
+    {
+     "site": "Fragrantica",
+     "score": 4.75,
+     "count": 12,
+     "unit": "표",
+     "scale": 5,
+     "url": "https://www.fragrantica.com/perfume/Chanel/Aubazine-150046.html",
+     "verified": true,
+     "note": "Fragrantica 평점 4.75/5 · 12표(2026-12-24 확인). 출시 전 초기 투표라 표본이 적음."
+    }
+   ],
+   "reviewSummary": [
+    "Fragrantica 4.75/5(12표) — 출시 전 초기 투표로 표본이 적습니다.",
+    "초기 리뷰어들은 '장미보다 향(연기)과 시더우드가 중심', '성당처럼 차갑고 미네랄한 인센스 우디'라는 평을 남겼습니다.",
+    "샤넬의 기존 향과 가장 닮은 계열로 시코모어(Sycomore)를 꼽는 리뷰가 있습니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "CHANEL 공식 (영국) — Aubazine",
+     "url": "https://www.chanel.com/gb/fragrance/exceptional-fragrances/aubazine-eau-de-parfum-new/",
+     "type": "store",
+     "verified": true,
+     "note": "Coming Soon · 출시 알림 신청. 75ml £240, 2027-01-05 출시 예정. 2026-12-24 확인."
+    },
+    {
+     "label": "Fragrantica — Aubazine",
+     "url": "https://www.fragrantica.com/perfume/Chanel/Aubazine-150046.html",
+     "type": "review",
+     "verified": true,
+     "note": "평점 4.75(12표) · 노트: 핑크 페퍼·로즈·스파이스·시더우드·타임. 2026-12-24 확인."
+    },
+    {
+     "label": "ATELIER MB — 오바진 소개",
+     "url": "https://ateliermbent.com/article/chanel-aubazine-les-exclusifs/",
+     "type": "search",
+     "verified": true,
+     "note": "국내 매체 소개(2026-12-24): 레 제크스클뤼시프 20번째 향, 올리비에 폴즈 3년 작업."
+    },
+    {
+     "label": "파이낸셜 타임스 — Capturing Coco",
+     "url": "https://www.ft.com/content/3b2c3abf-8670-4f93-8fb1-805c602961b8",
+     "type": "search",
+     "verified": true,
+     "note": "2026-12-11 인터뷰. 75ml EDP £240, 2027-01-05 출시."
+    }
+   ],
+   "overall": {
+    "score": 4.75,
+    "scale": 5,
+    "basis": "확인된 출처 평점을 5점 만점으로 환산한 단순 평균 (Fragrantica 4.75 · 출시 전 초기 12표)",
+    "sourcesUsed": [
+     "Fragrantica"
+    ],
+    "totalCount": 12
+   },
+   "overallScore": 4.75,
+   "budget": 4,
+   "moods": [
+    "warm",
+    "calm",
+    "intense"
+   ],
+   "weight": "balanced",
+   "occ": [
+    "daily",
+    "special"
+   ],
+   "avoid": [],
+   "feeling": "핑크 페퍼가 맑게 열리고, 장미와 허브가 겹친 뒤 건조한 시더우드가 연기처럼 가라앉는 스모키 우디.",
+   "moment": "가을·겨울, 차분한 저녁",
+   "longNote": "출시 전 — 초기 후기 기준",
+   "q": "샤넬 오바진 오 드 퍼퓸 Aubazine 75ml",
+   "verified": {
+    "brand": true,
+    "marketplace": false,
+    "image": true
+   },
+   "traits": [
+    "woody",
+    "floral",
+    "strong"
+   ],
+   "ageGroups": [
+    "20대 후반~30대",
+    "40대+"
+   ],
+   "occupations": [
+    "오피스·직장인",
+    "크리에이티브·자유직"
+   ],
+   "seasonTags": [
+    "fall",
+    "winter"
+   ],
+   "seasonText": "가을·겨울 중심 — 차분한 우디",
+   "dayNightTags": [
+    "day",
+    "night"
+   ],
+   "styleText": "울코트 · 니트 · 차분한 미니멀",
+   "imageWidth": 375,
+   "imageHeight": 500,
+   "batch": "trend_update_20261224"
   }
  ]
 }
