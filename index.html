@@ -1574,6 +1574,64 @@
     .nav__btn{padding:0 4px;}
   }
 
+  /* ============ v11 — 드롭다운 전체 결과 보기 CTA · 검색 결과 화면 (#search?q=…) ============ */
+  .hs-all{display:flex; align-items:center; justify-content:space-between; gap:10px; width:100%; min-height:48px; margin-top:10px; padding:0 16px 0 18px; border-radius:16px; background:var(--ink); color:#fff; font-size:13px; font-weight:700; letter-spacing:-.01em; text-align:left; transition:background-color .18s ease, transform .16s ease;}
+  .hs-all:hover{background:var(--accent);}
+  .hs-all:active{transform:scale(.985);}
+  .hs-all__q{min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;}
+  .hs-all__arw{flex:none; font-size:14px; line-height:1; transition:transform .18s ease;}
+  .hs-all:hover .hs-all__arw{transform:translateX(3px);}
+  .hs-empty + .hs-all{margin-top:0;}
+
+  .search{padding:calc(var(--head) + clamp(24px,3.6vw,44px)) 0 clamp(60px,8vw,100px); background:radial-gradient(800px 420px at 92% 0%, rgba(232,69,44,.09), transparent 62%), #fff; min-height:100svh;}
+  .sres-head{display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:14px 20px; padding-bottom:18px; border-bottom:1px solid var(--line-soft);}
+  .sres-head__t{min-width:0; max-width:900px;}
+  .sres-title{font-family:var(--sans); font-weight:700; font-size:clamp(26px,3.4vw,42px); line-height:1.2; letter-spacing:-.03em; margin:10px 0 8px; color:#1a1714; word-break:keep-all; overflow-wrap:anywhere;}
+  .sres-title .tdot{color:var(--accent);}
+  .sres-sub{font-size:12.5px; line-height:1.6; color:#5c564d; letter-spacing:.01em;}
+  .sres-sub b{color:#1a1714; font-weight:800;}
+  .sres-acts{display:flex; align-items:center; gap:8px; flex:none;}
+  .sres-act{display:inline-flex; align-items:center; justify-content:center; gap:6px; min-height:42px; padding:0 18px; border:1px solid var(--line-soft); border-radius:999px; background:#fff; color:#3f3a32; font-size:12px; font-weight:700; letter-spacing:.01em; white-space:nowrap; transition:border-color .16s ease, background-color .16s ease, color .16s ease, transform .16s ease;}
+  .sres-act:hover{border-color:var(--ink); color:#000;}
+  .sres-act:active{transform:scale(.97);}
+  .sres-act--primary{background:var(--ink); border-color:var(--ink); color:#fff;}
+  .sres-act--primary:hover{background:var(--accent); border-color:var(--accent); color:#fff;}
+  .sres-body{margin-top:clamp(22px,3vw,34px);}
+  .sres-sec + .sres-sec{margin-top:clamp(40px,5vw,64px);}
+  .sres-sec__head{display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:6px 14px; margin-bottom:16px;}
+  .sres-sec__title{font-family:var(--sans); font-weight:700; font-size:clamp(18px,2vw,24px); letter-spacing:-.02em; line-height:1.3; color:#1a1714; word-break:keep-all;}
+  .sres-sec__sub{margin-top:4px; font-size:12px; line-height:1.65; color:#7d756a; word-break:keep-all;}
+  .sres-sec__n{display:inline-flex; align-items:center; min-height:26px; padding:0 12px; border-radius:999px; background:var(--accent-soft); color:var(--accent-deep); font-size:11.5px; font-weight:800; letter-spacing:.02em; white-space:nowrap;}
+  .sres-grid{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(14px,2vw,22px) clamp(12px,1.6vw,20px);}
+  @media(min-width:640px){ .sres-grid{grid-template-columns:repeat(3,minmax(0,1fr));} }
+  @media(min-width:1024px){ .sres-grid{grid-template-columns:repeat(4,minmax(0,1fr));} }
+  @media(min-width:1360px){ .sres-grid{grid-template-columns:repeat(5,minmax(0,1fr));} }
+  .sres-tgrid{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px;}
+  @media(min-width:760px){ .sres-tgrid{grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px;} }
+  @media(min-width:1180px){ .sres-tgrid{grid-template-columns:repeat(4,minmax(0,1fr)); gap:20px;} }
+  .acard__line{display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; padding:0 2px; margin-top:5px; font-size:11.5px; line-height:1.55; color:#6b6459; word-break:keep-all;}
+  .sres-empty{margin:0 0 28px; padding:34px 18px 30px; border:1px dashed var(--line-soft); border-radius:20px; text-align:center; background:#FAF7F1;}
+  .sres-empty strong{display:block; font-size:15px; font-weight:700; line-height:1.5; color:#1a1714; word-break:keep-all;}
+  .sres-empty > span{display:block; margin-top:6px; font-size:12.5px; line-height:1.7; color:#6b6459; word-break:keep-all;}
+  .sres-sugs{display:flex; flex-wrap:wrap; justify-content:center; gap:8px; margin-top:16px;}
+  .sres-sug{display:inline-flex; align-items:center; justify-content:center; min-height:42px; padding:0 18px; border:1px solid var(--line-soft); border-radius:999px; background:#fff; color:#3f3a32; font-size:12.5px; font-weight:700; letter-spacing:-.01em; transition:border-color .16s ease, background-color .16s ease, color .16s ease, transform .16s ease;}
+  .sres-sug:hover{border-color:var(--ink); color:#000;}
+  .sres-sug:active{transform:scale(.97);}
+  .sres-loading{padding:48px 0; text-align:center; font-size:13px; color:#7d756a;}
+  @media (max-width:720px){
+    .hs-all{min-height:50px; font-size:13px;}
+    .sres-head{gap:12px; padding-bottom:14px;}
+    .sres-title{font-size:24px; margin:8px 0 6px;}
+    .sres-acts{width:100%;}
+    .sres-act{flex:1 1 0; min-height:46px; font-size:12.5px;}
+    .sres-grid{gap:10px;}
+    .sres-tgrid{gap:10px;}
+    .acard__line{font-size:10.5px; margin-top:3px;}
+    .sres-sec__head{margin-bottom:12px;}
+    .sres-empty{padding:26px 14px 24px; border-radius:18px;}
+    .sres-sug{min-height:44px; padding:0 16px;}
+  }
+
   /* ============================================================
      2026-12-21 — 결과·모달·시향 플랜·선물 모드 한국어 이름 메인 통일
      한국어(brandKo·nameKo)를 메인으로, 영문(brand·name)은 작게 보조
@@ -2120,6 +2178,26 @@
   </div>
 </main>
 
+<!-- ============================================================
+     SEARCH VIEW — 헤더 통합 검색 Enter / 전체 결과 보기 (#search?q=…)
+     ============================================================ -->
+<main id="viewSearch" class="view search" hidden>
+  <div class="wrap">
+    <header class="sres-head">
+      <div class="sres-head__t">
+        <p class="eyebrow eyebrow--bar">SEARCH · 검색 결과</p>
+        <h1 class="sres-title" id="sresTitle">검색 결과<span class="tdot">.</span></h1>
+        <p class="sres-sub" id="sresSummary"></p>
+      </div>
+      <div class="sres-acts">
+        <button type="button" class="sres-act sres-act--primary" id="sresAgain">다시 검색</button>
+        <button type="button" class="sres-act" id="sresClose">닫기</button>
+      </div>
+    </header>
+    <div class="sres-body" id="sresBody"></div>
+  </div>
+</main>
+
 <footer class="site-foot" id="siteFoot" hidden>
   <div class="wrap">
     <p class="foot__brand">SCENTCHAJA</p>
@@ -2424,7 +2502,8 @@
       giftView = $('viewGift'), giftBody = $('giftBody'), basketFab = $('basketFab'), basketCount = $('basketCount'),
       quizBasket = $('quizBasket'), quizBasketCount = $('quizBasketCount'),
       viewTrend = $('viewTrend'), journalGrid = $('journalGrid'), trendGrid = $('trendGrid'),
-      trendStatus = $('trendStatus'), trendEmpty = $('trendEmpty');
+      trendStatus = $('trendStatus'), trendEmpty = $('trendEmpty'),
+      viewSearch = $('viewSearch'), sresTitle = $('sresTitle'), sresSummary = $('sresSummary'), sresBody = $('sresBody');
 
   function esc(s){
     return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
@@ -2493,7 +2572,7 @@
      - popstate/hashchange → applyNav(): 항목의 상태로 화면을 되돌린다
   ---------------------------------------------------- */
   function viewHash(name){
-    return name === 'home' ? '#home' : (name === 'gift' ? '#gift' : (name === 'trend' ? '#trend' : '#finder'));
+    return name === 'home' ? '#home' : (name === 'gift' ? '#gift' : (name === 'trend' ? '#trend' : (name === 'search' ? '#search' : '#finder')));
   }
   function captureQuiz(){
     return {
@@ -2527,10 +2606,10 @@
     var b = (lastNav && lastNav.sc === NAV_VER) ? lastNav : ((history.state && history.state.sc === NAV_VER) ? history.state : null);
     if (b) {
       return { view:b.view, finder:b.finder, step:b.step, planSource:b.planSource, quiz:b.quiz, giftMode:b.giftMode,
-        giftHasLink:b.giftHasLink, giftStep:b.giftStep, search:b.search, scroll:b.scroll };
+        giftHasLink:b.giftHasLink, giftStep:b.giftStep, search:b.search, sq:b.sq, scroll:b.scroll };
     }
     return { view:currentView, finder:finderMode, step:state.step, planSource:planSource, quiz:captureQuiz(),
-      giftMode:gift.mode, giftHasLink:!!gift.hasLink, giftStep:gans.step, search:location.search, scroll:null };
+      giftMode:gift.mode, giftHasLink:!!gift.hasLink, giftStep:gans.step, search:location.search, sq:searchState.q, scroll:null };
   }
   function buildNav(over){
     over = over || {};
@@ -2546,10 +2625,12 @@
       giftHasLink: over.giftHasLink !== undefined ? over.giftHasLink : b.giftHasLink,
       giftStep: over.giftStep !== undefined ? over.giftStep : b.giftStep,
       search: over.search !== undefined ? over.search : (b.search || ''),
+      sq: over.sq !== undefined ? over.sq : (b.sq || ''),
       scroll: over.scroll !== undefined ? over.scroll : b.scroll,
       overlay: over.overlay !== undefined ? over.overlay : null
     };
     if (n.view !== 'gift') n.search = '';
+    if (n.view !== 'search') n.sq = '';
     return n;
   }
   function navOverlayKey(o){
@@ -2560,6 +2641,7 @@
     if (!n) return '';
     return [
       n.view,
+      n.view === 'search' ? (n.sq || '') : '',
       n.view === 'finder' ? n.finder : '',
       (n.view === 'finder' && n.finder === 'quiz') ? n.step : '',
       (n.view === 'finder' && n.finder === 'plan') ? (n.planSource || '') : '',
@@ -2585,6 +2667,7 @@
     }
     if (n.view === 'gift') return base + (n.search || '') + '#gift';
     if (n.view === 'trend') return base + '#trend';
+    if (n.view === 'search') return base + '#search?q=' + encodeURIComponent(n.sq || '');
     return base + '#home';
   }
   function pushNav(over){
@@ -2626,6 +2709,7 @@
     viewFinder.hidden = name !== 'finder';
     viewHome.hidden = name !== 'home';
     if (viewTrend) viewTrend.hidden = name !== 'trend';
+    if (viewSearch) viewSearch.hidden = name !== 'search';
     siteFoot.hidden = name !== 'home';
     var btns = document.querySelectorAll('.nav__btn[data-view]');
     for (var i=0;i<btns.length;i++){
@@ -2633,8 +2717,9 @@
     }
     document.title = name === 'home'
       ? 'SCENTCHAJA · 센차자 — SCENTS 아카이브'
-      : (name === 'gift' ? 'SCENTCHAJA · 센차자 — 선물 모드' : (name === 'trend' ? 'SCENTCHAJA · 센차자 — 트렌드' : 'SCENTCHAJA · 센차자 — 나의 향수 찾기'));
+      : (name === 'gift' ? 'SCENTCHAJA · 센차자 — 선물 모드' : (name === 'trend' ? 'SCENTCHAJA · 센차자 — 트렌드' : (name === 'search' ? 'SCENTCHAJA · 센차자 — 검색 결과' : 'SCENTCHAJA · 센차자 — 나의 향수 찾기')));
     if (name === 'trend') renderTrend();
+    if (name === 'search') { if (opts && typeof opts.q === 'string') searchState.q = opts.q; renderSearchView(); }
     updateBasketFab();
     topScroll(false);
     if (opts && opts.scroll) setTimeout(function(){ scrollToId(opts.scroll); }, 60);
@@ -2752,7 +2837,7 @@
       if (ns.view === 'gift') {
         applyGiftNav(ns);
       } else {
-        applyViewUI(ns.view, { scroll: ns.scroll });
+        applyViewUI(ns.view, { scroll: ns.scroll, q: ns.view === 'search' ? (ns.sq || '') : undefined });
         if (ns.view === 'finder') applyFinderNav(ns, prev);
       }
     }
@@ -4698,6 +4783,7 @@
     if (currentView === 'home') src = 'archive';
     else if (currentView === 'gift') src = 'gift';
     else if (currentView === 'trend') src = 'trend';
+    else if (currentView === 'search') src = 'search';
     else if (finderMode === 'result') src = 'result';
     else if (finderMode === 'quiz') src = 'quiz';
     else src = lastResult ? 'result' : 'intro';
@@ -4897,6 +4983,7 @@
     currentView = 'gift';
     viewFinder.hidden = true; viewHome.hidden = true; siteFoot.hidden = true;
     if (viewTrend) viewTrend.hidden = true;
+    if (viewSearch) viewSearch.hidden = true;
     planSection.hidden = true; giftView.hidden = false;
     var btns = document.querySelectorAll('.nav__btn[data-view]');
     for (var i=0;i<btns.length;i++) btns[i].setAttribute('aria-current', btns[i].getAttribute('data-view') === 'gift' ? 'page' : 'false');
@@ -6023,16 +6110,7 @@
       + '<span class="hsr__meta">' + esc(meta) + '</span>'
       + '</span><span class="hsr__go" aria-hidden="true">→</span></button>';
   }
-  function renderHsearch(resetLimits){
-    if (!hsearchBody) return;
-    if (resetLimits) { hsearchState.perfumeLimit = HSEARCH_PAGE; hsearchState.trendLimit = HSEARCH_TPAGE; }
-    var qIn = hsearchInput ? hsearchInput.value : '';
-    var qClean = String(qIn || '').replace(/\s+/g, ' ').trim();
-    if (!READY) {
-      hsearchBody.innerHTML = '<div class="hs-empty"><strong>향수 정보를 불러오는 중이에요.</strong><span>잠시 후 다시 입력해 주세요.</span></div>';
-      return;
-    }
-    if (!qClean) { hsearchBody.innerHTML = hsSuggestHtml(); return; }
+  function hsCollect(qClean){
     var qLow = hsFold(qClean), tokens = hsTokens(qClean), qNorm = searchNorm(qLow);
     var rawTokens = qClean.toLowerCase().split(' ');
     var plist = [], tlist = [], i;
@@ -6046,11 +6124,29 @@
       if (tsc > 0) tlist.push({ t: TRENDS[i], s: tsc });
     }
     tlist.sort(function(a, b){ return (b.s - a.s) || ((b.t.popularity || 0) - (a.t.popularity || 0)); });
+    return { qLow: qLow, tokens: tokens, qNorm: qNorm, rawTokens: rawTokens, plist: plist, tlist: tlist };
+  }
+  function hsAllBtnHtml(qClean){
+    return '<button type="button" class="hs-all" data-hs-all="1"><span class="hs-all__q">‘' + esc(qClean) + '’ 전체 결과 보기</span><span class="hs-all__arw" aria-hidden="true">→</span></button>';
+  }
+  function renderHsearch(resetLimits){
+    if (!hsearchBody) return;
+    if (resetLimits) { hsearchState.perfumeLimit = HSEARCH_PAGE; hsearchState.trendLimit = HSEARCH_TPAGE; }
+    var qIn = hsearchInput ? hsearchInput.value : '';
+    var qClean = String(qIn || '').replace(/\s+/g, ' ').trim();
+    if (!READY) {
+      hsearchBody.innerHTML = '<div class="hs-empty"><strong>향수 정보를 불러오는 중이에요.</strong><span>잠시 후 다시 입력해 주세요.</span></div>';
+      return;
+    }
+    if (!qClean) { hsearchBody.innerHTML = hsSuggestHtml(); return; }
+    var res = hsCollect(qClean);
+    var rawTokens = res.rawTokens, plist = res.plist, tlist = res.tlist, i;
     var html = '';
     if (!plist.length && !tlist.length){
       hsearchBody.innerHTML = '<div class="hs-empty"><strong>‘' + esc(qClean) + '’에 맞는 향수·트렌드가 없어요.</strong>'
         + '<span>브랜드·향수명·셀럽 이름을 줄이거나, 향조(우디·플로럴·머스크)로 다시 찾아보세요.</span>'
-        + '<div class="hs-sugs" role="group" aria-label="추천 검색어">' + hsSugsHtml() + '</div></div>';
+        + '<div class="hs-sugs" role="group" aria-label="추천 검색어">' + hsSugsHtml() + '</div></div>'
+        + hsAllBtnHtml(qClean);
       return;
     }
     if (plist.length){
@@ -6070,7 +6166,148 @@
       html += '</section>';
     }
     html += '<p class="hs-foot">향수 아카이브 · 트렌드 ' + TRENDS.length + '건에서 찾았어요</p>';
+    html += hsAllBtnHtml(qClean);
     hsearchBody.innerHTML = html;
+  }
+
+  /* ---------------- 검색 결과 화면 (#search?q=…) ---------------- */
+  var SEARCH_VIEW_SUG = ['이솝', '딥디크', '우디', '머스크', '바이레도', '르라보', '플로럴', '조말론'];
+  var searchState = { q: '' };
+  function sresRecCardsHtml(plist, tlist, limit){
+    var exclude = {}, famW = {}, moodW = {}, brandHit = {}, trendHot = {}, trendLinked = {};
+    var i, j, w, m, p, t, fw, pm, pop, cf, cm, aff, sc;
+    for (i=0;i<plist.length;i++){
+      p = plist[i];
+      exclude[p.id] = true;
+      brandHit[p.brand] = 1;
+      fw = String(p.family || '').split(/[\s·,/]+/);
+      for (w=0;w<fw.length;w++){ if (fw[w]) famW[fw[w]] = (famW[fw[w]] || 0) + 1; }
+      pm = p.moods || [];
+      for (m=0;m<pm.length;m++){ if (pm[m]) moodW[pm[m]] = (moodW[pm[m]] || 0) + 1; }
+    }
+    for (i=0;i<tlist.length;i++){ t = tlist[i]; if (t.perfumeId) trendLinked[t.perfumeId] = 1; }
+    for (i=0;i<TRENDS.length;i++){
+      t = TRENDS[i];
+      if (!t.perfumeId) continue;
+      pop = t.popularity || 0;
+      if (!trendHot[t.perfumeId] || trendHot[t.perfumeId] < pop) trendHot[t.perfumeId] = pop;
+    }
+    var cands = [];
+    for (i=0;i<PERFUMES.length;i++){
+      p = PERFUMES[i];
+      if (exclude[p.id]) continue;
+      sc = (p.overallScore || 0) * 1.0;
+      aff = 0;
+      cf = String(p.family || '').split(/[\s·,/]+/);
+      for (w=0;w<cf.length;w++){ if (famW[cf[w]]) aff += famW[cf[w]]; }
+      cm = p.moods || [];
+      for (m=0;m<cm.length;m++){ if (moodW[cm[m]]) aff += moodW[cm[m]] * 1.2; }
+      sc += Math.min(aff, 14) * 1.4;
+      if (trendLinked[p.id]) sc += 6;
+      if (trendHot[p.id]) sc += Math.min(24, trendHot[p.id] * 0.18);
+      if (brandHit[p.brand]) sc -= 10;
+      cands.push({ p: p, s: sc });
+    }
+    cands.sort(function(a, b){ return (b.s - a.s) || ((b.p.overallScore || 0) - (a.p.overallScore || 0)); });
+    var out = [], perBrand = {}, rest = [], outHtml = '';
+    for (i=0;i<cands.length;i++){
+      if (out.length < limit && (perBrand[cands[i].p.brand] || 0) < 2) {
+        out.push(cands[i].p);
+        perBrand[cands[i].p.brand] = (perBrand[cands[i].p.brand] || 0) + 1;
+      } else rest.push(cands[i].p);
+    }
+    for (i=0; out.length < limit && i<rest.length; i++) out.push(rest[i]);
+    for (i=0;i<out.length;i++) outHtml += sresPerfumeCard(out[i], null);
+    return { count: out.length, html: outHtml };
+  }
+  function sresPerfumeCard(p, rawTokens){
+    var ko = koNameOnly(p);
+    var line = String(p.feeling || '').trim();
+    return '<div class="acard sres-card">'
+      + '<button type="button" class="acard__open" data-search-detail="' + esc(p.id) + '" aria-label="' + esc((p.brandKo || p.brand) + ' ' + ko + ' 자세히 보기') + '">'
+      + '<span class="bottle" style="display:flex">' + bottleMedia(p, true) + '</span>'
+      + '<span class="acard__brand"><span class="acard__brand-ko">' + hsHighlight(p.brandKo || p.brand, rawTokens) + '</span><span class="acard__brand-en">' + esc(p.brand) + '</span></span>'
+      + '<span class="acard__name">' + hsHighlight(ko, rawTokens) + '</span>'
+      + '<span class="acard__name-en">' + esc(p.name) + '</span>'
+      + (line ? '<span class="acard__line">' + esc(line) + '</span>' : '')
+      + '<span class="acard__meta"><span class="acard__rate">' + (p.overallScore ? '<b>' + p.overallScore.toFixed(2) + '</b> / 5.0' : '평점 미확인') + '</span><span class="acard__price">' + cardPriceHtml(p) + '</span></span>'
+      + '</button>'
+      + '<button type="button" class="basket-btn basket-btn--sm" data-plan-toggle="' + esc(p.id) + '" aria-pressed="' + (inPlan(p.id) ? 'true' : 'false') + '">' + planToggleLabel(p.id) + '</button>'
+      + '</div>';
+  }
+  function renderSearchView(q){
+    if (typeof q === 'string') searchState.q = q.replace(/\s+/g, ' ').trim();
+    var qq = searchState.q;
+    var bodyEl = sresBody || $('sresBody');
+    if (!bodyEl) return;
+    if (sresTitle) sresTitle.innerHTML = qq ? ('‘' + esc(qq) + '’ 검색 결과<span class="tdot">.</span>') : '검색 결과<span class="tdot">.</span>';
+    if (!READY) {
+      if (sresSummary) sresSummary.textContent = '향수 정보를 불러오는 중이에요.';
+      bodyEl.innerHTML = '<div class="sres-loading">잠시만 기다려 주세요.</div>';
+      return;
+    }
+    var res = qq ? hsCollect(qq) : { rawTokens: [], plist: [], tlist: [] };
+    var plist = res.plist, tlist = res.tlist, rawTokens = res.rawTokens;
+    if (sresSummary) sresSummary.innerHTML = '향수 <b>' + plist.length + '종</b> · 트렌드 <b>' + tlist.length + '건</b>';
+    var html = '', i;
+    if (!plist.length){
+      var chips = '';
+      for (i=0;i<SEARCH_VIEW_SUG.length;i++) chips += '<button type="button" class="sres-sug" data-search-sug="' + esc(SEARCH_VIEW_SUG[i]) + '">' + esc(SEARCH_VIEW_SUG[i]) + '</button>';
+      html += '<div class="sres-empty"><strong>' + (qq ? '‘' + esc(qq) + '’에 맞는 향수를 찾지 못했어요.' : '검색어를 입력해 주세요.') + '</strong>'
+        + '<span>' + (qq ? '브랜드·향수명·향조(우디·플로럴·머스크)로 다시 찾아보거나, 인기 검색어를 눌러 보세요.' : '찾고 싶은 브랜드·향수명·향조를 입력하거나, 인기 검색어를 눌러 보세요.') + '</span>'
+        + '<div class="sres-sugs" role="group" aria-label="인기 검색어">' + chips + '</div></div>';
+    }
+    if (plist.length){
+      var cards = '';
+      for (i=0;i<plist.length;i++) cards += sresPerfumeCard(plist[i].p, rawTokens);
+      html += '<section class="sres-sec" aria-label="향수 검색 결과">'
+        + '<div class="sres-sec__head"><h2 class="sres-sec__title">향수 아카이브</h2><span class="sres-sec__n">' + plist.length + '종</span></div>'
+        + '<div class="sres-grid">' + cards + '</div></section>';
+    }
+    if (tlist.length){
+      var tcards = '', recentMoods = [], prevSolo = false;
+      for (i=0;i<tlist.length;i++){
+        var t = tlist[i].t;
+        var tp = t.perfumeId ? byId(t.perfumeId) : null;
+        var mk = tp ? trendMoodPick(t, tp, recentMoods) : 'daily';
+        var th = trendCardHtml(t, mk, prevSolo);
+        prevSolo = th.indexOf('tcard__media--solo') >= 0;
+        recentMoods.push(mk);
+        if (recentMoods.length > 4) recentMoods.shift();
+        tcards += th;
+      }
+      html += '<section class="sres-sec" aria-label="관련 트렌드">'
+        + '<div class="sres-sec__head"><h2 class="sres-sec__title">관련 트렌드</h2><span class="sres-sec__n">' + tlist.length + '건</span></div>'
+        + '<div class="sres-tgrid">' + tcards + '</div></section>';
+    }
+    var recPerf = [], recTrend = [];
+    for (i=0;i<plist.length;i++) recPerf.push(plist[i].p);
+    for (i=0;i<tlist.length;i++) recTrend.push(tlist[i].t);
+    var recs = sresRecCardsHtml(recPerf, recTrend, 8);
+    if (recs.count){
+      html += '<section class="sres-sec sres-sec--rec" aria-label="함께 볼 만한 추천 향수">'
+        + '<div class="sres-sec__head"><div><h2 class="sres-sec__title">' + (plist.length ? '함께 볼 만한 추천 향수' : '지금 인기 있는 향수') + '</h2>'
+        + '<p class="sres-sec__sub">' + (plist.length ? '‘' + esc(qq) + '’와 비슷한 향조와 요즘 많이 찾는 향으로 골랐어요.' : '검색어와 딱 맞는 향은 없었지만, 요즘 많이 찾는 향부터 모았어요.') + '</p></div>'
+        + '<span class="sres-sec__n">' + recs.count + '종</span></div>'
+        + '<div class="sres-grid">' + recs.html + '</div></section>';
+    }
+    bodyEl.innerHTML = html;
+  }
+  function runSearchView(q){
+    var query = String(q || '').replace(/\s+/g, ' ').trim();
+    if (!query) return;
+    var wasSearch = hsearchOpen;
+    hideHsearchUI();
+    searchState.q = query;
+    applyViewUI('search', { q: query });
+    trackEvent('search_view_open', { query: query });
+    var navOver = { view:'search', sq: query, overlay:null, scroll:null };
+    if (wasSearch) replaceNav(navOver); else pushNav(navOver);
+  }
+  function closeSearchView(){
+    var cs = history.state;
+    if (cs && cs.sc === NAV_VER && cs.view === 'search' && stackDepth() > 0) { history.back(); return; }
+    setView('home');
   }
 
   function showHsearchUI(focus){
@@ -6095,17 +6332,39 @@
     syncBodyOverflow();
     if (hadFocus && hsearchBtn) { try { hsearchBtn.focus({preventScroll:true}); } catch(e){} }
   }
-  function openHsearch(){
+  function openHsearch(prefill){
     if (hsearchOpen) return;
-    if (hsearchInput) hsearchInput.value = '';
+    if (hsearchInput) hsearchInput.value = (typeof prefill === 'string') ? prefill : '';
     renderHsearch(true);
     showHsearchUI(true);
     pushNav({ overlay: { type:'search' } });
+    if (typeof prefill === 'string' && prefill) setTimeout(function(){
+      if (hsearchOpen && hsearchInput) { try { hsearchInput.focus({preventScroll:true}); hsearchInput.select(); } catch(e){} }
+    }, 90);
   }
   function closeHsearch(){
     var cs = history.state;
     if (cs && cs.sc === NAV_VER && cs.overlay && cs.overlay.type === 'search' && stackDepth() > 0) { history.back(); return; }
     hideHsearchUI();
+  }
+
+  /* 한글 IME 조합 중 Enter는 조합 확정용 — 폼 제출로 처리하지 않는다 */
+  var hsComposing = false, hsImeEnterAt = 0;
+  if (hsearchInput) {
+    hsearchInput.addEventListener('compositionstart', function(){ hsComposing = true; });
+    hsearchInput.addEventListener('compositionend', function(){ hsComposing = false; });
+    hsearchInput.addEventListener('keydown', function(e){
+      if ((e.key === 'Enter' || e.keyCode === 13) && (e.isComposing || e.keyCode === 229 || hsComposing)) {
+        hsImeEnterAt = Date.now();
+      }
+    });
+  }
+  function submitHsearch(){
+    if (!hsearchInput) return;
+    if (hsComposing || (Date.now() - hsImeEnterAt) < 180) return;
+    var q = String(hsearchInput.value || '').replace(/\s+/g, ' ').trim();
+    if (!q) { try { hsearchInput.focus({preventScroll:true}); } catch(e){} return; }
+    runSearchView(q);
   }
 
   if (hsearchBtn) hsearchBtn.addEventListener('click', function(){ if (hsearchOpen) closeHsearch(); else openHsearch(); });
@@ -6115,10 +6374,26 @@
   if (hsearchInput) hsearchInput.addEventListener('focus', function(){ if (hsearchBody && !hsearchBody.children.length) renderHsearch(true); });
   if (hsearchForm) hsearchForm.addEventListener('submit', function(e){
     e.preventDefault();
-    var first = hsearchBody ? hsearchBody.querySelector('.hsr') : null;
-    if (first) first.click();
+    submitHsearch();
+  });
+  var sresAgainBtn = $('sresAgain'), sresCloseBtn = $('sresClose');
+  if (sresAgainBtn) sresAgainBtn.addEventListener('click', function(){ openHsearch(searchState.q || ''); });
+  if (sresCloseBtn) sresCloseBtn.addEventListener('click', closeSearchView);
+  if (sresBody) sresBody.addEventListener('click', function(e){
+    var sd = e.target.closest('[data-search-detail]');
+    if (sd) {
+      var sid = sd.getAttribute('data-search-detail');
+      trackEvent('search_result_click', { query: searchState.q, perfume_id: sid });
+      trendContextId = '';
+      openDetail(sid, 'search');
+      return;
+    }
+    var sg = e.target.closest('[data-search-sug]');
+    if (sg) { runSearchView(sg.getAttribute('data-search-sug')); return; }
   });
   if (hsearchBody) hsearchBody.addEventListener('click', function(e){
+    var all = e.target.closest('[data-hs-all]');
+    if (all) { runSearchView(hsearchInput ? hsearchInput.value : ''); return; }
     var sug = e.target.closest('[data-hs-sug]');
     if (sug) {
       hsearchInput.value = sug.getAttribute('data-hs-sug');
@@ -6187,7 +6462,7 @@
     if (e.target.closest('#trendMoreBtn')) { trendState.limit += TREND_PAGE; renderTrend(); return; }
     if (e.target.closest('[data-tf-reset]')) { resetTrendFilters(); return; }
     var tsrc = e.target.closest('[data-trend-source]');
-    if (tsrc) { openTrendSource(tsrc.getAttribute('data-trend-source')); return; }
+    if (tsrc) { openTrendSource(tsrc.getAttribute('data-trend-source'), false, currentView === 'search'); return; }
     var tgo = e.target.closest('[data-trend-go-finder]');
     if (tgo) {
       hideModalUI();
@@ -6206,7 +6481,7 @@
         var tcard = tdid ? findTrend(tdid) : null;
         trackEvent('trend_card_click', { trend_id: tdid, category: tcard ? tcard.category : '', perfume_id: tpid || (tcard && tcard.perfumeId) || '' });
       }
-      if (tpid) openDetail(tpid, modalSource === 'search' ? 'search' : 'trend');
+      if (tpid) openDetail(tpid, (currentView === 'search' || modalSource === 'search') ? 'search' : 'trend');
       return;
     }
     var jdet = e.target.closest('[data-journal-detail]');
@@ -6239,6 +6514,7 @@
     syncPlanButtons();
     updateBasketFab();
     if (currentView === 'trend') renderTrend();
+    if (currentView === 'search') renderSearchView();
     if (applyUrlGift()) return;
     if (applyUrlPlan()) return;
     syncInitialNav({ view: currentView, finder: finderMode, overlay: null }, true);
@@ -6259,12 +6535,26 @@
   });
 
   /* ---------------- 시작 뷰 · 해시 · 뒤로가기 ---------------- */
+  function parseHashQuery(h){
+    var s = String(h || ''), qi = s.indexOf('?');
+    if (qi < 0) return {};
+    var out = {}, parts = s.slice(qi + 1).split('&');
+    for (var i=0;i<parts.length;i++){
+      if (!parts[i]) continue;
+      var eq = parts[i].indexOf('=');
+      var k = eq < 0 ? parts[i] : parts[i].slice(0, eq);
+      var v = eq < 0 ? '' : parts[i].slice(eq + 1);
+      try { out[decodeURIComponent(k)] = decodeURIComponent(v.replace(/\+/g, ' ')); } catch(e){ out[k] = v; }
+    }
+    return out;
+  }
   function navFromHash(h){
     h = String(h || '').replace('#','');
     if (h === 'home') return { view:'home', overlay:null, scroll:null };
     if (h === 'archive') return { view:'home', overlay:null, scroll:'archive' };
     if (h === 'gift') return { view:'gift', finder:finderMode, overlay:null, giftMode:'start', giftHasLink:false, giftStep:0, search:'' };
     if (h === 'trend') return { view:'trend', overlay:null };
+    if (h === 'search' || h.indexOf('search?') === 0) return { view:'search', sq: parseHashQuery(h).q || '', overlay:null, scroll:null };
     return { view:'finder', finder:finderMode, overlay:null };
   }
 
@@ -6286,8 +6576,8 @@
     var h = (location.hash || '').replace('#','');
     var cur = history.state;
     if (cur && cur.sc === NAV_VER) {
-      var exp = cur.view === 'home' ? 'home' : (cur.view === 'gift' ? 'gift' : (cur.view === 'trend' ? 'trend' : 'finder'));
-      if (h === exp || (cur.view === 'home' && h === 'archive')) return;
+      var exp = cur.view === 'home' ? 'home' : (cur.view === 'gift' ? 'gift' : (cur.view === 'trend' ? 'trend' : (cur.view === 'search' ? 'search' : 'finder')));
+      if (h === exp || (cur.view === 'search' && h === 'search?q=' + encodeURIComponent(cur.sq || '')) || (cur.view === 'home' && h === 'archive')) return;
     }
     var ns = buildNav(navFromHash(h));
     ns.depth = (cur && cur.sc === NAV_VER && typeof cur.depth === 'number') ? cur.depth : 0;
@@ -6302,6 +6592,7 @@
     else if (h === 'home') { finderMode = 'intro'; applyViewUI('home'); }
     else if (h === 'archive') { finderMode = 'intro'; applyViewUI('home', {scroll:'archive'}); }
     else if (h === 'trend') { finderMode = 'intro'; applyViewUI('trend'); }
+    else if (h === 'search' || h.indexOf('search?') === 0) { finderMode = 'intro'; searchState.q = parseHashQuery(h).q || ''; applyViewUI('search', { q: searchState.q }); }
     else { finderMode = 'intro'; currentView = 'finder'; applyViewUI('finder'); showIntro(); }
     var initOver = navFromHash(h);
     initOver.quiz = captureQuiz();
