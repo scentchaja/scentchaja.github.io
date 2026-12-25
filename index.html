@@ -2295,7 +2295,7 @@
 
   /* ---------------- 상태 ---------------- */
   var ASSET_V = '?v=20261221c';   /* 보틀 이미지 교체 시 올리면 캐시가 갱신됩니다 */
-  var MOOD_V = '?v=20261221a';    /* 무드 화보 컷 교체 시 올리면 캐시가 갱신됩니다 */
+  var MOOD_V = '?v=20261225a';    /* 무드 화보 컷 교체 시 올리면 캐시가 갱신됩니다 */
   var PERFUMES = [];
   var GLOSSARY_META = {};   /* 2026-12-23 노트·향료 용어 사전 */
   var READY = false;
@@ -5481,6 +5481,64 @@
     aqua:{ ko:'아쿠아틱' },
     gourmand:{ ko:'스위트 구르망' }
   };
+  /* 무드 키별 화보 컷 풀 — 기존 10장(assets/moods/*.png) + 신규 20장(assets/moods_v2/*.jpg) = 30장 */
+  var TREND_CUTS = {
+    linen: [
+      { f:'assets/moods_v2/linen_soap.jpg', ko:'비누 클린' },
+      { f:'assets/moods_v2/musk_cotton.jpg', ko:'코튼 머스크' },
+      { f:'assets/moods/linen.png', ko:'화이트 리넨' }
+    ],
+    woody: [
+      { f:'assets/moods_v2/woody_cedar.jpg', ko:'시더 우디' },
+      { f:'assets/moods_v2/leather_library.jpg', ko:'스모키 레더' },
+      { f:'assets/moods/woody.png', ko:'다크 우디' }
+    ],
+    citrus: [
+      { f:'assets/moods_v2/citrus_grapefruit.jpg', ko:'자몽 시트러스' },
+      { f:'assets/moods_v2/green_herbs.jpg', ko:'그린 허브' },
+      { f:'assets/moods_v2/spring_picnic.jpg', ko:'봄 피크닉' },
+      { f:'assets/moods/citrus.png', ko:'선샤인 시트러스' }
+    ],
+    floral: [
+      { f:'assets/moods_v2/floral_peony.jpg', ko:'피오니 부케' },
+      { f:'assets/moods_v2/floral_jasmine.jpg', ko:'자스민 발코니' },
+      { f:'assets/moods_v2/powder_iris.jpg', ko:'파우더 아이리스' },
+      { f:'assets/moods/floral.png', ko:'로즈 실크' }
+    ],
+    amber: [
+      { f:'assets/moods_v2/amber_vanilla.jpg', ko:'바닐라 앰버' },
+      { f:'assets/moods_v2/night_date.jpg', ko:'나이트 데이트' },
+      { f:'assets/moods_v2/incense_smoke.jpg', ko:'인센스 스모크' },
+      { f:'assets/moods/amber.png', ko:'나이트 앰버' }
+    ],
+    office: [
+      { f:'assets/moods/office.png', ko:'시티 오피스' },
+      { f:'assets/moods_v2/musk_cotton.jpg', ko:'코튼 머스크' },
+      { f:'assets/moods_v2/green_herbs.jpg', ko:'그린 허브' }
+    ],
+    winter: [
+      { f:'assets/moods_v2/winter_fireplace.jpg', ko:'윈터 파이어' },
+      { f:'assets/moods_v2/autumn_coat.jpg', ko:'가을 코트' },
+      { f:'assets/moods/winter.png', ko:'윈터 니트' }
+    ],
+    daily: [
+      { f:'assets/moods_v2/gourmand_coffee.jpg', ko:'커피 모닝' },
+      { f:'assets/moods/daily.png', ko:'데일리' },
+      { f:'assets/moods_v2/gourmand_cherry.jpg', ko:'체리 구르망' }
+    ],
+    aqua: [
+      { f:'assets/moods_v2/aqua_basalt.jpg', ko:'아쿠아 솔트' },
+      { f:'assets/moods_v2/aqua_rainwindow.jpg', ko:'레인 윈도우' },
+      { f:'assets/moods_v2/summer_poolside.jpg', ko:'여름 풀사이드' },
+      { f:'assets/moods/aqua.png', ko:'아쿠아틱' }
+    ],
+    gourmand: [
+      { f:'assets/moods_v2/gourmand_cherry.jpg', ko:'체리 구르망' },
+      { f:'assets/moods_v2/amber_vanilla.jpg', ko:'바닐라 앰버' },
+      { f:'assets/moods/gourmand.png', ko:'스위트 구르망' }
+    ]
+  };
+  var TREND_CUT_WIN = 9;   /* 배경 노출 카드 기준 최근 N장과 같은 이미지 파일 금지 (첫 화면 8장 안에서 반복 0) */
   var TREND_MOOD_CACHE = {};
   var TREND_MOOD_SCORES = {};
   function moodField(p, keys){
@@ -5683,7 +5741,27 @@
     }
     return top;
   }
-  function trendCardHtml(t, forcedMoodKey, noSolo){
+  /* 무드 키 안에서도 카드마다 다른 컷을 골라, 최근 TREND_CUT_WIN장(배경 노출 카드만)과 같은 이미지 파일이 겹치지 않게 한다 */
+  function trendCutPick(t, key, recentCuts){
+    var pool = TREND_CUTS[key] || TREND_CUTS.daily;
+    var n = pool.length;
+    var start = trendMoodHash(String(t && t.id || '') + '#' + key) % n;
+    var i, j, c;
+    for (i = 0; i < n; i++) {
+      c = pool[(start + i) % n];
+      if (!recentCuts || recentCuts.indexOf(c.f) < 0) return c;
+    }
+    /* 풀의 컷이 전부 최근에 나왔으면 가장 오래전에 나온 컷으로 */
+    var best = pool[start], bestPos = -1;
+    for (i = 0; i < n; i++) {
+      c = pool[i];
+      var pos = -1;
+      for (j = recentCuts.length - 1; j >= 0; j--) { if (recentCuts[j] === c.f) { pos = j; break; } }
+      if (pos > bestPos) { bestPos = pos; best = c; }
+    }
+    return best;
+  }
+  function trendCardHtml(t, forcedMoodKey, noSolo, forcedCut){
     var p = t.perfumeId ? byId(t.perfumeId) : null;
     var brand = p ? (p.brandKo || p.brand) : '';
     var name = p ? koNameOnly(p) : '';
@@ -5693,24 +5771,25 @@
     var cat = '<span class="tcard__cat" data-cat="' + esc(t.category) + '">' + esc(t.category) + '</span>';
     var moodKey = forcedMoodKey || (p ? trendMoodKey(t, p) : 'daily');
     var mood = TREND_MOODS[moodKey] || TREND_MOODS.daily;
+    var cut = forcedCut || (TREND_CUTS[moodKey] || TREND_CUTS.daily)[0];
     /* 8장 중 1장은 깔끔한 단독 보틀 컷으로 섞어 크림(KREAM) 피드처럼 리듬을 준다 */
     var solo = !!(p && !noSolo && (trendMoodHash(t.id) % 8 === 0));
     var mediaHtml;
     if (!p) {
       mediaHtml = '<span class="tcard__media tcard__media--mood">'
-        + '<img class="tcard__mood" src="assets/moods/' + moodKey + '.png' + MOOD_V + '" alt="" loading="lazy" />'
+        + '<img class="tcard__mood" src="' + esc(cut.f) + MOOD_V + '" alt="" loading="lazy" />'
         + '<span class="tcard__shade" aria-hidden="true"></span>' + cat
-        + '<span class="tcard__moodtag">' + esc(mood.ko) + '</span></span>';
+        + '<span class="tcard__moodtag">' + esc(cut.ko) + '</span></span>';
     } else if (solo) {
       mediaHtml = '<span class="tcard__media tcard__media--solo">' + cat
         + '<span class="tcard__solo">' + bottleMedia(p, true) + '</span>'
         + '<span class="tcard__moodtag tcard__moodtag--ink">' + esc(mood.ko) + '</span></span>';
     } else {
       mediaHtml = '<span class="tcard__media tcard__media--mood">'
-        + '<img class="tcard__mood" src="assets/moods/' + moodKey + '.png' + MOOD_V + '" alt="" loading="lazy" />'
+        + '<img class="tcard__mood" src="' + esc(cut.f) + MOOD_V + '" alt="" loading="lazy" />'
         + '<span class="tcard__shade" aria-hidden="true"></span>' + cat
         + '<span class="tcard__bottle">' + bottleMedia(p, true) + '</span>'
-        + '<span class="tcard__moodtag">' + esc(mood.ko) + '</span></span>';
+        + '<span class="tcard__moodtag">' + esc(cut.ko) + '</span></span>';
     }
     return '<article class="tcard" data-mood="' + moodKey + '">'
       + '<button type="button" class="tcard__main" data-trend-detail="' + esc(p ? p.id : '') + '" data-trend-id="' + esc(t.id) + '" aria-label="' + esc(aria) + '">'
@@ -5785,12 +5864,17 @@
       return String(b.sourceDate || '').localeCompare(String(a.sourceDate || ''));
     });
     var shown = list.slice(0, trendState.limit);
-    var recentMoods = [], prevSolo = false;
+    var recentMoods = [], recentCuts = [], prevSolo = false;
     trendGrid.innerHTML = shown.map(function(t){
       var p = t.perfumeId ? byId(t.perfumeId) : null;
       var mk = p ? trendMoodPick(t, p, recentMoods) : 'daily';
-      var html = trendCardHtml(t, mk, prevSolo);
+      var cut = trendCutPick(t, mk, recentCuts);
+      var html = trendCardHtml(t, mk, prevSolo, cut);
       prevSolo = html.indexOf('tcard__media--solo') >= 0;
+      if (!prevSolo) {
+        recentCuts.push(cut.f);
+        if (recentCuts.length > TREND_CUT_WIN) recentCuts.shift();
+      }
       recentMoods.push(mk);
       if (recentMoods.length > 4) recentMoods.shift();
       return html;
@@ -6274,13 +6358,18 @@
         + '<div class="sres-grid">' + cards + '</div></section>';
     }
     if (tlist.length){
-      var tcards = '', recentMoods = [], prevSolo = false;
+      var tcards = '', recentMoods = [], recentCuts = [], prevSolo = false;
       for (i=0;i<tlist.length;i++){
         var t = tlist[i].t;
         var tp = t.perfumeId ? byId(t.perfumeId) : null;
         var mk = tp ? trendMoodPick(t, tp, recentMoods) : 'daily';
-        var th = trendCardHtml(t, mk, prevSolo);
+        var tcut = trendCutPick(t, mk, recentCuts);
+        var th = trendCardHtml(t, mk, prevSolo, tcut);
         prevSolo = th.indexOf('tcard__media--solo') >= 0;
+        if (!prevSolo) {
+          recentCuts.push(tcut.f);
+          if (recentCuts.length > TREND_CUT_WIN) recentCuts.shift();
+        }
         recentMoods.push(mk);
         if (recentMoods.length > 4) recentMoods.shift();
         tcards += th;
