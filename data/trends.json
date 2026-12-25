@@ -2,8 +2,8 @@
   "meta": {
     "project": "SCENTCHAJA(센차자) 트렌드",
     "version": "2.2",
-    "builtAt": "2026-12-24",
-    "count": 262,
+    "builtAt": "2026-12-25",
+    "count": 264,
     "categories": [
       "전체",
       "핫이슈",
@@ -11,14 +11,14 @@
       "셀럽"
     ],
     "policy": "공개적으로 확인된 1차 출처(인터뷰·방송·공식 채널·매거진 보도·판매처 랭킹·브랜드 공지)가 있는 항목만 등재. 셀럽 사진·방송 캡처·브랜드 로고는 사용하지 않고 아카이브의 실제 보틀 사진만 사용. '쓰는 향수'처럼 단정하지 않고 확인 수준에 맞게 표현.",
-    "popularityNote": "popularity(1~100)는 외부 실제 지표(최대 55) + 최신성 보정(최대 45)으로 재계산한 인기순 정렬 점수이며 실제 조회수 지표가 아니다. ① 외부 지표: 랭킹·판매 순위 신호(카드 헤드라인·본문·출처명에서 탐지한 구체적 순위 — 1위 25, 2~3위 21, 4~10위 16, 11~20위 12, 그 외 랭킹·급상승·베스트·어워즈 언급 8, 최대 25) + 공식 출처 수(중복 매체 제거 — 1곳 8, 2곳 14, 3곳 이상 18) + 매체 공신력·화제성(주요 패션지·대형 리테일·공식 브랜드·주요 언론 8 / 기타 매체 5 / 커뮤니티·분석 3 + 셀럽 4·신상 2, 최대 12). ② 최신성 보정(기준일 2026-12-24, sourceDate 경과일 기준): 0~7일 40~45, 8~30일 30~39, 31~90일 18~29, 91~180일 10~17, 181일 이상 2~9 선형 감쇠. 합산 후 1~100 클램프. 계산 스크립트 .work/recalc_trend_popularity.py.",
+    "popularityNote": "popularity(1~100)는 외부 실제 지표(최대 55) + 최신성 보정(최대 45)으로 재계산한 인기순 정렬 점수이며 실제 조회수 지표가 아니다. ① 외부 지표: 랭킹·판매 순위 신호(카드 헤드라인·본문·출처명에서 탐지한 구체적 순위 — 1위 25, 2~3위 21, 4~10위 16, 11~20위 12, 그 외 랭킹·급상승·베스트·어워즈 언급 8, 최대 25) + 공식 출처 수(중복 매체 제거 — 1곳 8, 2곳 14, 3곳 이상 18) + 매체 공신력·화제성(주요 패션지·대형 리테일·공식 브랜드·주요 언론 8 / 기타 매체 5 / 커뮤니티·분석 3 + 셀럽 4·신상 2, 최대 12). ② 최신성 보정(기준일 2026-12-25, sourceDate 경과일 기준): 0~7일 40~45, 8~30일 30~39, 31~90일 18~29, 91~180일 10~17, 181일 이상 2~9 선형 감쇠. 합산 후 1~100 클램프. 계산 스크립트 .work/recalc_trend_popularity.py.",
     "disclaimer": "공개적으로 확인된 출처만 실어요. 확인되지 않은 개인 취향은 사실처럼 쓰지 않아요. 셀럽 아이템은 공식 인터뷰·방송·매거진 등 확인된 출처를 바탕으로 정리했으며, 개인의 취향 변화나 협찬 여부에 따라 실제 사용 제품과 다를 수 있습니다. SCENTCHAJA는 연예인·브랜드와 무관한 큐레이션입니다.",
     "categoryCounts": {
-      "핫이슈": 93,
-      "신상": 74,
+      "핫이슈": 94,
+      "신상": 75,
       "셀럽": 95
     },
-    "uniquePerfumes": 212,
+    "uniquePerfumes": 213,
     "sources": {
       "base": 14,
       "trend_batch1_celeb": 60,
@@ -28,7 +28,8 @@
       "trend_update_20261221_1030": 8,
       "trend_update_20261222_1030": 5,
       "trend_update_20261223_1030": 4,
-      "trend_update_20261224_1030": 3
+      "trend_update_20261224_1030": 3,
+      "trend_update_20261225_1030": 2
     }
   },
   "trends": [
@@ -229,7 +230,7 @@
           "date": "2026-12-13"
         }
       ],
-      "popularity": 79
+      "popularity": 78
     },
     {
       "id": "hot-cottonhug-oliveyoung",
@@ -251,7 +252,7 @@
           "date": "2026-12-13"
         }
       ],
-      "popularity": 79
+      "popularity": 78
     },
     {
       "id": "hot-lazysunday-musinsa",
@@ -278,7 +279,7 @@
           "date": "2026-12-15"
         }
       ],
-      "popularity": 86
+      "popularity": 85
     },
     {
       "id": "hot-cleanwarmcotton-oliveyoung",
@@ -300,7 +301,7 @@
           "date": "2026-12-13"
         }
       ],
-      "popularity": 66
+      "popularity": 65
     },
     {
       "id": "new-tamburins-eveningglow",
@@ -602,7 +603,7 @@
           "date": "2026-12-06"
         }
       ],
-      "popularity": 64
+      "popularity": 63
     },
     {
       "id": "celeb-leedahee-ombreleather",
@@ -634,7 +635,7 @@
           "date": "2026-12-06"
         }
       ],
-      "popularity": 64
+      "popularity": 63
     },
     {
       "id": "celeb-ansohee-latulipe",
@@ -722,7 +723,7 @@
           "date": "2026-10-09"
         }
       ],
-      "popularity": 41
+      "popularity": 40
     },
     {
       "id": "celeb-leechaeyoung-lys41",
@@ -1850,7 +1851,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 89
+      "popularity": 88
     },
     {
       "id": "hot-grafen-onewood-oliveyoung",
@@ -1872,7 +1873,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 79
+      "popularity": 78
     },
     {
       "id": "hot-lanvin-modernprincess-oliveyoung",
@@ -1904,7 +1905,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 85
+      "popularity": 84
     },
     {
       "id": "hot-forment-cottonbaby-oliveyoung",
@@ -1931,7 +1932,7 @@
           "date": "2026-12-13"
         }
       ],
-      "popularity": 74
+      "popularity": 73
     },
     {
       "id": "hot-chloe-nomade-oliveyoung",
@@ -1953,7 +1954,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 74
+      "popularity": 73
     },
     {
       "id": "hot-versace-eros-oliveyoung",
@@ -1980,7 +1981,7 @@
           "date": "2026-12-13"
         }
       ],
-      "popularity": 74
+      "popularity": 73
     },
     {
       "id": "hot-ck-one-oliveyoung",
@@ -2017,7 +2018,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 76
+      "popularity": 75
     },
     {
       "id": "hot-sennok-afterbath-oliveyoung",
@@ -2049,7 +2050,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 76
+      "popularity": 75
     },
     {
       "id": "hot-versace-brightcrystal-oliveyoung",
@@ -2076,7 +2077,7 @@
           "date": "2026-12-13"
         }
       ],
-      "popularity": 70
+      "popularity": 69
     },
     {
       "id": "hot-lanvin-eclat-oliveyoung",
@@ -2113,7 +2114,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 72
+      "popularity": 71
     },
     {
       "id": "hot-jv-artisan-oliveyoung",
@@ -2145,7 +2146,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 72
+      "popularity": 71
     },
     {
       "id": "hot-ea-greentea-oliveyoung",
@@ -2182,7 +2183,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 72
+      "popularity": 71
     },
     {
       "id": "hot-addct-peach-oliveyoung",
@@ -2209,7 +2210,7 @@
           "date": "2026-12-13"
         }
       ],
-      "popularity": 66
+      "popularity": 65
     },
     {
       "id": "hot-jv-artisanblack-oliveyoung",
@@ -2236,7 +2237,7 @@
           "date": "2026-12-13"
         }
       ],
-      "popularity": 66
+      "popularity": 65
     },
     {
       "id": "hot-issey-sel-edt-oliveyoung",
@@ -2258,7 +2259,7 @@
           "date": "2026-12-13"
         }
       ],
-      "popularity": 70
+      "popularity": 69
     },
     {
       "id": "hot-montblanc-starwalker-oliveyoung",
@@ -2285,7 +2286,7 @@
           "date": "2026-12-13"
         }
       ],
-      "popularity": 66
+      "popularity": 65
     },
     {
       "id": "hot-musinsa-sheer-musinsa",
@@ -2312,7 +2313,7 @@
           "date": "2026-12-14"
         }
       ],
-      "popularity": 77
+      "popularity": 76
     },
     {
       "id": "hot-bibiang-walnutcreek-awards",
@@ -2556,7 +2557,7 @@
           "date": "2026-11-27"
         }
       ],
-      "popularity": 84
+      "popularity": 83
     },
     {
       "id": "hot-hermes-terre-lottedfs",
@@ -2578,7 +2579,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 80
+      "popularity": 79
     },
     {
       "id": "hot-adp-mirto-lottedfs",
@@ -2600,7 +2601,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 75
+      "popularity": 74
     },
     {
       "id": "hot-diptyque-orpheon-glowpick",
@@ -2632,7 +2633,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 90
+      "popularity": 89
     },
     {
       "id": "hot-chanel-bleudechanel-parfum-glowpick",
@@ -2654,7 +2655,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 80
+      "popularity": 79
     },
     {
       "id": "hot-aesop-tacit-glowpick",
@@ -2681,7 +2682,7 @@
           "date": "2026-12-17"
         }
       ],
-      "popularity": 90
+      "popularity": 89
     },
     {
       "id": "hot-jomalone-blackberrybay-glowpick",
@@ -2708,7 +2709,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 84
+      "popularity": 83
     },
     {
       "id": "hot-chanel-cocomademoiselle-glowpick",
@@ -2730,7 +2731,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 80
+      "popularity": 79
     },
     {
       "id": "hot-sennok-soapcleansoap-glowpick",
@@ -2752,7 +2753,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 80
+      "popularity": 79
     },
     {
       "id": "hot-woodsage-glowpick",
@@ -2784,7 +2785,7 @@
           "date": "2026-05-11"
         }
       ],
-      "popularity": 86
+      "popularity": 85
     },
     {
       "id": "hot-jomalone-englishpear-glowpick",
@@ -2816,7 +2817,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 85
+      "popularity": 84
     },
     {
       "id": "hot-dior-missdior-glowpick",
@@ -2843,7 +2844,7 @@
           "date": "2026-12-11"
         }
       ],
-      "popularity": 80
+      "popularity": 79
     },
     {
       "id": "hot-diptyque-ombre-reddit",
@@ -3066,7 +3067,7 @@
           "date": "2026-12-08"
         }
       ],
-      "popularity": 49
+      "popularity": 48
     },
     {
       "id": "hot-diptyque-leaupapier-tiktok",
@@ -3088,7 +3089,7 @@
           "date": "2026-12-08"
         }
       ],
-      "popularity": 49
+      "popularity": 48
     },
     {
       "id": "hot-mfk-br540-tiktok",
@@ -3115,7 +3116,7 @@
           "date": "2026-02-12"
         }
       ],
-      "popularity": 55
+      "popularity": 54
     },
     {
       "id": "hot-ysl-blackopium-tiktok",
@@ -3137,7 +3138,7 @@
           "date": "2026-12-08"
         }
       ],
-      "popularity": 49
+      "popularity": 48
     },
     {
       "id": "hot-tf-lostcherry-tiktok",
@@ -3164,7 +3165,7 @@
           "date": "2026-11-01"
         }
       ],
-      "popularity": 55
+      "popularity": 54
     },
     {
       "id": "hot-mmm-bythefireplace-threads",
@@ -3394,7 +3395,7 @@
           "date": "2026-12-18"
         }
       ],
-      "popularity": 57
+      "popularity": 56
     },
     {
       "id": "hot-byredo-latulipe-glowpick",
@@ -3416,7 +3417,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 70
+      "popularity": 69
     },
     {
       "id": "hot-lutens-chergui-reddit",
@@ -5726,7 +5727,7 @@
           "date": "2026-12-13"
         }
       ],
-      "popularity": 70
+      "popularity": 69
     },
     {
       "id": "hot-lanvin-jeanne-oliveyoung",
@@ -5758,7 +5759,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 62
+      "popularity": 61
     },
     {
       "id": "hot-lanvin-marryme-oliveyoung",
@@ -5812,7 +5813,7 @@
           "date": "2026-11-30"
         }
       ],
-      "popularity": 62
+      "popularity": 61
     },
     {
       "id": "hot-montblanc-legendspirit-oliveyoung",
@@ -5839,7 +5840,7 @@
           "date": "2026-11-30"
         }
       ],
-      "popularity": 62
+      "popularity": 61
     },
     {
       "id": "hot-montblanc-explorer-oliveyoung",
@@ -5866,7 +5867,7 @@
           "date": "2026-11-30"
         }
       ],
-      "popularity": 62
+      "popularity": 61
     },
     {
       "id": "hot-jimmychoo-blossom-oliveyoung",
@@ -5893,7 +5894,7 @@
           "date": "2026-11-30"
         }
       ],
-      "popularity": 62
+      "popularity": 61
     },
     {
       "id": "hot-jv-artisanblu-oliveyoung",
@@ -5920,7 +5921,7 @@
           "date": "2026-11-30"
         }
       ],
-      "popularity": 62
+      "popularity": 61
     },
     {
       "id": "hot-jv-artisan-pure-oliveyoung",
@@ -5947,7 +5948,7 @@
           "date": "2026-11-30"
         }
       ],
-      "popularity": 62
+      "popularity": 61
     },
     {
       "id": "hot-mj-daisyeausofresh-oliveyoung",
@@ -5974,7 +5975,7 @@
           "date": "2026-11-30"
         }
       ],
-      "popularity": 62
+      "popularity": 61
     },
     {
       "id": "hot-ck-be-oliveyoung",
@@ -6001,7 +6002,7 @@
           "date": "2026-11-30"
         }
       ],
-      "popularity": 62
+      "popularity": 61
     },
     {
       "id": "hot-ralphlauren-poloblue-oliveyoung",
@@ -6553,7 +6554,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 58
+      "popularity": 57
     },
     {
       "id": "new-kuoca-rosecake",
@@ -6585,7 +6586,7 @@
           "date": "2026-12-11"
         }
       ],
-      "popularity": 67
+      "popularity": 66
     },
     {
       "id": "new-sw19-midnight-100ml",
@@ -6617,7 +6618,7 @@
           "date": "2026-12-22 확인"
         }
       ],
-      "popularity": 67
+      "popularity": 66
     },
     {
       "id": "new-shiro-warm-eden",
@@ -6649,7 +6650,7 @@
           "date": "2026-12-11"
         }
       ],
-      "popularity": 71
+      "popularity": 70
     },
     {
       "id": "hot-spate-matcha-trend",
@@ -6681,7 +6682,7 @@
           "date": "2026-09-28"
         }
       ],
-      "popularity": 60
+      "popularity": 59
     },
     {
       "id": "celeb-juhun-oudsatinmood",
@@ -6713,7 +6714,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 68
+      "popularity": 67
     },
     {
       "id": "hot-kream-orpheon-rising",
@@ -6740,7 +6741,7 @@
           "date": "2026-12-22 확인"
         }
       ],
-      "popularity": 76
+      "popularity": 75
     },
     {
       "id": "new-memo-odeon-jeanjullien",
@@ -6814,7 +6815,7 @@
           "date": "2026-12-22"
         }
       ],
-      "popularity": 70
+      "popularity": 69
     },
     {
       "id": "hot-kream-jazzclub-rising",
@@ -6888,7 +6889,7 @@
           "date": "2026-12-23 확인"
         }
       ],
-      "popularity": 89
+      "popularity": 88
     },
     {
       "id": "new-chanel-aubazine",
@@ -6945,7 +6946,7 @@
           "date": "2026-12-23"
         }
       ],
-      "popularity": 72
+      "popularity": 71
     },
     {
       "id": "hot-fredericmalle-popup-tradecenter",
@@ -6982,7 +6983,7 @@
           "date": "2026-12-23"
         }
       ],
-      "popularity": 66
+      "popularity": 65
     },
     {
       "id": "celeb-zendaya-paradoxe",
@@ -7015,6 +7016,75 @@
         }
       ],
       "popularity": 69
+    },
+    {
+      "id": "new-jimmychoo-iwantchoo-midnight",
+      "category": "신상",
+      "perfumeId": "jimmychoo-iwantchoo-midnight",
+      "headline": "지미추 창립 30주년 향 '아이 원 추 미드나잇' — 12월 29일 국내 출시",
+      "line": "지미추가 '아이 원 추' 컬렉션의 다섯 번째 향 '아이 원 추 미드나잇'을 공개했어요. 자정 이후에도 이어지는 밤의 즐거움에서 영감을 얻은 플로럴 구르망 우디 계열로, 달콤한 블랙베리 그라니타·핑크 페퍼·블랙커런트 버드로 시작해 바이올렛 리프·크리스털라이즈드 로즈·나이트 오키드가 중심을 잡고 벤조인·시더우드·앰브로픽스로 마무리됩니다. 창립 30주년을 기념한 메탈릭 퍼플 보틀에 골드 'JC' 모노그램과 산드라 최의 'Midnight' 레터링을 새겼고, 100ml 215,000원으로 12월 29일 센티드 바 인터퍼퓸 네이버 스토어에서 국내 출시됩니다.",
+      "sourceType": "신제품 발매 보도",
+      "sourceName": "코스모닝",
+      "sourceLabel": "코스모닝 · 하퍼스 바자 코리아 · 2026.12.24",
+      "sourceUrl": "https://www.cosmorning.com/news/article.html?no=54254",
+      "sourceDate": "2026-12-24",
+      "verifiedAt": "2026-12-25",
+      "expiresAt": "2027-01-24",
+      "evidence": [
+        {
+          "label": "코스모닝 — '천천히 강렬하게' 신예은을 깨우는 향기: 지미추 '아이 원 추 미드나잇 오 드 퍼퓸' 출시 (2026.12.24)",
+          "url": "https://www.cosmorning.com/news/article.html?no=54254",
+          "date": "2026-12-24"
+        },
+        {
+          "label": "피플게이트 — 지미추, 신예은과 함께한 '아이 원 추 미드나잇' 향수 화보 공개: 12월 29일 센티드 바 인터퍼퓸 네이버 스토어 출시 (2026.12.24)",
+          "url": "https://www.peoplegate.co.kr/2026/12/news-jimmy-choo-shin-ye-eun-i-want-choo-midnight-perfume-2026.html",
+          "date": "2026-12-24"
+        },
+        {
+          "label": "하퍼스 바자 코리아 — 지미추 퍼퓸과 함께한 신예은의 미드나잇 파티: 블랙베리 그라니타·나이트 오키드·시더우드 노트, 100ml 21만 5천원 (2026.12.23)",
+          "url": "https://www.harpersbazaar.co.kr/article/1915150",
+          "date": "2026-12-23"
+        },
+        {
+          "label": "Fragrantica — I Want Choo Midnight: 2026년 출시·평점 3.67(173표) (2026.12.25 확인)",
+          "url": "https://www.fragrantica.com/perfume/Jimmy-Choo/I-Want-Choo-Midnight-139126.html",
+          "date": "2026-12-25 확인"
+        }
+      ],
+      "popularity": 67
+    },
+    {
+      "id": "hot-hyundai-mokdong-niche-2027",
+      "category": "핫이슈",
+      "perfumeId": "kilian-angelsshare",
+      "headline": "현대백화점 목동점 지하 1층에 향수·뷰티 공간 — 1월 2일, 킬리안·메종 마르지엘라 첫 입점",
+      "line": "현대백화점 목동점이 내년 1월 2일 지하 1층에 뷰티·라이프스타일 공간을 새로 열어요. 1층에 있던 뷰티·향수 브랜드 일부를 옮기고 앳킨슨, 트루동, 메종마르지엘라 퍼퓸, 킬리안, 마티에 프리미에르, 불리 등이 목동점에 처음 입점합니다. 현대백화점의 니치향수 매출은 2024년 8.5%, 2025년 16.1%, 2026년 20.9% 늘어 증가폭이 커지고 있고, 유로모니터 기준 국내 향수 시장은 2021년 7,011억 원에서 2025년 1조 1,800억 원으로 4년 새 약 68% 커졌어요(2028년 1조 3,570억 원 전망).",
+      "sourceType": "유통업계 보도",
+      "sourceName": "매일경제",
+      "sourceLabel": "매일경제 · 2026.12.24",
+      "sourceUrl": "https://www.mk.co.kr/news/business/12242050",
+      "sourceDate": "2026-12-24",
+      "verifiedAt": "2026-12-25",
+      "expiresAt": "2027-01-23",
+      "evidence": [
+        {
+          "label": "매일경제 — \"한 병에 수십만원인데도 잘 팔린다\"…니치향수 주목하는 이유는: 현대百 목동점 1월 2일 지하 1층 뷰티·라이프스타일 공간, 킬리안·메종마르지엘라·트루동·앳킨슨·불리 등 첫 입점, 니치향수 매출 2026년 20.9% 증가 (2026.12.24)",
+          "url": "https://www.mk.co.kr/news/business/12242050",
+          "date": "2026-12-24"
+        },
+        {
+          "label": "아이뉴스24 — 강남 넘어 주거 상권까지…백화점 홀린 '니치 향수': 트루동 현대백화점 목동점·신세계백화점 대전점, 펜할리곤스 현대백화점 천호점 출점 계획 (2026.12.16)",
+          "url": "http://www.inews24.com/view/2038098",
+          "date": "2026-12-16"
+        },
+        {
+          "label": "현대백화점 — 목동점 층별안내: 1F 화장품(딥티크·바이레도·조말론·아쿠아디파르마 등), 지하 1층 뷰티·라이프스타일 공간 신설 예정 (2026.12.25 확인)",
+          "url": "https://home.ehyundai.com/newPortal/DP/FG/FG000000_V.do?branchCd=B00142000",
+          "date": "2026-12-25 확인"
+        }
+      ],
+      "popularity": 70
     }
   ]
 }

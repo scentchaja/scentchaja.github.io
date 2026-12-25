@@ -1,9 +1,9 @@
 {
  "meta": {
   "project": "SCENTCHAJA(센차자) 향수 아카이브",
-  "version": "4.2",
-  "builtAt": "2026-12-24 (KST)",
-  "count": 314,
+  "version": "4.3",
+  "builtAt": "2026-12-25 (KST)",
+  "count": 315,
   "sources": [
    "projects/sayu/perfumes-detail-data.json (14종)",
    "projects/sayu/perfumes-detail-extra.json (30종)",
@@ -15,7 +15,8 @@
    "projects/scentchaja/.work/update_trends_20261221_1030.py (4종)",
    "projects/scentchaja/.work/update_trends_20261222_1030.py (3종)",
    "projects/scentchaja/.work/update_trends_20261223_1030.py (2종)",
-   "projects/scentchaja/.work/update_trends_20261224_1030.py (1종)"
+   "projects/scentchaja/.work/update_trends_20261224_1030.py (1종)",
+   "projects/scentchaja/.work/update_trends_20261225_1030.py (1종)"
   ],
   "tagBasis": "moods·weight·occ·budget은 수집 데이터 그대로, 나이대(ageGroups)·직업군(occupations)은 향조·무게감·가격대·상황을 규칙으로 파생.",
   "ratingPolicy": "overall.score는 확인된 출처 평점의 단순 평균. 순위는 취향 적합도 기준이며 평점은 구매 참고 지표.",
@@ -142,6 +143,14 @@
     "chanel-aubazine"
    ],
    "note": "트렌드 정기 업데이트(2026-12-24 10:30)에서 신규 향수 1종 추가(313→314). 샤넬 레 제크스클뤼시프 드 샤넬 20번째 향 오바진(Aubazine, 올리비에 폴즈·2027-01-05 출시·75ml/200ml·영국 £240·대만 NT$9,890/17,220·Fragrantica 4.75/12표·실물 보틀 이미지 375×500). 국내 출시 일정·가격은 미공지."
+  },
+  "trendUpdate20261225": {
+   "addedAt": "2026-12-25 10:30 (KST)",
+   "added": 1,
+   "ids": [
+    "jimmychoo-iwantchoo-midnight"
+   ],
+   "note": "트렌드 정기 업데이트(2026-12-25 10:30)에서 신규 향수 1종 추가(314→315). 지미추 아이 원 추 미드나잇 오 드 퍼퓸(I Want Choo Midnight, 아이 원 추 컬렉션 다섯 번째·창립 30주년 메탈릭 퍼플 보틀·플로럴 구르망 우디·100ml 215,000원·2026-12-29 센티드 바 인터퍼퓸 네이버 스토어 국내 출시·Fragrantica 3.67/173표·실물 보틀 이미지 375×500)."
   }
  },
  "perfumes": [
@@ -47883,6 +47892,170 @@
    "imageWidth": 375,
    "imageHeight": 500,
    "batch": "trend_update_20261224"
+  },
+  {
+   "id": "jimmychoo-iwantchoo-midnight",
+   "brand": "JIMMY CHOO",
+   "brandKo": "지미추",
+   "name": "I WANT CHOO MIDNIGHT",
+   "nameKo": "지미추 아이 원 추 미드나잇 오 드 퍼퓸",
+   "alias": "FLORAL GOURMAND WOODY",
+   "concentration": "오 드 퍼퓸(EDP)",
+   "gender": "women",
+   "family": "플로럴 구르망 우디 · 블랙베리",
+   "launched": 2026,
+   "image": "assets/perfumes/jimmychoo-iwantchoo-midnight.jpg",
+   "imageSource": "Fragrantica 공식 보틀 이미지(fimgs.net 375×500, 2026-12-25 확인)",
+   "sizes": [
+    "100ml"
+   ],
+   "priceLines": [
+    "100ml · 215,000원 (하퍼스 바자 코리아 2026-12-23)",
+    "12월 29일 국내 출시 — 센티드 바 인터퍼퓸 네이버 스토어 (2026-12-24 보도)",
+    "해외 참고: 100ml €132 (프랑스 세포라) · 대만 40ml NT$2,450 / 60ml NT$3,500 / 100ml NT$4,700 (2026-12-20 보도)"
+   ],
+   "price": "215,000원 (100ml)",
+   "priceKrw": "100ml · 215,000원",
+   "priceBand": "20만 원대",
+   "priceVolume": "100ml 기준",
+   "priceNote": "하퍼스 바자 코리아(2026-12-23)에 실린 국내 정가 100ml 215,000원. 40ml·60ml 국내 가격은 아직 확인되지 않았습니다(2026-12-25 확인). 해외 참고: 프랑스 세포라 100ml €132, 대만 40ml NT$2,450·60ml NT$3,500·100ml NT$4,700(2026-12-20 보도).",
+   "longevity": "출시 전 — Fragrantica 초기 투표 기준 (지속력 수치 미확인)",
+   "longevityBasis": "Fragrantica 초기 평점(173표, 2026-12-25 확인). 정식 국내 출시(12-29) 전이라 지속력·확산력 투표가 적음. 개인차 큼.",
+   "sillage": "중간 — 플로럴 구르망 우디 (초기 후기 기준)",
+   "notes": "블랙베리 그라니타 · 핑크 페퍼 · 블랙커런트 버드 / 바이올렛 리프 · 크리스털라이즈드 로즈 · 나이트 오키드 / 벤조인 · 시더우드 · 앰브로픽스",
+   "notesPyramid": {
+    "top": "블랙베리 그라니타 · 핑크 페퍼 · 블랙커런트 버드",
+    "middle": "바이올렛 리프 · 크리스털라이즈드 로즈 · 나이트 오키드",
+    "base": "벤조인 · 시더우드 · 앰브로픽스"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 달콤한 블랙베리 그라니타에 핑크 페퍼의 알싸함과 블랙커런트 버드의 싱그러움이 올라옵니다.",
+    "30분 뒤: 나이트 오키드를 중심으로 바이올렛 리프와 크리스털라이즈드 로즈가 어우러져 대담하고 중독성 있는 꽃 향이 됩니다.",
+    "남는 잔향(3시간~): 시더우드 에센스와 벤조인, 앰브로픽스가 따뜻하고 부드러운 우디 잔향을 남깁니다."
+   ],
+   "season": "가을·겨울 저녁에 잘 맞음",
+   "dayNight": "밤·저녁 중심",
+   "style": "블랙 이브닝 룩 · 골드 드레스 · 가죽 재킷",
+   "likes": [
+    "달콤한 베리와 꽃, 우디가 겹치는 플로럴 구르망을 좋아하는 분",
+    "연말 파티·저녁 약속용 글램한 향을 찾는 분",
+    "지미추 '아이 원 추' 라인을 좋아하는 분"
+   ],
+   "cautions": [
+    "12월 29일 국내 출시 전이라 시향 후기와 지속력 정보가 아직 적습니다.",
+    "달콤한 구르망 계열이라 낮에는 다소 진하게 느껴질 수 있습니다.",
+    "Fragrantica 평점 표본이 173표로 아직 적습니다."
+   ],
+   "ratings": [
+    {
+     "site": "Fragrantica",
+     "score": 3.67,
+     "count": 173,
+     "unit": "표",
+     "scale": 5,
+     "url": "https://www.fragrantica.com/perfume/Jimmy-Choo/I-Want-Choo-Midnight-139126.html",
+     "verified": true,
+     "note": "Fragrantica 평점 3.67/5 · 173표(2026-12-25 확인). 출시 전 초기 투표라 표본이 적음."
+    }
+   ],
+   "reviewSummary": [
+    "Fragrantica 3.67/5(173표) — 출시 전 초기 투표로 표본이 적습니다.",
+    "공식 향조는 플로럴 구르망 우디. 블랙베리 그라니타·핑크 페퍼·블랙커런트 버드 — 바이올렛 리프·크리스털라이즈드 로즈·나이트 오키드 — 벤조인·시더우드·앰브로픽스 구성입니다.",
+    "지미추 창립 30주년을 기념한 메탈릭 퍼플 보틀에 골드 'JC' 모노그램과 산드라 최의 'Midnight' 레터링을 새겼습니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "하퍼스 바자 코리아 — 신예은과 지미추 '아이 원 추 미드나잇' 화보",
+     "url": "https://www.harpersbazaar.co.kr/article/1915150",
+     "type": "review",
+     "verified": true,
+     "note": "100ml 215,000원, 메탈릭 퍼플 보틀·노트 소개. 2026-12-23."
+    },
+    {
+     "label": "코스모닝 — 지미추 '아이 원 추 미드나잇' 출시 소식",
+     "url": "https://www.cosmorning.com/news/article.html?no=54254",
+     "type": "search",
+     "verified": true,
+     "note": "2026-12-24. 아이 원 추 컬렉션 다섯 번째 제품."
+    },
+    {
+     "label": "피플게이트 — 12월 29일 센티드 바 인터퍼퓸 네이버 스토어 출시",
+     "url": "https://www.peoplegate.co.kr/2026/12/news-jimmy-choo-shin-ye-eun-i-want-choo-midnight-perfume-2026.html",
+     "type": "search",
+     "verified": true,
+     "note": "2026-12-24. 국내 출시 일정."
+    },
+    {
+     "label": "Fragrantica — I Want Choo Midnight",
+     "url": "https://www.fragrantica.com/perfume/Jimmy-Choo/I-Want-Choo-Midnight-139126.html",
+     "type": "review",
+     "verified": true,
+     "note": "평점 3.67(173표), 2026년 출시. 2026-12-25 확인."
+    },
+    {
+     "label": "네이버 가격비교 — 지미추 아이 원 추 미드나잇 검색",
+     "url": "https://search.shopping.naver.com/search/all?query=%EC%A7%80%EB%AF%B8%EC%B6%94%20%EC%95%84%EC%9D%B4%20%EC%9B%90%20%EC%B6%94%20%EB%AF%B8%EB%93%9C%EB%82%98%EC%9E%87",
+     "type": "search",
+     "verified": true,
+     "note": "출시(12-29) 후 가격 비교 검색."
+    }
+   ],
+   "overall": {
+    "score": 3.67,
+    "scale": 5,
+    "basis": "확인된 출처 평점을 5점 만점으로 환산한 단순 평균 (Fragrantica 3.67 · 출시 전 초기 173표)",
+    "sourcesUsed": [
+     "Fragrantica"
+    ],
+    "totalCount": 173
+   },
+   "overallScore": 3.67,
+   "budget": 3,
+   "moods": [
+    "sweet",
+    "romantic",
+    "warm"
+   ],
+   "weight": "balanced",
+   "occ": [
+    "date",
+    "special"
+   ],
+   "avoid": [],
+   "feeling": "달콤한 블랙베리와 핑크 페퍼가 톡 튀고, 나이트 오키드·장미가 중심을 잡은 뒤 시더우드와 벤조인이 포근하게 남는 플로럴 구르망 우디.",
+   "moment": "연말 파티, 저녁 약속",
+   "longNote": "출시 전 — 초기 후기 기준",
+   "q": "지미추 아이 원 추 미드나잇 오 드 퍼퓸 I Want Choo Midnight 100ml",
+   "verified": {
+    "brand": true,
+    "marketplace": false,
+    "image": true
+   },
+   "traits": [
+    "sweet",
+    "floral",
+    "woody"
+   ],
+   "ageGroups": [
+    "20대 후반~30대",
+    "40대+"
+   ],
+   "occupations": [
+    "오피스·직장인",
+    "크리에이티브·자유직"
+   ],
+   "seasonTags": [
+    "fall",
+    "winter"
+   ],
+   "seasonText": "가을·겨울 저녁에 잘 맞음",
+   "dayNightTags": [
+    "night"
+   ],
+   "styleText": "블랙 이브닝 룩 · 골드 드레스 · 가죽 재킷",
+   "imageWidth": 375,
+   "imageHeight": 500,
+   "batch": "trend_update_20261225"
   }
  ]
 }
