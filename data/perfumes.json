@@ -2051,9 +2051,11 @@
     },
     {
      "label": "쿠팡",
-     "url": "https://www.coupang.com/np/search?q=%ED%8F%AC%EB%A7%A8%ED%8A%B8%20%EC%BD%94%ED%8A%BC%ED%97%88%EA%B7%B8",
-     "type": "search",
-     "verified": false
+     "url": "https://link.coupang.com/a/jLiM8dlnmm",
+     "type": "partner",
+     "verified": true,
+     "partner": "coupang",
+     "note": "2026-12-25 쿠팡 파트너스 간편 링크(partners.coupang.com) 발급·등록. 추적 파라미터 lptag=AF8521336로 포맨트 코튼허그 검색 결과 이동 확인."
     }
    ],
    "imageWidth": 800,
@@ -3038,10 +3040,11 @@
     },
     {
      "label": "쿠팡",
-     "url": "https://www.coupang.com/np/search?q=%EB%9E%91%EB%B0%A9%20%EC%97%90%EB%81%8C%EB%9D%BC%20%EB%93%9C%20%EC%95%84%EB%A5%B4%ED%8E%98%EC%A5%AC",
-     "type": "search",
-     "verified": false,
-     "note": "검색 주소만 구성(로그인 없이 결과 접근이 막혀 별점은 미확인)"
+     "url": "https://link.coupang.com/a/jLiBEZUWgm",
+     "type": "partner",
+     "verified": true,
+     "partner": "coupang",
+     "note": "2026-12-25 쿠팡 파트너스 간편 링크(partners.coupang.com) 발급·등록. 추적 파라미터 lptag=AF8521336로 랑방 에끌라 드 아르페쥬 검색 결과 이동 확인."
     },
     {
      "label": "현대몰",
@@ -3212,10 +3215,11 @@
     },
     {
      "label": "쿠팡",
-     "url": "https://www.coupang.com/np/search?q=%EC%BA%98%EB%B9%88%ED%81%B4%EB%9D%BC%EC%9D%B8%20CK%20ONE%20%ED%96%A5%EC%88%98",
-     "type": "search",
-     "verified": false,
-     "note": "검색 주소만 구성(로그인 없이 결과 접근이 막혀 별점은 미확인)"
+     "url": "https://link.coupang.com/a/jLiIyA5NDg",
+     "type": "partner",
+     "verified": true,
+     "partner": "coupang",
+     "note": "2026-12-25 쿠팡 파트너스 간편 링크(partners.coupang.com) 발급·등록. 추적 파라미터 lptag=AF8521336로 캘빈클라인 CK ONE 향수 검색 결과 이동 확인."
     },
     {
      "label": "현대몰",
@@ -4242,10 +4246,11 @@
     },
     {
      "label": "쿠팡",
-     "url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%BF%A0%EC%95%84%EB%94%94%ED%8C%8C%EB%A5%B4%EB%A7%88%20%EB%AF%B8%EB%A5%B4%ED%86%A0%20%EB%94%94%20%ED%8C%8C%EB%82%98%EB%A0%88%EC%95%84",
-     "type": "search",
-     "verified": false,
-     "note": "검색 주소만 구성(로그인 없이 결과 접근이 막혀 별점은 미확인)"
+     "url": "https://link.coupang.com/a/jLiDrq0VSC",
+     "type": "partner",
+     "verified": true,
+     "partner": "coupang",
+     "note": "2026-12-25 쿠팡 파트너스 간편 링크(partners.coupang.com) 발급·등록. 추적 파라미터 lptag=AF8521336로 아쿠아디파르마 미르토 디 파나레아 검색 결과 이동 확인."
     },
     {
      "label": "현대몰",
@@ -4753,10 +4758,11 @@
     },
     {
      "label": "쿠팡",
-     "url": "https://www.coupang.com/np/search?q=%EB%81%8C%EB%A1%9C%EC%97%90%20%EC%98%A4%20%EB%93%9C%20%ED%8D%BC%ED%93%B8%20%ED%96%A5%EC%88%98",
-     "type": "search",
-     "verified": false,
-     "note": "검색 주소만 구성(로그인 없이 결과 접근이 막혀 별점은 미확인)"
+     "url": "https://link.coupang.com/a/jLiKuXo9h6",
+     "type": "partner",
+     "verified": true,
+     "partner": "coupang",
+     "note": "2026-12-25 쿠팡 파트너스 간편 링크(partners.coupang.com) 발급·등록. 추적 파라미터 lptag=AF8521336로 끌로에 오 드 퍼퓸 향수 검색 결과 이동 확인."
     },
     {
      "label": "현대몰",
