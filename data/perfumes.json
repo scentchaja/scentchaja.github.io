@@ -1217,6 +1217,14 @@
    ],
    "buyLinks": [
     {
+     "label": "쿠팡",
+     "url": "https://link.coupang.com/a/jILjwDgMtU",
+     "type": "partner",
+     "verified": true,
+     "partner": "coupang",
+     "note": "2026-12-24 쿠팡 파트너스 간편 링크(partners.coupang.com) 발급·등록. 추적 파라미터 lptag=AF8521336로 이솝 테싯 검색 결과 이동 확인."
+    },
+    {
      "label": "네이버 쇼핑",
      "url": "https://search.shopping.naver.com/search/all?query=%EC%9D%B4%EC%86%9D%20%ED%85%8C%EC%8B%AF",
      "type": "search",
@@ -1228,14 +1236,6 @@
      "url": "https://www.thehyundai.com/search?keyword=%EC%9D%B4%EC%86%9D%20%ED%85%8C%EC%8B%AF",
      "type": "search",
      "verified": true
-    },
-    {
-     "label": "쿠팡",
-     "url": "https://link.coupang.com/a/jILjwDgMtU",
-     "type": "partner",
-     "verified": true,
-     "partner": "coupang",
-     "note": "2026-12-24 쿠팡 파트너스 간편 링크(partners.coupang.com) 발급·등록. 추적 파라미터 lptag=AF8521336로 이솝 테싯 검색 결과 이동 확인."
     }
    ],
    "imageWidth": 296,
@@ -1377,6 +1377,14 @@
    ],
    "buyLinks": [
     {
+     "label": "쿠팡",
+     "url": "https://link.coupang.com/a/jJU559M2oe",
+     "type": "partner",
+     "verified": true,
+     "partner": "coupang",
+     "note": "2026-12-24 쿠팡 파트너스 간편 링크(partners.coupang.com) 발급·등록. 추적 파라미터 lptag=AF8521336로 조말론 우드 세이지 앤 씨 솔트 검색 결과 이동 확인."
+    },
+    {
      "label": "네이버 쇼핑",
      "url": "https://search.shopping.naver.com/search/all?query=%EC%A1%B0%EB%A7%90%EB%A1%A0%20%EC%9A%B0%EB%93%9C%20%EC%84%B8%EC%9D%B4%EC%A7%80%20%EC%95%A4%20%EC%94%A8%20%EC%86%94%ED%8A%B8",
      "type": "search",
@@ -1388,14 +1396,6 @@
      "url": "https://www.thehyundai.com/search?keyword=%EC%A1%B0%EB%A7%90%EB%A1%A0%20%EC%9A%B0%EB%93%9C%20%EC%84%B8%EC%9D%B4%EC%A7%80%20%EC%95%A4%20%EC%94%A8%20%EC%86%94%ED%8A%B8",
      "type": "search",
      "verified": true
-    },
-    {
-     "label": "쿠팡",
-     "url": "https://link.coupang.com/a/jJU559M2oe",
-     "type": "partner",
-     "verified": true,
-     "partner": "coupang",
-     "note": "2026-12-24 쿠팡 파트너스 간편 링크(partners.coupang.com) 발급·등록. 추적 파라미터 lptag=AF8521336로 조말론 우드 세이지 앤 씨 솔트 검색 결과 이동 확인."
     }
    ],
    "imageWidth": 344,
@@ -1546,6 +1546,14 @@
    ],
    "buyLinks": [
     {
+     "label": "쿠팡",
+     "url": "https://link.coupang.com/a/jJU8hDQsDs",
+     "type": "partner",
+     "verified": true,
+     "partner": "coupang",
+     "note": "2026-12-24 쿠팡 파트너스 간편 링크(partners.coupang.com) 발급·등록. 추적 파라미터 lptag=AF8521336로 메종 마르지엘라 레이지 선데이 모닝 검색 결과 이동 확인."
+    },
+    {
      "label": "네이버 쇼핑",
      "url": "https://search.shopping.naver.com/search/all?query=%EB%A9%94%EC%A2%85%20%EB%A7%88%EB%A5%B4%EC%A7%80%EC%97%98%EB%9D%BC%20%EB%A0%88%EC%9D%B4%EC%A7%80%20%EC%84%A0%EB%8D%B0%EC%9D%B4%20%EB%AA%A8%EB%8B%9D",
      "type": "search",
@@ -1563,14 +1571,6 @@
      "url": "https://www.thehyundai.com/search?keyword=%EB%A9%94%EC%A2%85%20%EB%A7%88%EB%A5%B4%EC%A7%80%EC%97%98%EB%9D%BC%20%EB%A0%88%EC%9D%B4%EC%A7%80%20%EC%84%A0%EB%8D%B0%EC%9D%B4%20%EB%AA%A8%EB%8B%9D",
      "type": "search",
      "verified": true
-    },
-    {
-     "label": "쿠팡",
-     "url": "https://link.coupang.com/a/jJU8hDQsDs",
-     "type": "partner",
-     "verified": true,
-     "partner": "coupang",
-     "note": "2026-12-24 쿠팡 파트너스 간편 링크(partners.coupang.com) 발급·등록. 추적 파라미터 lptag=AF8521336로 메종 마르지엘라 레이지 선데이 모닝 검색 결과 이동 확인."
     }
    ],
    "imageWidth": 332,
@@ -2036,6 +2036,14 @@
    ],
    "buyLinks": [
     {
+     "label": "쿠팡",
+     "url": "https://link.coupang.com/a/jLiM8dlnmm",
+     "type": "partner",
+     "verified": true,
+     "partner": "coupang",
+     "note": "2026-12-25 쿠팡 파트너스 간편 링크(partners.coupang.com) 발급·등록. 추적 파라미터 lptag=AF8521336로 포맨트 코튼허그 검색 결과 이동 확인."
+    },
+    {
      "label": "포맨트 공식몰",
      "url": "https://www.theforment.com/product/detail.html?product_no=79",
      "type": "product",
@@ -2048,14 +2056,6 @@
      "type": "search",
      "verified": true,
      "note": "공식몰 + G마켓·쿠팡 판매처 함께 노출."
-    },
-    {
-     "label": "쿠팡",
-     "url": "https://link.coupang.com/a/jLiM8dlnmm",
-     "type": "partner",
-     "verified": true,
-     "partner": "coupang",
-     "note": "2026-12-25 쿠팡 파트너스 간편 링크(partners.coupang.com) 발급·등록. 추적 파라미터 lptag=AF8521336로 포맨트 코튼허그 검색 결과 이동 확인."
     }
    ],
    "imageWidth": 800,
@@ -3032,19 +3032,19 @@
    ],
    "buyLinks": [
     {
-     "label": "네이버 쇼핑",
-     "url": "https://search.shopping.naver.com/search/all?query=%EB%9E%91%EB%B0%A9%20%EC%97%90%EB%81%8C%EB%9D%BC%20%EB%93%9C%20%EC%95%84%EB%A5%B4%ED%8E%98%EC%A5%AC",
-     "type": "search",
-     "verified": true,
-     "note": "'리뷰 많은순' 정렬로 확인한 판매처·별점 기준"
-    },
-    {
      "label": "쿠팡",
      "url": "https://link.coupang.com/a/jLiBEZUWgm",
      "type": "partner",
      "verified": true,
      "partner": "coupang",
      "note": "2026-12-25 쿠팡 파트너스 간편 링크(partners.coupang.com) 발급·등록. 추적 파라미터 lptag=AF8521336로 랑방 에끌라 드 아르페쥬 검색 결과 이동 확인."
+    },
+    {
+     "label": "네이버 쇼핑",
+     "url": "https://search.shopping.naver.com/search/all?query=%EB%9E%91%EB%B0%A9%20%EC%97%90%EB%81%8C%EB%9D%BC%20%EB%93%9C%20%EC%95%84%EB%A5%B4%ED%8E%98%EC%A5%AC",
+     "type": "search",
+     "verified": true,
+     "note": "'리뷰 많은순' 정렬로 확인한 판매처·별점 기준"
     },
     {
      "label": "현대몰",
@@ -3207,19 +3207,19 @@
    ],
    "buyLinks": [
     {
-     "label": "네이버 쇼핑",
-     "url": "https://search.shopping.naver.com/search/all?query=%EC%BA%98%EB%B9%88%ED%81%B4%EB%9D%BC%EC%9D%B8%20CK%20ONE%20%ED%96%A5%EC%88%98",
-     "type": "search",
-     "verified": true,
-     "note": "'리뷰 많은순' 정렬로 확인한 판매처·별점 기준"
-    },
-    {
      "label": "쿠팡",
      "url": "https://link.coupang.com/a/jLiIyA5NDg",
      "type": "partner",
      "verified": true,
      "partner": "coupang",
      "note": "2026-12-25 쿠팡 파트너스 간편 링크(partners.coupang.com) 발급·등록. 추적 파라미터 lptag=AF8521336로 캘빈클라인 CK ONE 향수 검색 결과 이동 확인."
+    },
+    {
+     "label": "네이버 쇼핑",
+     "url": "https://search.shopping.naver.com/search/all?query=%EC%BA%98%EB%B9%88%ED%81%B4%EB%9D%BC%EC%9D%B8%20CK%20ONE%20%ED%96%A5%EC%88%98",
+     "type": "search",
+     "verified": true,
+     "note": "'리뷰 많은순' 정렬로 확인한 판매처·별점 기준"
     },
     {
      "label": "현대몰",
@@ -4238,19 +4238,19 @@
    ],
    "buyLinks": [
     {
-     "label": "네이버 쇼핑",
-     "url": "https://search.shopping.naver.com/search/all?query=%EC%95%84%EC%BF%A0%EC%95%84%EB%94%94%ED%8C%8C%EB%A5%B4%EB%A7%88%20%EB%AF%B8%EB%A5%B4%ED%86%A0%20%EB%94%94%20%ED%8C%8C%EB%82%98%EB%A0%88%EC%95%84",
-     "type": "search",
-     "verified": true,
-     "note": "'리뷰 많은순' 정렬로 확인한 판매처·별점 기준"
-    },
-    {
      "label": "쿠팡",
      "url": "https://link.coupang.com/a/jLiDrq0VSC",
      "type": "partner",
      "verified": true,
      "partner": "coupang",
      "note": "2026-12-25 쿠팡 파트너스 간편 링크(partners.coupang.com) 발급·등록. 추적 파라미터 lptag=AF8521336로 아쿠아디파르마 미르토 디 파나레아 검색 결과 이동 확인."
+    },
+    {
+     "label": "네이버 쇼핑",
+     "url": "https://search.shopping.naver.com/search/all?query=%EC%95%84%EC%BF%A0%EC%95%84%EB%94%94%ED%8C%8C%EB%A5%B4%EB%A7%88%20%EB%AF%B8%EB%A5%B4%ED%86%A0%20%EB%94%94%20%ED%8C%8C%EB%82%98%EB%A0%88%EC%95%84",
+     "type": "search",
+     "verified": true,
+     "note": "'리뷰 많은순' 정렬로 확인한 판매처·별점 기준"
     },
     {
      "label": "현대몰",
@@ -4750,19 +4750,19 @@
    ],
    "buyLinks": [
     {
-     "label": "네이버 쇼핑",
-     "url": "https://search.shopping.naver.com/search/all?query=%EB%81%8C%EB%A1%9C%EC%97%90%20%EC%98%A4%20%EB%93%9C%20%ED%8D%BC%ED%93%B8%20%ED%96%A5%EC%88%98",
-     "type": "search",
-     "verified": true,
-     "note": "'리뷰 많은순' 정렬로 확인한 판매처·별점 기준"
-    },
-    {
      "label": "쿠팡",
      "url": "https://link.coupang.com/a/jLiKuXo9h6",
      "type": "partner",
      "verified": true,
      "partner": "coupang",
      "note": "2026-12-25 쿠팡 파트너스 간편 링크(partners.coupang.com) 발급·등록. 추적 파라미터 lptag=AF8521336로 끌로에 오 드 퍼퓸 향수 검색 결과 이동 확인."
+    },
+    {
+     "label": "네이버 쇼핑",
+     "url": "https://search.shopping.naver.com/search/all?query=%EB%81%8C%EB%A1%9C%EC%97%90%20%EC%98%A4%20%EB%93%9C%20%ED%8D%BC%ED%93%B8%20%ED%96%A5%EC%88%98",
+     "type": "search",
+     "verified": true,
+     "note": "'리뷰 많은순' 정렬로 확인한 판매처·별점 기준"
     },
     {
      "label": "현대몰",
@@ -5254,19 +5254,19 @@
    ],
    "buyLinks": [
     {
-     "label": "네이버 쇼핑",
-     "url": "https://search.shopping.naver.com/search/all?query=%EB%94%94%EC%98%AC%20%EB%AF%B8%EC%8A%A4%20%EB%94%94%EC%98%AC%20%EC%98%A4%20%EB%93%9C%20%ED%8D%BC%ED%93%B8",
-     "type": "search",
-     "verified": true,
-     "note": "'리뷰 많은순' 정렬로 확인한 판매처·별점 기준"
-    },
-    {
      "label": "쿠팡",
      "url": "https://link.coupang.com/a/jJVbksjof6",
      "type": "partner",
      "verified": true,
      "partner": "coupang",
      "note": "2026-12-24 쿠팡 파트너스 간편 링크(partners.coupang.com) 발급·등록. 추적 파라미터 lptag=AF8521336로 디올 미스 디올 오 드 퍼퓸 검색 결과 이동 확인."
+    },
+    {
+     "label": "네이버 쇼핑",
+     "url": "https://search.shopping.naver.com/search/all?query=%EB%94%94%EC%98%AC%20%EB%AF%B8%EC%8A%A4%20%EB%94%94%EC%98%AC%20%EC%98%A4%20%EB%93%9C%20%ED%8D%BC%ED%93%B8",
+     "type": "search",
+     "verified": true,
+     "note": "'리뷰 많은순' 정렬로 확인한 판매처·별점 기준"
     },
     {
      "label": "현대몰",
@@ -5429,19 +5429,19 @@
    ],
    "buyLinks": [
     {
-     "label": "네이버 쇼핑",
-     "url": "https://search.shopping.naver.com/search/all?query=%EC%97%90%EB%A5%B4%EB%A9%94%EC%8A%A4%20%EB%96%BC%EB%A5%B4%20%EB%8D%B0%EB%A5%B4%EB%A9%94%EC%8A%A4%20%ED%96%A5%EC%88%98",
-     "type": "search",
-     "verified": true,
-     "note": "'리뷰 많은순' 정렬로 확인한 판매처·별점 기준"
-    },
-    {
      "label": "쿠팡",
      "url": "https://link.coupang.com/a/jJVf1ASqn6",
      "type": "partner",
      "verified": true,
      "partner": "coupang",
      "note": "2026-12-24 쿠팡 파트너스 간편 링크(partners.coupang.com) 발급·등록. 추적 파라미터 lptag=AF8521336로 에르메스 떼르 데르메스 향수 검색 결과 이동 확인."
+    },
+    {
+     "label": "네이버 쇼핑",
+     "url": "https://search.shopping.naver.com/search/all?query=%EC%97%90%EB%A5%B4%EB%A9%94%EC%8A%A4%20%EB%96%BC%EB%A5%B4%20%EB%8D%B0%EB%A5%B4%EB%A9%94%EC%8A%A4%20%ED%96%A5%EC%88%98",
+     "type": "search",
+     "verified": true,
+     "note": "'리뷰 많은순' 정렬로 확인한 판매처·별점 기준"
     },
     {
      "label": "현대몰",
@@ -6122,19 +6122,19 @@
    ],
    "buyLinks": [
     {
-     "label": "네이버 쇼핑",
-     "url": "https://search.shopping.naver.com/search/all?query=%EB%94%A5%ED%8B%B0%ED%81%AC%20%ED%94%8C%EB%A0%88%EB%A5%B4%20%EB%93%9C%20%EB%BD%80",
-     "type": "search",
-     "verified": true,
-     "note": "'리뷰 많은순' 정렬로 확인한 판매처·별점 기준"
-    },
-    {
      "label": "쿠팡",
      "url": "https://link.coupang.com/a/jJU3flL2oC",
      "type": "partner",
      "verified": true,
      "partner": "coupang",
      "note": "2026-12-24 쿠팡 파트너스 간편 링크(partners.coupang.com) 발급·등록. 추적 파라미터 lptag=AF8521336로 딥티크 플레르 드 뽀 검색 결과 이동 확인."
+    },
+    {
+     "label": "네이버 쇼핑",
+     "url": "https://search.shopping.naver.com/search/all?query=%EB%94%A5%ED%8B%B0%ED%81%AC%20%ED%94%8C%EB%A0%88%EB%A5%B4%20%EB%93%9C%20%EB%BD%80",
+     "type": "search",
+     "verified": true,
+     "note": "'리뷰 많은순' 정렬로 확인한 판매처·별점 기준"
     },
     {
      "label": "현대몰",
