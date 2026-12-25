@@ -3744,6 +3744,15 @@
     }
     return '으로';
   }
+  /* 받침 여부에 따라 '와' / '과' */
+  function josaWa(word){
+    var s = String(word || '').trim();
+    for (var i = s.length - 1; i >= 0; i--) {
+      var c = s.charCodeAt(i);
+      if (c >= 0xAC00 && c <= 0xD7A3) return ((c - 0xAC00) % 28) === 0 ? '와' : '과';
+    }
+    return '와';
+  }
   function descSummary(p){
     var out = descMoodLine(p);
     var fam = String(p.family || '').trim();
@@ -6287,7 +6296,7 @@
     if (recs.count){
       html += '<section class="sres-sec sres-sec--rec" aria-label="함께 볼 만한 추천 향수">'
         + '<div class="sres-sec__head"><div><h2 class="sres-sec__title">' + (plist.length ? '함께 볼 만한 추천 향수' : '지금 인기 있는 향수') + '</h2>'
-        + '<p class="sres-sec__sub">' + (plist.length ? '‘' + esc(qq) + '’와 비슷한 향조와 요즘 많이 찾는 향으로 골랐어요.' : '검색어와 딱 맞는 향은 없었지만, 요즘 많이 찾는 향부터 모았어요.') + '</p></div>'
+        + '<p class="sres-sec__sub">' + (plist.length ? '‘' + esc(qq) + '’' + josaWa(qq) + ' 비슷한 향조와 요즘 많이 찾는 향으로 골랐어요.' : '검색어와 딱 맞는 향은 없었지만, 요즘 많이 찾는 향부터 모았어요.') + '</p></div>'
         + '<span class="sres-sec__n">' + recs.count + '종</span></div>'
         + '<div class="sres-grid">' + recs.html + '</div></section>';
     }
