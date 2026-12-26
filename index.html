@@ -1980,8 +1980,8 @@
   .daily__swipe span{display:inline-block; color:var(--oyla-red); margin-left:4px;}
   .daily__scroll{position:relative; height:calc(100svh + 130svh);}
   .daily__stage{position:sticky; top:0; height:100svh; padding-top:var(--head); overflow:hidden; perspective:1200px; perspective-origin:50% 48%;}
-  .daily__track{position:relative; display:flex; width:max-content; height:100%; padding:0 var(--dxpad, 12vw); transform-style:preserve-3d; will-change:transform;}
-  .dcard{flex:0 0 auto; width:min(72vw, 640px); height:100%; padding:clamp(10px,2vh,22px) clamp(16px,2.4vw,38px) clamp(14px,2.6vh,24px); border-left:1px solid var(--oyla-line); transform-origin:50% 52%; transform-style:preserve-3d; will-change:transform;}
+  .daily__track{position:relative; display:flex; align-items:center; width:max-content; height:100%; padding:0 var(--dxpad, 12vw); transform-style:preserve-3d; will-change:transform;}
+  .dcard{flex:0 0 auto; width:min(72vw, 640px); height:calc(100% - 84px); padding:clamp(10px,2vh,22px) clamp(16px,2.4vw,38px) clamp(14px,2.6vh,24px); border-left:1px solid var(--oyla-line); transform-origin:50% 52%; transform-style:preserve-3d; will-change:transform;}
   .dcard:last-child{border-right:1px solid var(--oyla-line);}
   .dcard__hit{display:block; width:100%; height:100%; padding:0; cursor:pointer; transform-style:preserve-3d;}
   .dcard__panel{display:flex; flex-direction:column; height:100%; transform-origin:50% 55%; transform-style:preserve-3d; transform:rotateX(var(--tilt-x,0deg)) rotateY(var(--tilt-y,0deg)); transition:transform .24s cubic-bezier(.2,.7,.2,1); will-change:transform;}
@@ -7273,8 +7273,9 @@
     var ad = Math.abs(d);
     var capped = Math.min(ad, 1);
     var z = 50 - 120 * capped;
-    var ry = -d * 22;
-    var rz = -d * 3.5;
+    var dc = Math.max(-1, Math.min(1, d));
+    var ry = -dc * 22;
+    var rz = -dc * 3.5;
     var sc = 1.03 - 0.14 * capped;
     card.style.transform = 'translateZ(' + z.toFixed(2) + 'px) rotateY(' + ry.toFixed(2) + 'deg) rotateX(0deg) rotateZ(' + rz.toFixed(2) + 'deg) scale(' + sc.toFixed(4) + ')';
     var deep = Math.max(0, 1 - ad);
