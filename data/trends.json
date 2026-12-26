@@ -2,7 +2,7 @@
   "meta": {
     "project": "SCENTCHAJA(센차자) 트렌드",
     "version": "2.2",
-    "builtAt": "2026-12-25",
+    "builtAt": "2026-12-26",
     "count": 264,
     "categories": [
       "전체",
@@ -11,7 +11,7 @@
       "셀럽"
     ],
     "policy": "공개적으로 확인된 1차 출처(인터뷰·방송·공식 채널·매거진 보도·판매처 랭킹·브랜드 공지)가 있는 항목만 등재. 셀럽 사진·방송 캡처·브랜드 로고는 사용하지 않고 아카이브의 실제 보틀 사진만 사용. '쓰는 향수'처럼 단정하지 않고 확인 수준에 맞게 표현.",
-    "popularityNote": "popularity(1~100)는 외부 실제 지표(최대 55) + 최신성 보정(최대 45)으로 재계산한 인기순 정렬 점수이며 실제 조회수 지표가 아니다. ① 외부 지표: 랭킹·판매 순위 신호(카드 헤드라인·본문·출처명에서 탐지한 구체적 순위 — 1위 25, 2~3위 21, 4~10위 16, 11~20위 12, 그 외 랭킹·급상승·베스트·어워즈 언급 8, 최대 25) + 공식 출처 수(중복 매체 제거 — 1곳 8, 2곳 14, 3곳 이상 18) + 매체 공신력·화제성(주요 패션지·대형 리테일·공식 브랜드·주요 언론 8 / 기타 매체 5 / 커뮤니티·분석 3 + 셀럽 4·신상 2, 최대 12). ② 최신성 보정(기준일 2026-12-25, sourceDate 경과일 기준): 0~7일 40~45, 8~30일 30~39, 31~90일 18~29, 91~180일 10~17, 181일 이상 2~9 선형 감쇠. 합산 후 1~100 클램프. 계산 스크립트 .work/recalc_trend_popularity.py.",
+    "popularityNote": "popularity(1~100)는 외부 실제 지표(최대 55) + 최신성 보정(최대 45)으로 재계산한 인기순 정렬 점수이며 실제 조회수 지표가 아니다. ① 외부 지표: 랭킹·판매 순위 신호(카드 헤드라인·본문·출처명에서 탐지한 구체적 순위 — 1위 25, 2~3위 21, 4~10위 16, 11~20위 12, 그 외 랭킹·급상승·베스트·어워즈 언급 8, 최대 25) + 공식 출처 수(중복 매체 제거 — 1곳 8, 2곳 14, 3곳 이상 18) + 매체 공신력·화제성(주요 패션지·대형 리테일·공식 브랜드·주요 언론 8 / 기타 매체 5 / 커뮤니티·분석 3 + 셀럽 4·신상 2, 최대 12). ② 최신성 보정(기준일 2026-12-26, sourceDate 경과일 기준): 0~7일 40~45, 8~30일 30~39, 31~90일 18~29, 91~180일 10~17, 181일 이상 2~9 선형 감쇠. 합산 후 1~100 클램프. 계산 스크립트 .work/recalc_trend_popularity.py.",
     "disclaimer": "공개적으로 확인된 출처만 실어요. 확인되지 않은 개인 취향은 사실처럼 쓰지 않아요. 셀럽 아이템은 공식 인터뷰·방송·매거진 등 확인된 출처를 바탕으로 정리했으며, 개인의 취향 변화나 협찬 여부에 따라 실제 사용 제품과 다를 수 있습니다. SCENTCHAJA는 연예인·브랜드와 무관한 큐레이션입니다.",
     "categoryCounts": {
       "핫이슈": 94,
@@ -132,7 +132,7 @@
           "date": "2026-11-27"
         }
       ],
-      "popularity": 51
+      "popularity": 50
     },
     {
       "id": "celeb-hyunjin-philosykos",
@@ -657,7 +657,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 61
+      "popularity": 60
     },
     {
       "id": "celeb-jeonsomi-br540",
@@ -679,7 +679,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 61
+      "popularity": 60
     },
     {
       "id": "celeb-ryuhyeyoung-rose31",
@@ -2345,7 +2345,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 89
+      "popularity": 88
     },
     {
       "id": "hot-musinsa-aftershower-musinsa",
@@ -2372,7 +2372,7 @@
           "date": "2026-12-14"
         }
       ],
-      "popularity": 68
+      "popularity": 67
     },
     {
       "id": "hot-exnihilo-bluetalisman-kakao",
@@ -2446,7 +2446,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 88
+      "popularity": 87
     },
     {
       "id": "hot-byredo-blanche-shinsegae",
@@ -2483,7 +2483,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 84
+      "popularity": 83
     },
     {
       "id": "hot-loewe-airesutileza-shinsegae",
@@ -2515,7 +2515,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 82
+      "popularity": 81
     },
     {
       "id": "hot-dior-bloomingbouquet-lotte",
@@ -2579,7 +2579,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 79
+      "popularity": 78
     },
     {
       "id": "hot-adp-mirto-lottedfs",
@@ -2601,7 +2601,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 74
+      "popularity": 73
     },
     {
       "id": "hot-diptyque-orpheon-glowpick",
@@ -2633,7 +2633,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 89
+      "popularity": 88
     },
     {
       "id": "hot-chanel-bleudechanel-parfum-glowpick",
@@ -2655,7 +2655,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 79
+      "popularity": 78
     },
     {
       "id": "hot-aesop-tacit-glowpick",
@@ -2682,7 +2682,7 @@
           "date": "2026-12-17"
         }
       ],
-      "popularity": 89
+      "popularity": 88
     },
     {
       "id": "hot-jomalone-blackberrybay-glowpick",
@@ -2709,7 +2709,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 83
+      "popularity": 82
     },
     {
       "id": "hot-chanel-cocomademoiselle-glowpick",
@@ -2731,7 +2731,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 79
+      "popularity": 78
     },
     {
       "id": "hot-sennok-soapcleansoap-glowpick",
@@ -2753,7 +2753,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 79
+      "popularity": 78
     },
     {
       "id": "hot-woodsage-glowpick",
@@ -2785,7 +2785,7 @@
           "date": "2026-05-11"
         }
       ],
-      "popularity": 85
+      "popularity": 84
     },
     {
       "id": "hot-jomalone-englishpear-glowpick",
@@ -2893,7 +2893,7 @@
           "date": "2026-02-12"
         }
       ],
-      "popularity": 50
+      "popularity": 49
     },
     {
       "id": "hot-sauvage-tiktok",
@@ -3241,7 +3241,7 @@
           "date": "2026-11-12"
         }
       ],
-      "popularity": 55
+      "popularity": 54
     },
     {
       "id": "hot-issey-sel-edp-winter",
@@ -3263,7 +3263,7 @@
           "date": "2026-12-16"
         }
       ],
-      "popularity": 55
+      "popularity": 54
     },
     {
       "id": "hot-mmm-jazzclub-winter",
@@ -3329,7 +3329,7 @@
           "date": "2026-11-27"
         }
       ],
-      "popularity": 44
+      "popularity": 43
     },
     {
       "id": "hot-coach-man-interview",
@@ -3373,7 +3373,7 @@
           "date": "2026-10-26"
         }
       ],
-      "popularity": 37
+      "popularity": 36
     },
     {
       "id": "hot-dg-theonehom-gift",
@@ -3395,7 +3395,7 @@
           "date": "2026-12-18"
         }
       ],
-      "popularity": 56
+      "popularity": 55
     },
     {
       "id": "hot-byredo-latulipe-glowpick",
@@ -6402,7 +6402,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 58
+      "popularity": 57
     },
     {
       "id": "celeb-karina-nectarine",
@@ -6424,7 +6424,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 58
+      "popularity": 57
     },
     {
       "id": "celeb-sunghoon-santal33",
@@ -6446,7 +6446,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 58
+      "popularity": 57
     },
     {
       "id": "celeb-kimchaewon-blanche",
@@ -6468,7 +6468,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 58
+      "popularity": 57
     },
     {
       "id": "celeb-bibi-osmanthuslove",
@@ -6495,7 +6495,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 67
+      "popularity": 66
     },
     {
       "id": "celeb-taeyeon-dove",
@@ -6522,7 +6522,7 @@
           "date": "2026-12-09"
         }
       ],
-      "popularity": 67
+      "popularity": 66
     },
     {
       "id": "new-montblanc-explorerinfinite",
@@ -6618,7 +6618,7 @@
           "date": "2026-12-22 확인"
         }
       ],
-      "popularity": 66
+      "popularity": 65
     },
     {
       "id": "new-shiro-warm-eden",
@@ -6650,7 +6650,7 @@
           "date": "2026-12-11"
         }
       ],
-      "popularity": 70
+      "popularity": 69
     },
     {
       "id": "hot-spate-matcha-trend",
@@ -6741,7 +6741,7 @@
           "date": "2026-12-22 확인"
         }
       ],
-      "popularity": 75
+      "popularity": 74
     },
     {
       "id": "new-memo-odeon-jeanjullien",
@@ -6778,7 +6778,7 @@
           "date": "2026-12-23 확인"
         }
       ],
-      "popularity": 72
+      "popularity": 71
     },
     {
       "id": "hot-lottedfs-jeju-niche",
@@ -6815,7 +6815,7 @@
           "date": "2026-12-22"
         }
       ],
-      "popularity": 69
+      "popularity": 68
     },
     {
       "id": "hot-kream-jazzclub-rising",
@@ -6842,7 +6842,7 @@
           "date": "2026-12-23 확인"
         }
       ],
-      "popularity": 71
+      "popularity": 70
     },
     {
       "id": "hot-danieltruths-bombshell",
@@ -6946,7 +6946,7 @@
           "date": "2026-12-23"
         }
       ],
-      "popularity": 71
+      "popularity": 70
     },
     {
       "id": "hot-fredericmalle-popup-tradecenter",
@@ -7015,7 +7015,7 @@
           "date": "2026-12-24 확인"
         }
       ],
-      "popularity": 69
+      "popularity": 68
     },
     {
       "id": "new-jimmychoo-iwantchoo-midnight",
