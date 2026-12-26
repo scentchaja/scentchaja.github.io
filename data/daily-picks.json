@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-26",
+  "eyebrow": "DAILY EDIT · 2026.12.26",
+  "title": "영하의 밤,\n온도가 다른 3가지",
+  "themeTag": "한파 데일리",
+  "updatedAt": "2026-12-26 21:35 KST",
+  "note": "매일 오전 10:30 정기 업데이트에서 이 파일만 교체하면 홈 히어로·오늘의 3향 가로 슬라이드·아카이브 배너가 함께 바뀝니다. perfumeId는 data/perfumes.json의 실제 id, picks는 3개 권장(01→02→03 순서), moodBg는 보틀 카드 배경색(#hex)입니다.",
+  "picks": [
+    {
+      "perfumeId": "cottonhug",
+      "label": "01",
+      "temperature": "깨끗함",
+      "concept": "이불 속처럼, 갓 세탁한 깨끗함",
+      "whyToday": "영하의 바람에 무거운 향이 부담스러운 날, 코트 안쪽에 가장 안전하게 남는 청결함.",
+      "moodBg": "#ECEFEA"
+    },
+    {
+      "perfumeId": "diptyque-fleurdepeau",
+      "label": "02",
+      "temperature": "따뜻한 파우더",
+      "concept": "스카프 안쪽, 파우더 묻은 살결",
+      "whyToday": "실내외 온도차가 큰 날, 향수보다 사람 냄새처럼 가까이 남는 온기.",
+      "moodBg": "#F4ECE1"
+    },
+    {
+      "perfumeId": "hermes-terre",
+      "label": "03",
+      "temperature": "깊은 스파이시",
+      "concept": "영하의 공기 위로 번지는 부싯돌",
+      "whyToday": "저녁 약속, 오렌지 껍질과 마른 흙·후추가 코트 위로 깊게 오래 남는 시그니처.",
+      "moodBg": "#EDE5D6"
+    }
+  ]
+}

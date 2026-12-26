@@ -1911,6 +1911,204 @@
     .quiz-basket__n{min-width:26px; height:26px; font-size:11.5px;}
   }
 
+  /* ============================================================
+     2026-12-26 — oyla 스크롤 모션 이식 (홈 viewHome 전용)
+     ① 스크롤 줌 히어로  ② 오늘의 3향 sticky 가로 슬라이드
+     ③ 2단 에디토리얼(THE PROCESS)  ④ 딥 레드 CTA  + 아카이브 상단 배너
+     - 라이브러리 0개 · pure CSS + vanilla JS(rAF + passive scroll)
+     - 새 외부 폰트 0개: Noto Serif KR(이미 로드됨)·Bodoni Moda·Pretendard만 사용
+     - prefers-reduced-motion: reduce → 모든 스크롤 모션 정지 + 정적 스택/그리드
+     ============================================================ */
+  :root{
+    --oyla-bg:#F0EEE8;
+    --oyla-ink:#242423;
+    --oyla-red:#A3111E;
+    --oyla-line:rgba(36,36,35,.15);
+    --oyla-muted:#6E695F;
+    --oyla-serif:'Noto Serif KR','Bodoni Moda',Georgia,serif;
+  }
+
+  /* 공통 — oyla식 둥근 필 버튼 (radius 100px + 원형 아이콘) */
+  .pill-cta{display:inline-flex; align-items:center; gap:12px; min-height:52px; padding:5px 6px 5px 22px; border:1px solid transparent; border-radius:100px; font-family:var(--sans); font-size:13.5px; font-weight:700; letter-spacing:.02em; line-height:1; white-space:nowrap; pointer-events:auto; cursor:pointer; transition:transform .2s ease, box-shadow .22s ease, background-color .2s ease, color .2s ease;}
+  .pill-cta__ico{display:inline-flex; align-items:center; justify-content:center; flex:none; width:40px; height:40px; border-radius:50%; background:var(--oyla-ink); color:#fff; font-size:15px; font-weight:700; line-height:1; transition:transform .25s cubic-bezier(.3,1.2,.5,1);}
+  .pill-cta:hover{transform:translateY(-2px);}
+  .pill-cta:hover .pill-cta__ico{transform:translateX(3px);}
+  .pill-cta:active{transform:scale(.98);}
+  .pill-cta--paper{background:#fff; color:var(--oyla-ink); box-shadow:0 18px 34px -20px rgba(28,18,8,.55), 0 2px 6px rgba(28,18,8,.08);}
+  .pill-cta--ink{background:var(--oyla-ink); color:#fff; box-shadow:0 18px 34px -22px rgba(28,18,8,.6);}
+  .pill-cta--ink .pill-cta__ico{background:#fff; color:var(--oyla-ink);}
+  .pill-cta--onred{background:#fff; color:var(--oyla-red); box-shadow:0 22px 40px -22px rgba(40,4,8,.65);}
+  .pill-cta--onred .pill-cta__ico{background:var(--oyla-red); color:#fff;}
+
+  /* ① 스크롤 줌 히어로 */
+  .oyla-hero{position:relative; height:calc(100svh + 62svh); margin-top:calc(var(--head) * -1); background:var(--oyla-bg); color:var(--oyla-ink);}
+  .oyla-hero__stage{position:sticky; top:0; height:100svh; overflow:hidden; background:var(--oyla-bg);}
+  .oyla-hero__visual{position:absolute; inset:0; z-index:1; transform-origin:50% 62%; will-change:transform; pointer-events:none;}
+  .oyla-hero__arch{position:absolute; left:54%; top:46%; width:clamp(280px, 32vw, 460px); height:min(64svh, 580px); transform:translate(-50%,-50%); border-radius:999px 999px 26px 26px; overflow:hidden; background:#E7E1D6; box-shadow:0 44px 80px -46px rgba(40,24,10,.55), 0 10px 26px -14px rgba(40,24,10,.2);}
+  .oyla-hero__arch img{width:100%; height:100%; object-fit:cover; object-position:center 58%;}
+  .oyla-hero__bottle{position:absolute; left:54%; bottom:15svh; width:clamp(132px, 14.5vw, 208px); aspect-ratio:4/5; transform:translateX(-50%); display:flex; align-items:center; justify-content:center; padding:clamp(8px, 1vw, 14px); border-radius:18px; background:#FCFAF6; box-shadow:0 34px 60px -30px rgba(30,18,8,.6), 0 6px 16px -8px rgba(30,18,8,.22);}
+  .oyla-hero__bottle img{width:100%; height:100%; object-fit:contain; mix-blend-mode:multiply;}
+  .oyla-hero__shade{position:absolute; inset:0; z-index:2; pointer-events:none; background:linear-gradient(90deg, rgba(240,238,232,.92) 0%, rgba(240,238,232,.5) 18%, rgba(240,238,232,0) 36%), linear-gradient(180deg, rgba(240,238,232,0) 70%, rgba(240,238,232,.8) 88%, #F0EEE8 100%);}
+  .oyla-hero__inner{position:relative; z-index:3; display:flex; flex-direction:column; justify-content:space-between; height:100%; padding:calc(var(--head) + clamp(8px, 2vh, 22px)) clamp(20px, 3.6vw, 54px) clamp(16px, 3vh, 30px); pointer-events:none;}
+  .oyla-hero__top{display:flex; align-items:center; justify-content:space-between; gap:12px;}
+  .oyla-hero__k{display:inline-flex; align-items:center; gap:10px; font-size:11px; font-weight:700; letter-spacing:3.2px; text-transform:uppercase; color:var(--oyla-ink); line-height:1.5;}
+  .oyla-hero__k::before{content:""; width:22px; height:2px; border-radius:2px; background:var(--oyla-red); flex:none;}
+  .oyla-hero__scrollhint{display:inline-flex; align-items:center; gap:9px; font-size:9.5px; font-weight:700; letter-spacing:2.6px; color:#7A7469; text-transform:uppercase; line-height:1;}
+  .oyla-hero__scrollhint i{display:block; width:1px; height:24px; background:linear-gradient(var(--oyla-ink), rgba(36,36,35,0)); transform-origin:top; animation:oylaScrollLine 1.9s ease-in-out infinite;}
+  @keyframes oylaScrollLine{0%{transform:scaleY(.12);} 55%{transform:scaleY(1);} 100%{transform:scaleY(.12);}}
+  .oyla-hero__bottom{display:flex; align-items:flex-end; justify-content:space-between; gap:18px;}
+  .oyla-hero__copy{min-width:0;}
+  .oyla-hero__title{font-family:var(--oyla-serif); font-weight:600; font-size:clamp(34px, 4.6vw, 68px); line-height:1.07; letter-spacing:-.045em; color:var(--oyla-ink); word-break:keep-all; margin:0 0 clamp(18px, 2.6vh, 28px);}
+  .oyla-hero__title em{font-style:italic; font-weight:500; letter-spacing:-.05em;}
+  .oyla-hero__actions{display:flex; align-items:center; gap:16px; flex-wrap:wrap;}
+  .oyla-hero__meta{display:flex; flex-direction:column; align-items:flex-end; gap:7px; flex:none; text-align:right; font-size:10px; font-weight:600; letter-spacing:2.2px; text-transform:uppercase; color:#6F6A60; line-height:1.5;}
+  .oyla-hero__meta b{font-weight:700; color:var(--oyla-ink); border-bottom:1px solid var(--oyla-ink); padding-bottom:3px; letter-spacing:2px;}
+
+  /* ② 오늘의 3향 — 스크롤 구동 sticky 가로 슬라이드 */
+  .daily{position:relative; background:var(--oyla-bg); color:var(--oyla-ink); border-top:1px solid var(--oyla-line);}
+  .daily__head{display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:10px 24px; padding-top:clamp(24px,3.2vw,42px); padding-bottom:clamp(14px,1.8vw,22px);}
+  .daily__lead{min-width:0;}
+  .daily__k{display:inline-flex; align-items:center; gap:10px; font-size:11px; font-weight:700; letter-spacing:3.2px; text-transform:uppercase; color:var(--oyla-red); line-height:1.5;}
+  .daily__k::before{content:""; width:22px; height:2px; border-radius:2px; background:var(--oyla-red); flex:none;}
+  .daily__h{font-family:var(--oyla-serif); font-weight:600; font-size:clamp(22px, 2.4vw, 32px); letter-spacing:-.03em; line-height:1.28; margin-top:8px; word-break:keep-all;}
+  .daily__side{max-width:360px; text-align:right;}
+  .daily__sub{font-size:12.5px; line-height:1.72; color:var(--oyla-muted); word-break:keep-all;}
+  .daily__swipe{display:none; margin-top:8px; font-size:11px; font-weight:700; letter-spacing:1.4px; color:var(--oyla-muted);}
+  .daily__swipe span{display:inline-block; color:var(--oyla-red); margin-left:4px;}
+  .daily__scroll{position:relative; height:calc(100svh + 130svh);}
+  .daily__stage{position:sticky; top:0; height:100svh; padding-top:var(--head); overflow:hidden;}
+  .daily__track{position:relative; display:flex; width:max-content; height:100%; padding:0 var(--dxpad, 12vw); will-change:transform;}
+  .dcard{flex:0 0 auto; width:min(72vw, 640px); height:100%; padding:clamp(10px,2vh,22px) clamp(16px,2.4vw,38px) clamp(14px,2.6vh,24px); border-left:1px solid var(--oyla-line);}
+  .dcard:last-child{border-right:1px solid var(--oyla-line);}
+  .dcard__hit{display:block; width:100%; height:100%; padding:0; cursor:pointer;}
+  .dcard__panel{display:flex; flex-direction:column; height:100%; transform-origin:50% 55%; will-change:transform;}
+  .dcard__top{display:flex; align-items:baseline; justify-content:space-between; gap:10px;}
+  .dcard__no{font-family:var(--oyla-serif); font-size:clamp(20px, 1.8vw, 26px); font-weight:600; letter-spacing:-.02em; line-height:1; color:var(--oyla-ink);}
+  .dcard__temps{display:inline-flex; align-items:center; gap:10px; font-size:10px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--oyla-muted); line-height:1.4;}
+  .dcard__temp{color:var(--oyla-red);}
+  .dcard__bottle{flex:1 1 auto; min-height:0; display:flex; align-items:center; justify-content:center; margin:clamp(10px,1.8vh,18px) 0; padding:clamp(12px, 2vw, 26px); border-radius:20px; background:#F6F4EE; overflow:hidden; isolation:isolate;}
+  .dcard__bottle img{width:100%; height:100%; object-fit:contain; mix-blend-mode:multiply; transition:transform .6s cubic-bezier(.2,.7,.2,1);}
+  .dcard__hit:hover .dcard__bottle img, .dcard__hit:focus-visible .dcard__bottle img{transform:scale(1.035);}
+  .dcard__copy{display:block;}
+  .dcard__concept{display:block; font-family:var(--oyla-serif); font-weight:600; font-size:clamp(19px, 2vw, 28px); line-height:1.36; letter-spacing:-.03em; color:var(--oyla-ink); word-break:keep-all;}
+  .dcard__why{display:block; margin-top:8px; font-size:12.5px; line-height:1.72; color:var(--oyla-muted); word-break:keep-all;}
+  .dcard__foot{display:flex; align-items:flex-end; justify-content:space-between; gap:14px; margin-top:clamp(12px,1.8vh,18px); padding-top:12px; border-top:1px solid var(--oyla-line);}
+  .dcard__names{display:flex; flex-direction:column; gap:2px; min-width:0;}
+  .dcard__brand{font-size:10.5px; font-weight:700; letter-spacing:1.8px; text-transform:uppercase; color:#8A8377; line-height:1.4;}
+  .dcard__name{font-size:14.5px; font-weight:700; letter-spacing:-.015em; color:var(--oyla-ink); line-height:1.4; word-break:keep-all;}
+  .dcard__meta{display:flex; flex-direction:column; align-items:flex-end; gap:2px; flex:none; text-align:right;}
+  .dcard__price{font-size:13px; font-weight:700; color:var(--oyla-ink); white-space:nowrap; font-variant-numeric:tabular-nums;}
+  .dcard__rate{font-size:10.5px; font-weight:600; letter-spacing:.02em; color:#8A8377; white-space:nowrap;}
+  .dcard__hit:hover .dcard__concept, .dcard__hit:focus-visible .dcard__concept{text-decoration:underline; text-decoration-thickness:2px; text-underline-offset:4px; text-decoration-color:var(--oyla-red);}
+
+  /* ③ 2단 에디토리얼 — THE PROCESS */
+  .oyla-process{background:var(--oyla-bg); color:var(--oyla-ink); padding:clamp(64px, 8.6vw, 128px) 0 clamp(56px, 7vw, 100px); border-top:1px solid var(--oyla-line);}
+  .oyla-process__grid{max-width:1495px; margin:0 auto; padding:0 var(--pad); display:grid; grid-template-columns:minmax(0,1fr); gap:clamp(28px, 4vw, 56px);}
+  @media(min-width:900px){ .oyla-process__grid{grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr); align-items:start; gap:clamp(36px, 5.4vw, 96px);} }
+  .oyla-process__left{min-width:0;}
+  @media(min-width:900px){ .oyla-process__left{position:sticky; top:calc(var(--head) + clamp(28px, 5vh, 56px)); align-self:start;} }
+  .oyla-process__k{display:inline-flex; align-items:center; gap:10px; font-size:11px; font-weight:700; letter-spacing:3.4px; text-transform:uppercase; color:var(--oyla-red); line-height:1.5;}
+  .oyla-process__k::before{content:""; width:22px; height:2px; border-radius:2px; background:var(--oyla-red); flex:none;}
+  .oyla-process__title{font-family:var(--oyla-serif); font-weight:600; font-size:clamp(34px, 4.6vw, 68px); line-height:1.1; letter-spacing:-.045em; margin:14px 0 16px; word-break:keep-all;}
+  .oyla-process__title em{font-style:italic; font-weight:500;}
+  .oyla-process__small{font-size:11px; font-weight:600; letter-spacing:.02em; color:#8A8377; margin-bottom:14px;}
+  .oyla-process__body{font-size:13.5px; line-height:1.9; color:#4A463F; max-width:440px; margin-bottom:24px; word-break:keep-all;}
+  .oyla-process__list{list-style:none; border-top:1px solid var(--oyla-line); margin:0; padding:0;}
+  .oyla-process__list li{padding:clamp(22px, 3vw, 40px) 0 clamp(24px, 3.2vw, 44px); border-bottom:1px solid var(--oyla-line);}
+  .oyla-process__no{font-size:10.5px; font-weight:700; letter-spacing:2.4px; color:var(--oyla-red); margin-bottom:clamp(10px,1.4vw,18px); line-height:1.4;}
+  .oyla-process__h{font-family:var(--oyla-serif); font-weight:600; font-size:clamp(26px, 3.1vw, 46px); line-height:1.2; letter-spacing:-.04em; margin:0 0 12px; color:var(--oyla-ink); word-break:keep-all;}
+  .oyla-process__h em{font-style:italic; font-weight:500;}
+  .oyla-process__p{font-size:13px; line-height:1.85; color:#4A463F; max-width:520px; word-break:keep-all;}
+
+  /* ④ 딥 레드 마무리 CTA */
+  .oyla-red{position:relative; overflow:hidden; background:radial-gradient(900px 480px at 50% 0%, rgba(255,255,255,.09), transparent 62%), var(--oyla-red); color:#fff; text-align:center; padding:clamp(72px, 10.5vw, 148px) var(--pad);}
+  .oyla-red__inner{max-width:1100px; margin:0 auto; display:flex; flex-direction:column; align-items:center;}
+  .oyla-red__k{font-size:11px; font-weight:700; letter-spacing:3.6px; text-transform:uppercase; color:rgba(255,255,255,.8); line-height:1.5;}
+  .oyla-red__title{font-family:var(--oyla-serif); font-weight:600; font-size:clamp(36px, 6vw, 92px); line-height:1.1; letter-spacing:-.045em; color:#fff; margin:clamp(14px, 2vw, 26px) 0 clamp(16px, 2vw, 24px); word-break:keep-all;}
+  .oyla-red__title em{font-style:italic; font-weight:500;}
+  .oyla-red__sub{font-size:13px; line-height:1.7; color:rgba(255,255,255,.82); margin:0 0 clamp(22px, 2.8vw, 32px);}
+  .oyla-red .pill-cta{pointer-events:auto;}
+
+  /* 아카이브 맨 위 — '오늘의 3향 보러가기' 슬림 배너 */
+  .daily-banner{display:flex; align-items:center; gap:12px; width:100%; margin:0 0 clamp(20px, 2.6vw, 30px); padding:7px 10px 7px 8px; border:1px solid var(--oyla-line); border-radius:100px; background:#fff; box-shadow:var(--shadow-sm); text-align:left; transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease;}
+  .daily-banner:hover{transform:translateY(-2px); box-shadow:var(--shadow-md); border-color:#DCD3C4;}
+  .daily-banner__badge{flex:none; display:inline-flex; align-items:center; gap:7px; height:34px; padding:0 14px; border-radius:100px; background:var(--oyla-ink); color:#fff; font-size:11px; font-weight:700; letter-spacing:.06em; white-space:nowrap;}
+  .daily-banner__badge::before{content:""; width:6px; height:6px; border-radius:50%; background:#FF8E76; flex:none;}
+  .daily-banner__text{flex:1 1 auto; min-width:0; font-size:12.5px; font-weight:500; color:#3C3833; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; letter-spacing:-.005em;}
+  .daily-banner__text b{font-weight:700; color:var(--ink);}
+  .daily-banner__go{flex:none; display:inline-flex; align-items:center; gap:5px; min-height:34px; padding:0 12px; font-size:11.5px; font-weight:700; letter-spacing:.02em; color:var(--accent-deep); white-space:nowrap;}
+  .daily-banner__go i{font-style:normal; display:inline-block; transition:transform .2s ease;}
+  .daily-banner:hover .daily-banner__go i{transform:translateY(3px);}
+
+  /* 모바일(≤768) — 히어로 축소 · 가로 갤러리는 네이티브 터치 스와이프 + snap */
+  @media (max-width:768px){
+    .oyla-hero{height:calc(100svh + 46svh);}
+    .oyla-hero__arch{left:50%; top:36%; width:min(72vw, 320px); height:40svh; border-radius:999px 999px 22px 22px;}
+    .oyla-hero__bottle{left:50%; bottom:41svh; width:min(32vw, 150px); padding:6px; border-radius:14px;}
+    .oyla-hero__shade{background:linear-gradient(180deg, rgba(240,238,232,0) 52%, rgba(240,238,232,.78) 70%, #F0EEE8 84%);}
+    .oyla-hero__inner{padding:calc(var(--head) + 10px) var(--pad) 20px;}
+    .oyla-hero__k{font-size:10px; letter-spacing:2.6px; gap:8px;}
+    .oyla-hero__scrollhint{font-size:8.5px; letter-spacing:2px;}
+    .oyla-hero__scrollhint i{height:18px;}
+    .oyla-hero__bottom{flex-direction:column; align-items:flex-start; gap:14px;}
+    .oyla-hero__title{font-size:clamp(28px, 8.2vw, 36px); line-height:1.1; margin-bottom:16px;}
+    .oyla-hero__meta{flex-direction:row; align-items:center; gap:10px; text-align:left; font-size:9px; letter-spacing:1.6px;}
+    .oyla-hero__meta b{padding-bottom:2px; letter-spacing:1.4px;}
+    .pill-cta{min-height:50px; padding:4px 5px 4px 20px; font-size:13px; gap:10px;}
+
+    .daily__head{align-items:flex-start; gap:8px 14px; padding-top:22px; padding-bottom:12px;}
+    .daily__side{max-width:100%; text-align:left;}
+    .daily__sub{font-size:12px; line-height:1.65;}
+    .daily__swipe{display:block;}
+    .daily__scroll{height:auto;}
+    .daily__stage{position:static; height:auto; padding:0; overflow:visible;}
+    .daily__track{width:auto; height:auto; display:flex; gap:12px; padding:2px var(--pad) 14px; overflow-x:auto; scroll-snap-type:x mandatory; -webkit-overflow-scrolling:touch; scroll-padding-left:var(--pad); scrollbar-width:none; transform:none !important; will-change:auto;}
+    .daily__track::-webkit-scrollbar{display:none;}
+    .dcard{width:min(82vw, 360px); height:auto; padding:0; border-left:0; flex:0 0 auto; scroll-snap-align:center;}
+    .dcard:last-child{border-right:0;}
+    .dcard__hit{height:auto;}
+    .dcard__panel{height:auto; padding:16px 16px 15px; border:1px solid var(--oyla-line); border-radius:22px; background:#F6F4EE;}
+    .dcard__bottle{flex:none; height:44svh; margin:12px 0; padding:14px; border-radius:16px;}
+    .dcard__concept{font-size:19px; line-height:1.38;}
+    .dcard__why{font-size:12px; line-height:1.65; margin-top:6px;}
+    .dcard__foot{flex-direction:column; align-items:flex-start; gap:6px; margin-top:12px; padding-top:11px;}
+    .dcard__meta{flex-direction:row; align-items:center; gap:8px; text-align:left;}
+    .dcard__name{font-size:13.5px;}
+    .dcard__price{font-size:12px;}
+
+    .oyla-process{padding:52px 0 46px;}
+    .oyla-process__title{font-size:clamp(30px, 8.6vw, 40px);}
+    .oyla-process__h{font-size:clamp(23px, 6.4vw, 30px);}
+    .oyla-red__title{font-size:clamp(34px, 9.6vw, 46px);}
+    .daily-banner{gap:8px; padding:7px 8px;}
+    .daily-banner__badge{padding:0 11px; font-size:10.5px;}
+    .daily-banner__text{font-size:11.5px;}
+    .daily-banner__go{padding:0 8px; font-size:11px;}
+  }
+
+  /* 접근성 — 모션 최소화: 스크롤 구동 모션 정지 · 정적 스택/그리드로 폴백 */
+  @media (prefers-reduced-motion: reduce){
+    .oyla-hero{height:auto;}
+    .oyla-hero__stage{position:relative; height:auto; overflow:visible; display:flex; flex-direction:column;}
+    .oyla-hero__visual{position:relative; inset:auto; height:min(66svh, 560px); transform:none !important; overflow:hidden;}
+    .oyla-hero__arch{height:min(54svh, 470px); top:50%;}
+    .oyla-hero__bottle{bottom:8svh; width:clamp(120px, 14vw, 170px);}
+    .oyla-hero__shade{display:none;}
+    .oyla-hero__inner{height:auto; padding:14px var(--pad) 28px; pointer-events:auto;}
+    .oyla-hero__bottom{flex-direction:column; align-items:flex-start; gap:16px; margin-top:14px;}
+    .oyla-hero__scrollhint{display:none;}
+    .oyla-hero__meta{flex-direction:row; align-items:center; gap:10px; text-align:left;}
+    .daily__scroll{height:auto;}
+    .daily__stage{position:static; height:auto; padding:0; overflow:visible;}
+    .daily__track{display:grid; grid-template-columns:repeat(auto-fit, minmax(250px, 1fr)); width:auto; height:auto; gap:14px; padding:0 var(--pad) 12px; overflow:visible; transform:none !important;}
+    .dcard{width:auto; height:auto; padding:0; border-left:0;}
+    .dcard:last-child{border-right:0;}
+    .dcard__hit{height:auto;}
+    .dcard__panel{height:auto; padding:16px; border:1px solid var(--oyla-line); border-radius:20px; background:#F6F4EE; transform:none !important;}
+    .dcard__bottle{flex:none; height:min(40svh, 320px); margin:12px 0; padding:14px; border-radius:16px;}
+    .dcard__hit:hover .dcard__bottle img{transform:none;}
+  }
+
 </style>
 </head>
 <body>
@@ -1953,16 +2151,16 @@
     <div class="fintro__grid">
       <figure class="fintro__media">
         <img src="assets/hero.jpg" alt="밝은 스톤과 리넨 위에 놓인 투명한 향수 보틀 — SCENTCHAJA" fetchpriority="high" />
-        <span class="fintro__badge"><span data-perfume-count>304</span>가지 향 · 실물 보틀 사진</span>
+        <span class="fintro__badge"><span data-perfume-count>315</span>가지 향 · 실물 보틀 사진</span>
       </figure>
       <div class="fintro__copy">
-        <p class="eyebrow">SCENTCHAJA · SCENT ARCHIVE · <span data-perfume-count>304</span></p>
+        <p class="eyebrow">SCENTCHAJA · SCENT ARCHIVE · <span data-perfume-count>315</span></p>
         <h1 class="fintro__title">나의 향수 찾기<span class="tdot">.</span></h1>
         <p class="fintro__lede">향수 이름은 몰라도 돼요.</p>
         <button type="button" class="btn-start" id="startBtn">
           <span>시작하기</span><span class="arw" aria-hidden="true">→</span>
         </button>
-        <p class="fintro__note">30초 · 여섯 가지 질문 · <span data-perfume-count>304</span>가지 향</p>
+        <p class="fintro__note">30초 · 여섯 가지 질문 · <span data-perfume-count>315</span>가지 향</p>
         <div class="fintro__gift">
           <div>
             <p class="fintro__gift-k">GIFT MODE · 선물 모드</p>
@@ -2019,11 +2217,66 @@
      ============================================================ -->
 <main id="viewHome" class="view home" hidden>
 
+  <!-- ============================================================
+       2026-12-26 — oyla 스크롤 모션 이식 ① 스크롤 줌 히어로 (viewHome 최상단)
+       · 데이터: data/daily-picks.json (실패 시 JS 폴백) — 매일 10:30 교체
+       · fintro 첫 진입 화면("나의 향수 찾기" 단일 동선)은 그대로 보존
+       ============================================================ -->
+  <section class="oyla-hero" id="oylaHero" aria-label="오늘의 향">
+    <div class="oyla-hero__stage">
+      <div class="oyla-hero__visual" id="oylaHeroVisual" aria-hidden="true">
+        <figure class="oyla-hero__arch">
+          <img src="assets/moods_v2/winter_fireplace.jpg" alt="" fetchpriority="high" decoding="async" />
+        </figure>
+        <figure class="oyla-hero__bottle">
+          <img id="oylaHeroBottle" src="assets/perfumes/cottonhug.jpg" alt="" fetchpriority="high" decoding="async" />
+        </figure>
+      </div>
+      <div class="oyla-hero__shade" aria-hidden="true"></div>
+      <div class="oyla-hero__inner">
+        <div class="oyla-hero__top">
+          <p class="oyla-hero__k" id="oylaHeroEyebrow">DAILY EDIT · 2026.12.26</p>
+          <p class="oyla-hero__scrollhint" aria-hidden="true"><i></i>SCROLL</p>
+        </div>
+        <div class="oyla-hero__bottom">
+          <div class="oyla-hero__copy">
+            <h1 class="oyla-hero__title" id="oylaHeroTitle">영하의 밤,<br /><em>온도가 다른 3가지</em></h1>
+            <div class="oyla-hero__actions">
+              <button type="button" class="pill-cta pill-cta--paper" data-view="finder">
+                <span>나의 향수 찾기</span><span class="pill-cta__ico" aria-hidden="true">→</span>
+              </button>
+            </div>
+          </div>
+          <p class="oyla-hero__meta"><b id="oylaHeroTheme">한파 데일리</b><span>전주 · SCENTCHAJA · 2026</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ② 오늘의 3향 — 스크롤 구동 sticky 가로 슬라이드 (모바일은 터치 스와이프) -->
+  <section class="daily" id="dailyPicks" aria-label="오늘의 3향">
+    <div class="daily__head wrap">
+      <div class="daily__lead">
+        <p class="daily__k" id="dailyDate">DAILY EDIT · 2026.12.26</p>
+        <h2 class="daily__h"><span id="dailyTheme">한파 데일리</span> — 오늘의 3향</h2>
+      </div>
+      <div class="daily__side">
+        <p class="daily__sub">매일 바뀌는 세 가지 추천. 향을 누르면 실제 보틀 사진·평점·구매처를 볼 수 있어요.</p>
+        <p class="daily__swipe" aria-hidden="true">좌우로 넘겨보기 <span>→</span></p>
+      </div>
+    </div>
+    <div class="daily__scroll" id="dailyScroll">
+      <div class="daily__stage" id="dailyStage">
+        <div class="daily__track" id="dailyTrack" role="list" aria-label="오늘의 추천 향수"></div>
+      </div>
+    </div>
+  </section>
+
   <section class="home-hero" aria-label="SCENTCHAJA 소개">
     <div class="home-hero__grid">
       <div>
         <p class="eyebrow">ABOUT SCENTCHAJA</p>
-        <h1 class="home-title">향수의 이름보다,<br />당신을 먼저 묻습니다.</h1>
+        <h2 class="home-title">향수의 이름보다,<br />당신을 먼저 묻습니다.</h2>
         <p class="home-body">향수 이름을 몰라도 돼요. 어떤 분위기가 좋은지, 피하고 싶은 느낌은 뭔지만 고르면 어울리는 한 병을 찾아드려요.</p>
         <p class="home-body">유명한 향수부터 데일리로 가볍게 쓰는 향까지, 실제 보틀 사진과 확인된 평점·지속력·호불호만 담았어요.</p>
         <div class="home-origin">
@@ -2087,12 +2340,49 @@
     </div>
   </section>
 
+  <!-- ③ 2단 에디토리얼 신뢰 섹션 — THE PROCESS -->
+  <section class="oyla-process" id="process" aria-label="센차자가 향을 고르는 방식">
+    <div class="oyla-process__grid">
+      <div class="oyla-process__left">
+        <p class="oyla-process__k">THE PROCESS</p>
+        <h2 class="oyla-process__title">향수 이름은<br /><em>몰라도 돼요.</em></h2>
+        <p class="oyla-process__small">한 병을 고르기까지, 센차자가 지키는 세 가지.</p>
+        <p class="oyla-process__body">유명한 향수부터 데일리로 가볍게 쓰는 향까지 — 실제 보틀 사진과 확인된 출처만 담았어요. 사기 전에는 매장에서 한 번 맡아보고 정하세요.</p>
+        <button type="button" class="pill-cta pill-cta--ink" data-view="home" data-scroll="archive">
+          <span>향수 전체 보기</span><span class="pill-cta__ico" aria-hidden="true">↓</span>
+        </button>
+      </div>
+      <ol class="oyla-process__list">
+        <li>
+          <p class="oyla-process__no">01</p>
+          <h3 class="oyla-process__h">실제 보틀 <em><span data-perfume-count>315</span>종 아카이브</em></h3>
+          <p class="oyla-process__p">AI로 그린 이미지가 아니라, 직접 확인한 실제 보틀 사진만 올립니다. 이름·브랜드·계열을 한글과 영문 모두로 찾아볼 수 있어요.</p>
+        </li>
+        <li>
+          <p class="oyla-process__no">02</p>
+          <h3 class="oyla-process__h">확인된 <em>평점과 가격</em></h3>
+          <p class="oyla-process__p">Fragrantica·네이버 쇼핑 등 출처가 확인된 평점만 평균 내고, 가격은 용량 기준과 최저가로 보여줍니다. 어느 날 확인한 정보인지도 함께 적어요.</p>
+        </li>
+        <li>
+          <p class="oyla-process__no">03</p>
+          <h3 class="oyla-process__h">시향 플랜과 <em>선물 모드</em></h3>
+          <p class="oyla-process__p">매장에서 어떤 향부터 맡아볼지 순서를 짜 주고, 받는 분이 네 가지만 고르면 취향에 맞는 선물 세 가지를 골라 드립니다.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
   <section class="archive" id="archive" aria-label="향수 아카이브">
     <div class="wrap">
+      <button type="button" class="daily-banner" data-daily-jump="1" aria-label="오늘의 3향 보러가기">
+        <span class="daily-banner__badge">오늘의 3향</span>
+        <span class="daily-banner__text"><b id="dailyBannerDate">2026.12.26</b> · <span id="dailyBannerTitle">영하의 밤, 온도가 다른 3가지</span></span>
+        <span class="daily-banner__go">보러가기 <i aria-hidden="true">↓</i></span>
+      </button>
       <div class="archive-head">
         <div>
           <p class="eyebrow">THE ARCHIVE</p>
-          <h2 class="archive-title"><span data-perfume-count>304</span> SCENTS</h2>
+          <h2 class="archive-title"><span data-perfume-count>315</span> SCENTS</h2>
           <p class="archive-sub">실물 보틀 사진과 확인된 평점·지속력·호불호를 정리한 아카이브. 한글·영문 이름으로 검색하거나 가격대·계열로 좁혀 보세요. 가격은 용량 기준(예: 50ml 기준)도 함께 보여줘요.</p>
         </div>
         <label class="archive-search">
@@ -2124,7 +2414,7 @@
       </div>
       <div class="archive-grid" id="archiveGrid"></div>
       <div class="archive-more" id="archiveMore" hidden><button type="button" id="archiveMoreBtn">더 보기</button></div>
-      <p class="archive-count" id="archiveCount"><span data-perfume-count>304</span> BOTTLES</p>
+      <p class="archive-count" id="archiveCount"><span data-perfume-count>315</span> BOTTLES</p>
     </div>
   </section>
 
@@ -2134,6 +2424,18 @@
       <h2 class="journal__title">읽을거리</h2>
       <p class="journal__sub">30초면 읽는 세 줄 팁과 바로 볼 향.</p>
       <div class="journal__grid" id="journalGrid"></div>
+    </div>
+  </section>
+
+  <!-- ④ 딥 레드 마무리 CTA — 서비스 진입 전용 (구매 유도 아님) -->
+  <section class="oyla-red" aria-label="나의 향수 찾기">
+    <div class="oyla-red__inner">
+      <p class="oyla-red__k">SCENTCHAJA · FIND YOUR SCENT</p>
+      <h2 class="oyla-red__title">향수 이름은 몰라도,<br /><em>취향은 압니다.</em></h2>
+      <p class="oyla-red__sub">여섯 가지 질문이면 충분해요. 30초.</p>
+      <button type="button" class="pill-cta pill-cta--onred" data-view="finder">
+        <span>나의 향수 찾기</span><span class="pill-cta__ico" aria-hidden="true">→</span>
+      </button>
     </div>
   </section>
 
@@ -2203,7 +2505,7 @@
     <p class="foot__brand">SCENTCHAJA</p>
     <p class="foot__tag">어려운 설명은 빼고, 딱 어울리는 향만.</p>
     <div class="foot__mid">
-      <span>센차자 · 나의 향수 찾기 · <span data-perfume-count>304</span> SCENTS</span>
+      <span>센차자 · 나의 향수 찾기 · <span data-perfume-count>315</span> SCENTS</span>
       <nav aria-label="푸터 메뉴">
         <button type="button" data-view="finder">나의 향수 찾기</button>
         <button type="button" data-view="trend">트렌드</button>
@@ -2515,6 +2817,7 @@
   function gaDetailSource(src){
     if (src === 'trend' || src === 'trendSource') return 'trend';
     if (src === 'archive' || src === 'journal') return 'archive';
+    if (src === 'daily') return 'daily';
     if (src === 'search') return 'search';
     if (src === 'gift') return 'gift';
     return 'finder';
@@ -2723,6 +3026,7 @@
     updateBasketFab();
     topScroll(false);
     if (opts && opts.scroll) setTimeout(function(){ scrollToId(opts.scroll); }, 60);
+    if (name === 'home') dailyOnView('home');   /* 2026-12-26 oyla 스크롤 모션: 홈이 보일 때 레이아웃 재측정 */
   }
 
   /* 탭·버튼으로 화면을 옮길 때: UI 전환 + 히스토리 항목 추가 */
@@ -4078,12 +4382,13 @@
       if (modalSource === 'trend' && (!currentTrend || currentTrend.perfumeId !== p.id)) currentTrend = findTrendByPerfume(p.id);
       if (currentTrend && currentTrend.perfumeId !== p.id) currentTrend = null;
     }
-    modalBack.textContent = modalSource === 'archive' ? '아카이브로 돌아가기'
+    modalBack.textContent = modalSource === 'daily' ? '오늘의 3향으로 돌아가기'
+      : (modalSource === 'archive' ? '아카이브로 돌아가기'
       : (modalSource === 'gift' ? '선물 결과로 돌아가기'
       : (modalSource === 'trend' ? '트렌드로 돌아가기'
       : (modalSource === 'search' ? '검색 결과로 돌아가기'
       : (modalSource === 'journal' ? '읽을거리로 돌아가기'
-      : (modalSource === 'trendSource' ? '트렌드로 돌아가기' : '추천 결과로 돌아가기')))));
+      : (modalSource === 'trendSource' ? '트렌드로 돌아가기' : '추천 결과로 돌아가기'))))));
     modalBuy.hidden = !uniqueBuyLinks(p).length;
     closeNotePop();
     modalBody.innerHTML = detailHtml(p);
@@ -4127,7 +4432,7 @@
     var mPlanStart = e.target.closest('[data-plan-start]');
     if (mPlanStart) {
       addToPlan(mPlanStart.getAttribute('data-plan-start'), true);
-      planSource = (modalSource === 'archive') ? 'archive' : (modalSource === 'gift' ? 'gift' : ((modalSource === 'trend' || modalSource === 'trendSource') ? 'trend' : (modalSource === 'search' ? 'search' : 'result')));
+      planSource = (modalSource === 'archive') ? 'archive' : (modalSource === 'daily' ? 'daily' : (modalSource === 'gift' ? 'gift' : ((modalSource === 'trend' || modalSource === 'trendSource') ? 'trend' : (modalSource === 'search' ? 'search' : 'result'))));
       hideModalUI();
       hideHsearchUI();
       showPlan();
@@ -4697,11 +5002,12 @@
   function renderPlan(){
     var list = planRanked();
     var backLabel = planSource === 'archive' ? '아카이브로'
+      : (planSource === 'daily' ? '오늘의 3향으로'
       : (planSource === 'gift' ? '선물 결과로'
       : (planSource === 'trend' ? '트렌드로'
       : (planSource === 'search' ? '검색한 향으로'
       : (planSource === 'quiz' ? '질문으로'
-      : (planSource === 'url' || planSource === 'intro' ? '처음으로' : (lastResult ? '추천 결과로' : '처음으로'))))));
+      : (planSource === 'url' || planSource === 'intro' ? '처음으로' : (lastResult ? '추천 결과로' : '처음으로')))))));
     var html = '<div class="plan-banner">'
       + '<span class="plan-banner__stamp">올리브영 · 백화점 향수 코너에서</span>'
       + '<h2 class="plan-banner__title">이 순서대로<br />맡아보세요.</h2>'
@@ -6607,6 +6913,7 @@
     READY = true;
     plan.ids = plan.ids.filter(function(id){ return !!byId(id); });
     syncCounts();
+    renderDaily(DAILY_DATA || DAILY_FALLBACK);   /* 2026-12-26 오늘의 3향 (별도 JSON, 실패 시 폴백) */
     renderArchive('');
     renderJournal();
     syncPlanButtons();
@@ -6621,11 +6928,13 @@
   Promise.all([
     fetch('data/perfumes.json', {cache:'no-cache'}).then(function(r){ if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }),
     fetch('data/trends.json', {cache:'no-cache'}).then(function(r){ if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).catch(function(){ return {trends:[], meta:{}}; }),
-    fetch('data/glossary.json?v=20261223', {cache:'no-cache'}).then(function(r){ if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).catch(function(){ return {items:[], skip:[], meta:{}}; })
+    fetch('data/glossary.json?v=20261223', {cache:'no-cache'}).then(function(r){ if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).catch(function(){ return {items:[], skip:[], meta:{}}; }),
+    fetch('data/daily-picks.json', {cache:'no-cache'}).then(function(r){ if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).catch(function(){ return null; })
   ]).then(function(res){
     TRENDS = (res[1] && res[1].trends) ? res[1].trends : [];
     TRENDS_META = (res[1] && res[1].meta) ? res[1].meta : {};
     initGlossary(res[2]);
+    DAILY_DATA = res[3] || null;
     boot(res[0]);
   }).catch(function(err){
     quizErr.hidden = false;
@@ -6682,6 +6991,231 @@
     applyNav(ns);
     try { history.replaceState(lastNav, '', navUrl(lastNav)); } catch(err){}
   });
+
+  /* ============================================================
+     2026-12-26 — oyla 스크롤 모션 (홈 viewHome 전용)
+     ① 스크롤 줌 히어로  ② 오늘의 3향 sticky 가로 슬라이드
+     - 데이터: data/daily-picks.json → 실패/빈 값이면 DAILY_FALLBACK(2026-12-26분) 사용
+     - 모션: window scroll(passive) + requestAnimationFrame, transform만 변경
+       · 데스크톱(>768px): 세로 스크롤 → 히어로 scale(1→1.46) / 가로 translate3d
+       · 모바일(≤768px): 히어로 scale(1→1.18) + 네이티브 스와이프(scroll-snap) 기울기
+       · prefers-reduced-motion: reduce → 모든 스크롤 모션 정지(정적 그리드/스택)
+     ============================================================ */
+  var DAILY_DATA = null;
+  var DAILY_FALLBACK = {
+    date: '2026-12-26',
+    eyebrow: 'DAILY EDIT · 2026.12.26',
+    title: '영하의 밤,\n온도가 다른 3가지',
+    themeTag: '한파 데일리',
+    picks: [
+      { perfumeId:'cottonhug', label:'01', temperature:'깨끗함', concept:'이불 속처럼, 갓 세탁한 깨끗함', whyToday:'영하의 바람에 무거운 향이 부담스러운 날, 코트 안쪽에 가장 안전하게 남는 청결함.', moodBg:'#ECEFEA' },
+      { perfumeId:'diptyque-fleurdepeau', label:'02', temperature:'따뜻한 파우더', concept:'스카프 안쪽, 파우더 묻은 살결', whyToday:'실내외 온도차가 큰 날, 향수보다 사람 냄새처럼 가까이 남는 온기.', moodBg:'#F4ECE1' },
+      { perfumeId:'hermes-terre', label:'03', temperature:'깊은 스파이시', concept:'영하의 공기 위로 번지는 부싯돌', whyToday:'저녁 약속, 오렌지 껍질과 마른 흙·후추가 코트 위로 깊게 오래 남는 시그니처.', moodBg:'#EDE5D6' }
+    ]
+  };
+  var dailyState = { data:null, els:null, centers:null, step:0, maxX:0, mode:'', frame:0, resizeT:0, bound:false };
+
+  function dailyDateDot(s){
+    var m = String(s || '').match(/^(\d{4})-(\d{2})-(\d{2})/);
+    return m ? (m[1] + '.' + m[2] + '.' + m[3]) : String(s || '');
+  }
+  function dailySafeColor(c){
+    return /^#[0-9a-fA-F]{3,8}$/.test(String(c || '')) ? String(c) : '#F6F4EE';
+  }
+  function dailyTitleHtml(t){
+    var lines = String(t || '').split(/\r?\n/).map(function(s){ return s.trim(); }).filter(Boolean);
+    if (!lines.length) return '';
+    if (lines.length === 1) return esc(lines[0]);
+    return esc(lines[0]) + '<br /><em>' + esc(lines.slice(1).join(' ')) + '</em>';
+  }
+
+  function renderDaily(data){
+    var d = (data && data.picks && data.picks.length) ? data : DAILY_FALLBACK;
+    dailyState.data = d;
+    var list = [];
+    for (var i=0;i<d.picks.length;i++){
+      var pk = d.picks[i] || {};
+      var p = byId(pk.perfumeId || pk.id);
+      if (p) list.push({ pk:pk, p:p });
+    }
+    if (!list.length) return;
+    var theme = d.themeTag || '오늘의 3향';
+    var eyebrow = d.eyebrow || ('DAILY EDIT · ' + dailyDateDot(d.date));
+    var title = d.title || '오늘의 향 세 가지';
+    var dateDot = dailyDateDot(d.date || '');
+
+    var hK = $('oylaHeroEyebrow'), hT = $('oylaHeroTitle'), hTh = $('oylaHeroTheme'), hB = $('oylaHeroBottle');
+    if (hK) hK.textContent = eyebrow;
+    if (hT) hT.innerHTML = dailyTitleHtml(title);
+    if (hTh) hTh.textContent = theme;
+    var first = list[0].p;
+    if (hB && first.image) hB.src = first.image + ASSET_V;
+
+    var dDate = $('dailyDate'), dTheme = $('dailyTheme');
+    if (dDate) dDate.textContent = eyebrow;
+    if (dTheme) dTheme.textContent = theme;
+
+    var bDate = $('dailyBannerDate'), bTitle = $('dailyBannerTitle');
+    if (bDate) bDate.textContent = dateDot;
+    if (bTitle) bTitle.textContent = String(title).replace(/\s*\n\s*/g, ' ');
+
+    var track = $('dailyTrack');
+    if (!track) return;
+    var html = '';
+    for (var j=0;j<list.length;j++){
+      var o = list[j], item = o.p, meta = o.pk;
+      var label = meta.label || ('0' + (j + 1));
+      var rate = item.overallScore ? ('평점 ' + item.overallScore.toFixed(2) + ' / 5.0') : '';
+      html += '<article class="dcard" role="listitem" data-daily-card="' + esc(item.id) + '">'
+        + '<button type="button" class="dcard__hit" data-daily-pick="' + esc(item.id) + '" data-daily-pos="' + esc(label) + '" aria-label="' + esc(koBrand(item) + ' ' + koName(item) + ' — 오늘의 추천 ' + label + ', 자세히 보기') + '">'
+        + '<span class="dcard__panel">'
+        + '<span class="dcard__top"><span class="dcard__no">' + esc(label) + '</span>'
+        + '<span class="dcard__temps">' + (meta.temperature ? '<span class="dcard__temp">' + esc(meta.temperature) + '</span>' : '')
+        + (dateDot ? '<span class="dcard__date">' + esc(dateDot) + '</span>' : '') + '</span></span>'
+        + '<span class="dcard__bottle" style="background:' + dailySafeColor(meta.moodBg) + '">' + bottleMedia(item, false) + '</span>'
+        + '<span class="dcard__copy"><span class="dcard__concept">' + esc(meta.concept || item.feeling || '') + '</span>'
+        + (meta.whyToday ? '<span class="dcard__why">' + esc(meta.whyToday) + '</span>' : '') + '</span>'
+        + '<span class="dcard__foot">'
+        + '<span class="dcard__names"><span class="dcard__brand">' + esc(koBrand(item)) + '</span><span class="dcard__name">' + esc(koName(item)) + '</span></span>'
+        + '<span class="dcard__meta"><span class="dcard__price">' + cardPriceHtml(item) + '</span>'
+        + (rate ? '<span class="dcard__rate">' + esc(rate) + '</span>' : '') + '</span>'
+        + '</span>'
+        + '</span></button></article>';
+    }
+    track.innerHTML = html;
+
+    dailyState.centers = null;
+    dailyState.els = {
+      wrap: $('dailyScroll'), stage: $('dailyStage'), track: track,
+      cards: track.querySelectorAll('.dcard'),
+      panels: track.querySelectorAll('.dcard__panel'),
+      heroWrap: $('oylaHero'), heroVisual: $('oylaHeroVisual')
+    };
+    dailyBind();
+    dailyMeasure();
+  }
+
+  function dailyBind(){
+    if (dailyState.bound) return;
+    dailyState.bound = true;
+    window.addEventListener('scroll', dailyRequest, {passive:true});
+    window.addEventListener('resize', function(){
+      clearTimeout(dailyState.resizeT);
+      dailyState.resizeT = setTimeout(dailyMeasure, 120);
+    }, {passive:true});
+    var track = $('dailyTrack');
+    if (track) track.addEventListener('scroll', dailyRequest, {passive:true});
+    if (window.matchMedia){
+      var rmq = window.matchMedia('(prefers-reduced-motion: reduce)');
+      if (rmq.addEventListener) rmq.addEventListener('change', dailyMeasure);
+      else if (rmq.addListener) rmq.addListener(dailyMeasure);
+    }
+    if (document.fonts && document.fonts.ready && document.fonts.ready.then){
+      try { document.fonts.ready.then(function(){ dailyMeasure(); }); } catch(e){}
+    }
+    document.addEventListener('click', function(e){
+      var t = e.target;
+      if (!t || !t.closest) return;
+      var dp = t.closest('[data-daily-pick]');
+      if (dp){
+        var pid = dp.getAttribute('data-daily-pick');
+        trackEvent('daily_pick_click', { perfume_id: pid, date: (dailyState.data && dailyState.data.date) || '', position: dp.getAttribute('data-daily-pos') || '' });
+        openDetail(pid, 'daily');
+        return;
+      }
+      if (t.closest('[data-daily-jump]')) scrollToId('dailyPicks');
+    });
+  }
+
+  function dailyRequest(){
+    if (dailyState.frame) return;
+    dailyState.frame = requestAnimationFrame(function(){
+      dailyState.frame = 0;
+      dailyUpdate();
+    });
+  }
+
+  function dailyMeasure(){
+    var st = dailyState, els = st.els;
+    if (!els || viewHome.hidden || currentView !== 'home') return;
+    var vw = document.documentElement.clientWidth || window.innerWidth;
+    st.mode = prefersReduced() ? 'reduced' : (vw <= 768 ? 'swipe' : 'sticky');
+    els.track.style.transform = '';
+    for (var i=0;i<els.panels.length;i++) els.panels[i].style.transform = '';
+    if (els.heroVisual) els.heroVisual.style.transform = '';
+    if (st.mode === 'sticky'){
+      /* 데스크톱: 첫 카드와 마지막 카드가 정중앙에서 시작/종료하도록 좌우 여백을 계산 */
+      var cardW = els.cards.length ? els.cards[0].offsetWidth : 0;
+      var padX = Math.max(16, (els.stage.clientWidth - cardW) / 2);
+      els.track.style.setProperty('--dxpad', padX.toFixed(1) + 'px');
+      els.track.style.transform = 'translate3d(0,0,0)';
+      st.maxX = Math.max(0, els.track.offsetWidth - els.stage.clientWidth);
+    } else {
+      els.track.style.removeProperty('--dxpad');
+      st.maxX = 0;
+    }
+    st.centers = [];
+    for (var j=0;j<els.cards.length;j++){
+      st.centers.push(els.cards[j].offsetLeft + els.cards[j].offsetWidth / 2);
+    }
+    st.step = (st.centers.length > 1) ? Math.max(1, st.centers[1] - st.centers[0]) : (vw * 0.72);
+    dailyRequest();
+  }
+
+  function dailyUpdate(){
+    var st = dailyState, els = st.els;
+    if (!els || !st.centers || viewHome.hidden || currentView !== 'home') return;
+    if (st.mode === 'reduced') return;
+    var vw = document.documentElement.clientWidth || window.innerWidth, vh = window.innerHeight;
+    var hasHero = !!(els.heroWrap && els.heroVisual);
+    /* 읽기는 먼저 전부 끝낸다 (쓰기 전에 layout flush를 한 번만 쓰게) */
+    var hTotal = hasHero ? (els.heroWrap.offsetHeight - vh) : 0;
+    var hTop = hasHero ? els.heroWrap.getBoundingClientRect().top : 0;
+    var hp = hTotal > 0 ? Math.max(0, Math.min(1, -hTop / hTotal)) : 0;
+    var hMax = vw <= 768 ? 0.18 : 0.46;
+    var heroTf = 'translate3d(0,' + (-hp * 1.4).toFixed(2) + '%,0) scale(' + (1 + hp * hMax).toFixed(4) + ')';
+
+    if (st.mode === 'sticky'){
+      var total = els.wrap.offsetHeight - vh;
+      var wTop = els.wrap.getBoundingClientRect().top;
+      var origin = els.stage.getBoundingClientRect().left + els.track.offsetLeft;
+      var p = total > 0 ? Math.max(0, Math.min(1, -wTop / total)) : 0;
+      var x = -p * st.maxX;
+      /* ① 히어로 스크롤 줌 (데스크톱 scale 1→1.46)  ② 세로 스크롤 → 가로 translate3d */
+      if (hasHero) els.heroVisual.style.transform = heroTf;
+      els.track.style.transform = 'translate3d(' + x.toFixed(2) + 'px,0,0)';
+      for (var i=0;i<els.panels.length;i++){
+        dailyTilt(els.panels[i], ((origin + st.centers[i] + x) - vw / 2) / st.step);
+      }
+      return;
+    }
+    /* 모바일(≤768): 히어로 scale 1→1.18 + 네이티브 스와이프(scrollLeft) 기준 기울기 */
+    var tr = els.track;
+    var left = tr.getBoundingClientRect().left;
+    var sl = tr.scrollLeft || 0;
+    if (hasHero) els.heroVisual.style.transform = heroTf;
+    for (var k=0;k<els.panels.length;k++){
+      dailyTilt(els.panels[k], ((left + st.centers[k] - sl) - vw / 2) / st.step);
+    }
+  }
+
+  /* 중앙을 지날 때 살짝 기울고 떠오르는 마이크로 모션
+     d=0(중앙) → 0° · −14px · 배율 1.0 / d=±1(양옆 한 칸) → ∓4.5° · 0px · 배율 0.93 */
+  function dailyTilt(el, d){
+    if (d > 1.15) d = 1.15; else if (d < -1.15) d = -1.15;
+    var ad = Math.abs(d);
+    var rot = (-d * 4.5).toFixed(2);
+    var lift = (Math.max(0, 1 - ad) * 14).toFixed(2);
+    var sc = (1 - Math.min(ad, 1) * 0.07).toFixed(4);
+    el.style.transform = 'translate3d(0,' + (-lift) + 'px,0) rotate(' + rot + 'deg) scale(' + sc + ')';
+  }
+
+  /* 홈 화면이 보이기 시작할 때 레이아웃 재측정 (숨김 상태에서는 offset이 0) */
+  function dailyOnView(name){
+    if (name !== 'home') return;
+    requestAnimationFrame(function(){ dailyMeasure(); });
+    setTimeout(dailyMeasure, 90);
+  }
 
   /* 최초 진입: 주소의 해시로 첫 화면을 정하고 현재 히스토리 항목에 우리 상태를 심는다(depth 0) */
   (function initRoute(){
