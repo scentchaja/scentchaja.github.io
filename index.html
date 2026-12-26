@@ -1942,12 +1942,15 @@
 
   /* ① 스크롤 줌 히어로 */
   .oyla-hero{position:relative; height:calc(100svh + 62svh); margin-top:calc(var(--head) * -1); background:var(--oyla-bg); color:var(--oyla-ink);}
-  .oyla-hero__stage{position:sticky; top:0; height:100svh; overflow:hidden; background:var(--oyla-bg);}
-  .oyla-hero__visual{position:absolute; inset:0; z-index:1; transform-origin:50% 62%; will-change:transform; pointer-events:none;}
-  .oyla-hero__arch{position:absolute; left:54%; top:46%; width:clamp(280px, 32vw, 460px); height:min(64svh, 580px); transform:translate(-50%,-50%); border-radius:999px 999px 26px 26px; overflow:hidden; background:#E7E1D6; box-shadow:0 44px 80px -46px rgba(40,24,10,.55), 0 10px 26px -14px rgba(40,24,10,.2);}
+  .oyla-hero__stage{position:sticky; top:0; height:100svh; overflow:hidden; perspective:1200px; perspective-origin:50% 48%; background:var(--oyla-bg);}
+  .oyla-hero__visual{position:absolute; inset:0; z-index:1; transform-origin:50% 62%; transform-style:preserve-3d; will-change:transform; pointer-events:none;}
+  .oyla-hero__arch{position:absolute; left:54%; top:46%; width:clamp(280px, 32vw, 460px); height:min(64svh, 580px); transform:translate(-50%,-50%) translateZ(-46px) rotateY(-2.4deg); border-radius:999px 999px 26px 26px; overflow:hidden; background:#E7E1D6; box-shadow:0 44px 80px -46px rgba(40,24,10,.55), 0 10px 26px -14px rgba(40,24,10,.2);}
   .oyla-hero__arch img{width:100%; height:100%; object-fit:cover; object-position:center 58%;}
-  .oyla-hero__bottle{position:absolute; left:54%; bottom:15svh; width:clamp(132px, 14.5vw, 208px); aspect-ratio:4/5; transform:translateX(-50%); display:flex; align-items:center; justify-content:center; padding:clamp(8px, 1vw, 14px); border-radius:18px; background:#FCFAF6; box-shadow:0 34px 60px -30px rgba(30,18,8,.6), 0 6px 16px -8px rgba(30,18,8,.22);}
-  .oyla-hero__bottle img{width:100%; height:100%; object-fit:contain; mix-blend-mode:multiply;}
+  .oyla-hero__bottle{position:absolute; left:54%; bottom:15svh; width:clamp(132px, 14.5vw, 208px); aspect-ratio:4/5; transform:translateX(-50%) translateZ(46px) rotateY(-2deg); transform-style:preserve-3d; display:flex; align-items:center; justify-content:center; padding:clamp(8px, 1vw, 14px); border-radius:18px; background:#FCFAF6; box-shadow:0 34px 60px -30px rgba(30,18,8,.6), 0 6px 16px -8px rgba(30,18,8,.22); will-change:transform;}
+  .oyla-hero__bottle::before{content:""; position:absolute; left:50%; bottom:clamp(-38px,-3.6vh,-24px); width:76%; height:clamp(18px,2.5vh,28px); border-radius:50%; background:radial-gradient(ellipse at center, rgba(30,18,8,.46) 0%, rgba(30,18,8,.2) 42%, rgba(30,18,8,0) 74%); transform:translateX(-50%) translateZ(-36px) scale(calc(1.12 - .2 * var(--hero-deep, .45))); opacity:calc(.72 - .24 * var(--hero-deep, .45)); pointer-events:none;}
+  .oyla-hero__bottle img{position:relative; z-index:1; width:100%; height:100%; object-fit:contain; mix-blend-mode:multiply; transform:translate3d(0, calc(-4px * var(--hero-deep, .45)), calc(6px + 16px * var(--hero-deep, .45)));}
+  .oyla-hero__sheen{position:absolute; inset:0; z-index:3; border-radius:inherit; overflow:hidden; pointer-events:none;}
+  .oyla-hero__sheen::before{content:""; position:absolute; top:-26%; left:0; width:44%; height:152%; background:linear-gradient(105deg, rgba(255,255,255,0) 12%, rgba(255,255,255,.2) 36%, rgba(255,255,255,.52) 50%, rgba(255,255,255,.18) 64%, rgba(255,255,255,0) 88%); transform:translateX(calc(-150% + var(--hero-sheen, .26) * 390%)) skewX(-18deg); opacity:.6; will-change:transform;}
   .oyla-hero__shade{position:absolute; inset:0; z-index:2; pointer-events:none; background:linear-gradient(90deg, rgba(240,238,232,.92) 0%, rgba(240,238,232,.5) 18%, rgba(240,238,232,0) 36%), linear-gradient(180deg, rgba(240,238,232,0) 70%, rgba(240,238,232,.8) 88%, #F0EEE8 100%);}
   .oyla-hero__inner{position:relative; z-index:3; display:flex; flex-direction:column; justify-content:space-between; height:100%; padding:calc(var(--head) + clamp(8px, 2vh, 22px)) clamp(20px, 3.6vw, 54px) clamp(16px, 3vh, 30px); pointer-events:none;}
   .oyla-hero__top{display:flex; align-items:center; justify-content:space-between; gap:12px;}
@@ -1976,19 +1979,22 @@
   .daily__swipe{display:none; margin-top:8px; font-size:11px; font-weight:700; letter-spacing:1.4px; color:var(--oyla-muted);}
   .daily__swipe span{display:inline-block; color:var(--oyla-red); margin-left:4px;}
   .daily__scroll{position:relative; height:calc(100svh + 130svh);}
-  .daily__stage{position:sticky; top:0; height:100svh; padding-top:var(--head); overflow:hidden;}
-  .daily__track{position:relative; display:flex; width:max-content; height:100%; padding:0 var(--dxpad, 12vw); will-change:transform;}
-  .dcard{flex:0 0 auto; width:min(72vw, 640px); height:100%; padding:clamp(10px,2vh,22px) clamp(16px,2.4vw,38px) clamp(14px,2.6vh,24px); border-left:1px solid var(--oyla-line);}
+  .daily__stage{position:sticky; top:0; height:100svh; padding-top:var(--head); overflow:hidden; perspective:1200px; perspective-origin:50% 48%;}
+  .daily__track{position:relative; display:flex; width:max-content; height:100%; padding:0 var(--dxpad, 12vw); transform-style:preserve-3d; will-change:transform;}
+  .dcard{flex:0 0 auto; width:min(72vw, 640px); height:100%; padding:clamp(10px,2vh,22px) clamp(16px,2.4vw,38px) clamp(14px,2.6vh,24px); border-left:1px solid var(--oyla-line); transform-origin:50% 52%; transform-style:preserve-3d; will-change:transform;}
   .dcard:last-child{border-right:1px solid var(--oyla-line);}
-  .dcard__hit{display:block; width:100%; height:100%; padding:0; cursor:pointer;}
-  .dcard__panel{display:flex; flex-direction:column; height:100%; transform-origin:50% 55%; will-change:transform;}
+  .dcard__hit{display:block; width:100%; height:100%; padding:0; cursor:pointer; transform-style:preserve-3d;}
+  .dcard__panel{display:flex; flex-direction:column; height:100%; transform-origin:50% 55%; transform-style:preserve-3d; transform:rotateX(var(--tilt-x,0deg)) rotateY(var(--tilt-y,0deg)); transition:transform .24s cubic-bezier(.2,.7,.2,1); will-change:transform;}
   .dcard__top{display:flex; align-items:baseline; justify-content:space-between; gap:10px;}
   .dcard__no{font-family:var(--oyla-serif); font-size:clamp(20px, 1.8vw, 26px); font-weight:600; letter-spacing:-.02em; line-height:1; color:var(--oyla-ink);}
   .dcard__temps{display:inline-flex; align-items:center; gap:10px; font-size:10px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--oyla-muted); line-height:1.4;}
   .dcard__temp{color:var(--oyla-red);}
-  .dcard__bottle{flex:1 1 auto; min-height:0; display:flex; align-items:center; justify-content:center; margin:clamp(10px,1.8vh,18px) 0; padding:clamp(12px, 2vw, 26px); border-radius:20px; background:#F6F4EE; overflow:hidden; isolation:isolate;}
-  .dcard__bottle img{width:100%; height:100%; object-fit:contain; mix-blend-mode:multiply; transition:transform .6s cubic-bezier(.2,.7,.2,1);}
-  .dcard__hit:hover .dcard__bottle img, .dcard__hit:focus-visible .dcard__bottle img{transform:scale(1.035);}
+  .dcard__bottle{position:relative; flex:1 1 auto; min-height:0; display:flex; align-items:center; justify-content:center; margin:clamp(10px,1.8vh,18px) 0; padding:clamp(12px, 2vw, 26px); border-radius:20px; background:#F6F4EE; overflow:visible; transform-style:preserve-3d;}
+  .dcard__shadow{position:absolute; left:50%; bottom:clamp(8px,2.4vh,20px); width:62%; height:clamp(16px,3vh,26px); z-index:0; border-radius:50%; background:radial-gradient(ellipse at center, rgba(30,20,10,.44) 0%, rgba(30,20,10,.2) 44%, rgba(30,20,10,0) 74%); transform:translateX(-50%) translateZ(calc(-30px + 12px * var(--deep, 0))) scale(calc(1.12 - .18 * var(--deep, 0))); opacity:calc(.74 - .22 * var(--deep, 0)); pointer-events:none; transition:opacity .35s ease; will-change:transform, opacity;}
+  .dcard__bottle img{position:relative; z-index:1; width:100%; height:100%; object-fit:contain; mix-blend-mode:multiply; transform:translate3d(0, calc(-6px * var(--deep, 0)), calc(14px + 20px * var(--deep, 0))); transition:transform .5s cubic-bezier(.2,.7,.2,1); will-change:transform;}
+  .dcard__hit:hover .dcard__bottle img, .dcard__hit:focus-visible .dcard__bottle img{transform:translate3d(0, calc(-6px * var(--deep, 0)), calc(14px + 20px * var(--deep, 0))) scale(1.035);}
+  .dcard__sheen{position:absolute; inset:0; z-index:3; border-radius:inherit; overflow:hidden; pointer-events:none;}
+  .dcard__sheen::before{content:""; position:absolute; top:-28%; left:0; width:42%; height:156%; background:linear-gradient(105deg, rgba(255,255,255,0) 12%, rgba(255,255,255,.22) 36%, rgba(255,255,255,.58) 50%, rgba(255,255,255,.2) 64%, rgba(255,255,255,0) 88%); transform:translateX(calc(-150% + var(--sheen-hover, var(--sheen-scroll, .25)) * 390%)) skewX(-18deg); opacity:calc(.16 + .38 * var(--deep, 0)); will-change:transform, opacity;}
   .dcard__copy{display:block;}
   .dcard__concept{display:block; font-family:var(--oyla-serif); font-weight:600; font-size:clamp(19px, 2vw, 28px); line-height:1.36; letter-spacing:-.03em; color:var(--oyla-ink); word-break:keep-all;}
   .dcard__why{display:block; margin-top:8px; font-size:12.5px; line-height:1.72; color:var(--oyla-muted); word-break:keep-all;}
@@ -2061,14 +2067,14 @@
     .daily__sub{font-size:12px; line-height:1.65;}
     .daily__swipe{display:block;}
     .daily__scroll{height:auto;}
-    .daily__stage{position:static; height:auto; padding:0; overflow:visible;}
-    .daily__track{width:auto; height:auto; display:flex; gap:12px; padding:2px var(--pad) 14px; overflow-x:auto; scroll-snap-type:x mandatory; -webkit-overflow-scrolling:touch; scroll-padding-left:var(--pad); scrollbar-width:none; transform:none !important; will-change:auto;}
+    .daily__stage{position:static; height:auto; padding:0; overflow:visible; perspective:none;}
+    .daily__track{width:auto; height:auto; display:flex; gap:12px; padding:2px var(--pad) 16px; overflow-x:auto; scroll-snap-type:x mandatory; -webkit-overflow-scrolling:touch; scroll-padding-left:var(--pad); scrollbar-width:none; transform:none !important; transform-style:flat; perspective:1200px; perspective-origin:50% 44%; will-change:auto;}
     .daily__track::-webkit-scrollbar{display:none;}
-    .dcard{width:min(82vw, 360px); height:auto; padding:0; border-left:0; flex:0 0 auto; scroll-snap-align:center;}
+    .dcard{width:min(82vw, 360px); height:auto; padding:0; border-left:0; flex:0 0 auto; scroll-snap-align:center; transform-style:preserve-3d;}
     .dcard:last-child{border-right:0;}
-    .dcard__hit{height:auto;}
+    .dcard__hit{height:auto; transform-style:preserve-3d;}
     .dcard__panel{height:auto; padding:16px 16px 15px; border:1px solid var(--oyla-line); border-radius:22px; background:#F6F4EE;}
-    .dcard__bottle{flex:none; height:44svh; margin:12px 0; padding:14px; border-radius:16px;}
+    .dcard__bottle{flex:none; height:44svh; margin:12px 0; padding:14px; border-radius:16px; overflow:visible;}
     .dcard__concept{font-size:19px; line-height:1.38;}
     .dcard__why{font-size:12px; line-height:1.65; margin-top:6px;}
     .dcard__foot{flex-direction:column; align-items:flex-start; gap:6px; margin-top:12px; padding-top:11px;}
@@ -2089,24 +2095,28 @@
   /* 접근성 — 모션 최소화: 스크롤 구동 모션 정지 · 정적 스택/그리드로 폴백 */
   @media (prefers-reduced-motion: reduce){
     .oyla-hero{height:auto;}
-    .oyla-hero__stage{position:relative; height:auto; overflow:visible; display:flex; flex-direction:column;}
-    .oyla-hero__visual{position:relative; inset:auto; height:min(66svh, 560px); transform:none !important; overflow:hidden;}
-    .oyla-hero__arch{height:min(54svh, 470px); top:50%;}
-    .oyla-hero__bottle{bottom:8svh; width:clamp(120px, 14vw, 170px);}
+    .oyla-hero__stage{position:relative; height:auto; overflow:visible; display:flex; flex-direction:column; perspective:none;}
+    .oyla-hero__visual{position:relative; inset:auto; height:min(66svh, 560px); transform:none !important; transform-style:flat; overflow:hidden;}
+    .oyla-hero__arch{height:min(54svh, 470px); top:50%; transform:translate(-50%,-50%);}
+    .oyla-hero__bottle{bottom:8svh; width:clamp(120px, 14vw, 170px); transform:translateX(-50%); transform-style:flat;}
+    .oyla-hero__bottle::before, .oyla-hero__sheen{display:none;}
+    .oyla-hero__bottle img{transform:none;}
     .oyla-hero__shade{display:none;}
     .oyla-hero__inner{height:auto; padding:14px var(--pad) 28px; pointer-events:auto;}
     .oyla-hero__bottom{flex-direction:column; align-items:flex-start; gap:16px; margin-top:14px;}
     .oyla-hero__scrollhint{display:none;}
     .oyla-hero__meta{flex-direction:row; align-items:center; gap:10px; text-align:left;}
     .daily__scroll{height:auto;}
-    .daily__stage{position:static; height:auto; padding:0; overflow:visible;}
-    .daily__track{display:grid; grid-template-columns:repeat(auto-fit, minmax(250px, 1fr)); width:auto; height:auto; gap:14px; padding:0 var(--pad) 12px; overflow:visible; transform:none !important;}
-    .dcard{width:auto; height:auto; padding:0; border-left:0;}
+    .daily__stage{position:static; height:auto; padding:0; overflow:visible; perspective:none;}
+    .daily__track{display:grid; grid-template-columns:repeat(auto-fit, minmax(250px, 1fr)); width:auto; height:auto; gap:14px; padding:0 var(--pad) 12px; overflow:visible; transform:none !important; transform-style:flat; perspective:none;}
+    .dcard{width:auto; height:auto; padding:0; border-left:0; transform:none !important; transform-style:flat;}
     .dcard:last-child{border-right:0;}
-    .dcard__hit{height:auto;}
-    .dcard__panel{height:auto; padding:16px; border:1px solid var(--oyla-line); border-radius:20px; background:#F6F4EE; transform:none !important;}
-    .dcard__bottle{flex:none; height:min(40svh, 320px); margin:12px 0; padding:14px; border-radius:16px;}
-    .dcard__hit:hover .dcard__bottle img{transform:none;}
+    .dcard__hit{height:auto; transform-style:flat;}
+    .dcard__panel{height:auto; padding:16px; border:1px solid var(--oyla-line); border-radius:20px; background:#F6F4EE; transform:none !important; transition:none; transform-style:flat;}
+    .dcard__bottle{flex:none; height:min(40svh, 320px); margin:12px 0; padding:14px; border-radius:16px; transform-style:flat;}
+    .dcard__bottle img, .dcard__hit:hover .dcard__bottle img{transform:none !important; transition:none;}
+    .dcard__shadow{transform:translateX(-50%); opacity:.55;}
+    .dcard__sheen{display:none;}
   }
 
 </style>
@@ -2230,6 +2240,7 @@
         </figure>
         <figure class="oyla-hero__bottle">
           <img id="oylaHeroBottle" src="assets/perfumes/cottonhug.jpg" alt="" fetchpriority="high" decoding="async" />
+          <span class="oyla-hero__sheen" aria-hidden="true"></span>
         </figure>
       </div>
       <div class="oyla-hero__shade" aria-hidden="true"></div>
@@ -7013,7 +7024,7 @@
       { perfumeId:'hermes-terre', label:'03', temperature:'깊은 스파이시', concept:'영하의 공기 위로 번지는 부싯돌', whyToday:'저녁 약속, 오렌지 껍질과 마른 흙·후추가 코트 위로 깊게 오래 남는 시그니처.', moodBg:'#EDE5D6' }
     ]
   };
-  var dailyState = { data:null, els:null, centers:null, step:0, maxX:0, mode:'', frame:0, resizeT:0, bound:false };
+  var dailyState = { data:null, els:null, centers:null, step:0, maxX:0, mode:'', frame:0, resizeT:0, bound:false, tiltBound:false, hoverCard:null };
 
   function dailyDateDot(s){
     var m = String(s || '').match(/^(\d{4})-(\d{2})-(\d{2})/);
@@ -7072,7 +7083,9 @@
         + '<span class="dcard__top"><span class="dcard__no">' + esc(label) + '</span>'
         + '<span class="dcard__temps">' + (meta.temperature ? '<span class="dcard__temp">' + esc(meta.temperature) + '</span>' : '')
         + (dateDot ? '<span class="dcard__date">' + esc(dateDot) + '</span>' : '') + '</span></span>'
-        + '<span class="dcard__bottle" style="background:' + dailySafeColor(meta.moodBg) + '">' + bottleMedia(item, false) + '</span>'
+        + '<span class="dcard__bottle" style="background:' + dailySafeColor(meta.moodBg) + '">'
+        + '<span class="dcard__shadow" aria-hidden="true"></span>' + bottleMedia(item, false)
+        + '<span class="dcard__sheen" aria-hidden="true"></span></span>'
         + '<span class="dcard__copy"><span class="dcard__concept">' + esc(meta.concept || item.feeling || '') + '</span>'
         + (meta.whyToday ? '<span class="dcard__why">' + esc(meta.whyToday) + '</span>' : '') + '</span>'
         + '<span class="dcard__foot">'
@@ -7105,6 +7118,33 @@
     }, {passive:true});
     var track = $('dailyTrack');
     if (track) track.addEventListener('scroll', dailyRequest, {passive:true});
+    /* PC(hover:hover + pointer:fine) 마우스 호버 3D 틸트 ±8° — 터치 기기에서는 비활성 */
+    if (track && !dailyState.tiltBound && window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches){
+      dailyState.tiltBound = true;
+      var resetHover = function(card){
+        if (!card) return;
+        card.style.removeProperty('--tilt-x');
+        card.style.removeProperty('--tilt-y');
+        card.style.removeProperty('--sheen-hover');
+      };
+      track.addEventListener('pointermove', function(e){
+        if (e.pointerType === 'touch' || dailyState.mode !== 'sticky' || prefersReduced()) return;
+        var card = e.target && e.target.closest ? e.target.closest('.dcard') : null;
+        if (dailyState.hoverCard && dailyState.hoverCard !== card) resetHover(dailyState.hoverCard);
+        dailyState.hoverCard = card;
+        if (!card) return;
+        var r = card.getBoundingClientRect();
+        if (!r.width || !r.height) return;
+        var nx = Math.max(-1, Math.min(1, ((e.clientX - r.left) / r.width) * 2 - 1));
+        var ny = Math.max(-1, Math.min(1, ((e.clientY - r.top) / r.height) * 2 - 1));
+        card.style.setProperty('--tilt-x', (-ny * 8).toFixed(2) + 'deg');
+        card.style.setProperty('--tilt-y', (nx * 8).toFixed(2) + 'deg');
+        card.style.setProperty('--sheen-hover', (0.22 + (nx * 0.5 + 0.5) * 0.66).toFixed(3));
+      }, {passive:true});
+      track.addEventListener('pointerleave', function(){
+        if (dailyState.hoverCard) { resetHover(dailyState.hoverCard); dailyState.hoverCard = null; }
+      }, {passive:true});
+    }
     if (window.matchMedia){
       var rmq = window.matchMedia('(prefers-reduced-motion: reduce)');
       if (rmq.addEventListener) rmq.addEventListener('change', dailyMeasure);
@@ -7141,8 +7181,21 @@
     var vw = document.documentElement.clientWidth || window.innerWidth;
     st.mode = prefersReduced() ? 'reduced' : (vw <= 768 ? 'swipe' : 'sticky');
     els.track.style.transform = '';
-    for (var i=0;i<els.panels.length;i++) els.panels[i].style.transform = '';
-    if (els.heroVisual) els.heroVisual.style.transform = '';
+    for (var i=0;i<els.cards.length;i++){
+      els.cards[i].style.transform = '';
+      els.cards[i].style.removeProperty('--deep');
+      els.cards[i].style.removeProperty('--sheen-scroll');
+      els.cards[i].style.removeProperty('--sheen-hover');
+      els.cards[i].style.removeProperty('--tilt-x');
+      els.cards[i].style.removeProperty('--tilt-y');
+    }
+    for (var q=0;q<els.panels.length;q++) els.panels[q].style.transform = '';
+    if (els.heroVisual) {
+      els.heroVisual.style.transform = '';
+      els.heroVisual.style.removeProperty('--hero-deep');
+      els.heroVisual.style.removeProperty('--hero-sheen');
+    }
+    dailyState.hoverCard = null;
     if (st.mode === 'sticky'){
       /* 데스크톱: 첫 카드와 마지막 카드가 정중앙에서 시작/종료하도록 좌우 여백을 계산 */
       var cardW = els.cards.length ? els.cards[0].offsetWidth : 0;
@@ -7173,7 +7226,9 @@
     var hTop = hasHero ? els.heroWrap.getBoundingClientRect().top : 0;
     var hp = hTotal > 0 ? Math.max(0, Math.min(1, -hTop / hTotal)) : 0;
     var hMax = vw <= 768 ? 0.18 : 0.46;
-    var heroTf = 'translate3d(0,' + (-hp * 1.4).toFixed(2) + '%,0) scale(' + (1 + hp * hMax).toFixed(4) + ')';
+    var heroTf = 'translate3d(0,' + (-hp * 1.4).toFixed(2) + '%,0) rotateX(' + (hp * 2.8).toFixed(2) + 'deg) scale(' + (1 + hp * hMax).toFixed(4) + ')';
+    var heroDeep = (0.34 + hp * 0.5).toFixed(3);
+    var heroSheen = (0.16 + hp * 0.64).toFixed(3);
 
     if (st.mode === 'sticky'){
       var total = els.wrap.offsetHeight - vh;
@@ -7181,11 +7236,15 @@
       var origin = els.stage.getBoundingClientRect().left + els.track.offsetLeft;
       var p = total > 0 ? Math.max(0, Math.min(1, -wTop / total)) : 0;
       var x = -p * st.maxX;
-      /* ① 히어로 스크롤 줌 (데스크톱 scale 1→1.46)  ② 세로 스크롤 → 가로 translate3d */
-      if (hasHero) els.heroVisual.style.transform = heroTf;
+      /* ① 히어로 스크롤 줌 (데스크톱 scale 1→1.46)  ② 세로 스크롤 → 가로 translate3d + 3D 실린더 아크 */
+      if (hasHero) {
+        els.heroVisual.style.transform = heroTf;
+        els.heroVisual.style.setProperty('--hero-deep', heroDeep);
+        els.heroVisual.style.setProperty('--hero-sheen', heroSheen);
+      }
       els.track.style.transform = 'translate3d(' + x.toFixed(2) + 'px,0,0)';
-      for (var i=0;i<els.panels.length;i++){
-        dailyTilt(els.panels[i], ((origin + st.centers[i] + x) - vw / 2) / st.step);
+      for (var i=0;i<els.cards.length;i++){
+        dailyTilt(els.cards[i], els.panels[i], ((origin + st.centers[i] + x) - vw / 2) / st.step, p, i);
       }
       return;
     }
@@ -7193,21 +7252,36 @@
     var tr = els.track;
     var left = tr.getBoundingClientRect().left;
     var sl = tr.scrollLeft || 0;
-    if (hasHero) els.heroVisual.style.transform = heroTf;
-    for (var k=0;k<els.panels.length;k++){
-      dailyTilt(els.panels[k], ((left + st.centers[k] - sl) - vw / 2) / st.step);
+    var span = Math.max(1, tr.scrollWidth - tr.clientWidth);
+    var sp = sl / span;
+    if (hasHero) {
+      els.heroVisual.style.transform = heroTf;
+      els.heroVisual.style.setProperty('--hero-deep', heroDeep);
+      els.heroVisual.style.setProperty('--hero-sheen', heroSheen);
+    }
+    for (var k=0;k<els.cards.length;k++){
+      dailyTilt(els.cards[k], els.panels[k], ((left + st.centers[k] - sl) - vw / 2) / st.step, sp, k);
     }
   }
 
-  /* 중앙을 지날 때 살짝 기울고 떠오르는 마이크로 모션
-     d=0(중앙) → 0° · −14px · 배율 1.0 / d=±1(양옆 한 칸) → ∓4.5° · 0px · 배율 0.93 */
-  function dailyTilt(el, d){
+  /* 3D 실린더 아크 + 레이어 분리 부유(그림자/보틀) + 스크롤 반사 스윕
+     d=0(중앙) → translateZ(50px) rotate 0 scale 1.03
+     d=±1(양옆) → translateZ(-70px) rotateY(∓22deg) rotateZ(∓3.5deg) scale 0.89 */
+  function dailyTilt(card, panel, d, progress, idx){
+    if (!card) return;
     if (d > 1.15) d = 1.15; else if (d < -1.15) d = -1.15;
     var ad = Math.abs(d);
-    var rot = (-d * 4.5).toFixed(2);
-    var lift = (Math.max(0, 1 - ad) * 14).toFixed(2);
-    var sc = (1 - Math.min(ad, 1) * 0.07).toFixed(4);
-    el.style.transform = 'translate3d(0,' + (-lift) + 'px,0) rotate(' + rot + 'deg) scale(' + sc + ')';
+    var capped = Math.min(ad, 1);
+    var z = 50 - 120 * capped;
+    var ry = -d * 22;
+    var rz = -d * 3.5;
+    var sc = 1.03 - 0.14 * capped;
+    card.style.transform = 'translateZ(' + z.toFixed(2) + 'px) rotateY(' + ry.toFixed(2) + 'deg) rotateX(0deg) rotateZ(' + rz.toFixed(2) + 'deg) scale(' + sc.toFixed(4) + ')';
+    var deep = Math.max(0, 1 - ad);
+    card.style.setProperty('--deep', deep.toFixed(3));
+    var sh = 0.2 + 0.48 * deep + 0.13 * Math.sin((progress || 0) * Math.PI * 4 + (idx || 0) * 1.7);
+    if (sh < 0.04) sh = 0.04; else if (sh > 0.9) sh = 0.9;
+    card.style.setProperty('--sheen-scroll', sh.toFixed(3));
   }
 
   /* 홈 화면이 보이기 시작할 때 레이아웃 재측정 (숨김 상태에서는 offset이 0) */
