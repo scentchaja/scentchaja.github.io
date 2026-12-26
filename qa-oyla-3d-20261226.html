@@ -29,6 +29,9 @@
       var ow = cw.console.warn; cw.console.warn = function(){ cw.__errs.push('console.warn: ' + Array.prototype.slice.call(arguments).join(' ')); ow.apply(cw.console, arguments); };
       cw.addEventListener('error', function(e){ cw.__errs.push('error: ' + (e.message || (e.target && (e.target.src || e.target.href)) || 'unknown')); }, true);
       cw.addEventListener('unhandledrejection', function(e){ cw.__errs.push('rejection: ' + String(e.reason)); });
+      var st = cw.document.createElement('style');
+      st.textContent = 'html{scrollbar-width:none !important;} html::-webkit-scrollbar{display:none !important; width:0 !important; height:0 !important;}';
+      cw.document.head.appendChild(st);
     } catch (err) { window.__qaErrors.push('hook: ' + err); }
     setTimeout(function(){
       try {
