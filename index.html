@@ -850,7 +850,7 @@
   .brand{align-items:center;}
   .brand::after{content:""; width:7px; height:7px; border-radius:50%; background:var(--accent); display:inline-block; margin-left:1px; flex:none;}
   .nav{gap:6px;}
-  .nav__btn{min-height:44px; padding:0 14px; border-radius:999px; border-bottom:0; font-size:12.5px; font-weight:500; letter-spacing:.02em; color:#3f3a32; transition:background-color .18s ease, color .18s ease, transform .16s ease;}
+  .nav__btn{min-height:44px; padding:0 14px; border-radius:999px; border-bottom:0; font-size:12.5px; font-weight:500; letter-spacing:.02em; color:#3f3a32; white-space:nowrap; flex-shrink:0; transition:background-color .18s ease, color .18s ease, transform .16s ease;}
   .nav__btn:hover{color:#000; background:#F4EEE4; border-bottom:0;}
   .nav__btn:active{transform:scale(.96);}
   .nav__btn[aria-current="page"], .nav__btn[aria-current="page"]:hover{background:var(--ink); color:#fff; font-weight:700; border-bottom:0;}
@@ -859,8 +859,9 @@
     .brand{font-size:12.5px; letter-spacing:1px; gap:4px; flex:none; white-space:nowrap;}
     .brand::after{width:5px; height:5px; margin-left:0;}
     .brand__ko{font-size:9.5px; letter-spacing:.08em;}
-    .nav{gap:2px; flex:none;}
-    .nav__btn{min-height:44px; padding:0 7px; font-size:10.5px; letter-spacing:0; white-space:nowrap; flex:none;}
+    .nav{gap:3px; flex:none; align-items:center;}
+    .nav__btn{position:relative; justify-content:center; height:36px; min-height:36px; min-width:44px; padding:0 8px; font-size:10.5px; letter-spacing:0; white-space:nowrap; flex:none;}
+    .nav__btn::after{content:""; position:absolute; left:0; right:0; top:-4px; bottom:-4px;}
   }
 
   /* 2) 첫 화면 — 크림 위 포인트 글로우, 라운드 사진, 포인트 원형 화살표 */
@@ -1361,9 +1362,9 @@
   @media(max-width:480px){
     .head-inner{gap:4px; padding:0 10px;}
     .brand{font-size:11.5px; letter-spacing:.5px; gap:4px;}
-    .brand__ko{font-size:9px; letter-spacing:.04em;}
-    .nav{gap:0;}
-    .nav__btn{padding:0 6px; font-size:10px;}
+    .brand__ko{display:none;}
+    .nav{gap:2px;}
+    .nav__btn{padding:0 6px; font-size:10px; min-width:44px;}
   }
   .acard__meta{flex-wrap:wrap; row-gap:2px;}
   /* 읽을거리 카드 */
@@ -1571,9 +1572,10 @@
     .hs-more{min-height:46px;}
   }
   @media (max-width:380px){
-    .head-inner{padding:0 8px;}
+    .head-inner{padding:0 8px; gap:2px;}
     .brand{letter-spacing:0;}
-    .nav__btn{padding:0 4px;}
+    .nav{gap:0;}
+    .nav__btn{padding:0 4px; font-size:9.5px;}
   }
 
   /* ============ v11 — 드롭다운 전체 결과 보기 CTA · 검색 결과 화면 (#search?q=…) ============ */
@@ -1713,7 +1715,7 @@
   @media (max-width:340px){
     .brand{font-size:10px; letter-spacing:0; gap:2px;}
     .brand__ko{display:none;}
-    .nav__btn{padding:0 3px; font-size:9.5px;}
+    .nav__btn{padding:0 3px; font-size:9.5px; min-width:40px;}
   }
 
   .copy-btn{display:inline-flex; align-items:center; justify-content:center; min-height:30px; padding:0 11px; border:1px solid #4A4640; border-radius:999px; font-size:10.5px; font-weight:600; color:#D3CDC3; background:transparent; letter-spacing:.02em; transition:border-color .16s ease, color .16s ease, background-color .16s ease, transform .14s ease;}
