@@ -1988,20 +1988,21 @@
   .hj-pick__hit{position:absolute; inset:0; display:block; width:100%; height:100%; padding:calc(var(--head) + 4px) 20px calc(58px + env(safe-area-inset-bottom)); border:0; background:none; cursor:pointer; text-align:left; color:#FAF8F3; pointer-events:none; -webkit-tap-highlight-color:transparent;}
   .hj-pick.is-on .hj-pick__hit{pointer-events:auto;}
   .hj-pick.is-on .hj-pick__hit:active{transform:scale(.992);}
-  .hj-pick__no{position:absolute; left:50%; top:calc(var(--head) - 6px); transform:translateX(-50%); font-family:var(--serif); font-weight:600; font-size:clamp(150px, 46vw, 230px); line-height:.82; letter-spacing:-.06em; color:rgba(250,248,243,.10); pointer-events:none;}
+  .hj-pick__no{position:absolute; left:50%; top:calc(var(--head) - 6px); transform:translateX(-50%); font-family:var(--serif); font-weight:600; font-size:clamp(150px, 46vw, 230px); line-height:.82; letter-spacing:-.06em; color:rgba(250,248,243,.13); pointer-events:none; will-change:transform,opacity,clip-path;}
   .hj-pick__in{position:relative; display:flex; flex-direction:column; align-items:center; justify-content:flex-end; gap:3px; width:100%; max-width:440px; height:100%; margin:0 auto; text-align:center;}
   .hj-pick__head{display:flex; flex-direction:column; align-items:center; gap:5px;}
-  .hj-pick__tag{font-size:10px; font-weight:700; letter-spacing:3.2px; text-transform:uppercase; color:#E3D3B8; line-height:1.4; text-shadow:0 1px 10px rgba(0,0,0,.5);}
+  .hj-pick__tag{font-size:10.5px; font-weight:700; letter-spacing:3.2px; text-transform:uppercase; color:#E3D3B8; line-height:1.4; text-shadow:0 1px 10px rgba(0,0,0,.5);}
   .hj-pick__mood{display:inline-flex; align-items:center; gap:7px; font-size:13px; font-weight:600; letter-spacing:.01em; color:#FAF8F3; line-height:1.4; text-shadow:0 1px 12px rgba(0,0,0,.55);}
   .hj-pick__mood b{display:inline-flex; align-items:center; justify-content:center; min-width:28px; height:22px; padding:0 7px; border-radius:999px; background:#FAF8F3; color:#242423; font-family:var(--serif); font-size:12.5px; font-weight:600; letter-spacing:.02em; text-shadow:none;}
-  .hj-pick__bottle{position:relative; display:flex; align-items:center; justify-content:center; height:clamp(170px, 30svh, 270px); width:min(74vw, 310px); margin:6px 0 4px; border-radius:14px; background:var(--mood, #F6F4EE); box-shadow:0 24px 48px -22px rgba(0,0,0,.7), inset 0 0 0 1px rgba(255,255,255,.5);}
+  .hj-pick__bottle{position:relative; display:flex; align-items:center; justify-content:center; height:clamp(170px, 30svh, 270px); width:min(74vw, 310px); margin:6px 0 4px; border-radius:14px; overflow:hidden; background:var(--mood, #F6F4EE); box-shadow:0 24px 48px -22px rgba(0,0,0,.7), inset 0 0 0 1px rgba(255,255,255,.5); will-change:transform,opacity;}
   .hj-pick__bottle img{position:relative; z-index:1; height:92%; width:auto; max-width:88%; object-fit:contain; mix-blend-mode:multiply; filter:drop-shadow(0 12px 14px rgba(40,26,10,.22));}
+  .hj-pick__sheen{position:absolute; top:-24%; left:0; width:40%; height:148%; z-index:2; pointer-events:none; opacity:0; background:linear-gradient(100deg, rgba(255,255,255,0) 0%, rgba(255,255,255,.9) 50%, rgba(255,255,255,0) 100%); will-change:transform,opacity;}
   .hj-pick__copy{display:flex; flex-direction:column; align-items:center; gap:1px;}
   .hj-pick__brand{font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:#CFC5B4; line-height:1.5; text-shadow:0 1px 10px rgba(0,0,0,.5);}
   .hj-pick__name{font-family:var(--oyla-serif); font-size:clamp(25px, 7vw, 36px); font-weight:600; letter-spacing:-.035em; line-height:1.2; color:#FAF8F3; word-break:keep-all; text-shadow:0 2px 18px rgba(0,0,0,.55);}
   .hj-pick__line{margin-top:4px; font-size:14px; font-weight:500; line-height:1.55; color:#EDE7DC; word-break:keep-all; text-shadow:0 1px 12px rgba(0,0,0,.5);}
-  .hj-pick__why{font-size:12px; line-height:1.65; color:rgba(233,226,213,.78); word-break:keep-all;}
-  .hj-pick__notes{display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:3px 6px; margin-top:6px; font-size:11.5px; font-weight:500; color:#EDE7DC; line-height:1.5;}
+  .hj-pick__why{font-size:12.5px; line-height:1.65; color:rgba(238,231,219,.88); word-break:keep-all;}
+  .hj-pick__notes{display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:3px 6px; margin-top:6px; font-size:12px; font-weight:500; color:#EDE7DC; line-height:1.5;}
   .hj-pick__notes i{font-style:normal; font-size:9px; font-weight:700; letter-spacing:1.4px; color:#B9AE9A; margin-left:5px;}
   .hj-pick__notes i:first-child{margin-left:0;}
   .hj-pick__foot{display:flex; align-items:baseline; justify-content:center; gap:10px; margin-top:6px; font-size:13px; font-weight:700; color:#FAF8F3; font-variant-numeric:tabular-nums;}
@@ -2251,8 +2252,8 @@
 
 </style>
 <!-- hero Scroll Scrub 첫 프레임 프리로드 (PC 16:9 · 모바일 9:16) -->
-<link rel="preload" as="image" href="assets/hero/frames_desktop/f_000.webp?v=20261228hd" media="(min-width: 768px)" />
-<link rel="preload" as="image" href="assets/hero/frames_mobile/f_000.webp?v=20261228hd" media="(max-width: 767px)" />
+<link rel="preload" as="image" href="assets/hero/frames_desktop/f_000.webp?v=20261228j2hd" media="(min-width: 768px)" />
+<link rel="preload" as="image" href="assets/hero/frames_mobile/f_000.webp?v=20261228j2hd" media="(max-width: 767px)" />
 </head>
 <body>
 
@@ -2360,17 +2361,17 @@
      ============================================================ -->
 <main id="viewHome" class="view home" hidden>
 
-  <!-- hero 「향수 쇼윈도 — 긴 이야기」 v2 — Dreamina Seedance 2.6 연속영상(PC 16:9·모바일 9:16)의 90프레임 WebP를 Apple식 Scroll Scrub
-       · p 0→0.45: Canvas 프레임 스크럽(걷기 → 멈춤 → 쇼윈도 → 매장 안 3병, 단일 원테이크 · 워터마크 0%)
-       · p 0.45→1.00: 01→02→03 → 3향 비교 + 나의 향수 찾기 (SEASONAL EDIT · 12월 겨울)
+  <!-- hero 「향수 쇼윈도 — 긴 이야기」 v2 — 확정 J2 잠금 마스터(hero_j2_exact_locked_20261228.png)를 첫 프레임으로 자체 videos 8초 원테이크(PC 16:9·모바일 9:16) → 90프레임 WebP + 실물 추천 3병 피날레 컷 → Apple식 Scroll Scrub
+       · p 0→0.45: Canvas 프레임 스크럽(걷기 → 멈춤 → 쇼윈도 → 트라버틴 기단 위 실물 추천 3병, 단일 원테이크 · 워터마크 0%)
+       · p 0.45→1.00: 01→02→03 럭셔리 모션(고스트 넘버·보틀 3D 부유·시차 리빌) → 3향 부채꼴 비교 + 나의 향수 찾기 (SEASONAL EDIT · 12월 겨울)
        · 전환 블룸 0 · 좌우 여백 0%(cover) · 첫 프레임은 하단 로고만 · 900svh sticky
        · id를 oylaHero*로 쓰지 않는다 (renderDaily()가 oylaHeroTitle/Eyebrow/Theme/Bottle을 덮어씀) -->
   <section class="hero-j2" id="heroJ2" aria-label="WINTER NIGHT — 센차자 겨울 캠페인">
     <div class="hero-j2__stage">
       <canvas class="hj-canvas" id="hjCanvas" aria-hidden="true"></canvas>
       <picture class="hj-poster" aria-hidden="true">
-        <source media="(max-width: 767px)" srcset="assets/hero/frames_mobile/f_000.webp?v=20261228hd" type="image/webp" width="1080" height="1920" />
-        <img src="assets/hero/frames_desktop/f_000.webp?v=20261228hd" alt="" width="1920" height="1080" fetchpriority="high" decoding="async" />
+        <source media="(max-width: 767px)" srcset="assets/hero/frames_mobile/f_000.webp?v=20261228j2hd" type="image/webp" width="1080" height="1920" />
+        <img src="assets/hero/frames_desktop/f_000.webp?v=20261228j2hd" alt="" width="1920" height="1080" fetchpriority="high" decoding="async" />
       </picture>
       <div class="hero-j2__scrim" aria-hidden="true"></div>
       <div class="hj-shade" aria-hidden="true"></div>
@@ -7365,9 +7366,9 @@
     title: '눈 오는 일요일,\n어울리는 향 3가지',
     themeTag: '겨울 일요일',
     picks: [
-      { perfumeId:'lazysunday', label:'01', temperature:'깨끗한 아침', concept:'늦잠 자고 일어난 일요일, 갓 세탁한 시트', whyToday:'영하의 일요일 아침, 이불에서 막 나온 듯 깨끗한 알데하이드·화이트 머스크.', moodBg:'#EEF0EC' },
-      { perfumeId:'dior-missdior', label:'02', temperature:'포근한 파우더', concept:'두툼한 코트 안쪽, 파우더 묻은 꽃', whyToday:'찬 공기에 코트 안쪽에서 은은하게 번지는 아이리스·바닐라 파우더.', moodBg:'#F4ECE6' },
-      { perfumeId:'hermes-terre', label:'03', temperature:'따뜻한 우디', concept:'해 질 무렵, 젖은 흙과 부싯돌', whyToday:'눈발이 날리는 저녁, 오렌지 껍질과 마른 흙·후추가 코트 위에 깊게 남는 스파이시 우디.', moodBg:'#EDE6D8' }
+      { perfumeId:'lazysunday', label:'01', temperature:'깨끗한 아침', concept:'늦잠 자고 일어난 일요일, 갓 세탁한 시트', whyToday:'찬 공기엔 알데하이드·화이트 머스크가 갓 세탁한 시트처럼 맑게 올라와요. 3~5시간 가볍게 퍼지는 향이라 출근길 코트 안쪽에 좋아요.', moodBg:'#EEF0EC' },
+      { perfumeId:'dior-missdior', label:'02', temperature:'포근한 파우더', concept:'두툼한 코트 안쪽, 파우더 묻은 꽃', whyToday:'차가운 바깥과 따뜻한 실내를 오갈 때, 아이리스·바닐라 파우더가 코트 안쪽에서 포근하게 남아요. 5~7시간, 옷에는 하루까지 가요.', moodBg:'#F4ECE6' },
+      { perfumeId:'hermes-terre', label:'03', temperature:'따뜻한 우디', concept:'해 질 무렵, 젖은 흙과 부싯돌', whyToday:'눈발 날리는 저녁, 오렌지·후추의 마른 우디가 코트 위에 6~8시간 깊게 남아요. 겨울 저녁에 어울리는 가을·겨울 중심 우디.', moodBg:'#EDE6D8' }
     ]
   };
   var dailyState = { data:null, bound:false };
@@ -7417,7 +7418,7 @@
       + '<span class="hj-pick__in">'
       + '<span class="hj-pick__head"><span class="hj-pick__tag">SEASONAL EDIT · 12월 겨울</span>'
       + '<span class="hj-pick__mood"><b>' + esc(label) + '</b>' + esc(m.temperature || '') + '</span></span>'
-      + '<span class="hj-pick__bottle"><img src="' + esc(p.image) + ASSET_V + '" alt="" loading="lazy" decoding="async" /></span>'
+      + '<span class="hj-pick__bottle"><img src="' + esc(p.image) + ASSET_V + '" alt="" loading="lazy" decoding="async" /><span class="hj-pick__sheen" aria-hidden="true"></span></span>'
       + '<span class="hj-pick__copy">'
       + '<span class="hj-pick__brand">' + esc(koBrand(p)) + '</span>'
       + '<span class="hj-pick__name">' + esc(koName(p)) + '</span>'
@@ -7580,9 +7581,9 @@
 </script>
 <script>
 /* 2026-12-27 — hero v2 「향수 쇼윈도 — 긴 이야기」 Dreamina Seedance 2.6 연속영상 → Apple식 Scroll Scrub
-   · 90 WebP 프레임(PC 1920×1080 q92/87 · 모바일 1080×1920 q92/85, 9fps 샘플, 캐시버스터 ?v=20261228hd) · 전부 프리로드(첫 프레임 → 6칸 간격 → 나머지) · 보간 없이 즉시 스왑
-   · p 0.00–0.45: 프레임 0→89 스크럽 (걷기 → 멈춤 → 쇼윈도 → 트라버틴 기단 위 3병) — Canvas 2D cover(좌우 여백 0%)
-   · p 0.45–1.00: 01 → 02 → 03 → 3향 비교 (마지막 프레임 위에 · SEASONAL EDIT · 12월 겨울)
+   · 90 WebP 프레임(PC 1920×1080 q92/86 · 모바일 1080×1920 q92/87, 8초 원테이크 192→90 샘플, f_078~089는 실물 추천 3병 피날레 컷으로 디졸브 q90, 캐시버스터 ?v=20261228j2hd) · 전부 프리로드(첫 프레임 → 6칸 간격 → 나머지) · 보간 없이 즉시 스왑
+   · p 0.00–0.45: 프레임 0→89 스크럽 (걷기 → 멈춤 → 쇼윈도 → 트라버틴 기단 위 실물 추천 3병) — Canvas 2D cover(좌우 여백 0%)
+   · p 0.45–1.00: 01 → 02 → 03 럭셔리 모션(고스트 넘버 패럴랙스·마스크 리빌 / 보틀 3D 부유·스케일 / 글자 시차 등장 / 3병 부채꼴 비교) — SEASONAL EDIT · 12월 겨울
    · passive scroll + requestAnimationFrame · iOS Safari 안전 · 전환 블룸 0
    · prefers-reduced-motion · innerHeight<480 → 정적 히어로(첫 프레임) + #dailyPicks 폴백 */
 (function(){
@@ -7608,7 +7609,7 @@
   var running = false, raf = 0, lastTs = 0;
 
   var FRAME_COUNT = 90, SCRUB_END = 0.45;
-  var FRAME_VER = '?v=20261228hd';   /* 2026-12-28 HD 리마스터 캐시버스터 */
+  var FRAME_VER = '?v=20261228j2hd';   /* 2026-12-28 확정 J2 잠금 원테이크 캐시버스터 */
   var DESK = { base: 'assets/hero/frames_desktop/f_', w: 1920, h: 1080 };
   var MOB  = { base: 'assets/hero/frames_mobile/f_',  w: 1080, h: 1920 };
   var set = null;                    /* 현재 로드된 프레임 세트 */
@@ -7619,6 +7620,8 @@
   var W = 0, H = 0, DPR = 1, needSize = true;
   var lastPickOn = -2, lastDot = -2;
   var picks = [];
+  var cmpItems = [];                 /* 3향 비교 카드 (부채꼴 리빌용) */
+  var PK_STAG = [0.00, 0.10, 0.20, 0.28, 0.36, 0.44, 0.52, 0.60];   /* 시차 등장: head → brand → name → line → why → notes → foot → cta */
 
   function clamp01(v){ return v < 0 ? 0 : (v > 1 ? 1 : v); }
   function seg(p, a, b){ var t = clamp01((p - a) / (b - a)); return t * t * (3 - 2 * t); }
@@ -7632,13 +7635,13 @@
 
   /* -------- 타이밍 (p 0→1, 트랙 900svh → range 800svh) -------- */
   var PK_T = [                                        /* 01 → 02 → 03 — 구간 비겹침(앞 카드가 빠진 뒤 다음 카드) */
-    { in0: 0.450, in1: 0.495, out0: 0.590, out1: 0.625 },
-    { in0: 0.610, in1: 0.655, out0: 0.740, out1: 0.775 },
-    { in0: 0.760, in1: 0.805, out0: 0.880, out1: 0.915 }
+    { in0: 0.480, in1: 0.512, out0: 0.620, out1: 0.645 },
+    { in0: 0.645, in1: 0.680, out0: 0.768, out1: 0.795 },
+    { in0: 0.795, in1: 0.830, out0: 0.900, out1: 0.930 }
   ];
-  var CMP_T = [0.900, 0.940];                         /* 3향 비교 */
-  var SHADE_T = [0.445, 0.520];                       /* 카드 구간 어둠 */
-  var GO_P = [0.515, 0.675, 0.820];                   /* 도트·건너뛰기 목표 p — 각 카드가 완전히 보이는 한가운데 */
+  var CMP_T = [0.918, 0.950];                         /* 3향 비교 */
+  var SHADE_T = [0.446, 0.478];                       /* 카드 등장 전 배경을 먼저 어둡게 (이중 노출 방지) */
+  var GO_P = [0.520, 0.700, 0.840];                   /* 도트·건너뛰기 목표 p — 각 카드가 완전히 보이는 한가운데 */
 
   /* -------- 프레임 프리로드: 0 → 6칸 간격 → 나머지 (동시 6개) -------- */
   function makeOrder(){
@@ -7728,7 +7731,7 @@
     if (idx >= 0 && idx !== drawnIdx) drawFrame(idx);
 
     /* ② 카드·비교 구간 */
-    if (shade) shade.style.opacity = (0.30 * seg(p, SHADE_T[0], SHADE_T[1]) + 0.30 * seg(p, CMP_T[0], CMP_T[1])).toFixed(3);
+    if (shade) shade.style.opacity = (0.62 * seg(p, SHADE_T[0], SHADE_T[1]) + 0.18 * seg(p, CMP_T[0], CMP_T[1])).toFixed(3);
 
     /* 로고 — 첫 장면에만, 위로 14px 오르며 사라짐 */
     if (logo){
@@ -7750,11 +7753,44 @@
       var vis = ein * (1 - eout);
       setVis(el2, vis);
       if (vis > 0.004){
-        var tx2 = (1 - ein) * 12 - eout * 12;
-        var ty3 = (1 - ein) * 26 - eout * 16;
+        var tx2 = (1 - ein) * 12 - eout * 14;
+        var ty3 = (1 - ein) * 26 - eout * 18;
         var sc3 = 0.972 + 0.028 * ein - 0.02 * eout;
         el2.style.transform = 'translate3d(' + tx2.toFixed(2) + '%,' + ty3.toFixed(2) + 'px,0) scale(' + sc3.toFixed(4) + ')';
-        if (pk.bottle) pk.bottle.style.transform = 'translate3d(0,' + (-2.5 + 2.5 * Math.cos(t * (2 * Math.PI / 6) + k2 * 1.7)).toFixed(2) + 'px,0)';
+        /* ① 큰 고스트 넘버 — 위에서 마스크 리빌 + 수직 패럴랙스 */
+        if (pk.no){
+          var sn = clamp01(ein / 0.86); sn = sn * sn * (3 - 2 * sn);
+          var ny = (1 - sn) * 44 - eout * 26;
+          pk.no.style.transform = (mqMobile.matches ? 'translateX(-50%) ' : '') + 'translate3d(0,' + ny.toFixed(2) + 'px,0) scale(' + (1.05 - 0.05 * sn).toFixed(4) + ')';
+          pk.no.style.opacity = (0.30 + 0.70 * sn).toFixed(3);
+          pk.no.style.clipPath = 'inset(' + ((1 - sn) * 100).toFixed(1) + '% 0 0 0)';
+          pk.no.style.webkitClipPath = pk.no.style.clipPath;
+        }
+        /* ② 보틀 카드 — 3D 원근 회전·부유·스케일업 + 유리 빛 스윕 */
+        var sb = clamp01((ein - 0.06) / 0.94); sb = sb * sb * (3 - 2 * sb);
+        if (pk.bottle){
+          var bfl = Math.sin(t * (2 * Math.PI / 6) + k2 * 1.7) * 2.6 * sb;
+          var brot = (1 - sb) * -9 + eout * 5;
+          var bsc = 0.93 + 0.07 * sb - 0.02 * eout;
+          var bty = (1 - sb) * 34 + bfl - eout * 14;
+          pk.bottle.style.transform = 'perspective(900px) translate3d(0,' + bty.toFixed(2) + 'px,0) rotateY(' + brot.toFixed(2) + 'deg) scale(' + bsc.toFixed(4) + ')';
+          pk.bottle.style.opacity = sb.toFixed(3);
+        }
+        if (pk.sheen){
+          var sw = clamp01((ein - 0.18) / 0.62);
+          pk.sheen.style.transform = 'translate3d(' + ((sw * 250) - 55).toFixed(1) + '%,0,0) skewX(-16deg)';
+          pk.sheen.style.opacity = (Math.sin(sw * Math.PI) * 0.42 * (1 - eout)).toFixed(3);
+        }
+        /* ③ 브랜드 → 향수명 → 이유 → 노트 → 가격 → 버튼 시차 리빌 */
+        if (pk.stag){
+          for (var s2 = 0; s2 < pk.stag.length; s2++){
+            var ch = pk.stag[s2]; if (!ch) continue;
+            var sd = clamp01((ein - PK_STAG[s2]) / (1 - PK_STAG[s2]));
+            sd = sd * sd * (3 - 2 * sd);
+            ch.style.opacity = sd.toFixed(3);
+            ch.style.transform = 'translate3d(0,' + ((1 - sd) * 13).toFixed(2) + 'px,0)';
+          }
+        }
       }
       if (vis > 0.5) pickOn = k2;
     }
@@ -7773,6 +7809,15 @@
       setVis(compare, cmp);
       compare.classList.toggle('is-on', cmp > 0.5);
       if (cmp > 0.004) compare.style.transform = 'translate3d(0,' + ((1 - cmp) * 26).toFixed(2) + 'px,0)';
+      /* ⑤ 3병 부채꼴 리빌 — 좌·우 카드가 살짝 기울어 들어와 정렬 */
+      for (var m2 = 0; m2 < cmpItems.length; m2++){
+        var cm = cmpItems[m2];
+        var dl = (m2 === 1) ? 0.12 : 0.04;
+        var cf = clamp01((cmp - dl) / (1 - dl)); cf = cf * cf * (3 - 2 * cf);
+        var ang = (1 - cf) * (m2 === 0 ? -7 : (m2 === 2 ? 7 : 0));
+        cm.style.transform = 'translate3d(0,' + ((1 - cf) * 30).toFixed(2) + 'px,0) rotate(' + ang.toFixed(2) + 'deg) scale(' + (0.90 + 0.10 * cf).toFixed(4) + ')';
+        cm.style.opacity = cf.toFixed(3);
+      }
     }
 
     /* 진행 도트 (01 — 02 — 03) */
@@ -7780,7 +7825,7 @@
       var dO = seg(p, 0.46, 0.51) * (1 - seg(p, 0.895, 0.925));
       setVis(dotsWrap, dO);
       if (dO > 0.004){
-        var di = p < 0.615 ? 0 : (p < 0.765 ? 1 : 2);
+        var di = p < 0.645 ? 0 : (p < 0.795 ? 1 : 2);
         if (di !== lastDot){
           lastDot = di;
           for (var d = 0; d < dots.length; d++) dots[d].setAttribute('aria-current', d === di ? 'true' : 'false');
@@ -7797,7 +7842,17 @@
     picks = [];
     if (!picksWrap) return;
     var els = picksWrap.querySelectorAll('.hj-pick');
-    for (var i = 0; i < els.length; i++) picks.push({ el: els[i], hit: els[i].querySelector('.hj-pick__hit'), bottle: els[i].querySelector('.hj-pick__bottle') });
+    for (var i = 0; i < els.length; i++){
+      var el = els[i];
+      picks.push({
+        el: el, hit: el.querySelector('.hj-pick__hit'), bottle: el.querySelector('.hj-pick__bottle'),
+        no: el.querySelector('.hj-pick__no'), sheen: el.querySelector('.hj-pick__sheen'),
+        stag: [el.querySelector('.hj-pick__head'), el.querySelector('.hj-pick__brand'), el.querySelector('.hj-pick__name'),
+               el.querySelector('.hj-pick__line'), el.querySelector('.hj-pick__why'), el.querySelector('.hj-pick__notes'),
+               el.querySelector('.hj-pick__foot'), el.querySelector('.hj-pick__cta')]
+      });
+    }
+    cmpItems = compare ? compare.querySelectorAll('.hj-cmp__item') : [];
   }
 
   /* rAF 루프: 홈이 보이고 히어로가 화면 안일 때만 돈다 */
@@ -7826,7 +7881,11 @@
       picks[j].el.removeAttribute('style'); picks[j].el.classList.remove('is-on');
       if (picks[j].hit) picks[j].hit.tabIndex = -1;
       if (picks[j].bottle) picks[j].bottle.removeAttribute('style');
+      if (picks[j].no) picks[j].no.removeAttribute('style');
+      if (picks[j].sheen) picks[j].sheen.removeAttribute('style');
+      if (picks[j].stag) for (var s = 0; s < picks[j].stag.length; s++){ if (picks[j].stag[s]) picks[j].stag[s].removeAttribute('style'); }
     }
+    for (var c = 0; c < cmpItems.length; c++) cmpItems[c].removeAttribute('style');
     lastPickOn = -2; lastDot = -2;
   }
 
