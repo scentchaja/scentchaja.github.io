@@ -1958,11 +1958,11 @@
 
   /* 스테이지 — 트랙(.is-scrub)은 overflow:visible, sticky 스테이지 안에서만 overflow:hidden */
   .hero-j2__stage{position:relative; height:100%;}
-  .hj-shot,.hj-shade,.hj-tint,.hj-picks,.hj-compare,.hj-dots,.hj-cue{display:none;}
+  .hj-shot,.hj-shade,.hj-tint,.hj-picks,.hj-compare,.hj-dots{display:none;}
   .hero-j2.is-scrub{height:460vh; height:460svh; min-height:0; overflow:visible;}
   .is-scrub .hero-j2__stage{position:sticky; top:0; height:100vh; height:100svh; min-height:0; overflow:hidden;}
   .is-scrub .hj-shot{display:block;}
-  .is-scrub .hj-shade,.is-scrub .hj-tint,.is-scrub .hj-picks,.is-scrub .hj-compare,.is-scrub .hj-dots,.is-scrub .hj-cue{display:block;}
+  .is-scrub .hj-shade,.is-scrub .hj-tint,.is-scrub .hj-picks,.is-scrub .hj-compare,.is-scrub .hj-dots{display:block;}
 
   .hj-shot{position:absolute; inset:0; z-index:3; opacity:0; pointer-events:none; transform-origin:52% 28%;}
   .hj-shot img{width:100%; height:100%; object-fit:cover; object-position:50% 30%;}
@@ -1999,7 +1999,7 @@
   /* 01 → 02 → 03 향수 카드 (같은 sticky 스테이지 안에서 하나씩) */
   .hj-picks{position:absolute; inset:0; z-index:6; pointer-events:none;}
   .hj-pick{position:absolute; inset:0; opacity:0; visibility:hidden; will-change:transform,opacity; transform-origin:50% 46%;}
-  .hj-pick__hit{position:absolute; inset:0; display:block; width:100%; height:100%; padding:calc(var(--head) + 4px) 20px calc(34px + env(safe-area-inset-bottom)); border:0; background:none; cursor:pointer; text-align:left; color:var(--oyla-ink); pointer-events:none; -webkit-tap-highlight-color:transparent;}
+  .hj-pick__hit{position:absolute; inset:0; display:block; width:100%; height:100%; padding:calc(var(--head) + 4px) 20px calc(58px + env(safe-area-inset-bottom)); border:0; background:none; cursor:pointer; text-align:left; color:var(--oyla-ink); pointer-events:none; -webkit-tap-highlight-color:transparent;}
   .hj-pick.is-on .hj-pick__hit{pointer-events:auto;}
   .hj-pick.is-on .hj-pick__hit:active{transform:scale(.992);}
   .hj-pick__no{position:absolute; left:50%; top:calc(var(--head) - 6px); transform:translateX(-50%); font-family:var(--serif); font-weight:600; font-size:clamp(150px, 46vw, 230px); line-height:.82; letter-spacing:-.06em; color:rgba(36,36,35,.07); pointer-events:none;}
@@ -2047,7 +2047,7 @@
   .hj-cmp__row{display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:8px; width:100%; margin-top:12px;}
   .hj-cmp__item{display:flex; flex-direction:column; align-items:center; gap:1px; min-width:0; padding:8px 6px 10px; border:0; border-radius:12px; background:var(--mood,#F6F4EE); color:#242423; cursor:pointer; text-align:center; box-shadow:0 16px 30px -24px rgba(40,26,10,.55), inset 0 0 0 1px rgba(255,255,255,.55); -webkit-tap-highlight-color:transparent;}
   .hj-cmp__item:active{transform:scale(.98);}
-  .hj-cmp__bottle{display:flex; align-items:center; justify-content:center; width:100%; height:clamp(86px, 14svh, 130px); margin-bottom:4px;}
+  .hj-cmp__bottle{display:flex; align-items:center; justify-content:center; width:100%; height:clamp(96px, 16svh, 150px); margin-bottom:4px;}
   .hj-cmp__bottle img{max-height:100%; max-width:100%; object-fit:contain; mix-blend-mode:multiply; filter:drop-shadow(0 8px 10px rgba(40,26,10,.2));}
   .hj-cmp__no{font-family:var(--serif); font-size:14px; font-weight:600; letter-spacing:.04em; line-height:1.2;}
   .hj-cmp__name{font-size:12px; font-weight:700; letter-spacing:-.01em; line-height:1.3; word-break:keep-all;}
@@ -2070,12 +2070,11 @@
   }
 
   /* 진행 도트(01 — 02 — 03) · 안내 */
-  .hj-dots{position:absolute; left:50%; bottom:calc(10px + env(safe-area-inset-bottom)); transform:translateX(-50%); z-index:7; display:none; align-items:center; gap:0; opacity:0;}
+  .hj-dots{position:absolute; left:12px; bottom:calc(4px + env(safe-area-inset-bottom)); z-index:7; display:none; align-items:center; gap:0; opacity:0;}
   .is-scrub .hj-dots{display:flex;}
   .hj-dot{min-width:44px; min-height:44px; padding:0 2px; border:0; background:none; font-family:var(--serif); font-size:12px; font-weight:600; letter-spacing:.08em; color:rgba(36,36,35,.42); cursor:pointer; -webkit-tap-highlight-color:transparent;}
   .hj-dot[aria-current="true"]{color:#242423; text-decoration:underline; text-underline-offset:4px; text-decoration-thickness:1.5px;}
   .hj-dot-sep{width:14px; height:1px; background:rgba(36,36,35,.28); flex:none;}
-  .hj-cue{position:absolute; left:50%; bottom:calc(58px + env(safe-area-inset-bottom)); transform:translateX(-50%); z-index:7; margin:0; font-size:11px; font-weight:600; letter-spacing:.14em; color:#4A463F; opacity:0; white-space:nowrap; pointer-events:none;}
 
   /* ② 오늘의 3향 — 스크럽 모드에선 히어로 안에서 끝나므로 숨기고, 폴백(모션 최소화·낮은 화면)에서만 보이는 정적 목록 */
   #heroJ2.is-scrub + #dailyPicks{display:none;}
@@ -2254,7 +2253,6 @@
         <span class="hj-dot-sep" aria-hidden="true"></span>
         <button type="button" class="hj-dot" data-hj-go="2" aria-label="03 향 보기">03</button>
       </div>
-      <p class="hj-cue" aria-hidden="true">↓ 세 향 한눈에 보기</p>
     </div>
   </section>
 
@@ -7252,7 +7250,7 @@
       tints = [q('.hj-tint--0'), q('.hj-tint--1'), q('.hj-tint--2')],
       logo = q('.hj-logo'), canvas = q('.hj-snow'), grain = q('.hj-grain'),
       picksWrap = q('#hjPicks'), compare = q('#hjCompare'),
-      dotsWrap = q('.hj-dots'), dots = track.querySelectorAll('.hj-dot'), cue = q('.hj-cue');
+      dotsWrap = q('.hj-dots'), dots = track.querySelectorAll('.hj-dot');
   if (!stage || !base || !s2 || !s3 || !canvas) return;
 
   var rm = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -7281,8 +7279,7 @@
       { in0: 0.685, in1: 0.78, out0: 0.825, out1: 0.885, tIn0: 0.665, tIn1: 0.765, tOut0: 0.835, tOut1: 0.90 },
       { in0: 0.845, in1: 0.92, out0: 0.94, out1: 0.99, tIn0: 0.825, tIn1: 0.915, tOut0: 9, tOut1: 10 }
     ],
-    cmpIn: [0.925, 0.99],
-    cueIn: [0.565, 0.63], cueOut: [0.90, 0.94]
+    cmpIn: [0.925, 0.99]
   };
   var GO_P = [0.555, 0.735, 0.875];   /* 도트·건너뛰기 이동 목표 p */
 
@@ -7381,9 +7378,6 @@
       compare.classList.toggle('is-on', cmp > 0.5);
       if (cmp > 0.004) compare.style.transform = 'translate3d(0,' + ((1 - cmp) * 26).toFixed(2) + 'px,0)';
     }
-
-    /* 안내 문구 */
-    if (cue) setVis(cue, seg(p, T.cueIn[0], T.cueIn[1]) * (1 - seg(p, T.cueOut[0], T.cueOut[1])));
 
     /* 진행 도트 (01 — 02 — 03) */
     if (dotsWrap){
@@ -7531,7 +7525,7 @@
   }
 
   function resetInline(){
-    [base, s2, s3, shade, logo, compare, cue, dotsWrap, grain].forEach(function(el){ if (el) el.removeAttribute('style'); });
+    [base, s2, s3, shade, logo, compare, dotsWrap, grain].forEach(function(el){ if (el) el.removeAttribute('style'); });
     for (var i = 0; i < 3; i++){ if (tints[i]) tints[i].removeAttribute('style'); }
     for (var j = 0; j < picks.length; j++){
       picks[j].el.removeAttribute('style'); picks[j].el.classList.remove('is-on');

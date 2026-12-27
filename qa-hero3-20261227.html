@@ -23,6 +23,7 @@
     var st = d.createElement('style');
     st.textContent = '::-webkit-scrollbar{display:none!important} html{scrollbar-width:none!important}';
     d.head.appendChild(st);
+    d.documentElement.style.scrollBehavior='auto'; if (d.body) d.body.style.scrollBehavior='auto';
   }
   function waitReady(){
     var d = f.contentDocument, tries = 0;
