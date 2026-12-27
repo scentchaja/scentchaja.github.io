@@ -1945,7 +1945,7 @@
   .pill-cta--onred .pill-cta__ico{background:var(--oyla-red); color:#fff;}
 
   /* ①-2026-12-27 hero v2 「향수 쇼윈도 — 긴 이야기」 — Dreamina Seedance 2.6 연속영상 → Apple식 Scroll Scrub
-     · 90 WebP 프레임(PC 1440×810 · 모바일 720×1280, q72)을 Canvas 2D cover 드로잉(좌우 여백 0%)
+     · 90 WebP 프레임(PC 1920×1080 q92/87 · 모바일 1080×1920 q92/85, 2026-12-28 HD 리마스터)을 Canvas 2D cover 드로잉(좌우 여백 0%)
      · p 0 → 0.45: 프레임 0→89 스크럽(걷기 → 멈춤 → 쇼윈도 → 트라버틴 기단 위 3병) · 보간 없음
      · p 0.45 → 1.00: 마지막 프레임 위에 01 → 02 → 03 → 3향 비교 + 나의 향수 찾기
      · 전환 블룸 없음 · 첫 프레임은 하단 로고만 · 900svh sticky 스크럽 */
@@ -2251,8 +2251,8 @@
 
 </style>
 <!-- hero Scroll Scrub 첫 프레임 프리로드 (PC 16:9 · 모바일 9:16) -->
-<link rel="preload" as="image" href="assets/hero/frames_desktop/f_000.webp" media="(min-width: 768px)" />
-<link rel="preload" as="image" href="assets/hero/frames_mobile/f_000.webp" media="(max-width: 767px)" />
+<link rel="preload" as="image" href="assets/hero/frames_desktop/f_000.webp?v=20261228hd" media="(min-width: 768px)" />
+<link rel="preload" as="image" href="assets/hero/frames_mobile/f_000.webp?v=20261228hd" media="(max-width: 767px)" />
 </head>
 <body>
 
@@ -2369,8 +2369,8 @@
     <div class="hero-j2__stage">
       <canvas class="hj-canvas" id="hjCanvas" aria-hidden="true"></canvas>
       <picture class="hj-poster" aria-hidden="true">
-        <source media="(max-width: 767px)" srcset="assets/hero/frames_mobile/f_000.webp" type="image/webp" width="720" height="1280" />
-        <img src="assets/hero/frames_desktop/f_000.webp" alt="" width="1440" height="810" fetchpriority="high" decoding="async" />
+        <source media="(max-width: 767px)" srcset="assets/hero/frames_mobile/f_000.webp?v=20261228hd" type="image/webp" width="1080" height="1920" />
+        <img src="assets/hero/frames_desktop/f_000.webp?v=20261228hd" alt="" width="1920" height="1080" fetchpriority="high" decoding="async" />
       </picture>
       <div class="hero-j2__scrim" aria-hidden="true"></div>
       <div class="hj-shade" aria-hidden="true"></div>
@@ -7580,7 +7580,7 @@
 </script>
 <script>
 /* 2026-12-27 — hero v2 「향수 쇼윈도 — 긴 이야기」 Dreamina Seedance 2.6 연속영상 → Apple식 Scroll Scrub
-   · 90 WebP 프레임(PC 1440×810 · 모바일 720×1280, q72, 9fps 샘플) · 전부 프리로드(첫 프레임 → 6칸 간격 → 나머지) · 보간 없이 즉시 스왑
+   · 90 WebP 프레임(PC 1920×1080 q92/87 · 모바일 1080×1920 q92/85, 9fps 샘플, 캐시버스터 ?v=20261228hd) · 전부 프리로드(첫 프레임 → 6칸 간격 → 나머지) · 보간 없이 즉시 스왑
    · p 0.00–0.45: 프레임 0→89 스크럽 (걷기 → 멈춤 → 쇼윈도 → 트라버틴 기단 위 3병) — Canvas 2D cover(좌우 여백 0%)
    · p 0.45–1.00: 01 → 02 → 03 → 3향 비교 (마지막 프레임 위에 · SEASONAL EDIT · 12월 겨울)
    · passive scroll + requestAnimationFrame · iOS Safari 안전 · 전환 블룸 0
@@ -7608,8 +7608,9 @@
   var running = false, raf = 0, lastTs = 0;
 
   var FRAME_COUNT = 90, SCRUB_END = 0.45;
-  var DESK = { base: 'assets/hero/frames_desktop/f_', w: 1440, h: 810 };
-  var MOB  = { base: 'assets/hero/frames_mobile/f_',  w: 720,  h: 1280 };
+  var FRAME_VER = '?v=20261228hd';   /* 2026-12-28 HD 리마스터 캐시버스터 */
+  var DESK = { base: 'assets/hero/frames_desktop/f_', w: 1920, h: 1080 };
+  var MOB  = { base: 'assets/hero/frames_mobile/f_',  w: 1080, h: 1920 };
   var set = null;                    /* 현재 로드된 프레임 세트 */
   var frames = [];                   /* Image[] */
   var loaded = [];                   /* boolean[] */
@@ -7627,7 +7628,7 @@
     el.style.visibility = o < 0.004 ? 'hidden' : 'visible';
   }
   function pad3(n){ return n < 10 ? '00' + n : (n < 100 ? '0' + n : '' + n); }
-  function frameUrl(s, i){ return s.base + pad3(i) + '.webp'; }
+  function frameUrl(s, i){ return s.base + pad3(i) + '.webp' + FRAME_VER; }
 
   /* -------- 타이밍 (p 0→1, 트랙 900svh → range 800svh) -------- */
   var PK_T = [                                        /* 01 → 02 → 03 — 구간 비겹침(앞 카드가 빠진 뒤 다음 카드) */
@@ -7693,7 +7694,7 @@
     W = Math.round(stage.clientWidth || 0);
     H = Math.round(stage.clientHeight || 0);
     if (!W || !H) return;
-    DPR = Math.min(window.devicePixelRatio || 1, 2);
+    DPR = Math.min(window.devicePixelRatio || 1, 3);   /* 2026-12-28: iPhone 3x(1170×2532) 캔버스 선명도 — 2 캡 해제(2배 캡이면 OS가 1.5배 확대해 흐려짐) */
     var cw = Math.round(W * DPR), ch = Math.round(H * DPR);
     if (canvas.width !== cw || canvas.height !== ch){ canvas.width = cw; canvas.height = ch; drawnIdx = -1; }
     needSize = false;
