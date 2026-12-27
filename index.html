@@ -7275,9 +7275,9 @@
     s3In: [0.345, 0.44],
     shadeIn: [0.455, 0.575],
     picks: [
-      { in0: 0.505, in1: 0.60, out0: 0.658, out1: 0.70, tIn0: 0.475, tIn1: 0.585, tOut0: 0.70, tOut1: 0.765 },
-      { in0: 0.69, in1: 0.78, out0: 0.818, out1: 0.862, tIn0: 0.655, tIn1: 0.715, tOut0: 0.845, tOut1: 0.90 },
-      { in0: 0.845, in1: 0.92, out0: 0.94, out1: 0.99, tIn0: 0.815, tIn1: 0.875, tOut0: 9, tOut1: 10 }
+      { in0: 0.505, in1: 0.60, out0: 0.665, out1: 0.72, tIn0: 0.475, tIn1: 0.585, tOut0: 0.715, tOut1: 0.78 },
+      { in0: 0.672, in1: 0.755, out0: 0.815, out1: 0.87, tIn0: 0.66, tIn1: 0.72, tOut0: 0.865, tOut1: 0.92 },
+      { in0: 0.822, in1: 0.905, out0: 0.94, out1: 0.99, tIn0: 0.81, tIn1: 0.87, tOut0: 9, tOut1: 10 }
     ],
     cmpIn: [0.925, 0.99]
   };
@@ -7384,7 +7384,7 @@
       var dO = seg(p, 0.505, 0.56) * (1 - seg(p, 0.915, 0.95));
       setVis(dotsWrap, dO);
       if (dO > 0.004){
-        var di = p < 0.69 ? 0 : (p < 0.848 ? 1 : 2);
+        var di = p < 0.69 ? 0 : (p < 0.84 ? 1 : 2);
         if (di !== lastDot){
           lastDot = di;
           for (var d = 0; d < dots.length; d++) dots[d].setAttribute('aria-current', d === di ? 'true' : 'false');
@@ -7467,7 +7467,7 @@
     var t = ts / 1000;
     ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
     ctx.clearRect(0, 0, SW, SH);
-    var toneIdx = p < 0.69 ? 0 : (p < 0.848 ? 1 : 2);
+    var toneIdx = p < 0.69 ? 0 : (p < 0.84 ? 1 : 2);
     var spr = snow.sprites[toneIdx];
     var dens = 1 - 0.58 * seg(p, 0.47, 0.60);
     var wind = 7 + 6 * Math.sin(t * (2 * Math.PI / 7));
