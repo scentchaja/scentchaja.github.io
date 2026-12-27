@@ -1970,6 +1970,40 @@
   }
   @media (prefers-reduced-motion: reduce){ .hero-j2__copy{animation:none;} }
 
+  /* ①-2 2026-12-27 J2-B '손목 향 맡기' 스크롤 시퀀스 — 280svh 트랙 + sticky 100svh 스테이지
+     · 트랙(.hero-j2.is-scrub)은 overflow:visible (sticky 조상에 overflow:hidden 금지)
+     · 안쪽 .hero-j2__stage 에서만 overflow:hidden · 스크롤 진행률 p(0→1)는 JS(rAF·passive)가 직접 구동
+     · 0.00~0.32 1단계 줌인 → 0.27~0.36 2단계(손목 향) → 0.62~0.70 3단계(눈 감음) → 0.76~0.90 #F0EEE8 안개 → 0.88~0.985 크림 → 오늘의 3향 */
+  .hero-j2__stage{position:relative; height:100%;}
+  .hj-shot,.hj-veil,.hj-fade,.hj-line,.hj-skip,.hj-hint{display:none;}
+  .hero-j2.is-scrub{height:280vh; height:280svh; min-height:0; overflow:visible;}
+  .is-scrub .hero-j2__stage{position:sticky; top:0; height:100vh; height:100svh; min-height:0; overflow:hidden;}
+  .is-scrub .hero-j2__inner{min-height:0;}
+  .hero-j2__media{transform-origin:66% 20%;}
+  .hj-shot{position:absolute; inset:0; z-index:3; opacity:0; pointer-events:none; transform-origin:62% 26%;}
+  .is-scrub .hero-j2__media,.is-scrub .hj-shot{will-change:transform;}
+  .is-scrub .hj-shot{display:block;}
+  .is-scrub .hj-shot img{width:100%; height:100%; object-fit:cover; object-position:50% 30%;}
+  .is-scrub .hj-shot::after{content:""; position:absolute; inset:0; pointer-events:none; background:linear-gradient(180deg, rgba(10,13,18,.10) 0%, rgba(10,13,18,0) 30%, rgba(10,13,18,0) 52%, rgba(10,13,18,.56) 82%, rgba(10,13,18,.80) 100%);}
+  .is-scrub .hj-veil{display:block; position:absolute; left:0; right:0; bottom:0; height:68%; z-index:4; pointer-events:none; transform:translate3d(0,100%,0); will-change:transform;
+    background:linear-gradient(180deg, rgba(240,238,232,0) 0%, rgba(240,238,232,.30) 34%, rgba(240,238,232,.86) 70%, #F0EEE8 100%);}
+  .is-scrub .hj-fade{display:block; position:absolute; inset:0; z-index:4; pointer-events:none; background:#F0EEE8; opacity:0;}
+  .is-scrub .hj-line{display:block; position:absolute; z-index:5; left:clamp(20px,5vw,72px); right:clamp(20px,5vw,72px); bottom:calc(76px + env(safe-area-inset-bottom)); margin:0; font-family:var(--oyla-serif); font-weight:600; font-size:clamp(26px,7.2vw,32px); line-height:1.38; letter-spacing:-.02em; color:#fff; opacity:0; visibility:hidden; word-break:keep-all; text-shadow:0 2px 22px rgba(0,0,0,.35);}
+  .is-scrub .hj-line--3{color:#242423; text-shadow:none;}
+  .is-scrub .hero-j2__note{z-index:6;}
+  .is-scrub .hj-skip{display:inline-flex; align-items:center; gap:6px; position:absolute; z-index:6; top:calc(var(--head) + 10px); right:clamp(12px,3vw,24px); min-height:44px; padding:0 16px; border:0; border-radius:999px; background:rgba(16,20,27,.58); color:#fff; font-family:var(--sans); font-size:13px; font-weight:600; letter-spacing:.01em; cursor:pointer; -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px); -webkit-tap-highlight-color:transparent;}
+  .is-scrub .hj-skip:active{transform:scale(.97);}
+  .is-scrub .hj-hint{display:flex; position:absolute; z-index:5; left:50%; bottom:calc(20px + env(safe-area-inset-bottom)); transform:translateX(-50%); align-items:center; gap:8px; margin:0; font-size:11px; font-weight:700; letter-spacing:2.4px; color:rgba(255,255,255,.8); pointer-events:none; opacity:0;}
+  .is-scrub .hj-hint i{display:block; width:1px; height:20px; background:linear-gradient(rgba(255,255,255,.9), rgba(255,255,255,0)); transform-origin:top; animation:hjScroll 1.8s ease-in-out infinite;}
+  @keyframes hjScroll{0%,100%{transform:scaleY(.35); opacity:.5} 50%{transform:scaleY(1); opacity:1}}
+  @media (min-width:768px){
+    .hero-j2__media{transform-origin:79% 24%;}
+    .hj-shot{transform-origin:68% 30%;}
+    .is-scrub .hj-shot img{object-position:50% 44%;}
+    .is-scrub .hj-line{font-size:clamp(36px,3.4vw,52px); bottom:calc(84px + env(safe-area-inset-bottom));}
+    .is-scrub .hj-hint{bottom:calc(28px + env(safe-area-inset-bottom));}
+  }
+
   /* ② 오늘의 3향 — 스크롤 구동 sticky 가로 슬라이드 */
   .daily{position:relative; background:var(--oyla-bg); color:var(--oyla-ink); border-top:1px solid var(--oyla-line);}
   .daily__head{display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:10px 24px; padding-top:clamp(24px,3.2vw,42px); padding-bottom:clamp(14px,1.8vw,22px);}
@@ -2109,12 +2143,12 @@
 
 <header class="site-head">
   <div class="head-inner">
-    <a class="brand" href="#finder" data-view="finder" aria-label="SCENTCHAJA 나의 향수 찾기"><img class="brand__mark" src="assets/logo-icon.png" width="26" height="26" alt="" aria-hidden="true" />SCENTCHAJA <span class="brand__ko">센차자</span></a>
+    <a class="brand" href="#home" data-view="home" aria-label="SCENTCHAJA 홈"><img class="brand__mark" src="assets/logo-icon.png" width="26" height="26" alt="" aria-hidden="true" />SCENTCHAJA <span class="brand__ko">센차자</span></a>
     <nav class="nav" aria-label="주요 메뉴">
-      <button type="button" class="nav__btn" data-view="finder" aria-current="page">나의 향수 찾기</button>
+      <button type="button" class="nav__btn" data-view="finder">나의 향수 찾기</button>
       <button type="button" class="nav__btn" data-view="trend">트렌드</button>
       <button type="button" class="nav__btn" data-view="gift">선물 모드</button>
-      <button type="button" class="nav__btn" data-view="home">홈</button>
+      <button type="button" class="nav__btn" data-view="home" aria-current="page">홈</button>
       <button type="button" class="hsearch-btn" id="hsearchBtn" aria-label="향수·트렌드 검색" aria-expanded="false" aria-controls="hsearchPanel">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="M15.6 15.6 21 21"></path></svg>
         <span class="hsearch-btn__txt">향수·트렌드 검색</span>
@@ -2214,23 +2248,33 @@
   <!-- 2026-12-27 — WINTER NIGHT 히어로 (J2-B). 구 oyla 스크롤 줌 히어로 대체
        · id를 oylaHero*로 쓰지 않는다 (renderDaily()가 oylaHeroTitle/Eyebrow/Theme/Bottle을 덮어씀) -->
   <section class="hero-j2" id="heroJ2" aria-label="WINTER NIGHT — 센차자 겨울 캠페인">
-    <picture class="hero-j2__media">
-      <source media="(max-width: 767px)" srcset="assets/hero/hero_j2b_mobile.webp" type="image/webp" width="1024" height="1536" />
-      <source media="(min-width: 768px)" srcset="assets/hero/hero_j2b_desktop.webp" type="image/webp" width="2560" height="1440" />
-      <img src="assets/hero/hero_j2b_desktop.webp" alt="눈 내리는 도심 밤거리, 크림 코트를 입은 가상의 여성 모델(AI 생성)" width="2560" height="1440" fetchpriority="high" decoding="async" />
-    </picture>
-    <div class="hero-j2__scrim" aria-hidden="true"></div>
-    <div class="hero-j2__inner">
-      <div class="hero-j2__copy">
-        <p class="hero-j2__k">WINTER NIGHT</p>
-        <h1 class="hero-j2__title">눈 오는 밤,<br />어떤 향을 입을까요?</h1>
-        <p class="hero-j2__sub">당신의 분위기에 어울리는 향수를 찾아드려요.</p>
-        <button type="button" class="pill-cta pill-cta--paper" data-view="finder">
-          <span>나의 향수 찾기</span><span class="pill-cta__ico" aria-hidden="true">→</span>
-        </button>
+    <div class="hero-j2__stage">
+      <picture class="hero-j2__media">
+        <source media="(max-width: 767px)" srcset="assets/hero/hero_j2b_mobile.webp" type="image/webp" width="1024" height="1536" />
+        <source media="(min-width: 768px)" srcset="assets/hero/hero_j2b_desktop.webp" type="image/webp" width="2560" height="1440" />
+        <img src="assets/hero/hero_j2b_desktop.webp" alt="눈 내리는 도심 밤거리, 크림 코트를 입은 가상의 여성 모델(AI 생성)" width="2560" height="1440" fetchpriority="high" decoding="async" />
+      </picture>
+      <div class="hero-j2__scrim" aria-hidden="true"></div>
+      <div class="hj-shot hj-shot--2" aria-hidden="true"><img data-src-mobile="assets/hero/seq/j2b_2_mobile.webp" data-src-desktop="assets/hero/seq/j2b_2_desktop.webp" alt="" width="1024" height="1536" decoding="async" /></div>
+      <div class="hj-shot hj-shot--3" aria-hidden="true"><img data-src-mobile="assets/hero/seq/j2b_3_mobile.webp" data-src-desktop="assets/hero/seq/j2b_3_desktop.webp" alt="" width="1024" height="1536" decoding="async" /></div>
+      <div class="hj-veil" aria-hidden="true"></div>
+      <div class="hj-fade" aria-hidden="true"></div>
+      <div class="hero-j2__inner">
+        <div class="hero-j2__copy">
+          <p class="hero-j2__k">WINTER NIGHT</p>
+          <h1 class="hero-j2__title">눈 오는 밤,<br />어떤 향을 입을까요?</h1>
+          <p class="hero-j2__sub">당신의 분위기에 어울리는 향수를 찾아드려요.</p>
+          <button type="button" class="pill-cta pill-cta--paper" data-view="finder">
+            <span>나의 향수 찾기</span><span class="pill-cta__ico" aria-hidden="true">→</span>
+          </button>
+        </div>
       </div>
+      <p class="hj-line hj-line--2" aria-hidden="true">나도 모르게, 한 번 더.</p>
+      <p class="hj-line hj-line--3" aria-hidden="true">눈을 감고, 천천히.</p>
+      <button type="button" class="hj-skip" data-daily-jump aria-label="오늘의 3향으로 건너뛰기">오늘의 3향 ↓</button>
+      <p class="hj-hint" aria-hidden="true">SCROLL<i></i></p>
+      <p class="hero-j2__note">가상 인물(AI 생성)</p>
     </div>
-    <p class="hero-j2__note">가상 인물(AI 생성)</p>
   </section>
 
   <!-- ② 오늘의 3향 — 스크롤 구동 sticky 가로 슬라이드 (모바일은 터치 스와이프) -->
@@ -2588,7 +2632,7 @@
   };
   var lastResult = null;
   var modalSource = 'result';
-  var currentView = 'finder';
+  var currentView = 'home';
   var TRENDS = [];
   var TRENDS_META = {};
   var trendState = { cat:'전체', sort:'pop', q:'', limit:36 };
@@ -6935,8 +6979,13 @@
     }
     return out;
   }
+  /* 2026-12-27 — 해시가 없으면 '오늘의 향수 추천'(#home). ?plan=·?gift= 공유 링크만 예전처럼 finder 로 연다 */
+  function defaultHash(h){
+    if (h) return h;
+    return /[?&](plan|gift)=/.test(location.search) ? 'finder' : 'home';
+  }
   function navFromHash(h){
-    h = String(h || '').replace('#','');
+    h = defaultHash(String(h || '').replace('#',''));
     if (h === 'home') return { view:'home', overlay:null, scroll:null };
     if (h === 'archive') return { view:'home', overlay:null, scroll:'archive' };
     if (h === 'gift') return { view:'gift', finder:finderMode, overlay:null, giftMode:'start', giftHasLink:false, giftStep:0, search:'' };
@@ -7247,13 +7296,14 @@
   /* 홈 화면이 보이기 시작할 때 레이아웃 재측정 (숨김 상태에서는 offset이 0) */
   function dailyOnView(name){
     if (name !== 'home') return;
-    requestAnimationFrame(function(){ dailyMeasure(); });
+    requestAnimationFrame(function(){ dailyMeasure(); if (window.__heroJ2Measure) window.__heroJ2Measure(); });
     setTimeout(dailyMeasure, 90);
+    setTimeout(function(){ if (window.__heroJ2Measure) window.__heroJ2Measure(); }, 90);
   }
 
   /* 최초 진입: 주소의 해시로 첫 화면을 정하고 현재 히스토리 항목에 우리 상태를 심는다(depth 0) */
   (function initRoute(){
-    var h = (location.hash || '').replace('#','');
+    var h = defaultHash((location.hash || '').replace('#',''));
     if (h === 'gift') { gift.mode = 'start'; gift.hasLink = false; gans.step = 0; finderMode = 'intro'; applyViewUI('gift'); renderGiftStart(); }
     else if (h === 'home') { finderMode = 'intro'; applyViewUI('home'); }
     else if (h === 'archive') { finderMode = 'intro'; applyViewUI('home', {scroll:'archive'}); }
@@ -7270,6 +7320,92 @@
   })();
 
   renderStep();
+})();
+</script>
+<script>
+/* 2026-12-27 — J2-B '손목 향 맡기' 스크롤 시퀀스 (sticky 280svh 트랙 · rAF · passive scroll · 라이브러리 0)
+   · 2·3단계 WebP 는 첫 스크롤 전에 지연 로드하고, 둘 다 준비됐을 때만 시퀀스를 켠다(실패 시 정적 J2-B 히어로 유지)
+   · prefers-reduced-motion: reduce · 화면 높이 480px 미만 → 정적 히어로(폴백) */
+(function(){
+  'use strict';
+  var track = document.getElementById('heroJ2');
+  var home = document.getElementById('viewHome');
+  if (!track || !home || !window.matchMedia) return;
+  function q(sel){ return track.querySelector(sel); }
+  var stage = q('.hero-j2__stage'), base = q('.hero-j2__media'), copy = q('.hero-j2__inner'),
+      s2 = q('.hj-shot--2'), s3 = q('.hj-shot--3'), veil = q('.hj-veil'), fade = q('.hj-fade'),
+      l2 = q('.hj-line--2'), l3 = q('.hj-line--3'), hint = q('.hj-hint'), note = q('.hero-j2__note');
+  if (!stage || !base || !copy || !s2 || !s3 || !veil || !fade || !l2 || !l3) return;
+  var rm = window.matchMedia('(prefers-reduced-motion: reduce)');
+  var range = 0, raf = 0, asked = false, loaded = 0, failed = false, active = false;
+
+  function clamp01(v){ return v < 0 ? 0 : (v > 1 ? 1 : v); }
+  /* 구간 양끝만 부드럽게 — 스크롤 위치에 1:1 로 붙는다(시간 기반 transition 없음) */
+  function seg(p, a, b){ var t = clamp01((p - a) / (b - a)); return t * t * (3 - 2 * t); }
+  function fadeEl(el, o){ el.style.opacity = o.toFixed(3); el.style.visibility = o < 0.01 ? 'hidden' : 'visible'; }
+  function zoomEl(el, v){ el.style.transform = 'scale(' + v.toFixed(4) + ')'; }
+
+  function loadShot(shot){
+    var img = shot.querySelector('img');
+    if (!img) return;
+    img.onload = function(){ loaded++; img.onload = null; measure(); };
+    img.onerror = function(){ failed = true; measure(); };
+    img.src = img.getAttribute(window.innerWidth < 768 ? 'data-src-mobile' : 'data-src-desktop');
+  }
+  function resetInline(){
+    [base, copy, s2, s3, veil, fade, l2, l3, hint].forEach(function(el){ el.removeAttribute('style'); });
+    if (note) note.style.color = '';
+  }
+  function measure(){
+    if (home.hidden) return;
+    if (!asked && !rm.matches){ asked = true; loadShot(s2); loadShot(s3); }
+    var was = active;
+    var on = !failed && loaded === 2 && !rm.matches && window.innerHeight >= 480 && (was || window.scrollY < 80);
+    active = on;
+    track.classList.toggle('is-scrub', on);
+    range = on ? Math.max(0, track.offsetHeight - stage.offsetHeight) : 0;
+    if (!on) resetInline();
+    request();
+  }
+  function request(){ if (!raf) raf = requestAnimationFrame(update); }
+  function update(){
+    raf = 0;
+    if (!range || !active || home.hidden) return;
+    var p = clamp01(-track.getBoundingClientRect().top / range);
+
+    /* 0.00~0.32  1단계 J2-B 천천히 줌인 · 카피는 0.16~0.27 에 사라짐 */
+    zoomEl(base, 1 + 0.14 * seg(p, 0, 0.32));
+    fadeEl(copy, 1 - seg(p, 0.16, 0.27));
+    if (hint) hint.style.opacity = (1 - seg(p, 0.02, 0.13)).toFixed(3);
+
+    /* 0.27~0.36  2단계(손목 향) 크로스페이드 · 0.27~0.66 완만한 줌 */
+    fadeEl(s2, seg(p, 0.27, 0.36));
+    zoomEl(s2, 1.04 + 0.08 * seg(p, 0.27, 0.66));
+
+    /* 0.62~0.70  3단계(눈 감음) 크로스페이드 · 0.62~1.00 클로즈업 줌 */
+    fadeEl(s3, seg(p, 0.62, 0.70));
+    zoomEl(s3, 1.03 + 0.10 * seg(p, 0.62, 1));
+
+    /* 2단계 카피 */
+    fadeEl(l2, seg(p, 0.34, 0.42) * (1 - seg(p, 0.55, 0.62)));
+
+    /* 0.76~0.90  아래에서 #F0EEE8 안개가 올라와 3단계 위에 녹아듦 · 0.88~0.985 완전히 크림으로 */
+    veil.style.transform = 'translate3d(0,' + (100 * (1 - seg(p, 0.76, 0.90))).toFixed(2) + '%,0)';
+    fade.style.opacity = seg(p, 0.88, 0.985).toFixed(3);
+
+    /* 3단계 카피(크림 위 잉크색) — 0.975~1 에서 지워 크림 화면과 오늘의 3향이 끊김 없이 이어짐 */
+    fadeEl(l3, seg(p, 0.80, 0.89) * (1 - seg(p, 0.975, 1)));
+
+    if (note) note.style.color = p > 0.79 ? '#6E695F' : '';
+  }
+
+  window.addEventListener('scroll', request, { passive: true });
+  window.addEventListener('resize', measure, { passive: true });
+  if (rm.addEventListener) rm.addEventListener('change', measure);
+  else if (rm.addListener) rm.addListener(measure);
+  if (window.ResizeObserver){ try { new ResizeObserver(measure).observe(home); } catch(e){} }
+  window.__heroJ2Measure = measure;
+  measure();
 })();
 </script>
 </body>
