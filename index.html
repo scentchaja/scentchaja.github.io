@@ -2761,7 +2761,7 @@
   /* ---------------- 법적 고지 문서 ---------------- */
   var LEGAL = {
     notice: {
-      num:'LEGAL NOTICE', title:'법적 고지',
+      num:'LEGAL NOTICE', title:'법적 고지', date:'2026-12-27',
       blocks:[
         { h:'제휴 마케팅 고지', p:['일부 외부 구매 링크는 제휴 마케팅 활동의 일환으로 수수료를 제공받을 수 있습니다. 이 수수료는 향수 정보의 정리·유지에 사용되며, 추천 순서나 평점에는 영향을 주지 않습니다.'] },
         { h:'상표권 및 비공식 안내', p:['사이트 내 모든 브랜드명 및 제품명의 상표권은 각 제조사·권리자에게 있으며, SCENTCHAJA는 각 브랜드의 공식 판매처나 대리점이 아닙니다.','보틀 이미지는 각 브랜드의 제품을 식별하기 위한 참고 이미지이며, 브랜드와의 제휴·후원 관계를 의미하지 않습니다.'] },
@@ -2772,7 +2772,7 @@
       ]
     },
     terms: {
-      num:'TERMS OF USE', title:'이용약관',
+      num:'TERMS OF USE', title:'이용약관', date:'2026-12-27',
       blocks:[
         { h:'제1조 목적', p:['이 약관은 SCENTCHAJA(이하 “사이트”)가 제공하는 향수 추천 및 향수 정보 열람 서비스의 이용 조건과 절차를 정합니다.'] },
         { h:'제2조 서비스의 내용', p:['사이트는 여섯 가지 질문을 바탕으로 수록된 향수 중 참고 후보를 제시하고, 확인된 출처의 평점·지속력·호불호 정보를 함께 보여줍니다. 향수 추천 결과는 취향 참고용 정보이며, 구매를 대신하거나 보증하지 않습니다.'] },
@@ -4411,7 +4411,7 @@
     modalBack.textContent = '닫기';
     modalBuy.hidden = true;
     var html = '<article class="m-article"><p class="eyebrow">' + esc(doc.num) + '</p><h3 id="modalTitle">' + esc(doc.title) + '</h3>'
-      + '<p class="m-date">SCENTCHAJA · 기준일 2026-12-21</p><hr class="hair" />';
+      + '<p class="m-date">SCENTCHAJA · 기준일 ' + esc(doc.date || '2026-12-21') + '</p><hr class="hair" />';
     doc.blocks.forEach(function(b){
       html += '<p class="legal-h">' + esc(b.h) + '</p><ul class="legal-list">';
       b.p.forEach(function(t){ html += '<li>' + esc(t) + '</li>'; });
@@ -7281,7 +7281,7 @@
     ],
     cmpIn: [0.925, 0.99]
   };
-  var GO_P = [0.555, 0.735, 0.875];   /* 도트·건너뛰기 이동 목표 p */
+  var GO_P = [0.60, 0.78, 0.92];   /* 도트·건너뛰기 이동 목표 p — 각 카드가 완전히 보이는 지점 */
 
   /* -------- 2·3단계 지연 로드 -------- */
   function loadShot(shot){
