@@ -67,6 +67,7 @@
     }
     setTimeout(applyActions, 900);
   });
+  if (q.get('clearplan') === '1') { try { localStorage.removeItem('scentchaja.plan.v1'); } catch(e){} }
   f.src = q.get('src') || ('https://scentchaja.github.io/?qa=j2b_' + Date.now() + '#home');
 })();
 </script>
