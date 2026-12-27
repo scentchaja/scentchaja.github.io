@@ -33,9 +33,11 @@
       st.textContent = 'html{scrollbar-width:none !important;} html::-webkit-scrollbar{display:none !important; width:0 !important; height:0 !important;}';
       cw.document.head.appendChild(st);
     } catch (err) { window.__qaErrors.push('hook: ' + err); }
-    setTimeout(function(){
+    var t0 = Date.now();
+    function applyActions(){
       try {
         var cw = f.contentWindow;
+        if (!cw.document.querySelector('#dailyTrack .dcard') && Date.now() - t0 < 9000) { setTimeout(applyActions, 150); return; }
         var sel = q.get('scrollTo');
         if (sel) {
           var el = cw.document.querySelector(sel);
@@ -62,7 +64,8 @@
         cw.dispatchEvent(new Event('resize'));
       } catch (err) { window.__qaErrors.push('action: ' + err); }
       setTimeout(function(){ window.__qaReady = true; }, 450);
-    }, 950);
+    }
+    setTimeout(applyActions, 900);
   });
   f.src = q.get('src') || ('https://scentchaja.github.io/?qa=j2b_' + Date.now() + '#home');
 })();
