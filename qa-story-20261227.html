@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>임시 QA — window story hero (2026-12-27)</title>
+<style>
+  html,body{margin:0;background:#111;}
+  #wrap{display:inline-block;vertical-align:top;}
+  #frame{border:0;display:block;background:#000;}
+  #panel{font:11px/1.45 ui-monospace,monospace;color:#fff;background:#222;padding:6px 8px;width:640px;white-space:pre-wrap;word-break:break-all;}
+</style></head>
+<body>
+<div id="wrap"><iframe id="frame" src="about:blank"></iframe><div id="panel">loading…</div></div>
+<script>
+(function(){
+  var params = new URLSearchParams(location.search);
+  var W = +params.get('w') || 390, H = +params.get('h') || 844;
+  var f = document.getElementById('frame'), panel = document.getElementById('panel');
+  f.width = W; f.height = H;
+  var errs = [];
+  window.__ready = false;
+
+  function note(t){ panel.textContent = t; }
+  function hideScrollbars(){
+    var d = f.contentDocument;
+    var st = d.createElement('style');
+    st.textContent = '::-webkit-scrollbar{display:none!important} html{scrollbar-width:none!important}';
+    d.head.appendChild(st);
+    d.documentElement.style.scrollBehavior = 'auto';
+    if (d.body) d.body.style.scrollBehavior = 'auto';
+  }
+  function waitReady(){
+    var d = f.contentDocument, tries = 0;
+    var t = setInterval(function(){
+      tries++;
+      var track = d.getElementById('heroJ2');
+      var shots = d.querySelectorAll('#hjShots .hj-shot').length;
+      var picks = d.querySelectorAll('.hj-pick').length;
+      if (track && shots === 4 && picks === 3 && d.querySelector('#hjCompare .hj-cmp__item')){
+        clearInterval(t); window.__ready = true; hideScrollbars();
+        note('ready ' + W + 'x' + H + ' scrub=' + track.classList.contains('is-scrub'));
+      } else if (tries > 150){
+        clearInterval(t); window.__ready = 'timeout shots=' + shots + ' picks=' + picks;
+        note('timeout shots=' + shots + ' picks=' + picks);
+      }
+    }, 100);
+  }
+  function attach(){
+    var w = f.contentWindow, d = f.contentDocument;
+    try {
+      w.addEventListener('error', function(e){ errs.push('err:' + (e.message || e.type)); });
+      w.addEventListener('unhandledrejection', function(e){ errs.push('rej:' + e.reason); });
+      var ce = w.console.error, cw = w.console.warn;
+      w.console.error = function(){ errs.push('error:' + [].slice.call(arguments).join(' ')); ce.apply(w.console, arguments); };
+      w.console.warn = function(){ errs.push('warn:' + [].slice.call(arguments).join(' ')); cw.apply(w.console, arguments); };
+    } catch(e){ errs.push('attach:' + e.message); }
+    waitReady();
+  }
+  function waitFor(fn, ms){
+    return new Promise(function(res){
+      var t0 = Date.now();
+      (function tick(){ if (fn()) return res(true); if (Date.now() - t0 > ms) return res(false); setTimeout(tick, 25); })();
+    });
+  }
+  function raf2(cb){ f.contentWindow.requestAnimationFrame(function(){ f.contentWindow.requestAnimationFrame(cb); }); }
+
+  window.__qa = {
+    errs: function(){ return errs.slice(); },
+    doc: function(){ return f.contentDocument; },
+    win: function(){ return f.contentWindow; },
+    metrics: function(wantP){
+      var w = f.contentWindow, d = f.contentDocument;
+      var track = d.getElementById('heroJ2'), stage = track.querySelector('.hero-j2__stage');
+      var scrub = track.classList.contains('is-scrub');
+      var range = scrub ? Math.max(0, track.offsetHeight - stage.offsetHeight) : 0;
+      var cp = scrub ? Math.max(0, Math.min(1, -track.getBoundingClientRect().top / range)) : 0;
+      function q(s){ return track.querySelector(s); }
+      function cs(el){ if (!el) return null; var c = w.getComputedStyle(el); return { o: Math.round(c.opacity * 1000) / 1000, v: c.visibility, d: c.display }; }
+      function rect(el){ if (!el) return null; var r = el.getBoundingClientRect(); return { x: Math.round(r.left), y: Math.round(r.top), w: Math.round(r.width), h: Math.round(r.height) }; }
+      var shots = [].slice.call(track.querySelectorAll('#hjShots .hj-shot')).map(function(el, i){
+        var c = w.getComputedStyle(el);
+        var im = el.querySelector('img');
+        return { i: i, o: Math.round((+c.opacity) * 1000) / 1000, on: el.classList.contains('is-on'),
+          ariaHidden: el.getAttribute('aria-hidden'), tf: el.style.transform || '',
+          src: im ? (im.currentSrc || im.src).split('/').pop() : null,
+          natural: im ? (im.naturalWidth + 'x' + im.naturalHeight) : null,
+          complete: im ? im.complete : null };
+      });
+      var picks = [].slice.call(track.querySelectorAll('.hj-pick')).map(function(el){
+        return { o: Math.round((+w.getComputedStyle(el).opacity) * 1000) / 1000, on: el.classList.contains('is-on'), tf: el.style.transform || '' };
+      });
+      var glows = [].slice.call(track.querySelectorAll('.hj-glow')).map(function(el){ return { o: Math.round((+w.getComputedStyle(el).opacity) * 1000) / 1000, l: el.style.left, t: el.style.top }; });
+      var bloom = q('#hjBloom');
+      var heroText = (function(){ try { return (track.innerText || '').replace(/\s+/g, ' ').trim().slice(0, 200); } catch(e){ return ''; } })();
+      var hasReveal = !!track.querySelector('.hj-reveal, #hjReveal');
+      var heroHTML = track.innerHTML;
+      return {
+        wantP: wantP, p: Math.round(cp * 1000) / 1000, scrub: scrub, range: range, scrollY: Math.round(w.scrollY),
+        heroH: track.offsetHeight, stageH: stage.offsetHeight,
+        shots: shots, shotOn: (function(){ var k = -1; shots.forEach(function(s){ if (s.on) k = s.i; }); return k; })(),
+        bloom: bloom ? Math.round((+w.getComputedStyle(bloom).opacity) * 1000) / 1000 : null,
+        logo: cs(q('.hj-logo')), shade: cs(q('.hj-shade')),
+        picks: picks, glows: glows, cmp: cs(q('#hjCompare')), dots: cs(q('.hj-dots')),
+        activeDot: (track.querySelector('.hj-dot[aria-current="true"]') || {}).textContent || null,
+        overflowX: d.documentElement.scrollWidth - d.documentElement.clientWidth,
+        innerW: w.innerWidth, innerH: w.innerHeight, dpr: w.devicePixelRatio,
+        view: (d.getElementById('viewHome') && !d.getElementById('viewHome').hidden) ? 'home' : 'other',
+        heroText: heroText, hasReveal: hasReveal,
+        heroMentionsAI: (heroHTML.indexOf('가상 인물') >= 0) || (heroHTML.indexOf('AI 생성') >= 0),
+        errs: errs.slice()
+      };
+    },
+    setP: function(p){
+      var w = f.contentWindow, d = f.contentDocument;
+      var track = d.getElementById('heroJ2'), stage = track.querySelector('.hero-j2__stage');
+      var scrub = track.classList.contains('is-scrub');
+      var range = scrub ? Math.max(0, track.offsetHeight - stage.offsetHeight) : 0;
+      var y = scrub ? (track.getBoundingClientRect().top + w.scrollY + range * p) : 0;
+      w.scrollTo(0, Math.round(y));
+      return new Promise(function(res){
+        raf2(function(){ res(window.__qa.metrics(p)); });
+      });
+    },
+    scan: function(step){
+      // p 0→1 스캔: 컷은 항상 1장만(is-on) · 스왑 프레임 블룸 >= 0.98 · 반투명 겹침 0
+      step = step || 0.002;
+      var out = { samples: 0, multi: [], swap: [], bloomMiss: [], shotIdxAt: [], ghosts: [] };
+      var lastShot = -1, ps = [];
+      for (var p = 0; p <= 1.0001; p += step) ps.push(Math.round(p * 1000) / 1000);
+      var idx = 0;
+      function next(){
+        if (idx >= ps.length) return Promise.resolve(out);
+        var p = ps[idx++];
+        return window.__qa.setP(p).then(function(m){
+          out.samples++;
+          var vis = m.shots.filter(function(s){ return s.o > 0.02; });
+          if (vis.length !== 1 && m.shots.some(function(s){ return s.o > 0.001; }) && vis.length !== 1) out.ghosts.push({ p: p, o: m.shots.map(function(s){ return s.o; }) });
+          if (m.shotOn !== lastShot && lastShot >= 0){
+            out.swap.push({ p: p, from: lastShot, to: m.shotOn, bloom: m.bloom });
+            if (m.bloom < 0.98) out.bloomMiss.push({ p: p, bloom: m.bloom });
+          }
+          lastShot = m.shotOn;
+          if (!out.shotIdxAt.length || out.shotIdxAt[out.shotIdxAt.length - 1].i !== m.shotOn) out.shotIdxAt.push({ i: m.shotOn, p: p });
+          return next();
+        });
+      }
+      return next();
+    }
+  };
+
+  f.addEventListener('load', attach);
+  f.src = 'index.html?qa=' + Date.now();
+})();
+</script>
+</body></html>
