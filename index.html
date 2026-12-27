@@ -1944,29 +1944,18 @@
   .pill-cta--onred{background:#fff; color:var(--oyla-red); box-shadow:0 22px 40px -22px rgba(40,4,8,.65);}
   .pill-cta--onred .pill-cta__ico{background:var(--oyla-red); color:#fff;}
 
-  /* ①-2026-12-27 hero 「향수 쇼윈도 — 긴 이야기」 — 첫 장면은 로고만 · Canvas 2D 눈 + 그레인
-     · 컷1 걷기 → 컷2 멈춤 → 컷3 쇼윈도(concept_02) → 컷4 매장 안 3병 → 01→02→03 → 3향 비교
-     · 900svh sticky 스크럽 · 컷 전환은 불투명 웜 라이트 블룸이 화면을 덮는 순간 하드 스왑(반투명 겹침 0) */
-  .hero-j2{position:relative; isolation:isolate; margin-top:calc(var(--head) * -1); height:100vh; height:100svh; min-height:560px; background:#10141B; color:#fff; overflow:hidden;}
-  .hj-shots{position:absolute; inset:0; z-index:0;}
-  .hj-shot{position:absolute; inset:0; contain:strict; opacity:0; will-change:transform; transform-origin:50% 50%; backface-visibility:hidden;}
-  .hj-shot.is-on{opacity:1;}
-  .hero-j2:not(.is-scrub) .hj-shot--1{opacity:1;}
-  .hj-shot picture{display:block; width:100%; height:100%;}
-  .hj-shot img{display:block; width:100%; height:100%; object-fit:cover; object-position:100% 45%;}
-  .hj-shot--1 img{object-position:60% 50%;}
-  .hj-shot--2 img{object-position:100% 42%;}
-  .hj-shot--3 img{object-position:100% 45%;}
-  .hj-shot--4 img{object-position:50% 50%;}
+  /* ①-2026-12-27 hero v2 「향수 쇼윈도 — 긴 이야기」 — Dreamina Seedance 2.6 연속영상 → Apple식 Scroll Scrub
+     · 90 WebP 프레임(PC 1440×810 · 모바일 720×1280, q72)을 Canvas 2D cover 드로잉(좌우 여백 0%)
+     · p 0 → 0.45: 프레임 0→89 스크럽(걷기 → 멈춤 → 쇼윈도 → 트라버틴 기단 위 3병) · 보간 없음
+     · p 0.45 → 1.00: 마지막 프레임 위에 01 → 02 → 03 → 3향 비교 + 나의 향수 찾기
+     · 전환 블룸 없음 · 첫 프레임은 하단 로고만 · 900svh sticky 스크럽 */
+  .hero-j2{position:relative; isolation:isolate; margin-top:calc(var(--head) * -1); height:100vh; height:100svh; min-height:560px; background:#0D1117; color:#fff; overflow:hidden;}
+  .hj-canvas{position:absolute; inset:0; width:100%; height:100%; display:block; z-index:0; background:#0D1117;}
+  .hj-poster{position:absolute; inset:0; z-index:0; display:block; opacity:1; transition:opacity .32s ease;}
+  .hj-poster img{display:block; width:100%; height:100%; object-fit:cover; object-position:50% 50%;}
+  .hero-j2.is-ready .hj-poster{opacity:0;}
   .hero-j2__scrim{position:absolute; inset:0; z-index:4; pointer-events:none;
-    background:linear-gradient(180deg, rgba(8,12,18,.12) 0%, rgba(8,12,18,0) 20%, rgba(8,12,18,0) 60%, rgba(8,12,18,.26) 82%, rgba(8,12,18,.54) 100%);}
-  @media (min-width:768px){
-    .hj-shot img, .hj-shot--1 img, .hj-shot--2 img, .hj-shot--3 img, .hj-shot--4 img{object-position:100% 50%;}
-    .hj-shot--1 img{object-position:100% 50%;}
-    .hj-shot--2 img{object-position:100% 46%;}
-    .hj-shot--4 img{object-position:100% 50%;}
-    .hero-j2__scrim{background:linear-gradient(180deg, rgba(8,12,18,.10) 0%, rgba(8,12,18,0) 22%, rgba(8,12,18,0) 58%, rgba(8,12,18,.24) 82%, rgba(8,12,18,.52) 100%);}
-  }
+    background:linear-gradient(180deg, rgba(8,12,18,.14) 0%, rgba(8,12,18,0) 18%, rgba(8,12,18,0) 62%, rgba(8,12,18,.28) 84%, rgba(8,12,18,.56) 100%);}
 
   /* 스테이지 — 트랙(.is-scrub)은 overflow:visible, sticky 스테이지 안에서만 overflow:hidden */
   .hero-j2__stage{position:relative; height:100%;}
@@ -1975,19 +1964,10 @@
   .is-scrub .hero-j2__stage{position:sticky; top:0; height:100vh; height:100svh; min-height:0; overflow:hidden;}
   .is-scrub .hj-shade,.is-scrub .hj-picks,.is-scrub .hj-compare,.is-scrub .hj-dots{display:block;}
 
-  /* 컷 전환 — 웜 라이트 블룸 (모든 stop 불투명 · 피크에서만 컷이 바뀐다) */
-  .hj-bloom{position:absolute; inset:0; z-index:3; opacity:0; pointer-events:none; will-change:opacity;
-    background:radial-gradient(circle at 64% 44%, #FFF6E3 0%, #FCE9C6 30%, #F2D3A2 62%, #DFB27A 100%);}
+  /* 어둠 — 카드·비교 구간에서만 옅게 (프레임 위에) */
+  .hj-shade{position:absolute; inset:0; z-index:5; pointer-events:none; opacity:0; background:linear-gradient(180deg, rgba(10,13,18,.62) 0%, rgba(10,13,18,.42) 46%, rgba(10,13,18,.72) 100%);}
 
-  /* 컷4 매장 안 세 병 위 국부 조명 — 컷4 레이어 안에 있어 확대를 함께 따라간다 */
-  .hj-glow{position:absolute; left:0; top:0; width:clamp(120px, 30vw, 330px); aspect-ratio:1; z-index:1; pointer-events:none; opacity:0; transform:translate(-50%,-50%); will-change:opacity;
-    background:radial-gradient(ellipse closest-side, rgba(255,222,160,.60) 0%, rgba(255,196,120,.26) 46%, rgba(255,196,120,0) 74%); mix-blend-mode:screen;}
-
-  /* 어둠 — 카드·비교 구간에서만 옅게 (매장 안은 유지) */
-  .hj-shade{position:absolute; inset:0; z-index:5; pointer-events:none; opacity:0; background:linear-gradient(180deg, rgba(10,13,18,.66) 0%, rgba(10,13,18,.44) 46%, rgba(10,13,18,.74) 100%);}
-
-  /* 눈(Canvas) · 그레인 · 로고 */
-  .hj-snow{position:absolute; inset:0; width:100%; height:100%; z-index:2; pointer-events:none; display:block;}
+  /* 그레인 · 로고 */
   .hj-grain{position:absolute; inset:-16px; z-index:5; pointer-events:none; opacity:.045; mix-blend-mode:overlay; background-image:url(assets/hero/grain.png); background-size:128px 128px; animation:hjGrain .5s steps(1) infinite;}
   @keyframes hjGrain{0%{background-position:0 0}25%{background-position:-37px 22px}50%{background-position:19px -41px}75%{background-position:-53px -17px}100%{background-position:31px 47px}}
   .hj-logo{position:absolute; left:50%; bottom:calc(34px + env(safe-area-inset-bottom)); z-index:7; display:flex; flex-direction:column; align-items:center; gap:10px; transform:translateX(-50%); pointer-events:none; color:#FAF8F3;}
@@ -2011,14 +1991,14 @@
   .hj-pick__no{position:absolute; left:50%; top:calc(var(--head) - 6px); transform:translateX(-50%); font-family:var(--serif); font-weight:600; font-size:clamp(150px, 46vw, 230px); line-height:.82; letter-spacing:-.06em; color:rgba(250,248,243,.10); pointer-events:none;}
   .hj-pick__in{position:relative; display:flex; flex-direction:column; align-items:center; justify-content:flex-end; gap:3px; width:100%; max-width:440px; height:100%; margin:0 auto; text-align:center;}
   .hj-pick__head{display:flex; flex-direction:column; align-items:center; gap:5px;}
-  .hj-pick__tag{font-size:10px; font-weight:700; letter-spacing:2.4px; text-transform:uppercase; color:#D9CFBD; line-height:1.4; text-shadow:0 1px 10px rgba(0,0,0,.5);}
+  .hj-pick__tag{font-size:10px; font-weight:700; letter-spacing:3.2px; text-transform:uppercase; color:#E3D3B8; line-height:1.4; text-shadow:0 1px 10px rgba(0,0,0,.5);}
   .hj-pick__mood{display:inline-flex; align-items:center; gap:7px; font-size:13px; font-weight:600; letter-spacing:.01em; color:#FAF8F3; line-height:1.4; text-shadow:0 1px 12px rgba(0,0,0,.55);}
   .hj-pick__mood b{display:inline-flex; align-items:center; justify-content:center; min-width:28px; height:22px; padding:0 7px; border-radius:999px; background:#FAF8F3; color:#242423; font-family:var(--serif); font-size:12.5px; font-weight:600; letter-spacing:.02em; text-shadow:none;}
   .hj-pick__bottle{position:relative; display:flex; align-items:center; justify-content:center; height:clamp(170px, 30svh, 270px); width:min(74vw, 310px); margin:6px 0 4px; border-radius:14px; background:var(--mood, #F6F4EE); box-shadow:0 24px 48px -22px rgba(0,0,0,.7), inset 0 0 0 1px rgba(255,255,255,.5);}
   .hj-pick__bottle img{position:relative; z-index:1; height:92%; width:auto; max-width:88%; object-fit:contain; mix-blend-mode:multiply; filter:drop-shadow(0 12px 14px rgba(40,26,10,.22));}
   .hj-pick__copy{display:flex; flex-direction:column; align-items:center; gap:1px;}
   .hj-pick__brand{font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:#CFC5B4; line-height:1.5; text-shadow:0 1px 10px rgba(0,0,0,.5);}
-  .hj-pick__name{font-family:var(--oyla-serif); font-size:clamp(23px, 6.4vw, 34px); font-weight:600; letter-spacing:-.03em; line-height:1.22; color:#FAF8F3; word-break:keep-all; text-shadow:0 2px 18px rgba(0,0,0,.55);}
+  .hj-pick__name{font-family:var(--oyla-serif); font-size:clamp(25px, 7vw, 36px); font-weight:600; letter-spacing:-.035em; line-height:1.2; color:#FAF8F3; word-break:keep-all; text-shadow:0 2px 18px rgba(0,0,0,.55);}
   .hj-pick__line{margin-top:4px; font-size:14px; font-weight:500; line-height:1.55; color:#EDE7DC; word-break:keep-all; text-shadow:0 1px 12px rgba(0,0,0,.5);}
   .hj-pick__why{font-size:12px; line-height:1.65; color:rgba(233,226,213,.78); word-break:keep-all;}
   .hj-pick__notes{display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:3px 6px; margin-top:6px; font-size:11.5px; font-weight:500; color:#EDE7DC; line-height:1.5;}
@@ -2036,7 +2016,7 @@
     .hj-pick__head{grid-area:head; flex-direction:row; align-items:center; justify-content:flex-start; gap:14px; margin-bottom:4px;}
     .hj-pick__bottle{grid-area:bottle; height:min(58svh, 500px); width:100%; max-width:none; margin:0; border-radius:18px;}
     .hj-pick__copy{grid-area:copy; align-items:flex-start; align-self:end;}
-    .hj-pick__name{font-size:clamp(38px, 4vw, 58px);}
+    .hj-pick__name{font-size:clamp(42px, 4.4vw, 64px);}
     .hj-pick__line{font-size:17px;}
     .hj-pick__why{font-size:13.5px; max-width:470px;}
     .hj-pick__notes{justify-content:flex-start; font-size:12.5px;}
@@ -2049,8 +2029,8 @@
     background:linear-gradient(180deg, rgba(10,12,16,.60) 0%, rgba(10,12,16,.82) 46%, rgba(10,12,16,.94) 100%);}
   .hj-compare.is-on{pointer-events:auto;}
   .hj-cmp__wrap{display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px; width:100%; max-width:1120px; height:100%; margin:0 auto; text-align:center; color:#FAF8F3;}
-  .hj-cmp__k{font-size:10.5px; font-weight:700; letter-spacing:2.6px; text-transform:uppercase; color:#CFC5B4; line-height:1.5;}
-  .hj-cmp__h{font-family:var(--oyla-serif); font-weight:600; font-size:clamp(24px, 6.6vw, 30px); letter-spacing:-.03em; line-height:1.22; margin:5px 0 2px; word-break:keep-all; color:#FAF8F3;}
+  .hj-cmp__k{font-size:10.5px; font-weight:700; letter-spacing:3.4px; text-transform:uppercase; color:#E3D3B8; line-height:1.5;}
+  .hj-cmp__h{font-family:var(--oyla-serif); font-weight:600; font-size:clamp(27px, 7.4vw, 36px); letter-spacing:-.035em; line-height:1.2; margin:6px 0 2px; word-break:keep-all; color:#FAF8F3;}
   .hj-cmp__sub{font-size:12px; color:#C9C2B6; line-height:1.5;}
   .hj-cmp__row{display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:8px; width:100%; margin-top:12px;}
   .hj-cmp__item{display:flex; flex-direction:column; align-items:center; gap:1px; min-width:0; padding:8px 6px 10px; border:0; border-radius:12px; background:var(--mood,#F6F4EE); color:#242423; cursor:pointer; text-align:center; box-shadow:0 16px 30px -24px rgba(0,0,0,.65), inset 0 0 0 1px rgba(255,255,255,.55); -webkit-tap-highlight-color:transparent;}
@@ -2068,7 +2048,7 @@
   .hj-compare .pill-cta--ink:hover{background:#fff; color:#242423;}
   @media (min-width:768px){
     .hj-compare{padding:calc(var(--head) + 20px) clamp(40px,6vw,96px) 52px;}
-    .hj-cmp__h{font-size:clamp(34px, 3.6vw, 54px);}
+    .hj-cmp__h{font-size:clamp(40px, 4.4vw, 64px);}
     .hj-cmp__sub{font-size:14px;}
     .hj-cmp__row{gap:18px; margin-top:22px;}
     .hj-cmp__item{padding:16px 14px 18px; border-radius:16px;}
@@ -2270,6 +2250,9 @@
   }
 
 </style>
+<!-- hero Scroll Scrub 첫 프레임 프리로드 (PC 16:9 · 모바일 9:16) -->
+<link rel="preload" as="image" href="assets/hero/frames_desktop/f_000.webp" media="(min-width: 768px)" />
+<link rel="preload" as="image" href="assets/hero/frames_mobile/f_000.webp" media="(max-width: 767px)" />
 </head>
 <body>
 
@@ -2377,50 +2360,20 @@
      ============================================================ -->
 <main id="viewHome" class="view home" hidden>
 
-  <!-- 2026-12-27 hero 「향수 쇼윈도 — 긴 이야기」 — 컷1 걷기 → 컷2 멈춤 → 컷3 쇼윈도(concept_02) → 컷4 매장 안 3병 → 01→02→03 → 3향 비교
-       · 첫 장면은 로고만 · Canvas 2D 눈 · 35mm grain · 900svh sticky 스크럽
-       · 컷 전환은 불투명 웜 라이트 블룸(.hj-bloom)이 화면을 덮는 순간 하드 스왑 — 반투명 겹침 0
-       · 중간 자막 없음 — 컷4 매장 안에서 바로 01 카드
+  <!-- hero 「향수 쇼윈도 — 긴 이야기」 v2 — Dreamina Seedance 2.6 연속영상(PC 16:9·모바일 9:16)의 90프레임 WebP를 Apple식 Scroll Scrub
+       · p 0→0.45: Canvas 프레임 스크럽(걷기 → 멈춤 → 쇼윈도 → 매장 안 3병, 단일 원테이크 · 워터마크 0%)
+       · p 0.45→1.00: 01→02→03 → 3향 비교 + 나의 향수 찾기 (SEASONAL EDIT · 12월 겨울)
+       · 전환 블룸 0 · 좌우 여백 0%(cover) · 첫 프레임은 하단 로고만 · 900svh sticky
        · id를 oylaHero*로 쓰지 않는다 (renderDaily()가 oylaHeroTitle/Eyebrow/Theme/Bottle을 덮어씀) -->
   <section class="hero-j2" id="heroJ2" aria-label="WINTER NIGHT — 센차자 겨울 캠페인">
     <div class="hero-j2__stage">
-      <div class="hj-shots" id="hjShots">
-        <div class="hj-shot hj-shot--1 is-on" data-hj-shot="0">
-          <picture>
-            <source media="(max-width: 767px)" srcset="assets/hero/story_walk_mobile.webp" type="image/webp" width="832" height="1248" />
-            <source media="(min-width: 768px)" srcset="assets/hero/story_walk_desktop.webp" type="image/webp" width="2400" height="1350" />
-            <img src="assets/hero/story_walk_desktop.webp" alt="눈 내리는 겨울밤, 따뜻한 향수 부티크 쇼윈도를 향해 눈길을 걷는 크림 코트의 여성" width="2400" height="1350" fetchpriority="high" decoding="async" />
-          </picture>
-        </div>
-        <div class="hj-shot hj-shot--2" data-hj-shot="1" aria-hidden="true">
-          <picture>
-            <source media="(max-width: 767px)" srcset="assets/hero/story_pause_mobile.webp" type="image/webp" width="832" height="1248" />
-            <source media="(min-width: 768px)" srcset="assets/hero/story_pause_desktop.webp" type="image/webp" width="2400" height="1350" />
-            <img src="assets/hero/story_pause_desktop.webp" alt="향수 부티크 쇼윈도 앞에 멈춰 서서 유리창 안을 들여다보는 여성" width="2400" height="1350" decoding="async" />
-          </picture>
-        </div>
-        <div class="hj-shot hj-shot--3" data-hj-shot="2" aria-hidden="true">
-          <picture>
-            <source media="(max-width: 767px)" srcset="assets/hero/window_hero_mobile.webp" type="image/webp" width="832" height="1248" />
-            <source media="(min-width: 768px)" srcset="assets/hero/window_hero_desktop.webp" type="image/webp" width="2400" height="1350" />
-            <img src="assets/hero/window_hero_desktop.webp" alt="눈 내리는 겨울밤, 향수 가게 쇼윈도 앞에 선 크림색 코트의 여성과 유리창 너머 향수 세 병" width="2400" height="1350" decoding="async" />
-          </picture>
-        </div>
-        <div class="hj-shot hj-shot--4" data-hj-shot="3" aria-hidden="true">
-          <picture>
-            <source media="(max-width: 767px)" srcset="assets/hero/story_inside_mobile.webp" type="image/webp" width="832" height="1248" />
-            <source media="(min-width: 768px)" srcset="assets/hero/story_inside_desktop.webp" type="image/webp" width="2400" height="1350" />
-            <img src="assets/hero/story_inside_desktop.webp" alt="유리창 너머 따뜻한 향수 부티크 안, 트래버틴 석회암 기단 위에 놓인 향수 세 병" width="2400" height="1350" decoding="async" />
-          </picture>
-          <i class="hj-glow" aria-hidden="true"></i>
-          <i class="hj-glow" aria-hidden="true"></i>
-          <i class="hj-glow" aria-hidden="true"></i>
-        </div>
-      </div>
+      <canvas class="hj-canvas" id="hjCanvas" aria-hidden="true"></canvas>
+      <picture class="hj-poster" aria-hidden="true">
+        <source media="(max-width: 767px)" srcset="assets/hero/frames_mobile/f_000.webp" type="image/webp" width="720" height="1280" />
+        <img src="assets/hero/frames_desktop/f_000.webp" alt="" width="1440" height="810" fetchpriority="high" decoding="async" />
+      </picture>
       <div class="hero-j2__scrim" aria-hidden="true"></div>
       <div class="hj-shade" aria-hidden="true"></div>
-      <canvas class="hj-snow" aria-hidden="true"></canvas>
-      <div class="hj-bloom" id="hjBloom" aria-hidden="true"></div>
       <div class="hj-grain" aria-hidden="true"></div>
       <div class="hj-logo" aria-hidden="true">
         <img class="hj-logo__mark" src="assets/logo-icon.png" width="34" height="34" alt="" />
@@ -2429,7 +2382,7 @@
       </div>
       <div class="hj-picks" id="hjPicks"></div>
       <div class="hj-compare" id="hjCompare"></div>
-      <div class="hj-dots" id="hjDots" role="group" aria-label="오늘의 추천 순서">
+      <div class="hj-dots" id="hjDots" role="group" aria-label="이달의 추천 순서">
         <button type="button" class="hj-dot" data-hj-go="0" aria-label="01 향 보기">01</button>
         <span class="hj-dot-sep" aria-hidden="true"></span>
         <button type="button" class="hj-dot" data-hj-go="1" aria-label="02 향 보기">02</button>
@@ -2439,18 +2392,18 @@
     </div>
   </section>
 
-  <!-- ② 오늘의 3향 — 스크럽 모드에선 히어로 안에서 이어지고, 폴백(모션 최소화·낮은 화면)에서만 보이는 정적 목록 -->
-  <section class="daily" id="dailyPicks" aria-label="오늘의 3향">
+  <!-- ② 지금 날씨에 어울리는 3향 (SEASONAL EDIT · 월 1회) — 스크럽 모드에선 히어로 안에서 이어지고, 폴백(모션 최소화·낮은 화면)에서만 보이는 정적 목록 -->
+  <section class="daily" id="dailyPicks" aria-label="지금 날씨에 어울리는 3향">
     <div class="daily__head wrap">
       <div class="daily__lead">
-        <p class="daily__k" id="dailyDate">DAILY EDIT · 2026.12.27</p>
-        <h2 class="daily__h"><span id="dailyTheme">겨울 일요일</span> — 오늘의 3향</h2>
+        <p class="daily__k" id="dailyDate">SEASONAL EDIT · 12월 겨울</p>
+        <h2 class="daily__h"><span id="dailyTheme">겨울</span> — 지금 날씨에 어울리는 3향</h2>
       </div>
       <div class="daily__side">
-        <p class="daily__sub">매일 바뀌는 세 가지 추천. 향을 누르면 실제 보틀 사진·평점·구매처를 볼 수 있어요.</p>
+        <p class="daily__sub">매달 바뀌는 세 가지 추천. 지금 날씨에 어울리는 향을 골랐어요. 향을 누르면 실제 보틀 사진·평점·구매처를 볼 수 있어요.</p>
       </div>
     </div>
-    <div class="daily__sum wrap" id="dailySum" role="list" aria-label="오늘의 추천 향수 3종"></div>
+    <div class="daily__sum wrap" id="dailySum" role="list" aria-label="지금 날씨에 어울리는 향수 3종"></div>
     <div class="daily__cta wrap">
       <button type="button" class="pill-cta pill-cta--ink" data-view="finder">
         <span>나의 향수 찾기</span><span class="pill-cta__ico" aria-hidden="true">→</span>
@@ -2561,9 +2514,9 @@
 
   <section class="archive" id="archive" aria-label="향수 아카이브">
     <div class="wrap">
-      <button type="button" class="daily-banner" data-daily-jump="1" aria-label="오늘의 3향 보러가기">
-        <span class="daily-banner__badge">오늘의 3향</span>
-        <span class="daily-banner__text"><b id="dailyBannerDate">2026.12.27</b> · <span id="dailyBannerTitle">눈 오는 일요일, 어울리는 향 3가지</span></span>
+      <button type="button" class="daily-banner" data-daily-jump="1" aria-label="이달의 3향 보러가기">
+        <span class="daily-banner__badge">이달의 3향</span>
+        <span class="daily-banner__text"><b id="dailyBannerDate">12월 겨울</b> · <span id="dailyBannerTitle">지금 날씨에 어울리는 향 3가지</span></span>
         <span class="daily-banner__go">보러가기 <i aria-hidden="true">↓</i></span>
       </button>
       <div class="archive-head">
@@ -4781,7 +4734,7 @@
       if (modalSource === 'trend' && (!currentTrend || currentTrend.perfumeId !== p.id)) currentTrend = findTrendByPerfume(p.id);
       if (currentTrend && currentTrend.perfumeId !== p.id) currentTrend = null;
     }
-    modalBack.textContent = modalSource === 'daily' ? '오늘의 3향으로 돌아가기'
+    modalBack.textContent = modalSource === 'daily' ? '이달의 3향으로 돌아가기'
       : (modalSource === 'archive' ? '아카이브로 돌아가기'
       : (modalSource === 'gift' ? '선물 결과로 돌아가기'
       : (modalSource === 'trend' ? '트렌드로 돌아가기'
@@ -5401,7 +5354,7 @@
   function renderPlan(){
     var list = planRanked();
     var backLabel = planSource === 'archive' ? '아카이브로'
-      : (planSource === 'daily' ? '오늘의 3향으로'
+      : (planSource === 'daily' ? '이달의 3향으로'
       : (planSource === 'gift' ? '선물 결과로'
       : (planSource === 'trend' ? '트렌드로'
       : (planSource === 'search' ? '검색한 향으로'
@@ -7459,10 +7412,10 @@
     var label = m.label || ('0' + (i + 1));
     var rate = p.overallScore ? ('★ ' + p.overallScore.toFixed(2)) : '';
     return '<article class="hj-pick" data-hj-pick="' + i + '" style="--mood:' + dailySafeColor(m.moodBg) + '">'
-      + '<button type="button" class="hj-pick__hit" data-daily-pick="' + esc(p.id) + '" data-daily-pos="' + esc(label) + '" tabindex="-1" aria-label="' + esc(koBrand(p) + ' ' + koName(p) + ' — 오늘의 추천 ' + label + ', 자세히 보기') + '">'
+      + '<button type="button" class="hj-pick__hit" data-daily-pick="' + esc(p.id) + '" data-daily-pos="' + esc(label) + '" tabindex="-1" aria-label="' + esc(koBrand(p) + ' ' + koName(p) + ' — 이달의 추천 ' + label + ', 자세히 보기') + '">'
       + '<span class="hj-pick__no" aria-hidden="true">' + esc(label) + '</span>'
       + '<span class="hj-pick__in">'
-      + '<span class="hj-pick__head"><span class="hj-pick__tag">DAILY EDIT · ' + esc(dateDot) + '</span>'
+      + '<span class="hj-pick__head"><span class="hj-pick__tag">SEASONAL EDIT · 12월 겨울</span>'
       + '<span class="hj-pick__mood"><b>' + esc(label) + '</b>' + esc(m.temperature || '') + '</span></span>'
       + '<span class="hj-pick__bottle"><img src="' + esc(p.image) + ASSET_V + '" alt="" loading="lazy" decoding="async" /></span>'
       + '<span class="hj-pick__copy">'
@@ -7483,8 +7436,8 @@
   function hjCompareHtml(list, theme, eyebrow){
     var h = '<div class="hj-cmp__wrap">'
       + '<p class="hj-cmp__k">' + esc(eyebrow) + '</p>'
-      + '<h2 class="hj-cmp__h">오늘, 어떤 향이 끌리나요?</h2>'
-      + '<p class="hj-cmp__sub">' + esc(theme) + ' — 세 향을 한눈에. 향을 누르면 자세히 볼 수 있어요.</p>'
+      + '<h2 class="hj-cmp__h">지금 날씨,<br />어떤 향이 끌리나요?</h2>'
+      + '<p class="hj-cmp__sub">12월 겨울 — 지금 날씨에 어울리는 세 향을 한눈에. 향을 누르면 자세히 볼 수 있어요.</p>'
       + '<div class="hj-cmp__row" role="list">';
     for (var i=0;i<list.length;i++){
       var o = list[i], p = o.p, m = o.pk, label = m.label || ('0' + (i + 1));
@@ -7528,9 +7481,9 @@
       if (p) list.push({ pk:pk, p:p });
     }
     if (!list.length) return;
-    var theme = d.themeTag || '오늘의 3향';
-    var eyebrow = d.eyebrow || ('DAILY EDIT · ' + dailyDateDot(d.date));
-    var title = d.title || '오늘의 향 세 가지';
+    var theme = d.themeTag || '겨울';
+    var eyebrow = 'SEASONAL EDIT · 12월 겨울';   /* 월 1회 — 지금 날씨에 어울리는 3향 (data/*.json 원본은 유지) */
+    var title = d.title || '지금 날씨에 어울리는 향 3가지';
     var dateDot = dailyDateDot(d.date || '');
 
     var hK = $('oylaHeroEyebrow'), hT = $('oylaHeroTitle'), hTh = $('oylaHeroTheme'), hB = $('oylaHeroBottle');
@@ -7545,8 +7498,8 @@
     if (dTheme) dTheme.textContent = theme;
 
     var bDate = $('dailyBannerDate'), bTitle = $('dailyBannerTitle');
-    if (bDate) bDate.textContent = dateDot;
-    if (bTitle) bTitle.textContent = String(title).replace(/\s*\n\s*/g, ' ');
+    if (bDate) bDate.textContent = '12월 겨울';
+    if (bTitle) bTitle.textContent = '지금 날씨에 어울리는 향 3가지';
 
     var picksEl = $('hjPicks');
     if (picksEl){
@@ -7626,14 +7579,12 @@
 })();
 </script>
 <script>
-/* 2026-12-27 — hero 「향수 쇼윈도 — 긴 이야기」 (sticky 900svh · rAF · passive scroll · 라이브러리 0)
-   · p 0→1: 0.000–0.115 컷1 걷기 · 0.115–0.225 컷2 멈춤 · 0.225–0.335 컷3 쇼윈도 · 0.335–0.440 컷4 매장 안
-            · 0.440–0.600 01 · 0.600–0.755 02 · 0.755–0.895 03 · 0.895–1.000 3향 비교
-   · 컷 전환: 경계 ±0.021에서 불투명 웜 라이트 블룸(.hj-bloom)이 화면을 덮고 |p-b|≤0.0025에서 컷을 하드 스왑(반투명 겹침 0).
-            플릭으로 프레임을 건너뛰어도 스왑이 일어난 프레임에선 latch로 블룸을 강제로 1로 덮는다.
-   · 배경 4컷: story_walk → story_pause → window_hero(concept_02) → story_inside. 컷4 안에 국부 조명 3개(.hj-glow)
-   · Canvas 2D 눈 3층(스프라이트 사전 렌더 · blur 필터 0 · DPR≤2) + 바람 + 스크롤 시차 / 그레인 / 미세한 호흡
-   · prefers-reduced-motion · innerHeight<480 → 정적 히어로(컷1) + 아래 #dailyPicks 폴백 */
+/* 2026-12-27 — hero v2 「향수 쇼윈도 — 긴 이야기」 Dreamina Seedance 2.6 연속영상 → Apple식 Scroll Scrub
+   · 90 WebP 프레임(PC 1440×810 · 모바일 720×1280, q72, 9fps 샘플) · 전부 프리로드(첫 프레임 → 6칸 간격 → 나머지) · 보간 없이 즉시 스왑
+   · p 0.00–0.45: 프레임 0→89 스크럽 (걷기 → 멈춤 → 쇼윈도 → 트라버틴 기단 위 3병) — Canvas 2D cover(좌우 여백 0%)
+   · p 0.45–1.00: 01 → 02 → 03 → 3향 비교 (마지막 프레임 위에 · SEASONAL EDIT · 12월 겨울)
+   · passive scroll + requestAnimationFrame · iOS Safari 안전 · 전환 블룸 0
+   · prefers-reduced-motion · innerHeight<480 → 정적 히어로(첫 프레임) + #dailyPicks 폴백 */
 (function(){
   'use strict';
   var track = document.getElementById('heroJ2');
@@ -7641,138 +7592,153 @@
   if (!track || !home || !window.matchMedia) return;
   function q(sel){ return track.querySelector(sel); }
   var stage = q('.hero-j2__stage'),
-      shotsWrap = q('#hjShots'),
-      shotEls = shotsWrap ? [].slice.call(shotsWrap.querySelectorAll('.hj-shot')) : [],
+      canvas = q('#hjCanvas'),
+      poster = q('.hj-poster'),
       shade = q('.hj-shade'),
-      bloom = q('#hjBloom'),
-      logo = q('.hj-logo'), canvas = q('.hj-snow'), grain = q('.hj-grain'),
+      logo = q('.hj-logo'), grain = q('.hj-grain'),
       picksWrap = q('#hjPicks'), compare = q('#hjCompare'),
-      glows = track.querySelectorAll('.hj-glow'),
       dotsWrap = q('.hj-dots'), dots = track.querySelectorAll('.hj-dot');
-  if (!stage || !shotEls.length || !canvas) return;
+  if (!stage || !canvas) return;
+  var ctx = canvas.getContext('2d', { alpha: false });
+  if (!ctx) return;
 
   var rm = window.matchMedia('(prefers-reduced-motion: reduce)');
+  var mqMobile = window.matchMedia('(max-width: 767px)');
   var range = 0, active = false;
-  var running = false, raf = 0, lastTs = 0, prevP = -1;
-  var picks = [], lastPickOn = -2, lastDot = -2;
-  var SW = 0, SH = 0, DPR = 1;
-  var ready = shotEls.map(function(el){
-    var im = el.querySelector('img');
-    return !!(im && im.complete && im.naturalWidth > 0);
-  });
-  var shown = -1, latch = 0;
+  var running = false, raf = 0, lastTs = 0;
+
+  var FRAME_COUNT = 90, SCRUB_END = 0.45;
+  var DESK = { base: 'assets/hero/frames_desktop/f_', w: 1440, h: 810 };
+  var MOB  = { base: 'assets/hero/frames_mobile/f_',  w: 720,  h: 1280 };
+  var set = null;                    /* 현재 로드된 프레임 세트 */
+  var frames = [];                   /* Image[] */
+  var loaded = [];                   /* boolean[] */
+  var isMobileSet = null;
+  var drawnIdx = -1;                 /* 캔버스에 마지막으로 그린 인덱스 */
+  var W = 0, H = 0, DPR = 1, needSize = true;
+  var lastPickOn = -2, lastDot = -2;
+  var picks = [];
 
   function clamp01(v){ return v < 0 ? 0 : (v > 1 ? 1 : v); }
   function seg(p, a, b){ var t = clamp01((p - a) / (b - a)); return t * t * (3 - 2 * t); }
-  function lerp(a, b, t){ return a + (b - a) * t; }
   function setVis(el, o){
     if (!el) return;
     el.style.opacity = o.toFixed(3);
     el.style.visibility = o < 0.004 ? 'hidden' : 'visible';
   }
+  function pad3(n){ return n < 10 ? '00' + n : (n < 100 ? '0' + n : '' + n); }
+  function frameUrl(s, i){ return s.base + pad3(i) + '.webp'; }
 
   /* -------- 타이밍 (p 0→1, 트랙 900svh → range 800svh) -------- */
-  var CUT_AT = [0.115, 0.225, 0.335];                 /* 컷 1→2 · 2→3 · 3→4 경계 */
   var PK_T = [                                        /* 01 → 02 → 03 — 구간 비겹침(앞 카드가 빠진 뒤 다음 카드) */
-    { in0: 0.440, in1: 0.460, out0: 0.585, out1: 0.600 },
-    { in0: 0.600, in1: 0.620, out0: 0.740, out1: 0.755 },
-    { in0: 0.755, in1: 0.775, out0: 0.880, out1: 0.895 }
+    { in0: 0.450, in1: 0.495, out0: 0.590, out1: 0.625 },
+    { in0: 0.610, in1: 0.655, out0: 0.740, out1: 0.775 },
+    { in0: 0.760, in1: 0.805, out0: 0.880, out1: 0.915 }
   ];
-  var CMP_T = [0.895, 0.920];                         /* 3향 비교 */
-  var SHADE_T = [0.415, 0.470];                       /* 카드 구간 어둠 */
-  var GO_P = [0.500, 0.665, 0.815];                   /* 도트·건너뛰기 목표 p — 각 카드가 완전히 보이는 한가운데 */
+  var CMP_T = [0.900, 0.940];                         /* 3향 비교 */
+  var SHADE_T = [0.445, 0.520];                       /* 카드 구간 어둠 */
+  var GO_P = [0.515, 0.675, 0.820];                   /* 도트·건너뛰기 목표 p — 각 카드가 완전히 보이는 한가운데 */
 
-  /* -------- 컷별 push-in: [pStart, pEnd, scale0, scale1, ty0%, ty1%, tx0%, tx1%] -------- */
-  var SHOT_M = [
-    [0.000, 0.115, 1.015, 1.125,  0.00, -1.30, 0.00, 0.70],   /* 컷1 걷기 — 쇼윈도 쪽으로 천천히 다가섬 */
-    [0.115, 0.225, 1.020, 1.115, -0.70, -1.70, 0.00, 0.00],   /* 컷2 멈춤 — 고개를 돌린 순간으로 */
-    [0.225, 0.335, 1.000, 1.190,  0.00, -2.20, 0.00, 0.00],   /* 컷3 쇼윈도 — 유리창 안으로 */
-    [0.335, 0.440, 1.020, 1.095,  0.00, -0.90, 0.00, 0.00]    /* 컷4 매장 안 — 세 병 클로즈업 (카드 구간에선 정지) */
-  ];
-
-  /* -------- 컷4 세 병 위치(원본 이미지 대비 비율) — 국부 조명을 병 위에 놓는다 -------- */
-  var BOTTLE = {
-    mobile:  [[0.269, 0.372], [0.498, 0.457], [0.772, 0.545]],
-    desktop: [[0.7259, 0.372], [0.8118, 0.457], [0.9145, 0.545]]
-  };
-  function placeGlows(){
-    var s4 = shotEls[3];
-    var img = s4 ? s4.querySelector('img') : null;
-    if (!img) return;
-    var w = s4.clientWidth, h = s4.clientHeight;
-    if (!w || !h) return;
-    var isD = window.innerWidth >= 768;
-    var iw = img.naturalWidth || (isD ? 2400 : 832);
-    var ih = img.naturalHeight || (isD ? 1350 : 1248);
-    var cs = window.getComputedStyle(img);
-    var parts = String(cs.objectPosition || '50% 50%').trim().split(/\s+/);
-    function frac(v){ v = String(v || ''); return v.indexOf('%') >= 0 ? parseFloat(v) / 100 : 0.5; }
-    var opx = frac(parts[0]), opy = frac(parts[1] || '50%');
-    var s = Math.max(w / iw, h / ih), dw = iw * s, dh = ih * s;
-    var ox = (w - dw) * opx, oy = (h - dh) * opy;
-    var pos = isD ? BOTTLE.desktop : BOTTLE.mobile;
-    for (var i = 0; i < glows.length; i++){
-      glows[i].style.left = (ox + pos[i][0] * dw).toFixed(1) + 'px';
-      glows[i].style.top = (oy + pos[i][1] * dh).toFixed(1) + 'px';
+  /* -------- 프레임 프리로드: 0 → 6칸 간격 → 나머지 (동시 6개) -------- */
+  function makeOrder(){
+    var seen = {}, order = [];
+    function add(i){ if (i < 0 || i >= FRAME_COUNT || seen[i]) return; seen[i] = 1; order.push(i); }
+    add(0);
+    for (var i = 0; i < FRAME_COUNT; i += 6) add(i);
+    add(FRAME_COUNT - 1);
+    for (var j = 1; j < FRAME_COUNT; j++) add(j);
+    return order;
+  }
+  function loadSet(mobile){
+    isMobileSet = mobile;
+    set = mobile ? MOB : DESK;
+    frames = new Array(FRAME_COUNT);
+    loaded = new Array(FRAME_COUNT);
+    drawnIdx = -1;
+    var order = makeOrder(), cursor = 0, inflight = 0, MAX = 6;
+    function next(){
+      while (inflight < MAX && cursor < order.length){
+        (function(i){
+          var img = new Image();
+          img.decoding = 'async';
+          img.onload = function(){
+            if (isMobileSet !== mobile) return;
+            loaded[i] = true;
+            frames[i] = img;
+            inflight--;
+            if (i === 0){ track.classList.add('is-ready'); needSize = true; render(); }
+            next();
+          };
+          img.onerror = function(){ inflight--; next(); };
+          img.src = frameUrl(set, i);
+          frames[i] = img;
+          inflight++;
+        })(order[cursor++]);
+      }
     }
+    next();
+  }
+  function nearestLoaded(i){
+    if (i < 0) i = 0; if (i >= FRAME_COUNT) i = FRAME_COUNT - 1;
+    if (loaded[i]) return i;
+    for (var d = 1; d < FRAME_COUNT; d++){
+      if (i - d >= 0 && loaded[i - d]) return i - d;
+      if (i + d < FRAME_COUNT && loaded[i + d]) return i + d;
+    }
+    return -1;
   }
 
-  /* -------- 스크롤 위치 p → 모든 장면 -------- */
-  function apply(p, ts, dt){
+  /* -------- 캔버스 크기 & cover 드로잉 (좌우 여백 0%) -------- */
+  function resizeCanvas(){
+    W = Math.round(stage.clientWidth || 0);
+    H = Math.round(stage.clientHeight || 0);
+    if (!W || !H) return;
+    DPR = Math.min(window.devicePixelRatio || 1, 2);
+    var cw = Math.round(W * DPR), ch = Math.round(H * DPR);
+    if (canvas.width !== cw || canvas.height !== ch){ canvas.width = cw; canvas.height = ch; drawnIdx = -1; }
+    needSize = false;
+  }
+  function drawFrame(idx){
+    if (!set || idx < 0 || idx >= FRAME_COUNT) return;
+    var img = frames[idx];
+    if (!img || !loaded[idx] || !img.naturalWidth) return;
+    if (needSize) resizeCanvas();
+    if (!W || !H) return;
+    var iw = img.naturalWidth, ih = img.naturalHeight;
+    var s = Math.max(W / iw, H / ih);
+    var dw = iw * s, dh = ih * s;
+    var dx = (W - dw) / 2, dy = (H - dh) / 2;
+    ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+    ctx.imageSmoothingEnabled = true;
+    if ('imageSmoothingQuality' in ctx) ctx.imageSmoothingQuality = 'high';
+    ctx.drawImage(img, dx, dy, dw, dh);
+    drawnIdx = idx;
+    canvas.setAttribute('data-frame', String(idx));
+  }
+
+  /* -------- 스크롤 위치 p → 프레임 + 카드 -------- */
+  function apply(p, ts){
     var t = ts / 1000;
 
-    /* 컷 판정 — 원하는 컷이 아직 디코드 전이면 이전 컷을 유지 */
-    var want = 0;
-    for (var c = 0; c < CUT_AT.length; c++) if (p >= CUT_AT[c]) want++;
-    while (want > 0 && !ready[want]) want--;
-    if (want !== shown){
-      for (var c2 = 0; c2 < shotEls.length; c2++){
-        var on = c2 === want;
-        shotEls[c2].classList.toggle('is-on', on);
-        shotEls[c2].setAttribute('aria-hidden', on ? 'false' : 'true');
-      }
-      if (shown >= 0) latch = 1;                    /* 스왑 프레임은 블룸으로 반드시 덮는다 */
-      shown = want;
-      lastPickOn = -2; lastDot = -2;
-    }
+    /* ① 프레임 스크럽: p 0 → 0.45 를 프레임 0 → 89 에 1:1 매핑 (보간 없음 · 즉시 스왑) */
+    var sp = clamp01(p / SCRUB_END);
+    var want = Math.round(sp * (FRAME_COUNT - 1));
+    var idx = nearestLoaded(want);
+    if (idx >= 0 && idx !== drawnIdx) drawFrame(idx);
 
-    /* 웜 라이트 블룸 — 경계 부근에서 불투명하게 번졌다 사라진다 */
-    var bo = latch;
-    for (var b = 0; b < CUT_AT.length; b++){
-      var bt = 1 - seg(Math.abs(p - CUT_AT[b]), 0.0025, 0.021);
-      if (bt > bo) bo = bt;
-    }
-    if (bloom) bloom.style.opacity = bo.toFixed(3);
-    if (latch > 0) latch = Math.max(0, latch - dt / 0.20);
-
-    /* 지금 보이는 컷의 미세한 push-in + 호흡 (안 보이는 컷은 정지 상태) */
-    for (var s = 0; s < shotEls.length; s++){
-      var m = SHOT_M[s];
-      var k = seg(p, m[0], m[1]);
-      var br = (s === shown) ? (1 + 0.0022 * Math.sin(t * (2 * Math.PI / 11))) : 1;
-      var sc = lerp(m[2], m[3], k) * br;
-      var ty = lerp(m[4], m[5], k) + ((s === shown) ? 0.08 * Math.cos(t * (2 * Math.PI / 13)) : 0);
-      var tx = lerp(m[6], m[7], k);
-      shotEls[s].style.transform = 'translate3d(' + tx.toFixed(3) + '%,' + ty.toFixed(3) + '%,0) scale(' + sc.toFixed(4) + ')';
-    }
-
-    /* 컷4 매장 안 — 01 / 02 / 03 세 병 국부 조명 */
-    for (var g = 0; g < glows.length; g++){
-      var pg = PK_T[g];
-      var go = seg(p, pg.in0, pg.in1) * (1 - seg(p, pg.out0, pg.out1));
-      setVis(glows[g], go * 0.9);
-    }
-
-    /* 어둠 — 카드·비교 구간에서만 옅게 */
-    if (shade) shade.style.opacity = (0.30 * seg(p, SHADE_T[0], SHADE_T[1]) + 0.34 * seg(p, CMP_T[0], CMP_T[1])).toFixed(3);
+    /* ② 카드·비교 구간 */
+    if (shade) shade.style.opacity = (0.30 * seg(p, SHADE_T[0], SHADE_T[1]) + 0.30 * seg(p, CMP_T[0], CMP_T[1])).toFixed(3);
 
     /* 로고 — 첫 장면에만, 위로 14px 오르며 사라짐 */
     if (logo){
-      var lo = 1 - seg(p, 0.085, 0.165);
+      var lo = 1 - seg(p, 0.045, 0.115);
       logo.style.opacity = lo.toFixed(3);
       logo.style.visibility = lo < 0.004 ? 'hidden' : 'visible';
-      logo.style.transform = 'translateX(-50%) translate3d(0,' + (-14 * seg(p, 0.085, 0.165)).toFixed(2) + 'px,0)';
+      logo.style.transform = 'translateX(-50%) translate3d(0,' + (-14 * seg(p, 0.045, 0.115)).toFixed(2) + 'px,0)';
     }
+
+    /* 캔버스 미세한 호흡(정지 중에도 살아 있는 느낌 — transform만) */
+    canvas.style.transform = 'scale(' + (1 + 0.0016 * Math.sin(t * (2 * Math.PI / 12))).toFixed(5) + ')';
 
     /* 01 → 02 → 03 카드 — 앞 카드가 완전히 빠진 뒤 다음 카드가 들어온다(항상 한 장만) */
     var pickOn = -1;
@@ -7785,7 +7751,7 @@
       if (vis > 0.004){
         var tx2 = (1 - ein) * 12 - eout * 12;
         var ty3 = (1 - ein) * 26 - eout * 16;
-        var sc3 = 0.955 + 0.045 * ein - 0.03 * eout;
+        var sc3 = 0.972 + 0.028 * ein - 0.02 * eout;
         el2.style.transform = 'translate3d(' + tx2.toFixed(2) + '%,' + ty3.toFixed(2) + 'px,0) scale(' + sc3.toFixed(4) + ')';
         if (pk.bottle) pk.bottle.style.transform = 'translate3d(0,' + (-2.5 + 2.5 * Math.cos(t * (2 * Math.PI / 6) + k2 * 1.7)).toFixed(2) + 'px,0)';
       }
@@ -7810,10 +7776,10 @@
 
     /* 진행 도트 (01 — 02 — 03) */
     if (dotsWrap){
-      var dO = seg(p, 0.44, 0.50) * (1 - seg(p, 0.895, 0.92));
+      var dO = seg(p, 0.46, 0.51) * (1 - seg(p, 0.895, 0.925));
       setVis(dotsWrap, dO);
       if (dO > 0.004){
-        var di = p < 0.60 ? 0 : (p < 0.755 ? 1 : 2);
+        var di = p < 0.615 ? 0 : (p < 0.765 ? 1 : 2);
         if (di !== lastDot){
           lastDot = di;
           for (var d = 0; d < dots.length; d++) dots[d].setAttribute('aria-current', d === di ? 'true' : 'false');
@@ -7822,130 +7788,26 @@
     }
 
     /* 그레인 — 카드 구간에선 옅어진다 */
-    if (grain) grain.style.opacity = (0.05 * (1 - 0.85 * seg(p, 0.44, 0.52))).toFixed(4);
+    if (grain) grain.style.opacity = (0.05 * (1 - 0.85 * seg(p, SCRUB_END, 0.52))).toFixed(4);
   }
 
-  /* -------- Canvas 2D 눈: 3층 + 바람 + 스크롤 시차 (스프라이트 사전 렌더) -------- */
-  var snow = { parts: [], sprites: null, ctx: null, tone: -1 };
-  var TONES = [[255,255,255], [214,150,140], [168,122,68]];  /* 0 흰 눈 (야외 컷 1~3에서만 사용) */
-
-  function makeSprite(kind, rgb){
-    var c = document.createElement('canvas');
-    var s = kind === 'soft' ? 64 : 24;
-    c.width = c.height = s;
-    var x = c.getContext('2d');
-    var r = s / 2, g = x.createRadialGradient(r, r, 0, r, r, r);
-    var col = rgb[0] + ',' + rgb[1] + ',' + rgb[2];
-    if (kind === 'soft'){
-      g.addColorStop(0, 'rgba(' + col + ',.85)');
-      g.addColorStop(.28, 'rgba(' + col + ',.42)');
-      g.addColorStop(.62, 'rgba(' + col + ',.13)');
-      g.addColorStop(1, 'rgba(' + col + ',0)');
-    } else {
-      g.addColorStop(0, 'rgba(' + col + ',1)');
-      g.addColorStop(.52, 'rgba(' + col + ',.95)');
-      g.addColorStop(.82, 'rgba(' + col + ',.35)');
-      g.addColorStop(1, 'rgba(' + col + ',0)');
-    }
-    x.fillStyle = g;
-    x.beginPath(); x.arc(r, r, r, 0, Math.PI * 2); x.fill();
-    return c;
-  }
-  function buildSprites(){
-    var out = [];
-    for (var i = 0; i < TONES.length; i++) out.push({ crisp: makeSprite('crisp', TONES[i]), soft: makeSprite('soft', TONES[i]) });
-    return out;
-  }
-  function rand(a, b){ return a + Math.random() * (b - a); }
-
-  function initSnow(){
-    SW = Math.round(stage.clientWidth || 0);
-    SH = Math.round(stage.clientHeight || 0);
-    if (!SW || !SH) return;
-    DPR = Math.min(window.devicePixelRatio || 1, 2);
-    canvas.width = Math.round(SW * DPR);
-    canvas.height = Math.round(SH * DPR);
-    var total = Math.round(Math.max(70, Math.min(190, (SW * SH) / 7500)));
-    var nFar = Math.round(total * 0.55), nMid = Math.round(total * 0.33), nNear = total - nFar - nMid;
-    var arr = [];
-    for (var i = 0; i < total; i++){
-      var layer = i < nFar ? 0 : (i < nFar + nMid ? 1 : 2);
-      var r = layer === 0 ? rand(0.55, 1.2) : (layer === 1 ? rand(1.2, 2.4) : rand(3.4, 7.2));
-      arr.push({
-        layer: layer,
-        x: Math.random() * SW,
-        y: Math.random() * SH,
-        r: r,
-        vy: layer === 0 ? rand(14, 26) : (layer === 1 ? rand(32, 52) : rand(66, 105)),
-        sway: layer === 0 ? rand(2, 5) : (layer === 1 ? rand(5, 11) : rand(12, 22)),
-        ph: Math.random() * 6.283,
-        fr: rand(0.28, 0.62),
-        a: layer === 0 ? rand(0.14, 0.32) : (layer === 1 ? rand(0.34, 0.62) : rand(0.14, 0.3)),
-        depth: layer === 0 ? 0.02 : (layer === 1 ? 0.05 : 0.10),
-        wm: layer === 0 ? 0.5 : (layer === 1 ? 0.8 : 1.15)
-      });
-    }
-    snow.parts = arr;
-    snow.ctx = canvas.getContext('2d');
-    if (!snow.sprites) snow.sprites = buildSprites();
-    snow.tone = -1;
+  /* picks DOM 참조 */
+  function measurePicks(){
+    picks = [];
+    if (!picksWrap) return;
+    var els = picksWrap.querySelectorAll('.hj-pick');
+    for (var i = 0; i < els.length; i++) picks.push({ el: els[i], hit: els[i].querySelector('.hj-pick__hit'), bottle: els[i].querySelector('.hj-pick__bottle') });
   }
 
-  function drawSnow(ts, dt, p){
-    var ctx = snow.ctx; if (!ctx) return;
-    var t = ts / 1000;
-    ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
-    ctx.clearRect(0, 0, SW, SH);
-    /* 야외 컷 1~3에서만 눈 — 컷4 매장 안으로 들어서면 눈이 걷힌다 */
-    var dens = 1 - 0.94 * seg(p, 0.335, 0.405);
-    if (dens < 0.006){
-      ctx.globalAlpha = 1; prevP = p; return;
-    }
-    var spr = snow.sprites[0];
-    var wind = 7 + 6 * Math.sin(t * (2 * Math.PI / 7));
-    var dpx = (prevP < 0 || p === prevP) ? 0 : (p - prevP) * range;
-    var parts = snow.parts;
-    for (var i = 0; i < parts.length; i++){
-      var q2 = parts[i];
-      q2.y += q2.vy * dt;
-      q2.x += (wind * q2.wm + Math.sin(t * q2.fr * 2 * Math.PI + q2.ph) * q2.sway) * dt;
-      q2.y += dpx * q2.depth * 0.7;
-      if (q2.y > SH + 16){ q2.y = -16; q2.x = Math.random() * SW; }
-      else if (q2.y < -24){ q2.y = SH + 16; }
-      if (q2.x < -16) q2.x = SW + 16; else if (q2.x > SW + 16) q2.x = -16;
-      var size = q2.layer === 2 ? q2.r * 5.2 : q2.r * 3.4;
-      ctx.globalAlpha = q2.a * dens;
-      ctx.drawImage(q2.layer === 2 ? spr.soft : spr.crisp, q2.x - size / 2, q2.y - size / 2, size, size);
-    }
-    ctx.globalAlpha = 1;
-    prevP = p;
-  }
-
-  function drawSnowStatic(){
-    if (!snow.ctx) initSnow();
-    var ctx = snow.ctx; if (!ctx) return;
-    ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
-    ctx.clearRect(0, 0, SW, SH);
-    var spr = snow.sprites[0], parts = snow.parts;
-    for (var i = 0; i < parts.length; i++){
-      var a = parts[i], size = a.layer === 2 ? a.r * 5.2 : a.r * 3.4;
-      ctx.globalAlpha = a.a * 0.8;
-      ctx.drawImage(a.layer === 2 ? spr.soft : spr.crisp, a.x - size / 2, a.y - size / 2, size, size);
-    }
-    ctx.globalAlpha = 1;
-  }
-
-  /* -------- rAF 루프: 홈이 보이고 히어로가 화면 안일 때만 돈다 -------- */
+  /* rAF 루프: 홈이 보이고 히어로가 화면 안일 때만 돈다 */
   function frame(ts){
     raf = 0;
     if (!active || home.hidden || document.hidden){ running = false; return; }
     var rect = track.getBoundingClientRect();
     if (rect.bottom < -40 || rect.top > window.innerHeight + 40){ running = false; return; }
-    var dt = lastTs ? Math.min(0.05, Math.max(0.001, (ts - lastTs) / 1000)) : 0.016;
     lastTs = ts;
     var p = range > 0 ? clamp01(-rect.top / range) : 0;
-    apply(p, ts, dt);
-    drawSnow(ts, dt, p);
+    apply(p, ts);
     raf = requestAnimationFrame(frame);
   }
   function kick(){
@@ -7957,75 +7819,65 @@
   }
 
   function resetInline(){
-    [shade, logo, compare, dotsWrap, grain, bloom].forEach(function(el){ if (el) el.removeAttribute('style'); });
-    for (var i = 0; i < shotEls.length; i++){
-      shotEls[i].removeAttribute('style');
-      shotEls[i].classList.toggle('is-on', i === 0);
-      shotEls[i].setAttribute('aria-hidden', i === 0 ? 'false' : 'true');
-    }
-    for (var g = 0; g < glows.length; g++) glows[g].removeAttribute('style');
+    [shade, logo, compare, dotsWrap, grain].forEach(function(el){ if (el) el.removeAttribute('style'); });
+    if (canvas) canvas.removeAttribute('style');
     for (var j = 0; j < picks.length; j++){
       picks[j].el.removeAttribute('style'); picks[j].el.classList.remove('is-on');
       if (picks[j].hit) picks[j].hit.tabIndex = -1;
       if (picks[j].bottle) picks[j].bottle.removeAttribute('style');
     }
-    shown = -1; latch = 0;
-    placeGlows();
-    lastPickOn = -2; lastDot = -2; prevP = -1;
+    lastPickOn = -2; lastDot = -2;
+  }
+
+  function render(){
+    if (home.hidden) return;
+    if (needSize) resizeCanvas();
+    if (!active){
+      var idx0 = nearestLoaded(0);
+      if (idx0 >= 0 && drawnIdx !== idx0) drawFrame(idx0);
+      return;
+    }
+    var rect = track.getBoundingClientRect();
+    var p = range > 0 ? clamp01(-rect.top / range) : 0;
+    apply(p, (window.performance && performance.now) ? performance.now() : Date.now());
   }
 
   function measure(){
     if (home.hidden) return;
-    picks = [];
-    if (picksWrap){
-      var els = picksWrap.querySelectorAll('.hj-pick');
-      for (var i = 0; i < els.length; i++) picks.push({ el: els[i], hit: els[i].querySelector('.hj-pick__hit'), bottle: els[i].querySelector('.hj-pick__bottle') });
-    }
+    measurePicks();
     var was = active;
+    var mob = mqMobile.matches;
     var on = !rm.matches && window.innerHeight >= 480 && (was || window.scrollY < 80);
     active = on;
     track.classList.toggle('is-scrub', on);
     range = on ? Math.max(0, track.offsetHeight - stage.offsetHeight) : 0;
-    placeGlows();
-    initSnow();
+    needSize = true; resizeCanvas();
+    if (isMobileSet !== mob || !set) loadSet(mob);
     if (on){
-      if (shown < 0) shown = 0;
-      lastPickOn = -2;
       kick();
+      render();
     } else {
       if (raf){ cancelAnimationFrame(raf); raf = 0; }
       running = false;
       resetInline();
       if (grain) grain.style.opacity = '0.045';
-      drawSnowStatic();
+      render();
     }
   }
 
-  /* -------- 컷 이미지 디코드 준비 -------- */
-  shotEls.forEach(function(s, i){
-    var img = s.querySelector('img');
-    if (!img) return;
-    function ok(){ ready[i] = true; if (i === 3) placeGlows(); kick(); }
-    if (img.complete && img.naturalWidth) ok();
-    else {
-      img.addEventListener('load', ok);
-      if (img.decode) img.decode().then(ok, function(){ if (img.naturalWidth) ok(); });
-    }
-  });
-
-  var scrollT = 0;
   window.addEventListener('scroll', function(){
     if (!active) return;
     if (running) return;
-    if (scrollT) return;
-    scrollT = setTimeout(function(){ scrollT = 0; kick(); }, 40);
+    kick();
   }, { passive: true });
-  window.addEventListener('resize', function(){ measure(); }, { passive: true });
+  window.addEventListener('resize', function(){ needSize = true; measure(); }, { passive: true });
   window.addEventListener('orientationchange', function(){ setTimeout(measure, 60); }, { passive: true });
   window.addEventListener('pageshow', function(){ measure(); }, { passive: true });
   document.addEventListener('visibilitychange', function(){ if (!document.hidden) kick(); });
   if (rm.addEventListener) rm.addEventListener('change', measure);
   else if (rm.addListener) rm.addListener(measure);
+  if (mqMobile.addEventListener) mqMobile.addEventListener('change', measure);
+  else if (mqMobile.addListener) mqMobile.addListener(measure);
 
   if (dotsWrap){
     dotsWrap.addEventListener('click', function(e){
