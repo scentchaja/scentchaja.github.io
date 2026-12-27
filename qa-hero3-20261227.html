@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>임시 QA — hero v3 (2026-12-27)</title>
+<style>
+  html,body{margin:0;background:#111;}
+  #frame{border:0;display:block;background:#000;}
+  #panel{position:fixed;right:6px;top:6px;z-index:99;font:11px/1.4 ui-monospace,monospace;color:#fff;background:rgba(0,0,0,.72);padding:6px 8px;max-width:380px;white-space:pre-wrap;word-break:break-all;}
+</style></head>
+<body>
+<iframe id="frame" src="about:blank"></iframe>
+<div id="panel">loading…</div>
+<script>
+(function(){
+  var params = new URLSearchParams(location.search);
+  var W = +params.get('w') || 390, H = +params.get('h') || 844;
+  var f = document.getElementById('frame'), panel = document.getElementById('panel');
+  f.width = W; f.height = H;
+  var errs = [];
+  window.__ready = false;
+
+  function hideScrollbars(){
+    var d = f.contentDocument;
+    var st = d.createElement('style');
+    st.textContent = '::-webkit-scrollbar{display:none!important} html{scrollbar-width:none!important}';
+    d.head.appendChild(st);
+  }
+  function waitReady(){
+    var d = f.contentDocument, tries = 0;
+    var t = setInterval(function(){
+      tries++;
+      var track = d.getElementById('heroJ2');
+      var picks = d.querySelectorAll('.hj-pick').length;
+      var sums = d.getElementById('dailySum');
+      if (track && picks === 3 && sums && sums.children.length === 3 && d.querySelector('#hjCompare .hj-cmp__item')){
+        clearInterval(t); window.__ready = true; hideScrollbars();
+        panel.textContent = 'ready ' + W + 'x' + H + ' scrub=' + track.classList.contains('is-scrub');
+      } else if (tries > 100){
+        clearInterval(t); window.__ready = 'timeout picks=' + picks;
+        panel.textContent = 'timeout picks=' + picks;
+      }
+    }, 100);
+  }
+  function attach(){
+    var w = f.contentWindow;
+    try {
+      w.addEventListener('error', function(e){ errs.push('err:' + (e.message || e.type)); });
+      w.addEventListener('unhandledrejection', function(e){ errs.push('rej:' + e.reason); });
+      var ce = w.console.error, cw = w.console.warn;
+      w.console.error = function(){ errs.push('error:' + [].slice.call(arguments).join(' ')); ce.apply(w.console, arguments); };
+      w.console.warn = function(){ errs.push('warn:' + [].slice.call(arguments).join(' ')); cw.apply(w.console, arguments); };
+    } catch(e){ errs.push('attach:' + e.message); }
+    waitReady();
+  }
+
+  window.__qa = {
+    errs: function(){ return errs.slice(); },
+    doc: function(){ return f.contentDocument; },
+    win: function(){ return f.contentWindow; },
+    scrollToY: function(y, cb){
+      var w = f.contentWindow;
+      w.scrollTo(0, Math.round(y));
+      requestAnimationFrame(function(){ requestAnimationFrame(function(){ cb && cb(window.__qa.metrics()); }); });
+    },
+    setP: function(p, cb){
+      var w = f.contentWindow, d = f.contentDocument;
+      var track = d.getElementById('heroJ2'), stage = track.querySelector('.hero-j2__stage');
+      var scrub = track.classList.contains('is-scrub');
+      var range = scrub ? Math.max(0, track.offsetHeight - stage.offsetHeight) : 0;
+      var y = scrub ? (track.getBoundingClientRect().top + w.scrollY + range * p) : 0;
+      w.scrollTo(0, Math.round(y));
+      requestAnimationFrame(function(){ requestAnimationFrame(function(){
+        var m = window.__qa.metrics(p);
+        if (cb) cb(m); else window.__lastM = m;
+      }); });
+      return true;
+    },
+    metrics: function(p){
+      var w = f.contentWindow, d = f.contentDocument;
+      var track = d.getElementById('heroJ2'), stage = track.querySelector('.hero-j2__stage');
+      var scrub = track.classList.contains('is-scrub');
+      var range = scrub ? Math.max(0, track.offsetHeight - stage.offsetHeight) : 0;
+      var cp = scrub ? Math.max(0, Math.min(1, -track.getBoundingClientRect().top / range)) : 0;
+      function q(s){ return track.querySelector(s); }
+      function cs(el){
+        if (!el) return null;
+        var c = w.getComputedStyle(el);
+        return { o: Math.round(c.opacity * 1000) / 1000, v: c.visibility, d: c.display };
+      }
+      var picks = [].slice.call(track.querySelectorAll('.hj-pick')).map(function(el){
+        return { o: Math.round((+w.getComputedStyle(el).opacity) * 1000) / 1000, on: el.classList.contains('is-on'), tf: el.style.transform };
+      });
+      var tints = [0,1,2].map(function(i){ var el = q('.hj-tint--' + i); return el ? { o: Math.round((+w.getComputedStyle(el).opacity) * 1000) / 1000, tf: el.style.transform } : null; });
+      var cmpVisible = Math.max(
+        scrub ? 0 : 1,
+        Math.max(cs(picks.length ? track.querySelector('.hj-pick') : null) ? 0 : 0, 0)
+      );
+      return {
+        p: Math.round(cp * 1000) / 1000, scrollY: Math.round(w.scrollY), scrub: scrub, range: range,
+        heroH: track.offsetHeight, stageH: stage.offsetHeight,
+        base: cs(q('.hero-j2__media')), s2: cs(q('.hj-shot--2')), s3: cs(q('.hj-shot--3')),
+        shade: cs(q('.hj-shade')), tints: tints, logo: cs(q('.hj-logo')),
+        grain: cs(q('.hj-grain')), picks: picks, cmp: cs(q('#hjCompare')),
+        dots: cs(q('.hj-dots')), cue: cs(q('.hj-cue')),
+        activeDot: (track.querySelector('.hj-dot[aria-current="true"]') || {}).textContent || null,
+        overflowX: d.documentElement.scrollWidth - d.documentElement.clientWidth,
+        errs: errs.slice()
+      };
+    },
+    snowCheck: function(){
+      return new Promise(function(res){
+        var d = f.contentDocument, c = d.querySelector('.hj-snow');
+        var g = c.getContext('2d');
+        function snap(){
+          var img = g.getImageData(0, 0, c.width, c.height).data;
+          var sum = 0, hash = 0, nonzero = 0;
+          for (var i = 3; i < img.length; i += 4){ var a = img[i]; if (a > 8) nonzero++; sum += a; hash = (hash * 31 + a) >>> 0; }
+          return { sum: sum, hash: hash, nonzero: nonzero };
+        }
+        var a = snap();
+        setTimeout(function(){ var b = snap(); res({ w: c.width, h: c.height, a: a, b: b, diff: a.hash !== b.hash }); }, 200);
+      });
+    },
+    /* 향 카드 탭 → 상세 모달 + 쿠팡 버튼 확인 */
+    openPick: function(i){
+      var d = f.contentDocument, w = f.contentWindow;
+      var pick = d.querySelectorAll('.hj-pick')[i || 0];
+      var btn = pick && pick.querySelector('.hj-pick__hit');
+      if (!btn) return { ok: false };
+      btn.click();
+      return new Promise(function(res){
+        setTimeout(function(){
+          var m = d.getElementById('modal');
+          var body = m ? (m.querySelector('.m-body') || m) : null;
+          var buy = m ? m.querySelector('a[href*="coupang"], .pick-btn--buy, .m-buy, #modalBuy') : null;
+          var txt = body ? body.innerText.replace(/\s+/g, ' ').slice(0, 300) : '';
+          res({ ok: !!(m && !m.hidden), modalHidden: m ? m.hidden : null, buyText: buy ? buy.innerText.trim().slice(0, 60) : null, buyHref: buy ? (buy.getAttribute('href') || '').slice(0, 80) : null, bodyStart: txt });
+        }, 450);
+      });
+    },
+    closeModal: function(){
+      var d = f.contentDocument;
+      var c = d.getElementById('modalClose');
+      if (c) c.click();
+      return !!(c);
+    },
+    /* 헤더·푸터 이용약관 모달 열고 본문 확인 */
+    openTerms: function(){
+      var d = f.contentDocument;
+      var b = d.querySelector('[data-legal="terms"]');
+      if (!b) return { ok: false };
+      b.click();
+      return new Promise(function(res){
+        setTimeout(function(){
+          var m = d.getElementById('modal'), body = d.getElementById('modalBody');
+          var t = body ? body.innerText : '';
+          res({ ok: !!(m && !m.hidden), hasAI: t.indexOf('AI 생성 이미지 안내') >= 0, hasVirtual: t.indexOf('가상 인물') >= 0, len: t.length, snippet: t.slice(0, 400).replace(/\s+/g, ' ') });
+        }, 400);
+      });
+    }
+  };
+
+  f.addEventListener('load', attach);
+  f.src = 'index.html?qa=' + Date.now();
+})();
+</script>
+</body></html>
