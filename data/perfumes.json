@@ -1,9 +1,9 @@
 {
  "meta": {
   "project": "SCENTCHAJA(센차자) 향수 아카이브",
-  "version": "4.3",
-  "builtAt": "2026-12-25 (KST)",
-  "count": 315,
+  "version": "4.4",
+  "builtAt": "2026-12-28 (KST)",
+  "count": 316,
   "sources": [
    "projects/sayu/perfumes-detail-data.json (14종)",
    "projects/sayu/perfumes-detail-extra.json (30종)",
@@ -16,7 +16,8 @@
    "projects/scentchaja/.work/update_trends_20261222_1030.py (3종)",
    "projects/scentchaja/.work/update_trends_20261223_1030.py (2종)",
    "projects/scentchaja/.work/update_trends_20261224_1030.py (1종)",
-   "projects/scentchaja/.work/update_trends_20261225_1030.py (1종)"
+   "projects/scentchaja/.work/update_trends_20261225_1030.py (1종)",
+   "projects/scentchaja/.work/update_trends_20261228_1030.py (1종)"
   ],
   "tagBasis": "moods·weight·occ·budget은 수집 데이터 그대로, 나이대(ageGroups)·직업군(occupations)은 향조·무게감·가격대·상황을 규칙으로 파생.",
   "ratingPolicy": "overall.score는 확인된 출처 평점의 단순 평균. 순위는 취향 적합도 기준이며 평점은 구매 참고 지표.",
@@ -151,6 +152,14 @@
     "jimmychoo-iwantchoo-midnight"
    ],
    "note": "트렌드 정기 업데이트(2026-12-25 10:30)에서 신규 향수 1종 추가(314→315). 지미추 아이 원 추 미드나잇 오 드 퍼퓸(I Want Choo Midnight, 아이 원 추 컬렉션 다섯 번째·창립 30주년 메탈릭 퍼플 보틀·플로럴 구르망 우디·100ml 215,000원·2026-12-29 센티드 바 인터퍼퓸 네이버 스토어 국내 출시·Fragrantica 3.67/173표·실물 보틀 이미지 375×500)."
+  },
+  "trendUpdate20261228": {
+   "addedAt": "2026-12-28 10:30 (KST)",
+   "added": 1,
+   "ids": [
+    "dior-addict-vanillaglow"
+   ],
+   "note": "트렌드 정기 업데이트(2026-12-28 10:30)에서 신규 향수 1종 추가(315→316). 디올 어딕트 바닐라 글로우 오 드 퍼퓸(Dior Addict Vanilla Glow, 프란시스 커정 조향·프루티 플로럴 구르망·버터 옐로 보틀·30ml 101,000원/50ml 171,000원/100ml 238,000원·20ml 롤러-펄 84,000원·2026-12-28 온라인 부티크 선공개·2027-01-01 오프라인 66곳·Fragrantica 3.71/7표·실물 보틀 이미지 375×500)."
   }
  },
  "perfumes": [
@@ -48080,6 +48089,180 @@
    "imageWidth": 375,
    "imageHeight": 500,
    "batch": "trend_update_20261225"
+  },
+  {
+   "id": "dior-addict-vanillaglow",
+   "brand": "DIOR",
+   "brandKo": "디올",
+   "name": "ADDICT VANILLA GLOW EAU DE PARFUM",
+   "nameKo": "디올 어딕트 바닐라 글로우 오 드 퍼퓸",
+   "alias": "ADDICT GLOW",
+   "concentration": "오 드 퍼퓸(EDP)",
+   "gender": "women",
+   "family": "플로럴 구르망 · 바닐라",
+   "launched": 2027,
+   "perfumer": "Francis Kurkdjian",
+   "image": "assets/perfumes/dior-addict-vanillaglow.jpg",
+   "imageSource": "Fragrantica 보틀 이미지(fimgs.net 375×500, 2026-12-28 확인)",
+   "sizes": [
+    "30ml",
+    "50ml",
+    "100ml"
+   ],
+   "priceLines": [
+    "30ml · 101,000원 (디올 뷰티 온라인 부티크, 2026-12-28 확인)",
+    "50ml · 171,000원 (디올 뷰티 온라인 부티크, 2026-12-28 확인)",
+    "100ml · 238,000원 (베이비뉴스 2026-12-28 보도)",
+    "20ml 롤러-펄 · 84,000원 (디올 뷰티 온라인 부티크, 2026-12-28 확인)",
+    "판매 일정: 12월 28일 온라인 부티크 선공개 → 2027년 1월 1일 오프라인 66곳·롯데온·SSG.COM·카카오 선물하기"
+   ],
+   "price": "101,000원 (30ml)",
+   "priceKrw": "30ml · 101,000원 / 50ml · 171,000원 / 100ml · 238,000원",
+   "priceBand": "10~20만 원대(30~50ml)",
+   "priceVolume": "30~50ml 기준",
+   "priceNote": "디올 뷰티 온라인 부티크 30ml 101,000원·50ml 171,000원(2026-12-28 확인), 100ml 238,000원·20ml 롤러-펄 84,000원(베이비뉴스 2026-12-28). 12월 28일 온라인 부티크에서 먼저 공개되고, 2027년 1월 1일부터 전국 백화점 크리스챤 디올 뷰티 매장·부티크 등 오프라인 66곳과 롯데온·SSG.COM 등 온라인 기업몰 6곳, 카카오톡 선물하기에서도 판매됩니다.",
+   "longevity": "출시 직후 — Fragrantica 초기 투표 기준 (표본 7표·개인차 큼)",
+   "longevityBasis": "Fragrantica 평점 3.71/5·7표(2026-12-28 확인). 출시 직후라 지속력·확산력 투표가 아직 적습니다.",
+   "sillage": "중간 — 크리미한 바닐라가 팔 안쪽에서 번지는 구르망(초기 후기 기준)",
+   "notes": "캔디드 레몬 · 오렌지 / 네롤리 · 자스민 · 바닐라 꽃 / 바닐라 휘핑크림 · 통카빈 앱솔루트 · 비스킷 · 버터리 쇼트브레드",
+   "notesPyramid": {
+    "top": "캔디드 레몬 · 오렌지",
+    "middle": "네롤리 · 자스민 · 바닐라 꽃",
+    "base": "바닐라 휘핑크림 · 통카빈 앱솔루트 · 비스킷 · 버터리 쇼트브레드"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 설탕에 절인 레몬과 오렌지가 달콤하고 산뜻하게 올라옵니다.",
+    "30분 뒤: 자스민과 네롤리, 바닐라 꽃이 어우러져 화사한 화이트 플로럴이 됩니다.",
+    "남는 잔향(3시간~): 바닐라 휘핑크림에 통카빈·비스킷·버터리 쇼트브레드가 겹쳐 바닐라 치즈케이크 같은 크리미한 구르망이 남습니다."
+   ],
+   "season": "가을·겨울 중심 — 봄에도 가볍게",
+   "dayNight": "낮·밤 모두",
+   "style": "니트 · 데일리 · 연말 선물",
+   "likes": [
+    "크리미한 바닐라 구르망을 좋아하는 분",
+    "디올 어딕트 라인의 플로럴·프루티 향을 즐기는 분",
+    "버터 옐로 보틀처럼 밝은 향수를 찾는 분"
+   ],
+   "cautions": [
+    "출시 직후라 시향 후기와 지속력 정보가 아직 적습니다(Fragrantica 7표).",
+    "달콤한 바닐라·비스킷 계열이라 단 향을 부담스러워하면 무겁게 느껴질 수 있습니다.",
+    "100ml는 238,000원으로 가격대가 있습니다."
+   ],
+   "ratings": [
+    {
+     "site": "Fragrantica",
+     "score": 3.71,
+     "count": 7,
+     "unit": "표",
+     "scale": 5,
+     "url": "https://www.fragrantica.kr/perfumes/Dior/Addict-Vanilla-Glow-150432.html",
+     "verified": true,
+     "note": "Fragrantica 평점 3.71/5 · 7표(2026-12-28 확인). 출시 직후 초기 투표라 표본이 적음."
+    }
+   ],
+   "reviewSummary": [
+    "Fragrantica 3.71/5(7표) — 출시 직후 초기 투표로 표본이 적습니다.",
+    "디올 공식은 달콤한 레몬 에센스, 마다가스카르산 바닐라 플래니폴리아 추출물, 통카빈 앱솔루트를 핵심으로 소개합니다. 설탕에 절인 레몬과 크리미한 바닐라 꽃에 비스킷 같은 통카빈이 겹치는 구르망입니다.",
+    "디올 퍼퓸 크리에이티브 디렉터 프란시스 커정이 조향했고, 바닐라 꽃의 황금빛에서 영감을 받은 버터 옐로 보틀을 썼습니다. 20ml 롤러-펄은 로지·퍼플·피치·바닐라 글로우 4종으로 나왔습니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "디올 뷰티 온라인 부티크 — 디올 어딕트 바닐라 글로우",
+     "url": "https://www.dior.com/ko_kr/beauty/products/%EB%94%94%EC%98%AC-%EC%96%B4%EB%94%95%ED%8A%B8-%EB%B0%94%EB%8B%90%EB%9D%BC-%EA%B8%80%EB%A1%9C%EC%9A%B0-Y0000407.html",
+     "type": "store",
+     "verified": true,
+     "note": "30ml 101,000원·50ml 171,000원, 12월 28일 온라인 부티크 선공개. 2026-12-28 확인."
+    },
+    {
+     "label": "베이비뉴스 — 2027 디올 어딕트 컬렉션 출시: 용량별 가격과 판매 일정",
+     "url": "https://www.ibabynews.com/news/articleView.html?idxno=159067",
+     "type": "search",
+     "verified": true,
+     "note": "30ml 10만1000원·50ml 17만1000원·100ml 23만8000원, 롤러-펄 20ml 8만4000원. 12월 28일 온라인 부티크 선공개, 1월 1일 오프라인 66곳·롯데온·SSG.COM·카카오 선물하기. 2026-12-28."
+    },
+    {
+     "label": "로이슈 — 디올 뷰티, 립 제품 2종·향수 2종으로 2027 어딕트 컬렉션 구성",
+     "url": "https://www.lawissue.co.kr/view.php?ud=202612281010065545204ead0791_12",
+     "type": "search",
+     "verified": true,
+     "note": "바닐라 글로우·롤러-펄, 프란시스 커정. 2026-12-28."
+    },
+    {
+     "label": "세계일보 — K뷰티, 새해 경쟁력 강화: 2027 디올 어딕트 컬렉션",
+     "url": "https://www.segye.com/newsView/20261228504907",
+     "type": "search",
+     "verified": true,
+     "note": "2026-12-28 10:29."
+    },
+    {
+     "label": "Fragrantica — Addict Vanilla Glow Dior",
+     "url": "https://www.fragrantica.kr/perfumes/Dior/Addict-Vanilla-Glow-150432.html",
+     "type": "review",
+     "verified": true,
+     "note": "평점 3.71(7표), 2027년 출시, 조향 Francis Kurkdjian. 2026-12-28 확인."
+    }
+   ],
+   "overall": {
+    "score": 3.71,
+    "scale": 5,
+    "basis": "확인된 출처 평점을 5점 만점으로 환산한 단순 평균 (Fragrantica 3.71 · 출시 직후 초기 7표)",
+    "sourcesUsed": [
+     "Fragrantica"
+    ],
+    "totalCount": 7
+   },
+   "overallScore": 3.71,
+   "budget": 3,
+   "moods": [
+    "sweet",
+    "warm",
+    "romantic"
+   ],
+   "weight": "balanced",
+   "occ": [
+    "daily",
+    "date",
+    "special"
+   ],
+   "avoid": [],
+   "feeling": "설탕에 절인 레몬이 산뜻하게 열리고, 자스민·네롤리와 크리미한 바닐라 꽃이 번진 뒤 통카빈·비스킷이 포근하게 남는 바닐라 구르망.",
+   "moment": "데일리, 연말 약속과 선물",
+   "longNote": "출시 직후 — 초기 후기 기준",
+   "q": "디올 어딕트 바닐라 글로우 오 드 퍼퓸 Dior Addict Vanilla Glow",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "sweet",
+    "floral",
+    "powdery"
+   ],
+   "ageGroups": [
+    "20대 초반",
+    "20대 후반~30대",
+    "40대+"
+   ],
+   "occupations": [
+    "오피스·직장인",
+    "학생·캠퍼스",
+    "크리에이티브·자유직"
+   ],
+   "seasonTags": [
+    "fall",
+    "winter",
+    "spring"
+   ],
+   "seasonText": "가을·겨울 중심 — 봄에도 가볍게",
+   "dayNightTags": [
+    "day",
+    "night"
+   ],
+   "styleText": "니트 · 데일리 · 연말 선물",
+   "imageWidth": 375,
+   "imageHeight": 500,
+   "batch": "trend_update_20261228"
   }
  ]
 }
