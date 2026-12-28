@@ -2089,10 +2089,58 @@
   .sumcard__brand{font-size:10.5px; font-weight:700; letter-spacing:1.4px; text-transform:uppercase; color:#8A8377; line-height:1.4;}
   .sumcard__price{font-size:11.5px; font-weight:600; color:#3D3A35; margin-top:2px; font-variant-numeric:tabular-nums; word-break:keep-all;}
   .daily__cta{display:flex; justify-content:center; padding-bottom:clamp(26px,3.4vw,44px);}
+  /* ③ 2단 에디토리얼 — THE PROCESS */
+  .oyla-process{background:var(--oyla-bg); color:var(--oyla-ink); padding:clamp(64px, 8.6vw, 128px) 0 clamp(56px, 7vw, 100px); border-top:1px solid var(--oyla-line);}
+  .oyla-process__grid{max-width:1495px; margin:0 auto; padding:0 var(--pad); display:grid; grid-template-columns:minmax(0,1fr); gap:clamp(28px, 4vw, 56px);}
+  @media(min-width:900px){ .oyla-process__grid{grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr); align-items:start; gap:clamp(36px, 5.4vw, 96px);} }
+  .oyla-process__left{min-width:0;}
+  @media(min-width:900px){ .oyla-process__left{position:sticky; top:calc(var(--head) + clamp(28px, 5vh, 56px)); align-self:start;} }
+  .oyla-process__k{display:inline-flex; align-items:center; gap:10px; font-size:11px; font-weight:700; letter-spacing:3.4px; text-transform:uppercase; color:var(--oyla-red); line-height:1.5;}
+  .oyla-process__k::before{content:""; width:22px; height:2px; border-radius:2px; background:var(--oyla-red); flex:none;}
+  .oyla-process__title{font-family:var(--oyla-serif); font-weight:600; font-size:clamp(34px, 4.6vw, 68px); line-height:1.1; letter-spacing:-.045em; margin:14px 0 16px; word-break:keep-all;}
+  .oyla-process__title em{font-style:normal; font-weight:500;}
+  .oyla-process__small{font-size:11px; font-weight:600; letter-spacing:.02em; color:#8A8377; margin-bottom:14px;}
+  .oyla-process__body{font-size:13.5px; line-height:1.9; color:#4A463F; max-width:440px; margin-bottom:24px; word-break:keep-all;}
+  .oyla-process__list{list-style:none; border-top:1px solid var(--oyla-line); margin:0; padding:0;}
+  .oyla-process__list li{padding:clamp(22px, 3vw, 40px) 0 clamp(24px, 3.2vw, 44px); border-bottom:1px solid var(--oyla-line);}
+  .oyla-process__no{font-size:10.5px; font-weight:700; letter-spacing:2.4px; color:var(--oyla-red); margin-bottom:clamp(10px,1.4vw,18px); line-height:1.4;}
+  .oyla-process__h{font-family:var(--oyla-serif); font-weight:600; font-size:clamp(26px, 3.1vw, 46px); line-height:1.2; letter-spacing:-.04em; margin:0 0 12px; color:var(--oyla-ink); word-break:keep-all;}
+  .oyla-process__h em{font-style:normal; font-weight:500;}
+  .oyla-process__p{font-size:13px; line-height:1.85; color:#4A463F; max-width:520px; word-break:keep-all;}
+
+  /* ④ 딥 레드 마무리 CTA */
+  .oyla-red{position:relative; overflow:hidden; background:radial-gradient(900px 480px at 50% 0%, rgba(255,255,255,.09), transparent 62%), var(--oyla-red); color:#fff; text-align:center; padding:clamp(72px, 10.5vw, 148px) var(--pad);}
+  .oyla-red__inner{max-width:1100px; margin:0 auto; display:flex; flex-direction:column; align-items:center;}
+  .oyla-red__k{font-size:11px; font-weight:700; letter-spacing:3.6px; text-transform:uppercase; color:rgba(255,255,255,.8); line-height:1.5;}
+  .oyla-red__title{font-family:var(--oyla-serif); font-weight:600; font-size:clamp(36px, 6vw, 92px); line-height:1.1; letter-spacing:-.045em; color:#fff; margin:clamp(14px, 2vw, 26px) 0 clamp(16px, 2vw, 24px); word-break:keep-all;}
+  .oyla-red__title em{font-style:normal; font-weight:500;}
+  .oyla-red__sub{font-size:13px; line-height:1.7; color:rgba(255,255,255,.82); margin:0 0 clamp(22px, 2.8vw, 32px);}
+  .oyla-red .pill-cta{pointer-events:auto;}
+
+  /* 아카이브 맨 위 — '오늘의 3향 보러가기' 슬림 배너 */
+  .daily-banner{display:flex; align-items:center; gap:12px; width:100%; margin:0 0 clamp(20px, 2.6vw, 30px); padding:7px 10px 7px 8px; border:1px solid var(--oyla-line); border-radius:100px; background:#fff; box-shadow:var(--shadow-sm); text-align:left; transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease;}
+  .daily-banner:hover{transform:translateY(-2px); box-shadow:var(--shadow-md); border-color:#DCD3C4;}
+  .daily-banner__badge{flex:none; display:inline-flex; align-items:center; gap:7px; height:34px; padding:0 14px; border-radius:100px; background:var(--oyla-ink); color:#fff; font-size:11px; font-weight:700; letter-spacing:.06em; white-space:nowrap;}
+  .daily-banner__badge::before{content:""; width:6px; height:6px; border-radius:50%; background:#FF8E76; flex:none;}
+  .daily-banner__text{flex:1 1 auto; min-width:0; font-size:12.5px; font-weight:500; color:#3C3833; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; letter-spacing:-.005em;}
+  .daily-banner__text b{font-weight:700; color:var(--ink);}
+  .daily-banner__go{flex:none; display:inline-flex; align-items:center; gap:5px; min-height:34px; padding:0 12px; font-size:11.5px; font-weight:700; letter-spacing:.02em; color:var(--accent-deep); white-space:nowrap;}
+  .daily-banner__go i{font-style:normal; display:inline-block; transition:transform .2s ease;}
+  .daily-banner:hover .daily-banner__go i{transform:translateY(3px);}
+  /* ④ 아카이브 배너 하단 · 모바일 오버라이드 (2026-12-28 28e4636 누락분 복원) */
+
   @media (max-width:768px){
     .daily__head{align-items:flex-start; gap:8px 14px; padding-top:22px; padding-bottom:12px;}
     .daily__side{max-width:100%; text-align:left;}
     .daily__sub{font-size:12px; line-height:1.65;}
+    .oyla-process{padding:52px 0 46px;}
+    .oyla-process__title{font-size:clamp(30px, 8.6vw, 40px);}
+    .oyla-process__h{font-size:clamp(23px, 6.4vw, 30px);}
+    .oyla-red__title{font-size:clamp(34px, 9.6vw, 46px);}
+    .daily-banner{gap:8px; padding:7px 8px;}
+    .daily-banner__badge{padding:0 11px; font-size:10.5px;}
+    .daily-banner__text{font-size:11.5px;}
+    .daily-banner__go{padding:0 8px; font-size:11px;}
   }
   @media (min-width:900px){
     .sumcard{padding:16px 14px;}
@@ -2252,8 +2300,8 @@
 
 </style>
 <!-- hero Scroll Scrub 첫 프레임 프리로드 (PC 16:9 · 모바일 9:16) -->
-<link rel="preload" as="image" href="assets/hero/frames_desktop/f_000.webp?v=20261228j2hd" media="(min-width: 768px)" />
-<link rel="preload" as="image" href="assets/hero/frames_mobile/f_000.webp?v=20261228j2hd" media="(max-width: 767px)" />
+<link rel="preload" as="image" href="assets/hero/frames_desktop/f_000.webp?v=20261228v4" media="(min-width: 768px)" />
+<link rel="preload" as="image" href="assets/hero/frames_mobile/f_000.webp?v=20261228v4" media="(max-width: 767px)" />
 </head>
 <body>
 
@@ -2370,8 +2418,8 @@
     <div class="hero-j2__stage">
       <canvas class="hj-canvas" id="hjCanvas" aria-hidden="true"></canvas>
       <picture class="hj-poster" aria-hidden="true">
-        <source media="(max-width: 767px)" srcset="assets/hero/frames_mobile/f_000.webp?v=20261228j2hd" type="image/webp" width="1080" height="1920" />
-        <img src="assets/hero/frames_desktop/f_000.webp?v=20261228j2hd" alt="" width="1920" height="1080" fetchpriority="high" decoding="async" />
+        <source media="(max-width: 767px)" srcset="assets/hero/frames_mobile/f_000.webp?v=20261228v4" type="image/webp" width="1080" height="1920" />
+        <img src="assets/hero/frames_desktop/f_000.webp?v=20261228v4" alt="" width="1920" height="1080" fetchpriority="high" decoding="async" />
       </picture>
       <div class="hero-j2__scrim" aria-hidden="true"></div>
       <div class="hj-shade" aria-hidden="true"></div>
@@ -7581,7 +7629,7 @@
 </script>
 <script>
 /* 2026-12-27 — hero v2 「향수 쇼윈도 — 긴 이야기」 Dreamina Seedance 2.6 연속영상 → Apple식 Scroll Scrub
-   · 90 WebP 프레임(PC 1920×1080 q92/86 · 모바일 1080×1920 q92/87, 8초 원테이크 192→90 샘플, f_078~089는 실물 추천 3병 피날레 컷으로 디졸브 q90, 캐시버스터 ?v=20261228j2hd) · 전부 프리로드(첫 프레임 → 6칸 간격 → 나머지) · 보간 없이 즉시 스왑
+   · 90 WebP 프레임(PC 1920×1080 · 모바일 1080×1920): f_000–026 걷기 원테이크(창문 안 3병 = 실물 레플리카/미스 디올/떼르 데르메스 합성) → f_027–089 실물 3병 쇼윈도 줌(inside_real3, 공병→실물 변신 0프레임), 캐시버스터 ?v=20261228v4 · 전부 프리로드(첫 프레임 → 6칸 간격 → 나머지) · 보간 없이 즉시 스왑
    · p 0.00–0.45: 프레임 0→89 스크럽 (걷기 → 멈춤 → 쇼윈도 → 트라버틴 기단 위 실물 추천 3병) — Canvas 2D cover(좌우 여백 0%)
    · p 0.45–1.00: 01 → 02 → 03 럭셔리 모션(고스트 넘버 패럴랙스·마스크 리빌 / 보틀 3D 부유·스케일 / 글자 시차 등장 / 3병 부채꼴 비교) — SEASONAL EDIT · 12월 겨울
    · passive scroll + requestAnimationFrame · iOS Safari 안전 · 전환 블룸 0
@@ -7609,7 +7657,7 @@
   var running = false, raf = 0, lastTs = 0;
 
   var FRAME_COUNT = 90, SCRUB_END = 0.45;
-  var FRAME_VER = '?v=20261228j2hd';   /* 2026-12-28 확정 J2 잠금 원테이크 캐시버스터 */
+  var FRAME_VER = '?v=20261228v4';   /* 2026-12-28 v4: 걷기(실물 3병 합성 f_000–026) → 실물 3병 쇼윈도 줌(f_027–089), 공병→실물 변신 0 · 캐시버스터 */
   var DESK = { base: 'assets/hero/frames_desktop/f_', w: 1920, h: 1080 };
   var MOB  = { base: 'assets/hero/frames_mobile/f_',  w: 1080, h: 1920 };
   var set = null;                    /* 현재 로드된 프레임 세트 */
