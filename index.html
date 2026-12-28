@@ -1945,8 +1945,8 @@
   .pill-cta--onred .pill-cta__ico{background:var(--oyla-red); color:#fff;}
 
   /* ①-2026-12-27 hero v2 「향수 쇼윈도 — 긴 이야기」 — Dreamina Seedance 2.6 연속영상 → Apple식 Scroll Scrub
-     · 90 WebP 프레임(PC 1920×1080 q92/87 · 모바일 1080×1920 q92/85, 2026-12-28 HD 리마스터)을 Canvas 2D cover 드로잉(좌우 여백 0%)
-     · p 0 → 0.45: 프레임 0→89 스크럽(걷기 → 멈춤 → 쇼윈도 → 트라버틴 기단 위 3병) · 보간 없음
+     · 113 WebP 프레임(PC 1920×1080 · 모바일 1080×1920, 2026-12-28 v5 연속 푸시인 브리지)을 Canvas 2D cover 드로잉(좌우 여백 0%)
+     · p 0 → 0.45: 프레임 0→112 스크럽(걷기 f_000–026 → 카메라 푸시인+패닝 브리지 f_027–050 → 실물 3병 쇼윈도 줌 f_051–112) · 보간 없음
      · p 0.45 → 1.00: 마지막 프레임 위에 01 → 02 → 03 → 3향 비교 + 나의 향수 찾기
      · 전환 블룸 없음 · 첫 프레임은 하단 로고만 · 900svh sticky 스크럽 */
   .hero-j2{position:relative; isolation:isolate; margin-top:calc(var(--head) * -1); height:100vh; height:100svh; min-height:560px; background:#0D1117; color:#fff; overflow:hidden;}
@@ -2300,8 +2300,8 @@
 
 </style>
 <!-- hero Scroll Scrub 첫 프레임 프리로드 (PC 16:9 · 모바일 9:16) -->
-<link rel="preload" as="image" href="assets/hero/frames_desktop/f_000.webp?v=20261228v4" media="(min-width: 768px)" />
-<link rel="preload" as="image" href="assets/hero/frames_mobile/f_000.webp?v=20261228v4" media="(max-width: 767px)" />
+<link rel="preload" as="image" href="assets/hero/frames_desktop/f_000.webp?v=20261228v5" media="(min-width: 768px)" />
+<link rel="preload" as="image" href="assets/hero/frames_mobile/f_000.webp?v=20261228v5" media="(max-width: 767px)" />
 </head>
 <body>
 
@@ -2409,7 +2409,7 @@
      ============================================================ -->
 <main id="viewHome" class="view home" hidden>
 
-  <!-- hero 「향수 쇼윈도 — 긴 이야기」 v2 — 확정 J2 잠금 마스터(hero_j2_exact_locked_20261228.png)를 첫 프레임으로 자체 videos 8초 원테이크(PC 16:9·모바일 9:16) → 90프레임 WebP + 실물 추천 3병 피날레 컷 → Apple식 Scroll Scrub
+  <!-- hero 「향수 쇼윈도 — 긴 이야기」 v2 — 확정 J2 잠금 마스터(hero_j2_exact_locked_20261228.png)를 첫 프레임으로 자체 videos 8초 원테이크(PC 16:9·모바일 9:16) → 113프레임 WebP(걷기 27 + f_026→inside 연속 푸시인·패닝 브리지 24 + 실물 3병 쇼윈도 줌 62) → Apple식 Scroll Scrub
        · p 0→0.45: Canvas 프레임 스크럽(걷기 → 멈춤 → 쇼윈도 → 트라버틴 기단 위 실물 추천 3병, 단일 원테이크 · 워터마크 0%)
        · p 0.45→1.00: 01→02→03 럭셔리 모션(고스트 넘버·보틀 3D 부유·시차 리빌) → 3향 부채꼴 비교 + 나의 향수 찾기 (SEASONAL EDIT · 12월 겨울)
        · 전환 블룸 0 · 좌우 여백 0%(cover) · 첫 프레임은 하단 로고만 · 900svh sticky
@@ -2418,8 +2418,8 @@
     <div class="hero-j2__stage">
       <canvas class="hj-canvas" id="hjCanvas" aria-hidden="true"></canvas>
       <picture class="hj-poster" aria-hidden="true">
-        <source media="(max-width: 767px)" srcset="assets/hero/frames_mobile/f_000.webp?v=20261228v4" type="image/webp" width="1080" height="1920" />
-        <img src="assets/hero/frames_desktop/f_000.webp?v=20261228v4" alt="" width="1920" height="1080" fetchpriority="high" decoding="async" />
+        <source media="(max-width: 767px)" srcset="assets/hero/frames_mobile/f_000.webp?v=20261228v5" type="image/webp" width="1080" height="1920" />
+        <img src="assets/hero/frames_desktop/f_000.webp?v=20261228v5" alt="" width="1920" height="1080" fetchpriority="high" decoding="async" />
       </picture>
       <div class="hero-j2__scrim" aria-hidden="true"></div>
       <div class="hj-shade" aria-hidden="true"></div>
@@ -7629,8 +7629,8 @@
 </script>
 <script>
 /* 2026-12-27 — hero v2 「향수 쇼윈도 — 긴 이야기」 Dreamina Seedance 2.6 연속영상 → Apple식 Scroll Scrub
-   · 90 WebP 프레임(PC 1920×1080 · 모바일 1080×1920): f_000–026 걷기 원테이크(창문 안 3병 = 실물 레플리카/미스 디올/떼르 데르메스 합성) → f_027–089 실물 3병 쇼윈도 줌(inside_real3, 공병→실물 변신 0프레임), 캐시버스터 ?v=20261228v4 · 전부 프리로드(첫 프레임 → 6칸 간격 → 나머지) · 보간 없이 즉시 스왑
-   · p 0.00–0.45: 프레임 0→89 스크럽 (걷기 → 멈춤 → 쇼윈도 → 트라버틴 기단 위 실물 추천 3병) — Canvas 2D cover(좌우 여백 0%)
+   · 113 WebP 프레임(PC 1920×1080 · 모바일 1080×1920): f_000–026 걷기 원테이크(창문 안 3병 = 실물 레플리카/미스 디올/떼르 데르메스 합성) → f_027–050 카메라 푸시인+패닝 연속 브리지(모델 좌측 아웃 · 기단·유리창 좌표 고정 · 떼르 데르메스 우측 등장 · 전환 유령 겹침 0프레임) → f_051–112 실물 3병 쇼윈도 줌(inside_real3), 캐시버스터 ?v=20261228v5 · 전부 프리로드(첫 프레임 → 6칸 간격 → 나머지) · 보간 없이 즉시 스왑
+   · p 0.00–0.45: 프레임 0→112 스크럽 (걷기 → 멈춤 → 쇼윈도 → 트라버틴 기단 위 실물 추천 3병) — Canvas 2D cover(좌우 여백 0%)
    · p 0.45–1.00: 01 → 02 → 03 럭셔리 모션(고스트 넘버 패럴랙스·마스크 리빌 / 보틀 3D 부유·스케일 / 글자 시차 등장 / 3병 부채꼴 비교) — SEASONAL EDIT · 12월 겨울
    · passive scroll + requestAnimationFrame · iOS Safari 안전 · 전환 블룸 0
    · prefers-reduced-motion · innerHeight<480 → 정적 히어로(첫 프레임) + #dailyPicks 폴백 */
@@ -7656,8 +7656,8 @@
   var range = 0, active = false;
   var running = false, raf = 0, lastTs = 0;
 
-  var FRAME_COUNT = 90, SCRUB_END = 0.45;
-  var FRAME_VER = '?v=20261228v4';   /* 2026-12-28 v4: 걷기(실물 3병 합성 f_000–026) → 실물 3병 쇼윈도 줌(f_027–089), 공병→실물 변신 0 · 캐시버스터 */
+  var FRAME_COUNT = 113, SCRUB_END = 0.45;
+  var FRAME_VER = '?v=20261228v5';   /* 2026-12-28 v5: 걷기(f_000–026) → f_026→inside 연속 푸시인·패닝 브리지(f_027–050) → 실물 3병 쇼윈도 줌(f_051–112), 하드 컷·유령 겹침 0 · 캐시버스터 */
   var DESK = { base: 'assets/hero/frames_desktop/f_', w: 1920, h: 1080 };
   var MOB  = { base: 'assets/hero/frames_mobile/f_',  w: 1080, h: 1920 };
   var set = null;                    /* 현재 로드된 프레임 세트 */
