@@ -1,9 +1,9 @@
 {
  "meta": {
   "project": "SCENTCHAJA(센차자) 향수 아카이브",
-  "version": "4.4",
-  "builtAt": "2026-12-28 (KST)",
-  "count": 316,
+  "version": "4.5",
+  "builtAt": "2026-12-29 (KST)",
+  "count": 318,
   "sources": [
    "projects/sayu/perfumes-detail-data.json (14종)",
    "projects/sayu/perfumes-detail-extra.json (30종)",
@@ -17,7 +17,8 @@
    "projects/scentchaja/.work/update_trends_20261223_1030.py (2종)",
    "projects/scentchaja/.work/update_trends_20261224_1030.py (1종)",
    "projects/scentchaja/.work/update_trends_20261225_1030.py (1종)",
-   "projects/scentchaja/.work/update_trends_20261228_1030.py (1종)"
+   "projects/scentchaja/.work/update_trends_20261228_1030.py (1종)",
+   "projects/scentchaja/.work/update_trends_20261229_1030.py (2종)"
   ],
   "tagBasis": "moods·weight·occ·budget은 수집 데이터 그대로, 나이대(ageGroups)·직업군(occupations)은 향조·무게감·가격대·상황을 규칙으로 파생.",
   "ratingPolicy": "overall.score는 확인된 출처 평점의 단순 평균. 순위는 취향 적합도 기준이며 평점은 구매 참고 지표.",
@@ -160,6 +161,15 @@
     "dior-addict-vanillaglow"
    ],
    "note": "트렌드 정기 업데이트(2026-12-28 10:30)에서 신규 향수 1종 추가(315→316). 디올 어딕트 바닐라 글로우 오 드 퍼퓸(Dior Addict Vanilla Glow, 프란시스 커정 조향·프루티 플로럴 구르망·버터 옐로 보틀·30ml 101,000원/50ml 171,000원/100ml 238,000원·20ml 롤러-펄 84,000원·2026-12-28 온라인 부티크 선공개·2027-01-01 오프라인 66곳·Fragrantica 3.71/7표·실물 보틀 이미지 375×500)."
+  },
+  "trendUpdate20261229": {
+   "addedAt": "2026-12-29 10:30 (KST)",
+   "added": 2,
+   "ids": [
+    "tf-moderntropic",
+    "dior-boheme"
+   ],
+   "note": "트렌드 정기 업데이트(2026-12-29 10:30)에서 신규 향수 2종 추가(316→318). ① 톰포드 모던 트로픽 오 드 퍼퓸(Tom Ford Modern Tropic, 안 플리포 조향·바나나·바닐라·프랑킨센스 앰버 프루티·신세계몰 단독 선출시·10ml 108,000원/30ml 268,000원/50ml 434,000원/100ml 588,000원·일본 2027-01-08·Fragrantica 4.08/40표·실물 보틀 이미지 375×500). ② 디올 보헴 오 드 퍼퓸(Dior Bohème, 라 콜렉시옹 프리베·프란시스 커정 조향·패추리·사프란·패션프루트·만다린·DIOR KR New 50ml 337,000원/100ml 510,000원·미국 2026-12-28·일본 2027-01-01·Fragrantica 3.85/13표·실물 보틀 이미지 1200×1200)."
   }
  },
  "perfumes": [
@@ -48263,6 +48273,343 @@
    "imageWidth": 375,
    "imageHeight": 500,
    "batch": "trend_update_20261228"
+  },
+  {
+   "id": "tf-moderntropic",
+   "brand": "TOM FORD",
+   "brandKo": "톰포드",
+   "name": "MODERN TROPIC EAU DE PARFUM",
+   "nameKo": "톰포드 모던 트로픽 오 드 퍼퓸",
+   "alias": "PRIVATE BLEND",
+   "concentration": "오 드 퍼퓸(EDP)",
+   "gender": "unisex",
+   "family": "앰버 프루티 · 바나나",
+   "launched": 2027,
+   "perfumer": "Anne Flipo",
+   "image": "assets/perfumes/tf-moderntropic.jpg",
+   "imageSource": "Fragrantica 보틀 이미지(fimgs.net 375×500, 2026-12-29 확인)",
+   "sizes": [
+    "10ml",
+    "30ml",
+    "50ml",
+    "100ml"
+   ],
+   "priceLines": [
+    "10ml · 108,000원 (신세계백화점몰 TOM FORD BEAUTY 공식, 2026-12-29 확인) — 단독 선출시, EDP 2ml 증정",
+    "30ml · 268,000원 (신세계백화점몰, 2026-12-29 확인) — 단독 선출시, 블랙 레더 파우치·EDP 2ml 2개 증정",
+    "50ml · 434,000원 (신세계백화점몰, 2026-12-29 확인) — 단독 선출시, 나일론 파우치·EDP 2ml·미니 립 증정",
+    "100ml · 588,000원 (신세계백화점몰, 2026-12-29 확인)",
+    "SSG MONEY 할인가: 10ml 91,800원 · 30ml 227,800원 · 50ml 368,900원 · 100ml 499,800원 (2026-12-29 확인)",
+    "판매처: 신세계몰·신세계백화점몰 단독 선출시(2026-12-21~), 일본은 2027-01-08 전국 발매(10ml ¥16,170·30ml ¥29,150·50ml ¥41,250)"
+   ],
+   "price": "268,000원 (30ml)",
+   "priceKrw": "10ml · 108,000원 / 30ml · 268,000원 / 50ml · 434,000원 / 100ml · 588,000원",
+   "priceBand": "20만~40만 원대(30~50ml)",
+   "priceVolume": "30~50ml 기준",
+   "priceNote": "신세계백화점몰 TOM FORD BEAUTY 공식(본사직영) 정상가 기준 — 10ml 108,000원(SSG MONEY 91,800원)·30ml 268,000원(227,800원)·50ml 434,000원(368,900원)·100ml 588,000원(499,800원), 2026-12-29 확인. 신세계몰·신세계백화점몰에서 다른 채널보다 먼저 '단독 선출시' 중이며 10·30·50ml에는 증정품이 붙습니다. 일본은 2027년 1월 8일 전국 발매(10ml ¥16,170·30ml ¥29,150·50ml ¥41,250)입니다.",
+   "longevity": "출시 직후 — Fragrantica 초기 투표 기준 (표본 40표·개인차 큼)",
+   "longevityBasis": "Fragrantica 평점 4.08/5·40표(2026-12-29 확인). 출시 직후라 지속력·확산력 투표가 아직 적습니다.",
+   "sillage": "중간~강함 — 바나나·바닐라·프랑킨센스가 크리미하게 번지는 향(초기 후기 기준)",
+   "notes": "바나나 · 바나나 잎 · 그린 노트 / 바닐라 · 강황(터메릭) 잎 · 베티버 / 머스크 · 올리바넘(프랑킨센스) · 패추리 · 신포니드",
+   "notesPyramid": {
+    "top": "바나나 · 바나나 잎 · 그린 노트",
+    "middle": "바닐라 · 강황(터메릭) 잎 · 베티버",
+    "base": "머스크 · 올리바넘(프랑킨센스) · 패추리 · 신포니드"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 바나나 잎과 그린 노트가 싱그럽게 열리고, 잘 익은 바나나의 크리미한 단맛이 따라옵니다.",
+    "30분 뒤: 바닐라와 강황 잎, 베티버가 어우러져 달콤하지만 과하지 않은 스파이시 우디로 번집니다.",
+    "남는 잔향(3시간~): 프랑킨센스(올리바넘)의 스모키한 수지와 패추리, 머스크가 포근하게 남습니다."
+   ],
+   "season": "봄·여름 중심 — 겨울엔 연말 선물로",
+   "dayNight": "낮·밤 모두",
+   "style": "리조트 셔츠 · 니트 · 연말 선물",
+   "likes": [
+    "바나나·바닐라의 크리미한 구르망을 좋아하는 분",
+    "톰포드 프라이빗 블렌드의 새 향을 먼저 만져보고 싶은 분",
+    "트로피컬하지만 달지 않은 스파이시 우디를 찾는 분"
+   ],
+   "cautions": [
+    "출시 직후라 시향 후기와 지속력 정보가 아직 적습니다(Fragrantica 40표).",
+    "바나나 노트가 중심이라 달콤한 과일 향을 부담스러워하면 호불호가 갈릴 수 있습니다.",
+    "50ml 434,000원·100ml 588,000원으로 가격대가 높습니다."
+   ],
+   "ratings": [
+    {
+     "site": "Fragrantica",
+     "score": 4.08,
+     "count": 40,
+     "unit": "표",
+     "scale": 5,
+     "url": "https://www.fragrantica.com/perfume/Tom-Ford/Modern-Tropic-146835.html",
+     "verified": true,
+     "note": "Fragrantica 평점 4.08/5 · 40표(2026-12-29 확인). 출시 직후 초기 투표라 표본이 적음."
+    }
+   ],
+   "reviewSummary": [
+    "Fragrantica 4.08/5(40표) — 출시 직후 초기 투표로 표본이 적지만 반응은 좋은 편입니다.",
+    "잘 익은 바나나에 바닐라, 프랑킨센스(올리바넘)의 스모키한 우디가 겹치는 앰버 프루티 향입니다. 바나나 잎·강황 잎·베티버가 그린 스파이시한 시작을 만듭니다.",
+    "조향은 안 플리포(Anne Flipo)가 맡았고, 톰포드 프라이빗 블렌드 라인으로 30·50·100ml(국내 10ml 포함)로 나옵니다. 초기 후기에는 '바나나 스무디 같은 트로피컬'이라는 평이 있습니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "신세계백화점몰 — NEW 모던 트로픽 선출시 기획전",
+     "url": "https://deptmall.shinsegae.com/plan/planShop.ssg?dispCmptId=6000251215",
+     "type": "store",
+     "verified": true,
+     "note": "10ml 108,000원·30ml 268,000원·50ml 434,000원·100ml 588,000원, SSG MONEY 할인가 91,800/227,800/368,900/499,800원. TOM FORD BEAUTY 공식 본사직영. 2026-12-29 확인."
+    },
+    {
+     "label": "신세계백화점몰 — 모던 트로픽 EDP 10ML (+EDP 2ML 증정)",
+     "url": "https://deptmall.shinsegae.com/item/itemView.ssg?itemId=1000904890836&salestrNo=1004&siteNo=6009",
+     "type": "store",
+     "verified": true,
+     "note": "판매가 108,000원, 최적가 91,800원. 2026-12-29 확인."
+    },
+    {
+     "label": "신세계백화점몰 — 모던 트로픽 EDP 50ML (+나일론 파우치 +EDP 2ML +미니 립 증정)",
+     "url": "https://deptmall.shinsegae.com/item/itemView.ssg?itemId=1000904892200&salestrNo=1004&siteNo=6009",
+     "type": "store",
+     "verified": true,
+     "note": "판매가 434,000원, 최적가 368,900원. 2026-12-29 확인."
+    },
+    {
+     "label": "한국경제 — 톰포드 신작 '모던 트로픽', 다른 유통채널보다 먼저 판매",
+     "url": "https://www.hankyung.com/article/202612297341g",
+     "type": "search",
+     "verified": true,
+     "note": "2026-12-29 08:53."
+    },
+    {
+     "label": "Fragrantica — Modern Tropic Tom Ford",
+     "url": "https://www.fragrantica.com/perfume/Tom-Ford/Modern-Tropic-146835.html",
+     "type": "review",
+     "verified": true,
+     "note": "평점 4.08(40표), 2027년 출시, 조향 Anne Flipo. 2026-12-29 확인."
+    }
+   ],
+   "overall": {
+    "score": 4.08,
+    "scale": 5,
+    "basis": "확인된 출처 평점 (Fragrantica 4.08 · 40표, 출시 직후)",
+    "sourcesUsed": [
+     "Fragrantica"
+    ],
+    "totalCount": 40
+   },
+   "overallScore": 4.08,
+   "budget": 4,
+   "moods": [
+    "sweet",
+    "warm",
+    "fresh"
+   ],
+   "weight": "balanced",
+   "occ": [
+    "date",
+    "special",
+    "daily"
+   ],
+   "avoid": [],
+   "feeling": "잘 익은 바나나와 바닐라가 크리미하게 열리고, 바나나 잎·강황 잎·베티버의 그린 스파이시함을 지나 프랑킨센스와 패추리·머스크가 스모키하게 남는 트로피컬 앰버.",
+   "moment": "연말 선물, 리조트·휴양지의 밤",
+   "longNote": "출시 직후 — 초기 후기 기준",
+   "q": "톰포드 모던 트로픽 오 드 퍼퓸 Tom Ford Modern Tropic",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "sweet",
+    "fresh",
+    "woody"
+   ],
+   "ageGroups": [
+    "20대 후반~30대",
+    "40대+"
+   ],
+   "occupations": [
+    "크리에이티브·자유직",
+    "오피스·직장인"
+   ],
+   "seasonTags": [
+    "spring",
+    "summer",
+    "fall"
+   ],
+   "seasonText": "봄·여름 중심 — 겨울엔 연말 선물로",
+   "dayNightTags": [
+    "day",
+    "night"
+   ],
+   "styleText": "리조트 셔츠 · 니트 · 연말 선물",
+   "imageWidth": 375,
+   "imageHeight": 500,
+   "batch": "trend_update_20261229"
+  },
+  {
+   "id": "dior-boheme",
+   "brand": "DIOR",
+   "brandKo": "디올",
+   "name": "DIOR BOHÈME EAU DE PARFUM",
+   "nameKo": "디올 보헴 오 드 퍼퓸",
+   "alias": "LA COLLECTION PRIVÉE",
+   "concentration": "오 드 퍼퓸(EDP)",
+   "gender": "unisex",
+   "family": "우디 스파이시 · 패추리",
+   "launched": 2026,
+   "perfumer": "Francis Kurkdjian",
+   "image": "assets/perfumes/dior-boheme.jpg",
+   "imageSource": "Parfumo 공식 보틀 이미지(media.parfumo.com 1200×1200, 2026-12-29 확인)",
+   "sizes": [
+    "50ml",
+    "100ml",
+    "200ml"
+   ],
+   "priceLines": [
+    "50ml · 337,000원 (디올 뷰티 온라인 부티크 KR, 2026-12-29 확인)",
+    "100ml · 510,000원 (디올 뷰티 온라인 부티크 KR, 2026-12-29 확인)",
+    "200ml · 사이즈 운영 확인 (디올 KR, 가격 미확인)",
+    "미국 50ml $231 · 100ml $350 · 200ml $495 (디올 US, 2026-12-28 온라인 공개)",
+    "일본 50ml ¥28,270 · 100ml ¥48,400 · 200ml ¥71,500 (2027-01-01 전국 발매)"
+   ],
+   "price": "337,000원 (50ml)",
+   "priceKrw": "50ml · 337,000원 / 100ml · 510,000원",
+   "priceBand": "30만~50만 원대(50~100ml)",
+   "priceVolume": "50~100ml 기준",
+   "priceNote": "디올 뷰티 온라인 부티크(한국) 기준 50ml 337,000원·100ml 510,000원(2026-12-29 확인), 200ml 사이즈도 운영합니다. 미국은 12월 28일 온라인 부티크에서 먼저 공개(50ml $231·100ml $350·200ml $495)됐고 전체 유통은 2027년 1월 1일, 일본도 2027년 1월 1일 전국 발매(50ml ¥28,270·100ml ¥48,400·200ml ¥71,500)입니다.",
+   "longevity": "출시 직후 — 최대 7시간 이상 지속 후기 (Fragrantica 초기 13표)",
+   "longevityBasis": "Fragrantica 3.85/5·13표(2026-12-29 확인). 한 후기는 손목에 7시간 넘게 남았다고 전했습니다. 표본이 적습니다.",
+   "sillage": "중간~강한 편 — 패추리가 중심에서 깊게 번지는 우디 스파이시(초기 후기 기준)",
+   "notes": "패션프루트 · 만다린 · 사프란 · 패추리(패추리 에센스·패추롤)",
+   "notesPyramid": {
+    "top": "패션프루트 · 만다린 · 사프란",
+    "middle": "패추리(패추리 에센스 · 패추롤)",
+    "base": "우디 · 패추리 잔향"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 패션프루트와 만다린이 달콤하고 산뜻하게 열리고 사프란이 따뜻하게 받칩니다.",
+    "30분 뒤: 맑고 깨끗한 패추리 잎과 패추롤이 묵직한 우디 중심을 잡습니다.",
+    "남는 잔향(3시간~): 패추리와 우디·앰버 계열 잔향이 힘 있게 오래 남습니다."
+   ],
+   "season": "가을·겨울 중심 — 사계절",
+   "dayNight": "밤·저녁에 어울림 · 낮에도",
+   "style": "가죽 재킷 · 블랙 니트 · 연말 저녁 모임",
+   "likes": [
+    "패추리 중심의 우디 스파이시 향을 좋아하는 분",
+    "라 콜렉시옹 프리베의 시그니처 보틀을 좋아하는 분",
+    "달콤한 과일 노트가 섞인 묵직한 향을 찾는 분"
+   ],
+   "cautions": [
+    "출시 직후라 시향 후기와 지속력 정보가 아직 적습니다(Fragrantica 13표).",
+    "패추리가 중심이라 흙·우디 계열을 싫어하면 부담스러울 수 있습니다.",
+    "50ml 337,000원·100ml 510,000원으로 가격대가 높습니다."
+   ],
+   "ratings": [
+    {
+     "site": "Fragrantica",
+     "score": 3.85,
+     "count": 13,
+     "unit": "표",
+     "scale": 5,
+     "url": "https://www.fragrantica.com/perfume/Dior/Dior-Boheme-149752.html",
+     "verified": true,
+     "note": "Fragrantica 평점 3.85/5 · 13표(2026-12-29 확인). 출시 직후 초기 투표라 표본이 적음."
+    }
+   ],
+   "reviewSummary": [
+    "Fragrantica 3.85/5(13표) — 출시 직후 초기 투표로 표본이 적습니다.",
+    "맑고 깨끗한 패추리(패추리 에센스·패추롤)에 사프란과 패션프루트의 달콤한 과즙, 만다린을 겹친 우디 스파이시 향입니다.",
+    "디올 퍼퓸 크리에이티브 디렉터 프란시스 커정이 1920년대 파리에서 보헤미안처럼 살던 젊은 크리스티앙 디올에서 영감을 받아 만들었습니다. 라 콜렉시옹 프리베의 50·100·200ml 보틀입니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "디올 뷰티 온라인 부티크 — 디올 보헴 오 드 퍼퓸",
+     "url": "https://www.dior.com/ko_kr/beauty/products/%EB%94%94%EC%98%AC-%EB%B3%B4%ED%97%B4-Y0000463.html",
+     "type": "store",
+     "verified": true,
+     "note": "50ml 337,000원·100ml 510,000원, 50/100/200ml. 2026-12-29 확인."
+    },
+    {
+     "label": "Haute Living — Dior Bohème: Francis Kurkdjian's New La Collection Privée",
+     "url": "https://hauteliving.com/2026/12/dior-boheme-la-collection-privee-francis-kurkdjian/808445/",
+     "type": "search",
+     "verified": true,
+     "note": "미국 온라인 12월 28일 공개·2027년 1월 1일 전체 유통, 100ml $350. 2026-12-28."
+    },
+    {
+     "label": "Fragrantica — Dior Bohème Dior",
+     "url": "https://www.fragrantica.com/perfume/Dior/Dior-Boheme-149752.html",
+     "type": "review",
+     "verified": true,
+     "note": "평점 3.85(13표), 2026년 출시, 조향 Francis Kurkdjian. 2026-12-29 확인."
+    },
+    {
+     "label": "Tokila — 디올, 새 향수 '디올 보헴' 2027년 1월 1일 출시",
+     "url": "https://tokila.jp/ko/news-1007736/",
+     "type": "search",
+     "verified": true,
+     "note": "일본 50ml ¥28,270·100ml ¥48,400·200ml ¥71,500. 2026-12-22."
+    }
+   ],
+   "overall": {
+    "score": 3.85,
+    "scale": 5,
+    "basis": "확인된 출처 평점 (Fragrantica 3.85 · 13표, 출시 직후)",
+    "sourcesUsed": [
+     "Fragrantica"
+    ],
+    "totalCount": 13
+   },
+   "overallScore": 3.85,
+   "budget": 4,
+   "moods": [
+    "warm",
+    "intense"
+   ],
+   "weight": "heavy",
+   "occ": [
+    "date",
+    "special"
+   ],
+   "avoid": [],
+   "feeling": "패션프루트와 만다린이 산뜻하게 열리고 사프란이 따뜻하게 받치며, 맑은 패추리와 우디가 묵직하게 오래 남는 스파이시 프루티 우디.",
+   "moment": "연말 저녁 모임, 특별한 날",
+   "longNote": "출시 직후 — 초기 후기 기준",
+   "q": "디올 보헴 오 드 퍼퓸 Dior Bohème",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "woody",
+    "sweet",
+    "strong"
+   ],
+   "ageGroups": [
+    "20대 후반~30대",
+    "40대+"
+   ],
+   "occupations": [
+    "오피스·직장인",
+    "크리에이티브·자유직"
+   ],
+   "seasonTags": [
+    "fall",
+    "winter",
+    "spring"
+   ],
+   "seasonText": "가을·겨울 중심 — 사계절",
+   "dayNightTags": [
+    "day",
+    "night"
+   ],
+   "styleText": "가죽 재킷 · 블랙 니트 · 연말 저녁 모임",
+   "imageWidth": 1200,
+   "imageHeight": 1200,
+   "batch": "trend_update_20261229"
   }
  ]
 }

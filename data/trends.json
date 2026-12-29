@@ -2,8 +2,8 @@
   "meta": {
     "project": "SCENTCHAJA(센차자) 트렌드",
     "version": "2.2",
-    "builtAt": "2026-12-28",
-    "count": 268,
+    "builtAt": "2026-12-29",
+    "count": 270,
     "categories": [
       "전체",
       "핫이슈",
@@ -11,14 +11,14 @@
       "셀럽"
     ],
     "policy": "공개적으로 확인된 1차 출처(인터뷰·방송·공식 채널·매거진 보도·판매처 랭킹·브랜드 공지)가 있는 항목만 등재. 셀럽 사진·방송 캡처·브랜드 로고는 사용하지 않고 아카이브의 실제 보틀 사진만 사용. '쓰는 향수'처럼 단정하지 않고 확인 수준에 맞게 표현.",
-    "popularityNote": "popularity(1~100)는 외부 실제 지표(최대 55) + 최신성 보정(최대 45)으로 재계산한 인기순 정렬 점수이며 실제 조회수 지표가 아니다. ① 외부 지표: 랭킹·판매 순위 신호(카드 헤드라인·본문·출처명에서 탐지한 구체적 순위 — 1위 25, 2~3위 21, 4~10위 16, 11~20위 12, 그 외 랭킹·급상승·베스트·어워즈 언급 8, 최대 25) + 공식 출처 수(중복 매체 제거 — 1곳 8, 2곳 14, 3곳 이상 18) + 매체 공신력·화제성(주요 패션지·대형 리테일·공식 브랜드·주요 언론 8 / 기타 매체 5 / 커뮤니티·분석 3 + 셀럽 4·신상 2, 최대 12). ② 최신성 보정(기준일 2026-12-28, sourceDate 경과일 기준): 0~7일 40~45, 8~30일 30~39, 31~90일 18~29, 91~180일 10~17, 181일 이상 2~9 선형 감쇠. 합산 후 1~100 클램프. 계산 스크립트 .work/recalc_trend_popularity.py.",
+    "popularityNote": "popularity(1~100)는 외부 실제 지표(최대 55) + 최신성 보정(최대 45)으로 재계산한 인기순 정렬 점수이며 실제 조회수 지표가 아니다. ① 외부 지표: 랭킹·판매 순위 신호(카드 헤드라인·본문·출처명에서 탐지한 구체적 순위 — 1위 25, 2~3위 21, 4~10위 16, 11~20위 12, 그 외 랭킹·급상승·베스트·어워즈 언급 8, 최대 25) + 공식 출처 수(중복 매체 제거 — 1곳 8, 2곳 14, 3곳 이상 18) + 매체 공신력·화제성(주요 패션지·대형 리테일·공식 브랜드·주요 언론 8 / 기타 매체 5 / 커뮤니티·분석 3 + 셀럽 4·신상 2, 최대 12). ② 최신성 보정(기준일 2026-12-29, sourceDate 경과일 기준): 0~7일 40~45, 8~30일 30~39, 31~90일 18~29, 91~180일 10~17, 181일 이상 2~9 선형 감쇠. 합산 후 1~100 클램프. 계산 스크립트 .work/recalc_trend_popularity.py.",
     "disclaimer": "공개적으로 확인된 출처만 실어요. 확인되지 않은 개인 취향은 사실처럼 쓰지 않아요. 셀럽 아이템은 공식 인터뷰·방송·매거진 등 확인된 출처를 바탕으로 정리했으며, 개인의 취향 변화나 협찬 여부에 따라 실제 사용 제품과 다를 수 있습니다. SCENTCHAJA는 연예인·브랜드와 무관한 큐레이션입니다.",
     "categoryCounts": {
       "핫이슈": 96,
-      "신상": 76,
+      "신상": 78,
       "셀럽": 96
     },
-    "uniquePerfumes": 214,
+    "uniquePerfumes": 216,
     "sources": {
       "base": 14,
       "trend_batch1_celeb": 60,
@@ -31,7 +31,8 @@
       "trend_update_20261224_1030": 3,
       "trend_update_20261225_1030": 2,
       "trend_update_20261227_1030": 2,
-      "trend_update_20261228_1030": 2
+      "trend_update_20261228_1030": 2,
+      "trend_update_20261229_1030": 2
     }
   },
   "trends": [
@@ -659,7 +660,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 59
+      "popularity": 58
     },
     {
       "id": "celeb-jeonsomi-br540",
@@ -681,7 +682,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 59
+      "popularity": 58
     },
     {
       "id": "celeb-ryuhyeyoung-rose31",
@@ -2347,7 +2348,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 88
+      "popularity": 87
     },
     {
       "id": "hot-musinsa-aftershower-musinsa",
@@ -2517,7 +2518,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 81
+      "popularity": 80
     },
     {
       "id": "hot-dior-bloomingbouquet-lotte",
@@ -2581,7 +2582,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 77
+      "popularity": 76
     },
     {
       "id": "hot-adp-mirto-lottedfs",
@@ -2603,7 +2604,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 72
+      "popularity": 71
     },
     {
       "id": "hot-diptyque-orpheon-glowpick",
@@ -2635,7 +2636,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 87
+      "popularity": 86
     },
     {
       "id": "hot-chanel-bleudechanel-parfum-glowpick",
@@ -2657,7 +2658,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 77
+      "popularity": 76
     },
     {
       "id": "hot-aesop-tacit-glowpick",
@@ -2684,7 +2685,7 @@
           "date": "2026-12-17"
         }
       ],
-      "popularity": 87
+      "popularity": 86
     },
     {
       "id": "hot-jomalone-blackberrybay-glowpick",
@@ -2711,7 +2712,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 81
+      "popularity": 80
     },
     {
       "id": "hot-chanel-cocomademoiselle-glowpick",
@@ -2733,7 +2734,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 77
+      "popularity": 76
     },
     {
       "id": "hot-sennok-soapcleansoap-glowpick",
@@ -2755,7 +2756,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 77
+      "popularity": 76
     },
     {
       "id": "hot-woodsage-glowpick",
@@ -2787,7 +2788,7 @@
           "date": "2026-05-11"
         }
       ],
-      "popularity": 83
+      "popularity": 82
     },
     {
       "id": "hot-jomalone-englishpear-glowpick",
@@ -3353,7 +3354,7 @@
           "date": "2026-11-19"
         }
       ],
-      "popularity": 41
+      "popularity": 40
     },
     {
       "id": "hot-nishane-ani-winter",
@@ -5788,7 +5789,7 @@
           "date": "2026-12-13"
         }
       ],
-      "popularity": 59
+      "popularity": 58
     },
     {
       "id": "hot-montblanc-legend-oliveyoung",
@@ -6026,7 +6027,7 @@
           "date": "2026-11-30"
         }
       ],
-      "popularity": 55
+      "popularity": 54
     },
     {
       "id": "hot-bodyshop-whitemusk-oliveyoung",
@@ -6048,7 +6049,7 @@
           "date": "2026-11-30"
         }
       ],
-      "popularity": 55
+      "popularity": 54
     },
     {
       "id": "hot-xerjoff-naxos-fragrantica",
@@ -6404,7 +6405,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 56
+      "popularity": 55
     },
     {
       "id": "celeb-karina-nectarine",
@@ -6426,7 +6427,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 56
+      "popularity": 55
     },
     {
       "id": "celeb-sunghoon-santal33",
@@ -6448,7 +6449,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 56
+      "popularity": 55
     },
     {
       "id": "celeb-kimchaewon-blanche",
@@ -6470,7 +6471,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 56
+      "popularity": 55
     },
     {
       "id": "celeb-bibi-osmanthuslove",
@@ -6497,7 +6498,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 65
+      "popularity": 64
     },
     {
       "id": "celeb-taeyeon-dove",
@@ -6524,7 +6525,7 @@
           "date": "2026-12-09"
         }
       ],
-      "popularity": 65
+      "popularity": 64
     },
     {
       "id": "new-montblanc-explorerinfinite",
@@ -6620,7 +6621,7 @@
           "date": "2026-12-22 확인"
         }
       ],
-      "popularity": 64
+      "popularity": 63
     },
     {
       "id": "new-shiro-warm-eden",
@@ -6652,7 +6653,7 @@
           "date": "2026-12-11"
         }
       ],
-      "popularity": 68
+      "popularity": 67
     },
     {
       "id": "hot-spate-matcha-trend",
@@ -6743,7 +6744,7 @@
           "date": "2026-12-22 확인"
         }
       ],
-      "popularity": 73
+      "popularity": 72
     },
     {
       "id": "new-memo-odeon-jeanjullien",
@@ -6817,7 +6818,7 @@
           "date": "2026-12-22"
         }
       ],
-      "popularity": 67
+      "popularity": 66
     },
     {
       "id": "hot-kream-jazzclub-rising",
@@ -6948,7 +6949,7 @@
           "date": "2026-12-23"
         }
       ],
-      "popularity": 69
+      "popularity": 68
     },
     {
       "id": "hot-fredericmalle-popup-tradecenter",
@@ -6985,7 +6986,7 @@
           "date": "2026-12-23"
         }
       ],
-      "popularity": 63
+      "popularity": 62
     },
     {
       "id": "celeb-zendaya-paradoxe",
@@ -7054,7 +7055,7 @@
           "date": "2026-12-25 확인"
         }
       ],
-      "popularity": 65
+      "popularity": 64
     },
     {
       "id": "hot-hyundai-mokdong-niche-2027",
@@ -7086,7 +7087,7 @@
           "date": "2026-12-25 확인"
         }
       ],
-      "popularity": 68
+      "popularity": 67
     },
     {
       "id": "hot-lanvin-eclat-glowpick",
@@ -7150,7 +7151,7 @@
           "date": "2026-12-27 확인"
         }
       ],
-      "popularity": 68
+      "popularity": 67
     },
     {
       "id": "new-dior-addict-vanillaglow",
@@ -7192,7 +7193,7 @@
           "date": "2026-12-28 확인"
         }
       ],
-      "popularity": 73
+      "popularity": 72
     },
     {
       "id": "hot-forment-week52-oliveyoung",
@@ -7220,6 +7221,105 @@
         }
       ],
       "popularity": 85
+    },
+    {
+      "id": "new-tf-moderntropic",
+      "category": "신상",
+      "perfumeId": "tf-moderntropic",
+      "headline": "바나나가 주인공인 톰포드 '모던 트로픽', 신세계몰에서 단독 선출시",
+      "line": "톰포드 뷰티의 새 프라이빗 블렌드 '모던 트로픽 오 드 퍼퓸'이 신세계몰·신세계백화점몰에서 단독으로 먼저 선보이고 있어요. 잘 익은 바나나의 크리미한 단맛에 바닐라, 프랑킨센스(올리바넘)의 스모키한 우디가 겹치는 앰버 프루티 향으로, 조향은 안 플리포가 맡았고 바나나·바닐라·프랑킨센스를 3대 키 노트로 내세웁니다. 신세계백화점몰 기준 10ml 108,000원·30ml 268,000원·50ml 434,000원·100ml 588,000원(SSG MONEY 할인가 91,800원·227,800원·368,900원·499,800원)이고, 10ml가 9만 원대 가격으로 연말 선물에 좋은 반응을 얻고 있습니다. 일본은 2027년 1월 8일 전국 발매 예정이라 국내가 더 빠릅니다.",
+      "sourceType": "신제품 발매 보도",
+      "sourceName": "한국경제",
+      "sourceLabel": "한국경제 · 서울경제 · 신세계백화점몰 · 2026.12.29",
+      "sourceUrl": "https://www.hankyung.com/article/202612297341g",
+      "sourceDate": "2026-12-29",
+      "verifiedAt": "2026-12-29",
+      "expiresAt": "2027-01-28",
+      "evidence": [
+        {
+          "label": "한국경제 — \"50만원 넘는 화장품도\"…같은 샤넬이라도 구성이 다르다: 톰포드 뷰티 신작 향수 '모던 트로픽'을 다른 유통채널보다 먼저 판매 (2026.12.29 08:53)",
+          "url": "https://www.hankyung.com/article/202612297341g",
+          "date": "2026-12-29"
+        },
+        {
+          "label": "서울경제 — '명품 립'이 향수 제쳤다…연말 선물에 번진 '립스틱 효과': 신세계몰에서 9만 원대에 선출시한 톰포드 모던 트로픽 10㎖ 판매 호조 (2026.12.29 06:20)",
+          "url": "https://en.sedaily.com/business/2026/12/29/luxury-lipsticks-outsell-perfume-as-year-end-gifts-in-korea",
+          "date": "2026-12-29"
+        },
+        {
+          "label": "서울경제 — 불황에 '스몰 럭셔리' 인기…립스틱에 웃는 백화점몰: 신세계몰 9만 원대 선출시 톰포드 모던 트로픽 10㎖ 판매 호조 (2026.12.28 18:19)",
+          "url": "https://en.sedaily.com/business/2026/12/28/downturn-lifts-small-luxury-lipstick-powers-department",
+          "date": "2026-12-28"
+        },
+        {
+          "label": "연합뉴스 — 신세계몰, 27일까지 연말결산…톰포드 신제품 향수 '모던 트로픽' 단독 선출시 (2026.12.21 09:20)",
+          "url": "https://www.yna.co.kr/view/AKR20261221017500030",
+          "date": "2026-12-21"
+        },
+        {
+          "label": "신세계백화점몰 — NEW 모던 트로픽 선출시 기획전: 10ml 108,000원·30ml 268,000원·50ml 434,000원·100ml 588,000원, SSG MONEY 할인가 91,800/227,800/368,900/499,800원, TOM FORD BEAUTY 공식 본사직영 (2026.12.29 확인)",
+          "url": "https://deptmall.shinsegae.com/plan/planShop.ssg?dispCmptId=6000251215",
+          "date": "2026-12-29 확인"
+        },
+        {
+          "label": "Fragrantica — Modern Tropic Tom Ford: 2027년 출시, 조향 Anne Flipo, 바나나·바나나 잎·그린 노트 / 바닐라·강황·베티버 / 머스크·올리바넘·패추리·신포니드, 평점 4.08/5·40표 (2026.12.29 확인)",
+          "url": "https://www.fragrantica.com/perfume/Tom-Ford/Modern-Tropic-146835.html",
+          "date": "2026-12-29 확인"
+        },
+        {
+          "label": "PR TIMES (ELC Japan) — 톰 포드 뷰티 '모던 트로픽 오 드 퍼퓸' 2027년 1월 8일 전국 발매: 10ml ¥16,170·30ml ¥29,150·50ml ¥41,250, 앰버 프루티·바나나·바닐라·프랑킨센스 (2026.12.01)",
+          "url": "https://prtimes.com/main/html/rd/p/000000091.000081674.html",
+          "date": "2026-12-01"
+        }
+      ],
+      "popularity": 73
+    },
+    {
+      "id": "new-dior-boheme",
+      "category": "신상",
+      "perfumeId": "dior-boheme",
+      "headline": "디올 라 콜렉시옹 프리베 새 향 '보헴' — 패추리와 패션프루트",
+      "line": "디올이 라 콜렉시옹 프리베 크리스티앙 디올에 새 오 드 퍼퓸 '디올 보헴(Dior Bohème)'을 더했어요. 1920년대 파리에서 보헤미안처럼 살던 젊은 크리스티앙 디올에서 영감을 받아, 프란시스 커정이 맑고 깨끗한 패추리(패추리 에센스·패추롤)에 사프란과 패션프루트의 달콤한 과즙, 만다린을 겹친 우디 스파이시 향으로 만들었습니다. 디올 뷰티 온라인 부티크(한국)에 'New'로 올라와 있고 50ml 337,000원·100ml 510,000원·200ml 사이즈를 운영합니다. 미국은 12월 28일 온라인 부티크에서 먼저 공개됐고 전체 유통은 2027년 1월 1일이며, 일본도 2027년 1월 1일 전국 발매(50ml ¥28,270·100ml ¥48,400·200ml ¥71,500)입니다.",
+      "sourceType": "브랜드 공식 신제품",
+      "sourceName": "DIOR KR 공식",
+      "sourceLabel": "DIOR KR 공식 · Haute Living · Fragrantica · 2026.12.29",
+      "sourceUrl": "https://www.dior.com/ko_kr/beauty/products/%EB%94%94%EC%98%AC-%EB%B3%B4%ED%97%B4-Y0000463.html",
+      "sourceDate": "2026-12-29",
+      "verifiedAt": "2026-12-29",
+      "expiresAt": "2027-01-28",
+      "evidence": [
+        {
+          "label": "DIOR KR 공식 — 디올 보헴 오 드 퍼퓸(라 콜렉시옹 프리베): New, 50ml ₩337,000·100ml ₩510,000, 50/100/200ml, 패추리 에센스·패추롤, 사프란·패션프루트·만다린, 프란시스 커정 (2026.12.29 확인)",
+          "url": "https://www.dior.com/ko_kr/beauty/products/%EB%94%94%EC%98%AC-%EB%B3%B4%ED%97%B4-Y0000463.html",
+          "date": "2026-12-29 확인"
+        },
+        {
+          "label": "DIOR KR 공식 — 모든 신제품: 라 콜렉시옹 프리베 '디올 보헴' New 등재, 스프레이 50ml ₩337,000 (2026.12.29 확인)",
+          "url": "https://www.dior.com/ko_kr/beauty/page/all-new-arrivals.html",
+          "date": "2026-12-29 확인"
+        },
+        {
+          "label": "Haute Living — Dior Bohème: Francis Kurkdjian's New La Collection Privée: 미국 온라인 12월 28일 공개·2027년 1월 1일 전체 유통, 100ml $350 (2026.12.28)",
+          "url": "https://hauteliving.com/2026/12/dior-boheme-la-collection-privee-francis-kurkdjian/808445/",
+          "date": "2026-12-28"
+        },
+        {
+          "label": "Fragrantica — Dior Bohème Dior: 2026년 출시, 조향 Francis Kurkdjian, 패션프루트·패추리·사프란·만다린, 평점 3.85/5·13표 (2026.12.29 확인)",
+          "url": "https://www.fragrantica.com/perfume/Dior/Dior-Boheme-149752.html",
+          "date": "2026-12-29 확인"
+        },
+        {
+          "label": "Tokila — 디올, 새 향수 '디올 보헴' 2027년 1월 1일 출시: 50ml ¥28,270·100ml ¥48,400·200ml ¥71,500 (2026.12.22)",
+          "url": "https://tokila.jp/ko/news-1007736/",
+          "date": "2026-12-22"
+        },
+        {
+          "label": "ATELIER MB — 1920년대 파리의 보헤미안: 디올 보헴, 라 콜렉시옹 프리베에 합류: 패추리 에센스·패추롤, 사프란, 패션프루트, 만다린 (2026.12.23)",
+          "url": "https://ateliermbent.com/article/dior-boheme-la-collection-privee/",
+          "date": "2026-12-23"
+        }
+      ],
+      "popularity": 68
     }
   ]
 }
