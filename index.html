@@ -2274,8 +2274,8 @@
   @container scdetail (max-width:740px){
     .scd{grid-template-columns:minmax(0,1fr); gap:16px; font-size:14px;}
     .scd-aside{position:static;}
-    .scd-figure{aspect-ratio:auto; height:164px; width:100%;}
-    .scd-figure img{padding:12px 18px;}
+    .scd-figure{aspect-ratio:auto; height:228px; width:100%; display:flex; align-items:center; justify-content:center;}
+    .scd-figure img{max-width:100%; max-height:100%; width:auto; height:auto; object-fit:contain; padding:12px 18px;}
     .scd-story{display:none;}
     .scd-flow-sec{display:block;}
     .scd-head .scd-chips{gap:5px;}
