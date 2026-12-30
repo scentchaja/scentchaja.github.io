@@ -7639,6 +7639,13 @@
 </script>
 <script>
 /* 2026-12-29 — hero v7 「향수 쇼윈도 — 긴 이야기」 scroll-scrub 실크 스크롤 최적화 (비주얼·프레임 세트는 v6과 동일)
+   · 2026-12-30 v8 (같은 블록 — 프레임·디자인·문구·다른 섹션 무변경, 로딩/디코드 파이프라인·스무딩만 변경):
+      진단: v7은 프레임마다 앞 6장만 온디맨드 fetch+디코드 → 빠른 플릭(113장을 1–1.5초에 소화)에서 RTT·디코드가 못 따라와
+      표시 프레임이 목표보다 크게 뒤처졌다가 뒤늦게 따라잡는 구간이 생김(=「끊김」).
+      ① 압축 원본 WebP Blob(전 세트 ≈10–12MB)을 로드 후 백그라운드에서 전량 프리페치·메모리 캐시(디코드 메모리와 달리 100배 가벼움) → 스크롤 중 네트워크 대기 제거
+      ② 디코드 요청 순서: 원하는 프레임 → 앞쪽 → 뒤쪽(빠른 스크럽에서 목표 프레임이 먼저 도착), 디코드 창 WIN_AHEAD 6→8 · KEEP_AHEAD 9→11 · KEEP_BACK 4→3(상주 장수는 비슷)
+      ③ lerp 시정수 적응형(가까우면 55ms 그대로, 빠른 스크럽은 40/28ms) — 손가락을 묽게 따라가 밀림·되감기 감소
+      ④ 프리페치는 active(스크럽 모드)일 때만, document.hidden 시 정지, 세트 전환(PC↔모바일) 시 취소·재시작. 프레임 이미지 URL·버전(?v=20261229v7)은 그대로
    · 113 WebP 프레임(PC 1920×1080 · 모바일 1080×1920): f_000–026 걷기 원테이크(창문 안 3병 = 실물 레플리카/미스 디올/떼르 데르메스 합성) → f_027–050 카메라 푸시인+패닝 연속 브리지(랙포커스) → f_051–112 실물 3병 쇼윈도 줌(inside_real3), 캐시버스터 ?v=20261229v7
    · v7 변경점 (진단: ① 113장 Image 상주 → drawImage 순간 메인스레드 동기 WebP 디코드 ~90ms/장(@4x CPU) ② 정수 프레임 스왑의 계단 현상 ③ 매 프레임 getBoundingClientRect + 무조건 스타일 쓰기 ④ 캔버스 위 mix-blend 그레인·헤더 backdrop-filter가 컴포지터 병목)
      1) createImageBitmap 비동기 디코드 + 슬라이딩 윈도우(현재 −2..+6, 유지 −4..+9) — 상주 디코드 메모리 113장(≈937MB) → 최대 ~14장(≈110MB)
@@ -7677,18 +7684,22 @@
   var running = false, raf = 0, lastTs = 0, lastScrollTs = 0;
 
   var FRAME_COUNT = 113, SCRUB_END = 0.45;
-  var FRAME_VER = '?v=20261229v7';   /* 2026-12-29 v7: 스크롤 성능 최적화 — 프레임 이미지 자체는 v6과 동일(브리지 f_027–050 랙포커스 · 실물 3병 줌 f_051–112) */
+  var FRAME_VER = '?v=20261229v7';   /* v8: 프레임 이미지 자체는 v6/v7과 동일 — 캐시 재사용을 위해 버전 유지(브리지 f_027–050 랙포커스 · 실물 3병 줌 f_051–112) */
   var DESK = { base: 'assets/hero/frames_desktop/f_', w: 1920, h: 1080 };
   var MOB  = { base: 'assets/hero/frames_mobile/f_',  w: 1080, h: 1920 };
   var set = null, isMobileSet = null;
-  var bitmaps = null, pending = null;       /* ImageBitmap | HTMLImageElement */
+  /* v8 진단: v7은 프레임마다 앞 6장만 온디맨드 fetch+디코드 → 빠른 플릭(113장을 1~1.5초에 소화) 때 RTT·디코드가 못 따라와 표시 프레임이 목표보다 최대 50~100장 뒤처졌다가 되감기듯 따라잡음 =「끊김」
+     → ① 압축 원본 WebP Blob(전 세트 ≈10–12MB)을 로드 후 백그라운드에서 전량 프리페치·메모리 캐시(디코드 메모리와 달리 100배 가벼움) ② 디코드는 원하는 프레임→앞쪽 순서로 ③ lerp 시정수를 빠른 스크럽에선 짧게 */
+  var blobs = null, blobReq = null, blobFail = null;          /* 압축 원본 캐시(Blob) | 요청 중 | 실패 */
+  var bitmaps = null, pending = null, decoding = null, wantDec = null;   /* 디코드된 프레임 | 로딩 대기 | 디코드 중 | 창에서 원함 */
   var canBitmap = (typeof createImageBitmap === 'function' && typeof fetch === 'function');
-  var WIN_BACK = 2, WIN_AHEAD = 6, KEEP_BACK = 4, KEEP_AHEAD = 9;   /* 슬라이딩 윈도우(장) */
+  var WIN_BACK = 2, WIN_AHEAD = 8, KEEP_BACK = 3, KEEP_AHEAD = 11;  /* 슬라이딩 윈도우(장) — 원본은 전량 캐시되므로 디코드 창만 관리 */
+  var PREF_CONC = 4, prefRunning = false, prefTimer = 0, prefGen = 0, prefYieldUntil = 0;
   var winCenter = -1;
   var drawnKey = '';                         /* 마지막으로 그린 조합 키 */
   var shown = -1;                            /* 화면에 표시 중인 연속 프레임 위치(0..112) — lerp */
   var target = 0;
-  var TAU = 0.055;                           /* lerp 시정수(초) */
+  var TAU = 0.055, TAU_MID = 0.040, TAU_FAST = 0.028;   /* lerp 시정수(초) — 가까울 때는 실크하게, 빠른 스크럽에선 짧게 따라가 밀림 최소화 */
   var W = 0, H = 0, DPR = 1, needSize = true;
   var heroTop = 0, trackH = 0, stageH = 0, viewH = 0;
   var lastPickOn = -2, lastDot = -2, lastCmpOn = -1, heroFlag = false;
@@ -7727,49 +7738,82 @@
   var SHADE_T = [0.446, 0.478];                       /* 카드 등장 전 배경을 먼저 어둡게 (이중 노출 방지) */
   var GO_P = [0.520, 0.700, 0.840];                   /* 도트·건너뛰기 목표 p — 각 카드가 완전히 보이는 한가운데 */
 
-  /* -------- 프레임 스토어: 비동기 디코드 + 슬라이딩 윈도우 -------- */
+  /* -------- 프레임 스토어 v8: 원본 Blob 백그라운드 프리페치 + 비동기 디코드 + 슬라이딩 윈도우 -------- */
   function closeBmp(b){ if (b && b.close){ try { b.close(); } catch(e){} } }
-  function ensureFrame(i){
-    if (i < 0 || i >= FRAME_COUNT) return;
-    if (bitmaps[i] || pending[i]) return;
-    pending[i] = 1;
-    var mySet = set, myMob = isMobileSet;
-    if (canBitmap){
-      fetch(frameUrl(set, i)).then(function(r){
-        if (!r.ok) throw new Error('HTTP ' + r.status);
-        return r.blob();
-      }).then(function(b){ return createImageBitmap(b); }).then(function(bmp){
-        pending[i] = 0;
-        if (set !== mySet || isMobileSet !== myMob){ closeBmp(bmp); return; }
-        if (winCenter >= 0 && (i < winCenter - KEEP_BACK || i > winCenter + KEEP_AHEAD)){ closeBmp(bmp); return; }
-        bitmaps[i] = bmp;
-        onFrameReady(i);
-      }).catch(function(){
-        pending[i] = 0;
-        if (set === mySet && isMobileSet === myMob) ensureFrameEl(i, myMob);
-      });
-    } else {
-      ensureFrameEl(i, myMob);
-    }
+
+  /* 압축 원본(WebP Blob) 요청 — 성공하면 blobs[i]에 캐시. cb는 성공/실패 무관하게 완료 시 1회 호출(프리페치 워커 진행용) */
+  function requestBlob(i, cb, lowPri){
+    if (blobs[i] || blobReq[i] || blobFail[i]) return false;
+    var mySet = set, myMob = isMobileSet, myReq = blobReq;
+    var opt = lowPri ? { priority: 'low' } : undefined;
+    myReq[i] = fetch(frameUrl(set, i), opt).then(function(r){
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return r.blob();
+    }).then(function(b){
+      myReq[i] = null;
+      if (blobReq !== myReq || set !== mySet || isMobileSet !== myMob){ if (cb) cb(); return; }
+      blobs[i] = b;
+      if (wantDec[i] && pending[i] && !bitmaps[i] && !decoding[i]) decodeBlob(i);
+      if (cb) cb();
+    }).catch(function(){
+      myReq[i] = null;
+      if (blobReq !== myReq || set !== mySet || isMobileSet !== myMob){ if (cb) cb(); return; }
+      blobFail[i] = 1;
+      if (wantDec[i] && pending[i] && !bitmaps[i] && !decoding[i]) loadViaImage(i);
+      if (cb) cb();
+    });
+    return true;
   }
-  function ensureFrameEl(i, myMob){
-    if (pending[i] || bitmaps[i]) return;
-    pending[i] = 1;
+
+  function decodeBlob(i){
+    if (bitmaps[i] || decoding[i] || !blobs[i]) return;
+    decoding[i] = 1;
+    var mySet = set, myMob = isMobileSet;
+    createImageBitmap(blobs[i]).then(function(bmp){
+      decoding[i] = 0;
+      if (set !== mySet || isMobileSet !== myMob){ closeBmp(bmp); return; }
+      if (winCenter >= 0 && (i < winCenter - KEEP_BACK || i > winCenter + KEEP_AHEAD)){ pending[i] = 0; wantDec[i] = 0; closeBmp(bmp); return; }
+      bitmaps[i] = bmp; pending[i] = 0; wantDec[i] = 0;
+      onFrameReady(i);
+    }).catch(function(){
+      decoding[i] = 0;
+      if (set === mySet && isMobileSet === myMob) loadViaImage(i);
+      else pending[i] = 0;
+    });
+  }
+
+  /* 폴백: createImageBitmap/fetch 불가 또는 실패 시 <img> + decode() 경로 */
+  function loadViaImage(i){
+    if (bitmaps[i]){ pending[i] = 0; wantDec[i] = 0; return; }
+    var mySet = set, myMob = isMobileSet;
     var img = new Image();
     img.decoding = 'async';
     img.onload = function(){
-      if (isMobileSet !== myMob) return;
+      if (set !== mySet || isMobileSet !== myMob) return;
       var done = function(){
+        if (set !== mySet || isMobileSet !== myMob) return;
         pending[i] = 0;
-        if (winCenter >= 0 && (i < winCenter - KEEP_BACK || i > winCenter + KEEP_AHEAD)) return;
-        bitmaps[i] = img;
+        if (winCenter >= 0 && (i < winCenter - KEEP_BACK || i > winCenter + KEEP_AHEAD)){ wantDec[i] = 0; return; }
+        bitmaps[i] = img; wantDec[i] = 0;
         onFrameReady(i);
       };
       if (img.decode) img.decode().then(done, done); else done();
     };
-    img.onerror = function(){ pending[i] = 0; };
+    img.onerror = function(){ pending[i] = 0; wantDec[i] = 0; };
     img.src = frameUrl(set, i);
   }
+
+  function ensureFrame(i){
+    if (i < 0 || i >= FRAME_COUNT) return;
+    if (bitmaps[i] || pending[i]) return;
+    pending[i] = 1; wantDec[i] = 1;
+    if (!canBitmap){ loadViaImage(i); return; }
+    if (blobs[i]){ decodeBlob(i); return; }
+    if (blobFail[i]){ loadViaImage(i); return; }
+    prefYieldUntil = nowMs() + 450;   /* 지금 필요한 프레임(온디맨드)이 프리페치보다 먼저 받아지도록 */
+    requestBlob(i, null, false);   /* 아직 원본이 없으면 우선순위 높게 온디맨드 요청 → 도착 시 decodeBlob */
+  }
+
   function onFrameReady(i){
     if (i === 0 && !track.classList.contains('is-ready')){
       track.classList.add('is-ready'); needSize = true;
@@ -7777,18 +7821,23 @@
     if (active) kick();
     else if (i === 0) render();
   }
+
   function updateWindow(c){
     if (c < 0) c = 0; if (c > FRAME_COUNT - 1) c = FRAME_COUNT - 1;
     if (c === winCenter) return;
     winCenter = c;
-    var lo = c - WIN_BACK, hi = c + WIN_AHEAD, i;
-    for (i = lo; i <= hi; i++) ensureFrame(i);
+    var i;
+    /* 원하는 프레임 → 앞쪽 → 뒤쪽 순서로 디코드 요청(빠른 스크럽에서 목표 프레임이 가장 먼저 도착) */
+    ensureFrame(c);
+    for (i = 1; i <= WIN_AHEAD; i++) ensureFrame(c + i);
+    for (i = 1; i <= WIN_BACK; i++) ensureFrame(c - i);
     for (i = 0; i < FRAME_COUNT; i++){
       if (bitmaps[i] && (i < c - KEEP_BACK || i > c + KEEP_AHEAD)){
-        var b = bitmaps[i]; bitmaps[i] = null; closeBmp(b);
+        var b = bitmaps[i]; bitmaps[i] = null; wantDec[i] = 0; closeBmp(b);
       }
     }
   }
+
   function nearestReady(i){
     if (i < 0) i = 0; if (i >= FRAME_COUNT) i = FRAME_COUNT - 1;
     if (bitmaps[i]) return i;
@@ -7798,15 +7847,52 @@
     }
     return -1;
   }
+
+  /* -------- 백그라운드 프리페치: 압축 원본 전량을 순차적으로 메모리 캐시(스크롤 경로인 현재 위치 앞쪽부터) -------- */
+  function pickPrefetchIdx(){
+    var start = (winCenter > 0 ? winCenter : 0) + 1, i;
+    for (i = start; i < FRAME_COUNT; i++) if (!blobs[i] && !blobReq[i] && !blobFail[i]) return i;
+    for (i = 0; i < start && i < FRAME_COUNT; i++) if (!blobs[i] && !blobReq[i] && !blobFail[i]) return i;
+    return -1;
+  }
+  function prefWorker(mySet, myMob, myBlobArr){
+    return new Promise(function(res){
+      function step(){
+        if (blobs !== myBlobArr) return res();
+        if (set !== mySet || isMobileSet !== myMob || !active || rm.matches || document.hidden) return res();
+        /* v8: 온디맨드로 지금 필요한 프레임을 받는 중이면 프리페치 대역폭을 양보(잠시 쉬었다 재개) */
+        if (nowMs() < prefYieldUntil){ setTimeout(step, 70); return; }
+        var i = pickPrefetchIdx();
+        if (i < 0) return res();
+        if (!requestBlob(i, step, true)) step();
+      }
+      step();
+    });
+  }
+  function startPrefetch(){
+    if (prefRunning || !active || !set || !canBitmap || rm.matches || document.hidden || !blobs) return;
+    prefRunning = true;
+    var gen = ++prefGen, mySet = set, myMob = isMobileSet, arr = blobs, ws = [];
+    for (var w = 0; w < PREF_CONC; w++) ws.push(prefWorker(mySet, myMob, arr));
+    Promise.all(ws).then(function(){ if (gen === prefGen) prefRunning = false; });
+  }
+  function schedulePrefetch(delay){
+    if (prefTimer) clearTimeout(prefTimer);
+    prefTimer = setTimeout(function(){ prefTimer = 0; startPrefetch(); }, delay);
+  }
+
   function loadSet(mobile){
     isMobileSet = mobile;
     set = mobile ? MOB : DESK;
     if (bitmaps) for (var i = 0; i < FRAME_COUNT; i++) closeBmp(bitmaps[i]);
-    bitmaps = new Array(FRAME_COUNT);
-    pending = new Array(FRAME_COUNT);
+    blobs = new Array(FRAME_COUNT); blobReq = new Array(FRAME_COUNT); blobFail = new Array(FRAME_COUNT);
+    bitmaps = new Array(FRAME_COUNT); pending = new Array(FRAME_COUNT);
+    decoding = new Array(FRAME_COUNT); wantDec = new Array(FRAME_COUNT);
     winCenter = -1; drawnKey = ''; shown = -1;
+    prefGen++; prefRunning = false;
     ensureFrame(0);
     updateWindow(0);
+    schedulePrefetch(400);
   }
 
   /* -------- 캔버스 크기 & cover 드로잉 (좌우 여백 0%) -------- */
@@ -7824,9 +7910,10 @@
     W = Math.round(stage.clientWidth || 0);
     H = Math.round(stage.clientHeight || 0);
     if (!W || !H) return;
-    var dpr = Math.min(window.devicePixelRatio || 1, 3);   /* 모바일 DPR 3(1170×2532) 선명도 유지 */
-    /* 데스크톱 와이드: 원본 프레임 폭(1920px)을 넘겨 캔버스를 키워도 얻는 화질이 없다 → 캔버스 픽셀을 원본 폭으로 제한(레티나 4.8Mpx → 1.95Mpx, 채움·합성 비용 절감) */
-    if (set && !isMobileSet && W > 0 && set.w / W < dpr) dpr = set.w / W;
+    var dpr = Math.min(window.devicePixelRatio || 1, 3);   /* 모바일 DPR 3 상한 유지 */
+    /* v8: 원본 프레임 폭(set.w)을 넘겨 캔버스 백싱을 키워도 얻는 화질이 없다 → PC·모바일 모두 캔버스 픽셀을 원본 폭 이하로 제한
+       (데스크톱 레티나 4.8Mpx → 1.95Mpx, 모바일 1170×2532 → 1080×2337 = 픽셀 -15% · 최종 표시 화질은 동일하거나 더 선명) */
+    if (set && W > 0 && set.w / W < dpr) dpr = set.w / W;
     if (dpr < 1) dpr = 1;
     DPR = dpr;
     var cw = Math.round(W * DPR), ch = Math.round(H * DPR);
@@ -7910,8 +7997,13 @@
     if (shown < 0 || rm.matches) shown = target;
     else {
       var diff = target - shown;
-      if (Math.abs(diff) < 0.015) shown = target;
-      else shown += diff * (1 - Math.exp(-dt / TAU));
+      var adiff = diff < 0 ? -diff : diff;
+      if (adiff < 0.015) shown = target;
+      else {
+        /* v8: 빠른 플릭으로 목표가 멀리 있으면 시정수를 짧게 — 손가락을 묽게 따라가 되감기 느낌을 줄인다. 느린 스크럽은 기존 55ms 유지 */
+        var tau = adiff > 5 ? TAU_FAST : (adiff > 1.5 ? TAU_MID : TAU);
+        shown += diff * (1 - Math.exp(-dt / tau));
+      }
     }
     paint(shown);
 
@@ -8128,7 +8220,9 @@
     if (on){
       kick();
       render();
+      schedulePrefetch(450);   /* v8: 로드 직후 잠시 뒤부터 압축 원본 전량을 백그라운드 프리페치 */
     } else {
+      if (prefTimer){ clearTimeout(prefTimer); prefTimer = 0; }
       if (raf){ cancelAnimationFrame(raf); raf = 0; }
       running = false;
       setHeroFlag(false);
@@ -8152,7 +8246,7 @@
   }, { passive: true });
   window.addEventListener('orientationchange', function(){ setTimeout(measure, 90); }, { passive: true });
   window.addEventListener('pageshow', function(){ measure(); }, { passive: true });
-  document.addEventListener('visibilitychange', function(){ if (!document.hidden) kick(); });
+  document.addEventListener('visibilitychange', function(){ if (!document.hidden){ kick(); schedulePrefetch(250); } });
   if (rm.addEventListener) rm.addEventListener('change', measure);
   else if (rm.addListener) rm.addListener(measure);
   if (mqMobile.addEventListener) mqMobile.addEventListener('change', measure);
@@ -8175,8 +8269,9 @@
   };
   /* QA·진단용 상태 조회 */
   window.__heroV7Info = function(){
-    var alive = 0; if (bitmaps) for (var i = 0; i < FRAME_COUNT; i++) if (bitmaps[i]) alive++;
-    return { shown: shown, target: target, win: winCenter, alive: alive, drawnKey: drawnKey, running: running, dpr: DPR, canvas: [canvas.width, canvas.height], source: set ? set.base : '' };
+    var alive = 0, blobN = 0; if (bitmaps) for (var i = 0; i < FRAME_COUNT; i++) if (bitmaps[i]) alive++;
+    if (blobs) for (var j = 0; j < FRAME_COUNT; j++) if (blobs[j]) blobN++;
+    return { shown: shown, target: target, win: winCenter, alive: alive, blobs: blobN, drawnKey: drawnKey, running: running, dpr: DPR, canvas: [canvas.width, canvas.height], source: set ? set.base : '' };
   };
   measure();
 })();
