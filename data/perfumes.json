@@ -1,9 +1,9 @@
 {
  "meta": {
   "project": "SCENTCHAJA(센차자) 향수 아카이브",
-  "version": "4.5",
-  "builtAt": "2026-12-29 (KST)",
-  "count": 318,
+  "version": "4.6",
+  "builtAt": "2026-12-30 (KST)",
+  "count": 319,
   "sources": [
    "projects/sayu/perfumes-detail-data.json (14종)",
    "projects/sayu/perfumes-detail-extra.json (30종)",
@@ -18,7 +18,8 @@
    "projects/scentchaja/.work/update_trends_20261224_1030.py (1종)",
    "projects/scentchaja/.work/update_trends_20261225_1030.py (1종)",
    "projects/scentchaja/.work/update_trends_20261228_1030.py (1종)",
-   "projects/scentchaja/.work/update_trends_20261229_1030.py (2종)"
+   "projects/scentchaja/.work/update_trends_20261229_1030.py (2종)",
+   "projects/scentchaja/.work/update_trends_20261230_1030.py (1종)"
   ],
   "tagBasis": "moods·weight·occ·budget은 수집 데이터 그대로, 나이대(ageGroups)·직업군(occupations)은 향조·무게감·가격대·상황을 규칙으로 파생.",
   "ratingPolicy": "overall.score는 확인된 출처 평점의 단순 평균. 순위는 취향 적합도 기준이며 평점은 구매 참고 지표.",
@@ -170,6 +171,14 @@
     "dior-boheme"
    ],
    "note": "트렌드 정기 업데이트(2026-12-29 10:30)에서 신규 향수 2종 추가(316→318). ① 톰포드 모던 트로픽 오 드 퍼퓸(Tom Ford Modern Tropic, 안 플리포 조향·바나나·바닐라·프랑킨센스 앰버 프루티·신세계몰 단독 선출시·10ml 108,000원/30ml 268,000원/50ml 434,000원/100ml 588,000원·일본 2027-01-08·Fragrantica 4.08/40표·실물 보틀 이미지 375×500). ② 디올 보헴 오 드 퍼퓸(Dior Bohème, 라 콜렉시옹 프리베·프란시스 커정 조향·패추리·사프란·패션프루트·만다린·DIOR KR New 50ml 337,000원/100ml 510,000원·미국 2026-12-28·일본 2027-01-01·Fragrantica 3.85/13표·실물 보틀 이미지 1200×1200)."
+  },
+  "trendUpdate20261230": {
+   "addedAt": "2026-12-30 10:30 (KST)",
+   "added": 1,
+   "ids": [
+    "jhag-notaperfume"
+   ],
+   "note": "트렌드 정기 업데이트(2026-12-30 10:30)에서 신규 향수 1종 추가(318→319). 줄리엣 해즈 어 건 낫 어 퍼퓸 오 드 퍼퓸(Not A Perfume, 2010·로마노 리치·세탈록스 단일 분자·현대백화점 중동점 팝업 12.28~2027.01.14·50ml 173,000원/100ml 239,000원·Fragrantica 3.75/15,902표·Parfumo 6.7/10·1,529표·overall 3.55·실물 보틀 이미지 375×500)."
   }
  },
  "perfumes": [
@@ -48610,6 +48619,180 @@
    "imageWidth": 1200,
    "imageHeight": 1200,
    "batch": "trend_update_20261229"
+  },
+  {
+   "id": "jhag-notaperfume",
+   "brand": "JULIETTE HAS A GUN",
+   "brandKo": "줄리엣 해즈 어 건",
+   "name": "NOT A PERFUME EAU DE PARFUM",
+   "nameKo": "줄리엣 해즈 어 건 낫 어 퍼퓸 오 드 퍼퓸",
+   "alias": "CETALOX · SKIN SCENT",
+   "concentration": "오 드 퍼퓸(EDP)",
+   "gender": "unisex",
+   "family": "우디 머스크 · 앰버",
+   "launched": 2010,
+   "perfumer": "Romano Ricci",
+   "image": "assets/perfumes/jhag-notaperfume.jpg",
+   "imageSource": "Fragrantica 보틀 이미지(fimgs.net 375×500, 2026-12-30 확인)",
+   "sizes": [
+    "50ml",
+    "100ml"
+   ],
+   "priceLines": [
+    "50ml · 173,000원 (현대백화점 중동점 팝업·국내 공식 유통가, 2026-12-30 확인)",
+    "100ml · 239,000원 (현대백화점 중동점 팝업·국내 공식 유통가, 2026-12-30 확인)",
+    "100ml+바디로션 세트 정상가 314,000원 → 10% 266,900원 (현대백화점 중동점 팝업, 2026-12-30 확인)",
+    "팝업 구매 프로모션: 10만 원 이상 1.7ml 바이알 2종 · 20만 원 이상 +세라믹 키링/토트백 · 30만 원 이상 +5ml 샘플·퍼플 트러블 캔들"
+   ],
+   "price": "173,000원 (50ml)",
+   "priceKrw": "50ml · 173,000원 / 100ml · 239,000원",
+   "priceBand": "15~30만 원대(50~100ml)",
+   "priceVolume": "50~100ml 기준",
+   "priceNote": "현대백화점 중동점 팝업(12.28~2027.01.14) 공식 안내 기준 50ml 173,000원·100ml 239,000원(2026-12-30 확인). 국내 공식 수입사(BTY몰·씨이오인터내셔널) 판매가도 50ml 173,000원·100ml 239,000원(2026-12-01 확인)으로 같습니다. 다나와 최저가(100ml 94,160원대)는 해외·병행 호가라 대표 가격에서 제외했습니다. 2026-12-30 확인·변동될 수 있음.",
+   "longevity": "6~7시간 전후 — Parfumo 지속력 6.4/10 (1,204표)",
+   "longevityBasis": "Parfumo 사용자 평가 longevity 6.4/10(1,204표, 2026-12-30 확인) · 다나와 상품 정보 '약 7시간 전후'. 피부에 따라 다르게 발현되는 살냄새형이라 개인차가 큽니다.",
+   "sillage": "낮음~중간 — 피부 가까이 머무는 살냄새형 (Parfumo 확산력 5.2/10 · 1,172표)",
+   "notes": "세탈록스(Cetalox®) — 단일 분자",
+   "notesPyramid": {
+    "top": "세탈록스(Cetalox®)",
+    "middle": "—",
+    "base": "앰버 · 우디 · 머스크 잔향"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 알코올 같은 날카로움이 잠깐 지나간 뒤, 깨끗하고 따뜻한 앰버 우디가 은은하게 올라옵니다.",
+    "30분 뒤: 피부 온도에 녹아들며 크리미한 머스크·우디의 '갓 씻은 살냄새'로 번집니다.",
+    "남는 잔향(3시간~): 앰버와 우디 머스크가 옅게 오래 머뭅니다. 사람마다 다르게 발현돼 레이어링 베이스로도 많이 씁니다."
+   ],
+   "season": "사계절 — 가을·겨울에 특히",
+   "dayNight": "낮·밤 모두",
+   "style": "무향 크림 · 흰 셔츠 · 미니멀 스타일",
+   "likes": [
+    "비누·살냄새처럼 은은하고 깨끗한 머스크 향을 좋아하는 분",
+    "다른 향수 위에 겹쳐 나만의 향을 만들고 싶은 분",
+    "강한 향이 부담스러운 오피스·실내 환경용을 찾는 분"
+   ],
+   "cautions": [
+    "세탈록스(앰브록산 계열) 단일 분자 향이라 사람·피부에 따라 전혀 다르게 느껴질 수 있습니다.",
+    "확산력이 낮아 은은하게만 퍼집니다(Parfumo 확산력 5.2/10). 진한 잔향을 기대하면 아쉬울 수 있습니다.",
+    "50ml 173,000원·100ml 239,000원으로 단일 분자 향으로는 가격대가 높은 편입니다."
+   ],
+   "ratings": [
+    {
+     "site": "Fragrantica",
+     "score": 3.75,
+     "count": 15902,
+     "unit": "표",
+     "scale": 5,
+     "url": "https://www.fragrantica.com/perfume/Juliette-Has-A-Gun/Not-A-Perfume-10296.html",
+     "verified": true,
+     "note": "Fragrantica 평점 3.75/5 · 15,902표(2026-12-30 확인). 주요 어코드 앰버·우디·머스키·발사믹·웜 스파이시."
+    },
+    {
+     "site": "Parfumo",
+     "score": 6.7,
+     "count": 1529,
+     "unit": "표",
+     "scale": 10,
+     "url": "https://www.parfumo.com/Perfumes/Juliette_Has_a_Gun/not-a-perfume-eau-de-parfum",
+     "verified": true,
+     "note": "Parfumo 평점 6.7/10 · 1,529표(2026-12-30 확인). 지속력 6.4/10(1,204표)·확산력 5.2/10(1,172표)."
+    }
+   ],
+   "reviewSummary": [
+    "Fragrantica 3.75/5(15,902표) · Parfumo 6.7/10(1,529표) — 사랑과 혹평이 갈리는 '향수 같지 않은 향수'입니다.",
+    "세탈록스(Cetalox®) 하나로 만든 단일 분자 향입니다. 앰버·우디·머스크가 피부에 녹아들어 '갓 씻은 살냄새'처럼 발현되고, 사람·피부에 따라 지방산 냄새나 비누향, 목재향으로 다르게 느껴진다는 후기가 많습니다.",
+    "브랜드 창립자 로마노 리치(Romano Ricci)가 2010년 내놓았고, 확산력은 은은하지만 레이어링 베이스로 인기가 많습니다. 50·100ml 보틀로 나옵니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "현대백화점 중동점 — [POP-UP STORE] 줄리엣 해즈 어 건 (12.28~01.14, EAST 1층 팝업존)",
+     "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00143000&category=event&evntCrdCd=E4302612522983&page=1",
+     "type": "store",
+     "verified": true,
+     "note": "낫 어 퍼퓸 50ml 173,000원·100ml 239,000원, 머스크 인비저블·퍼플 트러블·페어 잉크 동일 가격. 2026-12-30 확인."
+    },
+    {
+     "label": "noteofyou — 줄리엣 해즈 어 건 낫 어 퍼퓸 (50mL 173,000원)",
+     "url": "https://noteofyou.com/p/juliette-has-a-gun-not-a-perfume",
+     "type": "store",
+     "verified": true,
+     "note": "국내가 50mL 173,000원(2026-12-01 확인). 2026-12-30 확인."
+    },
+    {
+     "label": "Fragrantica — Not A Perfume Juliette Has A Gun",
+     "url": "https://www.fragrantica.com/perfume/Juliette-Has-A-Gun/Not-A-Perfume-10296.html",
+     "type": "review",
+     "verified": true,
+     "note": "평점 3.75/5·15,902표, 2010년 출시, 조향 Romano Ricci, 노트 Cetalox. 2026-12-30 확인."
+    },
+    {
+     "label": "Parfumo — Not a Perfume Juliette Has A Gun",
+     "url": "https://www.parfumo.com/Perfumes/Juliette_Has_a_Gun/not-a-perfume-eau-de-parfum",
+     "type": "review",
+     "verified": true,
+     "note": "평점 6.7/10·1,529표, 지속력 6.4·확산력 5.2. 2026-12-30 확인."
+    }
+   ],
+   "overall": {
+    "score": 3.55,
+    "scale": 5,
+    "basis": "확인된 출처 평점 단순 평균 (Fragrantica 3.75/5 · 15,902표 = 3.75, Parfumo 6.7/10 · 1,529표 = 3.35)",
+    "sourcesUsed": [
+     "Fragrantica",
+     "Parfumo"
+    ],
+    "totalCount": 17431
+   },
+   "overallScore": 3.55,
+   "budget": 3,
+   "moods": [
+    "clean",
+    "calm",
+    "warm"
+   ],
+   "weight": "light",
+   "occ": [
+    "daily",
+    "work",
+    "date"
+   ],
+   "avoid": [],
+   "feeling": "깨끗한 앰버와 우디 머스크가 피부에 녹아드는 '향수 같지 않은' 살냄새 — 사람마다 다르게 발현돼 레이어링 베이스로도 많이 씁니다.",
+   "moment": "데일리, 오피스, 레이어링 베이스",
+   "longNote": "6~7시간 — Parfumo 지속력 6.4/10 (1,204표)",
+   "q": "줄리엣 해즈 어 건 낫 어 퍼퓸 Juliette Has a Gun Not A Perfume",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "woody",
+    "powdery",
+    "fresh"
+   ],
+   "ageGroups": [
+    "20대 초반",
+    "20대 후반~30대"
+   ],
+   "occupations": [
+    "오피스·직장인",
+    "크리에이티브·자유직"
+   ],
+   "seasonTags": [
+    "all",
+    "fall",
+    "winter"
+   ],
+   "seasonText": "사계절 — 가을·겨울에 특히",
+   "dayNightTags": [
+    "day",
+    "night"
+   ],
+   "styleText": "무향 크림 · 흰 셔츠 · 미니멀 스타일",
+   "imageWidth": 375,
+   "imageHeight": 500,
+   "batch": "trend_update_20261230"
   }
  ]
 }
