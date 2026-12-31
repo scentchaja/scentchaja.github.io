@@ -2,8 +2,8 @@
   "meta": {
     "project": "SCENTCHAJA(센차자) 트렌드",
     "version": "2.2",
-    "builtAt": "2026-12-30",
-    "count": 273,
+    "builtAt": "2026-12-31",
+    "count": 274,
     "categories": [
       "전체",
       "핫이슈",
@@ -11,10 +11,10 @@
       "셀럽"
     ],
     "policy": "공개적으로 확인된 1차 출처(인터뷰·방송·공식 채널·매거진 보도·판매처 랭킹·브랜드 공지)가 있는 항목만 등재. 셀럽 사진·방송 캡처·브랜드 로고는 사용하지 않고 아카이브의 실제 보틀 사진만 사용. '쓰는 향수'처럼 단정하지 않고 확인 수준에 맞게 표현.",
-    "popularityNote": "popularity(1~100)는 외부 실제 지표(최대 55) + 최신성 보정(최대 45)으로 재계산한 인기순 정렬 점수이며 실제 조회수 지표가 아니다. ① 외부 지표: 랭킹·판매 순위 신호(카드 헤드라인·본문·출처명에서 탐지한 구체적 순위 — 1위 25, 2~3위 21, 4~10위 16, 11~20위 12, 그 외 랭킹·급상승·베스트·어워즈 언급 8, 최대 25) + 공식 출처 수(중복 매체 제거 — 1곳 8, 2곳 14, 3곳 이상 18) + 매체 공신력·화제성(주요 패션지·대형 리테일·공식 브랜드·주요 언론 8 / 기타 매체 5 / 커뮤니티·분석 3 + 셀럽 4·신상 2, 최대 12). ② 최신성 보정(기준일 2026-12-30, sourceDate 경과일 기준): 0~7일 40~45, 8~30일 30~39, 31~90일 18~29, 91~180일 10~17, 181일 이상 2~9 선형 감쇠. 합산 후 1~100 클램프. 계산 스크립트 .work/recalc_trend_popularity.py.",
+    "popularityNote": "popularity(1~100)는 외부 실제 지표(최대 55) + 최신성 보정(최대 45)으로 재계산한 인기순 정렬 점수이며 실제 조회수 지표가 아니다. ① 외부 지표: 랭킹·판매 순위 신호(카드 헤드라인·본문·출처명에서 탐지한 구체적 순위 — 1위 25, 2~3위 21, 4~10위 16, 11~20위 12, 그 외 랭킹·급상승·베스트·어워즈 언급 8, 최대 25) + 공식 출처 수(중복 매체 제거 — 1곳 8, 2곳 14, 3곳 이상 18) + 매체 공신력·화제성(주요 패션지·대형 리테일·공식 브랜드·주요 언론 8 / 기타 매체 5 / 커뮤니티·분석 3 + 셀럽 4·신상 2, 최대 12). ② 최신성 보정(기준일 2026-12-31, sourceDate 경과일 기준): 0~7일 40~45, 8~30일 30~39, 31~90일 18~29, 91~180일 10~17, 181일 이상 2~9 선형 감쇠. 합산 후 1~100 클램프. 계산 스크립트 .work/recalc_trend_popularity.py.",
     "disclaimer": "공개적으로 확인된 출처만 실어요. 확인되지 않은 개인 취향은 사실처럼 쓰지 않아요. 셀럽 아이템은 공식 인터뷰·방송·매거진 등 확인된 출처를 바탕으로 정리했으며, 개인의 취향 변화나 협찬 여부에 따라 실제 사용 제품과 다를 수 있습니다. SCENTCHAJA는 연예인·브랜드와 무관한 큐레이션입니다.",
     "categoryCounts": {
-      "핫이슈": 99,
+      "핫이슈": 100,
       "신상": 78,
       "셀럽": 96
     },
@@ -33,7 +33,8 @@
       "trend_update_20261227_1030": 2,
       "trend_update_20261228_1030": 2,
       "trend_update_20261229_1030": 2,
-      "trend_update_20261230_1030": 3
+      "trend_update_20261230_1030": 3,
+      "trend_update_20261231_1030": 1
     }
   },
   "trends": [
@@ -77,7 +78,7 @@
           "date": "2026.12 확인"
         }
       ],
-      "popularity": 35
+      "popularity": 34
     },
     {
       "id": "celeb-karina-angelsshare",
@@ -114,7 +115,7 @@
           "date": "2025-04-19"
         }
       ],
-      "popularity": 35
+      "popularity": 34
     },
     {
       "id": "celeb-jungkook-no5leau",
@@ -136,7 +137,7 @@
           "date": "2026-11-27"
         }
       ],
-      "popularity": 49
+      "popularity": 48
     },
     {
       "id": "celeb-hyunjin-philosykos",
@@ -163,7 +164,7 @@
           "date": "2026.12 확인"
         }
       ],
-      "popularity": 31
+      "popularity": 30
     },
     {
       "id": "celeb-jaehyun-ningning-whitesuede",
@@ -661,7 +662,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 58
+      "popularity": 57
     },
     {
       "id": "celeb-jeonsomi-br540",
@@ -683,7 +684,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 58
+      "popularity": 57
     },
     {
       "id": "celeb-ryuhyeyoung-rose31",
@@ -2349,7 +2350,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 87
+      "popularity": 86
     },
     {
       "id": "hot-musinsa-aftershower-musinsa",
@@ -2376,7 +2377,7 @@
           "date": "2026-12-14"
         }
       ],
-      "popularity": 67
+      "popularity": 66
     },
     {
       "id": "hot-exnihilo-bluetalisman-kakao",
@@ -2450,7 +2451,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 86
+      "popularity": 85
     },
     {
       "id": "hot-byredo-blanche-shinsegae",
@@ -2487,7 +2488,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 82
+      "popularity": 81
     },
     {
       "id": "hot-loewe-airesutileza-shinsegae",
@@ -2519,7 +2520,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 80
+      "popularity": 79
     },
     {
       "id": "hot-dior-bloomingbouquet-lotte",
@@ -2583,7 +2584,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 76
+      "popularity": 75
     },
     {
       "id": "hot-adp-mirto-lottedfs",
@@ -2605,7 +2606,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 71
+      "popularity": 70
     },
     {
       "id": "hot-diptyque-orpheon-glowpick",
@@ -2637,7 +2638,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 86
+      "popularity": 85
     },
     {
       "id": "hot-chanel-bleudechanel-parfum-glowpick",
@@ -2659,7 +2660,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 76
+      "popularity": 75
     },
     {
       "id": "hot-aesop-tacit-glowpick",
@@ -2686,7 +2687,7 @@
           "date": "2026-12-17"
         }
       ],
-      "popularity": 86
+      "popularity": 85
     },
     {
       "id": "hot-jomalone-blackberrybay-glowpick",
@@ -2713,7 +2714,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 80
+      "popularity": 79
     },
     {
       "id": "hot-chanel-cocomademoiselle-glowpick",
@@ -2735,7 +2736,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 76
+      "popularity": 75
     },
     {
       "id": "hot-sennok-soapcleansoap-glowpick",
@@ -2757,7 +2758,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 76
+      "popularity": 75
     },
     {
       "id": "hot-woodsage-glowpick",
@@ -2789,7 +2790,7 @@
           "date": "2026-05-11"
         }
       ],
-      "popularity": 82
+      "popularity": 81
     },
     {
       "id": "hot-jomalone-englishpear-glowpick",
@@ -2897,7 +2898,7 @@
           "date": "2026-02-12"
         }
       ],
-      "popularity": 48
+      "popularity": 47
     },
     {
       "id": "hot-sauvage-tiktok",
@@ -3245,7 +3246,7 @@
           "date": "2026-11-12"
         }
       ],
-      "popularity": 53
+      "popularity": 52
     },
     {
       "id": "hot-issey-sel-edp-winter",
@@ -3267,7 +3268,7 @@
           "date": "2026-12-16"
         }
       ],
-      "popularity": 53
+      "popularity": 52
     },
     {
       "id": "hot-mmm-jazzclub-winter",
@@ -3333,7 +3334,7 @@
           "date": "2026-11-27"
         }
       ],
-      "popularity": 42
+      "popularity": 41
     },
     {
       "id": "hot-coach-man-interview",
@@ -3377,7 +3378,7 @@
           "date": "2026-10-26"
         }
       ],
-      "popularity": 36
+      "popularity": 35
     },
     {
       "id": "hot-dg-theonehom-gift",
@@ -5790,7 +5791,7 @@
           "date": "2026-12-13"
         }
       ],
-      "popularity": 58
+      "popularity": 57
     },
     {
       "id": "hot-montblanc-legend-oliveyoung",
@@ -6028,7 +6029,7 @@
           "date": "2026-11-30"
         }
       ],
-      "popularity": 54
+      "popularity": 53
     },
     {
       "id": "hot-bodyshop-whitemusk-oliveyoung",
@@ -6050,7 +6051,7 @@
           "date": "2026-11-30"
         }
       ],
-      "popularity": 54
+      "popularity": 53
     },
     {
       "id": "hot-xerjoff-naxos-fragrantica",
@@ -6104,7 +6105,7 @@
           "date": "2026-01-19"
         }
       ],
-      "popularity": 44
+      "popularity": 43
     },
     {
       "id": "hot-pdm-layton-fragrantica",
@@ -6131,7 +6132,7 @@
           "date": "2026-01-19"
         }
       ],
-      "popularity": 44
+      "popularity": 43
     },
     {
       "id": "hot-nishane-hacivat-fragrantica",
@@ -6158,7 +6159,7 @@
           "date": "2026-01-19"
         }
       ],
-      "popularity": 44
+      "popularity": 43
     },
     {
       "id": "hot-lelabo-patchouli24-gq",
@@ -6406,7 +6407,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 55
+      "popularity": 54
     },
     {
       "id": "celeb-karina-nectarine",
@@ -6428,7 +6429,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 55
+      "popularity": 54
     },
     {
       "id": "celeb-sunghoon-santal33",
@@ -6450,7 +6451,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 55
+      "popularity": 54
     },
     {
       "id": "celeb-kimchaewon-blanche",
@@ -6472,7 +6473,7 @@
           "date": "2026-12-19"
         }
       ],
-      "popularity": 55
+      "popularity": 54
     },
     {
       "id": "celeb-bibi-osmanthuslove",
@@ -6499,7 +6500,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 64
+      "popularity": 63
     },
     {
       "id": "celeb-taeyeon-dove",
@@ -6526,7 +6527,7 @@
           "date": "2026-12-09"
         }
       ],
-      "popularity": 64
+      "popularity": 63
     },
     {
       "id": "new-montblanc-explorerinfinite",
@@ -6622,7 +6623,7 @@
           "date": "2026-12-22 확인"
         }
       ],
-      "popularity": 63
+      "popularity": 62
     },
     {
       "id": "new-shiro-warm-eden",
@@ -6654,7 +6655,7 @@
           "date": "2026-12-11"
         }
       ],
-      "popularity": 67
+      "popularity": 66
     },
     {
       "id": "hot-spate-matcha-trend",
@@ -6782,7 +6783,7 @@
           "date": "2026-12-23 확인"
         }
       ],
-      "popularity": 68
+      "popularity": 67
     },
     {
       "id": "hot-lottedfs-jeju-niche",
@@ -6846,7 +6847,7 @@
           "date": "2026-12-23 확인"
         }
       ],
-      "popularity": 67
+      "popularity": 66
     },
     {
       "id": "hot-danieltruths-bombshell",
@@ -6987,7 +6988,7 @@
           "date": "2026-12-23"
         }
       ],
-      "popularity": 62
+      "popularity": 61
     },
     {
       "id": "celeb-zendaya-paradoxe",
@@ -7019,7 +7020,7 @@
           "date": "2026-12-24 확인"
         }
       ],
-      "popularity": 65
+      "popularity": 64
     },
     {
       "id": "new-jimmychoo-iwantchoo-midnight",
@@ -7056,7 +7057,7 @@
           "date": "2026-12-25 확인"
         }
       ],
-      "popularity": 64
+      "popularity": 63
     },
     {
       "id": "hot-hyundai-mokdong-niche-2027",
@@ -7088,7 +7089,7 @@
           "date": "2026-12-25 확인"
         }
       ],
-      "popularity": 67
+      "popularity": 66
     },
     {
       "id": "hot-lanvin-eclat-glowpick",
@@ -7120,7 +7121,7 @@
           "date": "2026-12-21 확인"
         }
       ],
-      "popularity": 84
+      "popularity": 83
     },
     {
       "id": "celeb-nctdream-jisung-adpmirto",
@@ -7194,7 +7195,7 @@
           "date": "2026-12-28 확인"
         }
       ],
-      "popularity": 72
+      "popularity": 71
     },
     {
       "id": "hot-forment-week52-oliveyoung",
@@ -7221,7 +7222,7 @@
           "date": "2026-12-20"
         }
       ],
-      "popularity": 84
+      "popularity": 83
     },
     {
       "id": "new-tf-moderntropic",
@@ -7374,7 +7375,7 @@
           "date": "2026-12-29"
         }
       ],
-      "popularity": 67
+      "popularity": 66
     },
     {
       "id": "hot-juliettehasagun-popup-jungdong",
@@ -7411,7 +7412,54 @@
           "date": "2026-12-30 확인"
         }
       ],
-      "popularity": 66
+      "popularity": 65
+    },
+    {
+      "id": "hot-oliveyoung-harrypotter-afterblow",
+      "category": "핫이슈",
+      "perfumeId": "afterblow-sugarfloral",
+      "headline": "올리브영×해리포터 12월 31일 개막 — 애프터블로우 오 드 퍼퓸도 해리포터 에디션으로",
+      "line": "오늘(12월 31일)부터 2027년 1월 31일까지 올리브영에서 해리포터 협업 캠페인 'New Year, A Magical Invitation from OLIVE YOUNG'이 열려요. 50여 개 브랜드의 약 230종이 나오는 가운데, 향수는 애프터블로우 오 드 퍼퓸 15종(07 슈가 플로럴·10 우디 피그·11 피스타치오 크림 등)과 오브제 롤온 퍼퓸 9ml 4종이 올리브영 단독 해리포터 에디션으로 나옵니다. 표시가는 42,000원이고 1월 올영픽 특가로 33,500원(롤온 22,000원→17,200원)에 판매해요. 슬로우허밍은 허니듀크 테마 릴리프 퍼퓸밤 3종(신규 향 애프리콧 마멀레이드·플라워솝·터치피치)과 룸&패브릭 스프레이 2종을, 어뮤즈는 헤르미온느 무도회 테마 고체 퍼퓸 바 3종·헤어 퍼퓸 미스트 2종을 선보입니다. 올리브영N 성수 팝업과 대전·부산·제주 등 전국 13개 거점 매장 팝업도 12월 31일 문을 열어요.",
+      "sourceType": "리테일 협업 캠페인 공식 발표",
+      "sourceName": "CJ올리브영",
+      "sourceLabel": "CJ올리브영 뉴스룸 · 올리브영몰 · 2026.12.31",
+      "sourceUrl": "https://corp.oliveyoung.com/ko/newsroom/editorial/441",
+      "sourceDate": "2026-12-31",
+      "verifiedAt": "2026-12-31",
+      "expiresAt": "2027-01-31",
+      "evidence": [
+        {
+          "label": "CJ올리브영 뉴스룸 — 9와 ¾ 승강장 너머, 올리브영이 펼치는 마법의 뷰티 세계: 12월 31일 해리포터 X 올리브영 컬래버레이션 개막, 50여 개 브랜드 약 230종, 올리브영N 성수 팝업·전국 13개 주요 거점 매장 팝업 (2026.12.31)",
+          "url": "https://corp.oliveyoung.com/ko/newsroom/editorial/441",
+          "date": "2026-12-31"
+        },
+        {
+          "label": "올리브영 — [해리포터 에디션] 애프터블로우 오 드 퍼퓸 15종 택1: 25ml, 42,000원 → 20% 33,500원, 평점 4.8(6,245), 오늘드림 (2026.12.31 확인)",
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000231328",
+          "date": "2026-12-31 확인"
+        },
+        {
+          "label": "올리브영 — 애프터블로우 브랜드관: NEW 해리포터 에디션 출시 '오직 올리브영에서만', 오 드 퍼퓸 15종 택1 · 오브제 롤 온 퍼퓸 9ml 4종 택1 22,000원 → 17,200원 (2026.12.31 확인)",
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A007431",
+          "date": "2026-12-31 확인"
+        },
+        {
+          "label": "머니투데이 thebell — 디와이디 '슬로우허밍', 올리브영 해리포터 콜라보 에디션 출시: 12월 31일부터 올리브영 판매, 릴리프 퍼퓸밤 3종(애프리콧 마멀레이드·플라워솝·터치피치)·룸&패브릭 스프레이 2종, 12월 31일 오늘의 특가 퍼퓸밤 기획세트 17,500원 (2026.12.23 09:00)",
+          "url": "https://www.mt.co.kr/stock/2026/12/23/2026122217239664826",
+          "date": "2026-12-23"
+        },
+        {
+          "label": "전자신문 — 어뮤즈, 올리브영×해리포터 협업 캠페인 참여…한정판 향수 5종 출시: 24/7 솔리드 퍼퓸 바 3종(화이트 티·우유 비누·살 복숭아)·헤어 퍼퓸 미스트 2종(애프터 샤워·피치 솝) (2026.12.28 10:16)",
+          "url": "https://www.etnews.com/20261228000115",
+          "date": "2026-12-28"
+        },
+        {
+          "label": "알파고뉴스 K-뷰티 — 올리브영 × 해리포터 12월 31일 개막: 애프터블로우 오 드 퍼퓸 15종·오브제 롤온 퍼퓸 4종 1월 올영픽 한정 에디션 42,000 → 33,500원 (2026.12.31 조회)",
+          "url": "https://kbeauty.alphagonews.com/olive-young-harry-potter-2027/",
+          "date": "2026-12-31"
+        }
+      ],
+      "popularity": 71
     }
   ]
 }
