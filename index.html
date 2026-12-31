@@ -1957,6 +1957,11 @@
   .hj-layers{position:absolute; inset:0; z-index:0; will-change:transform;}
   .hj-canvas{position:absolute; inset:0; width:100%; height:100%; display:block; background:#0D1117;}
   .hj-canvas--top{background:transparent;}   /* 위 레이어: 알파 캔버스(다음 프레임 크로스페이드) — 빈 상태에선 투명 */
+  /* 2026-12-31 v9: 데스크톱 <video> 스크럽 레이어 — JS가 is-video를 붙일 때만 표시하고 캔버스 레이어는 숨긴다 */
+  .hj-video{position:absolute; inset:0; width:100%; height:100%; display:none; object-fit:cover; object-position:50% 50%; background:#0D1117;}
+  .hero-j2.is-video .hj-video{display:block;}
+  .hero-j2.is-video .hj-canvas{display:none;}
+  .hero-j2.is-video .hj-layers{animation:none;}   /* 비디오 레이어는 컴포지터가 직접 합성 — 호흡 스케일 애니메이션 해제 */
   /* 정지 중에도 살아 있는 미세한 호흡 — JS가 아니라 컴포지터 전용 CSS 애니메이션으로 (rAF 루프 유휴 정지 가능) */
   .is-scrub .hj-layers{animation:hjBreath 12s ease-in-out infinite;}
   @keyframes hjBreath{0%,100%{transform:scale(1)}50%{transform:scale(1.0016)}}
@@ -2428,6 +2433,8 @@
       <div class="hj-layers" id="hjLayers" aria-hidden="true">
         <canvas class="hj-canvas" id="hjCanvas"></canvas>
         <canvas class="hj-canvas hj-canvas--top" id="hjCanvasTop"></canvas>
+        <!-- v9: 데스크톱 전용 <video> 스크럽 레이어 (전 프레임 I-프레임 H.264 · source는 JS가 데스크톱에서만 붙인다) -->
+        <video class="hj-video" id="hjVideo" muted playsinline webkit-playsinline preload="auto" disablepictureinpicture tabindex="-1"></video>
       </div>
       <picture class="hj-poster" aria-hidden="true">
         <source media="(max-width: 767px)" srcset="assets/hero/frames_mobile/f_000.webp?v=20261229v7" type="image/webp" width="1080" height="1920" />
@@ -7705,6 +7712,14 @@
 </script>
 <script>
 /* 2026-12-29 — hero v7 「향수 쇼윈도 — 긴 이야기」 scroll-scrub 실크 스크롤 최적화 (비주얼·프레임 세트는 v6과 동일)
+   · 2026-12-31 v9 (같은 블록 — 프레임·디자인·문구·다른 섹션 무변경, 데스크톱 렌더링 경로만 교체):
+      진단(IMG_4680 = MacBook Safari 화면을 휴대폰으로 촬영): Safari의 Canvas2D drawImage(1920×1080 ImageBitmap → 캔버스, 매 프레임 clear+재샘플)는
+      WebKit GPU 프로세스 경로에서 CPU CoreGraphics 복사·리샘플이 붙어 느리고, 여기에 createImageBitmap(WebP) 디코드 버스트·두 캔버스 레이어 opacity 합성이
+      겹쳐 120Hz ProMotion의 8.3ms 예산을 계속 넘겼다 → 스크롤할 때 프레임이 밀리고 튐. (Chromium 헤드리스 수치는 빨랐지만 Safari 실기와 다름)
+      해결: 데스크톱(≥768px)은 113프레임 전부를 I-프레임으로 인코딩한 H.264 MP4(1920×1080·30fps·무음·faststart·11.1MB, assets/hero/hero_j2_scrub_desktop.mp4)를
+      <video id="hjVideo">로 표시하고 스크롤 위치 → 정수 프레임 → video.currentTime만 쓰는 방식. 디코드·표시는 브라우저 미디어 파이프라인(하드웨어 디코드)이
+      메인스레드 밖에서 처리하고 비디오 레이어는 GPU가 직접 합성한다 → JS는 rAF마다 currentTime 한 번이 전부. 모바일(≤767px)·폴백·비디오 불가 환경은
+      아래 v8 캔버스 파이프라인을 그대로 사용(모바일 프레임·v8 로직 무변경).
    · 2026-12-30 v8 (같은 블록 — 프레임·디자인·문구·다른 섹션 무변경, 로딩/디코드 파이프라인·스무딩만 변경):
       진단: v7은 프레임마다 앞 6장만 온디맨드 fetch+디코드 → 빠른 플릭(113장을 1–1.5초에 소화)에서 RTT·디코드가 못 따라와
       표시 프레임이 목표보다 크게 뒤처졌다가 뒤늦게 따라잡는 구간이 생김(=「끊김」).
@@ -7744,6 +7759,20 @@
   var L0 = { c: canvas, x: ctx, idx: -1 };
   var L1 = { c: canvasTop, x: ctxTop, idx: -1 };
 
+  /* -------- v9 (2026-12-31): 데스크톱 Safari 전용 <video> 스크럽 경로 --------
+     진단(IMG_4680 실측 · MacBook Safari 촬영): WebKit Canvas2D의 drawImage(1920×1080 ImageBitmap → 1920×1054 캔버스, 프레임마다 clear+재샘플)는
+     CPU CoreGraphics 경로로 수 ms~수십 ms가 들고, 그 위에 createImageBitmap(WebP) 디코드 버스트·GC·두 캔버스 레이어 opacity 합성이 겹쳐
+     ProMotion(120Hz)·60Hz 예산을 매번 넘겼다(=스크롤할 때 프레임이 밀리고 튀는 느낌). Chromium 헤드리스 벤치에선 드러나지 않던 Safari 고유 병목.
+     해결: 데스크톱은 프레임 전부를 I-프레임(keyint=1)으로 인코딩한 H.264 MP4(1920×1080 · 30fps · 113프레임 · 무음 · faststart)를 <video>로 두고
+     스크롤 위치 → 정수 프레임 인덱스 → video.currentTime 쓰기만 한다. 디코드·표시는 브라우저 미디어 파이프라인(하드웨어 디코드)이
+     메인스레드 밖에서 처리하고 레이어는 GPU가 직접 합성 → JS는 rAF마다 currentTime 한 번 쓰는 게 전부.
+     · 기존 캔버스 파이프라인(v7/v8)은 모바일(≤767px)·폴백(reduced motion·낮은 화면)·비디오 재생 불가 브라우저에서 그대로 유지 */
+  var video = q('#hjVideo');
+  var VIDEO_URL = 'assets/hero/hero_j2_scrub_desktop.mp4?v=20261231v9';
+  var VIDEO_FPS = 30;
+  var canVideo = !!(video && video.canPlayType && (video.canPlayType('video/mp4; codecs="avc1.64002A"') || video.canPlayType('video/mp4')));
+  var videoMode = false, videoArmed = false, videoReady = false, vFrame = -1;
+
   var rm = window.matchMedia('(prefers-reduced-motion: reduce)');
   var mqMobile = window.matchMedia('(max-width: 767px)');
   var range = 0, active = false;
@@ -7778,6 +7807,45 @@
   function pad3(n){ return n < 10 ? '00' + n : (n < 100 ? '0' + n : '' + n); }
   function frameUrl(s, i){ return s.base + pad3(i) + '.webp' + FRAME_VER; }
   function nowMs(){ return (window.performance && performance.now) ? performance.now() : Date.now(); }
+
+  /* -------- v9 <video> 스크럽: 정수 프레임 i → currentTime = (i+0.5)/30 (프레임 표시 구간 한가운데라 반올림 오차 없이 그 프레임이 표시된다) -------- */
+  function videoSeek(i){
+    if (!videoReady || !videoMode) return;
+    if (i < 0) i = 0; if (i > FRAME_COUNT - 1) i = FRAME_COUNT - 1;
+    if (i === vFrame) return;
+    vFrame = i;
+    try { video.currentTime = (i + 0.5) / VIDEO_FPS; } catch(e){}
+    canvas.setAttribute('data-frame', String(i));   /* QA·호환용(기존 캔버스 경로와 동일 속성) */
+  }
+  function onVideoData(){
+    if (!videoMode) return;
+    videoReady = true;
+    track.classList.add('is-ready');
+    vFrame = -1;
+    render(); kick();                /* 현재 스크롤 위치의 프레임으로 즉시 시크 */
+  }
+  function onVideoError(){
+    /* 비디오 경로 실패 → 기존 캔버스 파이프라인(v8)으로 폴백 */
+    if (!videoMode) return;
+    canVideo = false; videoMode = false; videoArmed = false; videoReady = false;
+    track.classList.remove('is-video'); track.classList.remove('is-ready');
+    measure();
+  }
+  function armVideo(){
+    if (!canVideo) return;
+    if (!videoArmed){
+      videoArmed = true; videoReady = false; vFrame = -1;
+      video.muted = true;
+      video.playsInline = true;
+      video.addEventListener('loadeddata', onVideoData);
+      video.addEventListener('error', onVideoError);
+      video.src = VIDEO_URL;
+      try { video.load(); } catch(e){}
+      return;
+    }
+    /* 이미 한 번 로드된 뒤 모드 재진입(리사이즈로 모바일↔데스크톱을 오갈 때 등) — 버퍼된 비디오를 즉시 다시 사용 */
+    if (video.readyState >= 2 && video.videoWidth > 0) onVideoData();
+  }
 
   /* 스타일 쓰기 캐시 — 같은 값이면 DOM을 건드리지 않는다(스타일 무효화·리페인트 방지) */
   function css(el, prop, val){
@@ -7936,7 +8004,7 @@
     });
   }
   function startPrefetch(){
-    if (prefRunning || !active || !set || !canBitmap || rm.matches || document.hidden || !blobs) return;
+    if (prefRunning || !active || videoMode || !set || !canBitmap || rm.matches || document.hidden || !blobs) return;
     prefRunning = true;
     var gen = ++prefGen, mySet = set, myMob = isMobileSet, arr = blobs, ws = [];
     for (var w = 0; w < PREF_CONC; w++) ws.push(prefWorker(mySet, myMob, arr));
@@ -8056,22 +8124,28 @@
   function apply(p, ts, dt){
     var t = ts / 1000;
 
-    /* ① 프레임 스크럽: p 0 → 0.45 를 프레임 0 → 112 에 연속 매핑 (lerp 스무딩 + 서브프레임 크로스페이드) */
-    var desired = clamp01(p / SCRUB_END) * (FRAME_COUNT - 1);
-    if (!rm.matches && (ts - lastScrollTs) > 120) desired = Math.round(desired);   /* 멈추면 가까운 프레임으로 또렷이 안착 */
-    target = desired;
-    if (shown < 0 || rm.matches) shown = target;
-    else {
-      var diff = target - shown;
-      var adiff = diff < 0 ? -diff : diff;
-      if (adiff < 0.015) shown = target;
+    /* ① 프레임 스크럽: p 0 → 0.45 를 프레임 0 → 112 에 연속 매핑 */
+    if (videoMode){
+      /* v9: 데스크톱 <video> — 스크롤 위치를 정수 프레임으로 반올림해 currentTime만 쓴다(lerp·캔버스 없음). 멈추면 자연히 가까운 프레임에 안착 */
+      videoSeek(Math.round(clamp01(p / SCRUB_END) * (FRAME_COUNT - 1)));
+    } else {
+      /* 캔버스 경로(모바일·폴백): lerp 스무딩 + 서브프레임 크로스페이드 */
+      var desired = clamp01(p / SCRUB_END) * (FRAME_COUNT - 1);
+      if (!rm.matches && (ts - lastScrollTs) > 120) desired = Math.round(desired);   /* 멈추면 가까운 프레임으로 또렷이 안착 */
+      target = desired;
+      if (shown < 0 || rm.matches) shown = target;
       else {
-        /* v8: 빠른 플릭으로 목표가 멀리 있으면 시정수를 짧게 — 손가락을 묽게 따라가 되감기 느낌을 줄인다. 느린 스크럽은 기존 55ms 유지 */
-        var tau = adiff > 5 ? TAU_FAST : (adiff > 1.5 ? TAU_MID : TAU);
-        shown += diff * (1 - Math.exp(-dt / tau));
+        var diff = target - shown;
+        var adiff = diff < 0 ? -diff : diff;
+        if (adiff < 0.015) shown = target;
+        else {
+          /* v8: 빠른 플릭으로 목표가 멀리 있으면 시정수를 짧게 — 손가락을 묽게 따라가 되감기 느낌을 줄인다. 느린 스크럽은 기존 55ms 유지 */
+          var tau = adiff > 5 ? TAU_FAST : (adiff > 1.5 ? TAU_MID : TAU);
+          shown += diff * (1 - Math.exp(-dt / tau));
+        }
       }
+      paint(shown);
     }
-    paint(shown);
 
     /* ② 카드·비교 구간 */
     if (shade) css(shade, 'opacity', (0.62 * seg(p, SHADE_T[0], SHADE_T[1]) + 0.18 * seg(p, CMP_T[0], CMP_T[1])).toFixed(3));
@@ -8179,7 +8253,7 @@
     if (grain) css(grain, 'opacity', (0.05 * (1 - 0.85 * seg(p, SCRUB_END, 0.52))).toFixed(4));
 
     /* 카드 구간(t로 움직이는 모션 존재) 또는 스무딩 수렴 전이면 루프 유지 */
-    return (p >= 0.44 && p <= 0.96) || shown !== target;
+    return (p >= 0.44 && p <= 0.96) || (!videoMode && shown !== target);
   }
 
   /* picks DOM 참조 */
@@ -8255,8 +8329,9 @@
 
   function render(){
     if (home.hidden) return;
-    if (needSize) resizeCanvas();
+    if (!videoMode && needSize) resizeCanvas();
     if (!active){
+      if (!bitmaps) return;
       var idx0 = nearestReady(0);
       if (idx0 >= 0 && drawnKey === '') paint(0);
       return;
@@ -8274,6 +8349,15 @@
     var on = !rm.matches && window.innerHeight >= 480 && (was || window.scrollY < 80);
     active = on;
     track.classList.toggle('is-scrub', on);
+    /* v9: 데스크톱(≥768px)은 <video> 스크럽 — 모바일·폴백은 기존 캔버스 파이프라인 */
+    var vOn = on && !mob && canVideo;
+    if (vOn !== videoMode){
+      videoMode = vOn;
+      track.classList.toggle('is-video', vOn);
+      track.classList.remove('is-ready');
+      vFrame = -1; videoReady = false;
+      if (vOn) armVideo();
+    }
     /* 레이아웃 값은 여기서만 읽는다 — 스크롤/프레임 루프 안에선 캐시만 사용 */
     var y = window.scrollY || window.pageYOffset || 0;
     heroTop = Math.round(track.getBoundingClientRect().top + y);
@@ -8281,12 +8365,14 @@
     stageH = stage.offsetHeight;
     viewH = window.innerHeight;
     range = on ? Math.max(0, trackH - stageH) : 0;
-    needSize = true; resizeCanvas();
-    if (isMobileSet !== mob || !set) loadSet(mob);
+    if (!videoMode){
+      needSize = true; resizeCanvas();
+      if (isMobileSet !== mob || !set) loadSet(mob);
+    }
     if (on){
       kick();
-      render();
-      schedulePrefetch(450);   /* v8: 로드 직후 잠시 뒤부터 압축 원본 전량을 백그라운드 프리페치 */
+      if (!videoMode){ render(); schedulePrefetch(450); }   /* v8: 로드 직후 잠시 뒤부터 압축 원본 전량을 백그라운드 프리페치 */
+      else if (videoReady){ vFrame = -1; render(); }
     } else {
       if (prefTimer){ clearTimeout(prefTimer); prefTimer = 0; }
       if (raf){ cancelAnimationFrame(raf); raf = 0; }
@@ -8337,7 +8423,8 @@
   window.__heroV7Info = function(){
     var alive = 0, blobN = 0; if (bitmaps) for (var i = 0; i < FRAME_COUNT; i++) if (bitmaps[i]) alive++;
     if (blobs) for (var j = 0; j < FRAME_COUNT; j++) if (blobs[j]) blobN++;
-    return { shown: shown, target: target, win: winCenter, alive: alive, blobs: blobN, drawnKey: drawnKey, running: running, dpr: DPR, canvas: [canvas.width, canvas.height], source: set ? set.base : '' };
+    return { shown: shown, target: target, win: winCenter, alive: alive, blobs: blobN, drawnKey: drawnKey, running: running, dpr: DPR, canvas: [canvas.width, canvas.height], source: set ? set.base : '',
+      video: videoMode ? { ready: videoReady, frame: vFrame, t: video ? +(video.currentTime || 0).toFixed(3) : -1, rs: video ? video.readyState : -1, buf: (video && video.buffered && video.buffered.length) ? +video.buffered.end(video.buffered.length - 1).toFixed(2) : 0 } : null };
   };
   measure();
 })();
