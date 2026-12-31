@@ -1526,6 +1526,8 @@
   .hs-sug-t{padding:8px 8px 8px; font-size:11px; font-weight:700; color:#6b6459; letter-spacing:.02em;}
   .hs-sugs{display:flex; flex-wrap:wrap; gap:8px; padding:0 8px 4px;}
   .hs-sug{display:inline-flex; align-items:center; justify-content:center; min-height:38px; padding:0 15px; border:1px solid var(--line-soft); border-radius:999px; background:#FAF7F1; color:#3f3a32; font-size:12.5px; font-weight:600; letter-spacing:-.01em; transition:border-color .16s ease, background-color .16s ease, color .16s ease, transform .16s ease;}
+  .hs-sug--ranked{padding:0 14px 0 12px;}
+  .hs-sug__no{margin-right:6px; font-size:10.5px; font-weight:800; line-height:1; color:var(--accent-deep); font-variant-numeric:tabular-nums; letter-spacing:0;}
   .hs-sug:hover{border-color:var(--ink); background:#fff; color:#000;}
   .hs-sug:active{transform:scale(.97);}
   .hs-tip{margin:14px 8px 2px; padding:14px 16px; border:1px solid var(--line-soft); border-radius:16px; background:#FAF7F1;}
@@ -6795,7 +6797,11 @@
   var hsearchOpen = false;
   var HSEARCH_PAGE = 6, HSEARCH_TPAGE = 4;
   var hsearchState = { perfumeLimit: HSEARCH_PAGE, trendLimit: HSEARCH_TPAGE };
-  var HSEARCH_SUG = ['에스파 카리나', '바이레도', '블랑쉬', '우디', '르라보', '조말론', '플로럴', '머스크'];
+  var HSEARCH_SUG = ['에스파 카리나', '바이레도', '블랑쉬', '우디', '르라보', '조말론', '플로럴', '머스크']; /* 폴백 — trends 데이터가 없을 때만 사용 */
+  /* 인기 검색어: trends.json popularity 가중 합산으로 유형별 상위 키워드를 뽑는다 — 향조 2 · 브랜드 3 · 향수명 2 · 셀럽 1 */
+  var HSEARCH_SUG_FAMILIES = ['플로럴', '우디', '머스크', '프루티', '시트러스', '구르망', '파우더'];
+  var HSEARCH_SUG_CELEBS = ['에스파 카리나', '이다희', '전소미', '젠다야'];
+  var hsearchSugMemo = null, hsearchSugMemoKey = '';
 
   function hsFold(s){ return trendFold(String(s == null ? '' : s)).toLowerCase(); }
   function hsTokens(q){
@@ -6883,15 +6889,75 @@
     }
     return out + esc(text.slice(pos));
   }
-  function hsSugsHtml(){
+  function hsSugShortName(p){
+    var n = String(koNameOnly(p) || '');
+    return n.replace(/\s*(?:\(?(?:EDP|EDT)\)?|오 드 퍼퓸|오 드 뚜왈렛|오 드 코롱|퍼퓸|코롱|인텐스|엘릭서)\s*$/i, '').trim();
+  }
+  function hsSugAdd(map, kw, w){
+    kw = String(kw || '').replace(/\s+/g, ' ').trim();
+    if (!kw || kw.length > 11) return;
+    map[kw] = (map[kw] || 0) + (w || 0);
+  }
+  function hsSugPick(map, limit, used){
+    var arr = [], k;
+    for (k in map){
+      if (Object.prototype.hasOwnProperty.call(map, k) && !used[k] && map[k] > 0) arr.push({ kw: k, s: map[k] });
+    }
+    arr.sort(function(a, b){ return (b.s - a.s) || a.kw.localeCompare(b.kw, 'ko'); });
+    var out = [];
+    for (var i=0;i<arr.length && out.length<limit;i++){
+      var res = hsCollect(arr[i].kw);
+      if (!res.plist.length && !res.tlist.length) continue; /* 검색 결과 0건인 키워드는 건너뜀 */
+      used[arr[i].kw] = 1;
+      out.push(arr[i]);
+    }
+    return out;
+  }
+  function hsSugList(){
+    if (!TRENDS.length || !PERFUMES.length) return HSEARCH_SUG.slice();
+    var key = TRENDS.length + ':' + PERFUMES.length;
+    if (hsearchSugMemo && hsearchSugMemoKey === key) return hsearchSugMemo.slice();
+    var i, j, t, p, w, txt, pf;
+    var famMap = {}, brandMap = {}, nameMap = {}, celebMap = {};
+    for (i=0;i<HSEARCH_SUG_FAMILIES.length;i++) famMap[HSEARCH_SUG_FAMILIES[i]] = 0;
+    for (i=0;i<HSEARCH_SUG_CELEBS.length;i++) celebMap[HSEARCH_SUG_CELEBS[i]] = 0;
+    for (i=0;i<TRENDS.length;i++){
+      t = TRENDS[i]; w = t.popularity || 0;
+      p = t.perfumeId ? byId(t.perfumeId) : null;
+      if (p){
+        hsSugAdd(brandMap, p.brandKo || p.brand, w);
+        hsSugAdd(nameMap, hsSugShortName(p), w);
+        pf = p.family || '';
+        for (j=0;j<HSEARCH_SUG_FAMILIES.length;j++) if (pf.indexOf(HSEARCH_SUG_FAMILIES[j]) >= 0) famMap[HSEARCH_SUG_FAMILIES[j]] += w;
+      }
+      txt = (t.headline || '') + ' ' + (t.line || '');
+      for (j=0;j<HSEARCH_SUG_CELEBS.length;j++) if (txt.indexOf(HSEARCH_SUG_CELEBS[j]) >= 0) celebMap[HSEARCH_SUG_CELEBS[j]] += w;
+    }
+    var used = {};
+    var all = []
+      .concat(hsSugPick(famMap, 2, used))
+      .concat(hsSugPick(brandMap, 3, used))
+      .concat(hsSugPick(nameMap, 2, used))
+      .concat(hsSugPick(celebMap, 1, used));
+    all.sort(function(a, b){ return (b.s - a.s) || a.kw.localeCompare(b.kw, 'ko'); });
+    if (all.length < 6) return HSEARCH_SUG.slice();
+    var out = [];
+    for (i=0;i<all.length;i++) out.push(all[i].kw);
+    hsearchSugMemo = out; hsearchSugMemoKey = key;
+    return out.slice();
+  }
+  function hsSugsHtml(ranked){
+    var list = hsSugList();
     var h = '';
-    for (var i=0;i<HSEARCH_SUG.length;i++){
-      h += '<button type="button" class="hs-sug" data-hs-sug="' + esc(HSEARCH_SUG[i]) + '">' + esc(HSEARCH_SUG[i]) + '</button>';
+    for (var i=0;i<list.length;i++){
+      h += '<button type="button" class="hs-sug' + (ranked ? ' hs-sug--ranked' : '') + '" data-hs-sug="' + esc(list[i]) + '">'
+        + (ranked ? '<span class="hs-sug__no" aria-hidden="true">' + (i + 1) + '</span>' : '')
+        + esc(list[i]) + '</button>';
     }
     return h;
   }
   function hsSuggestHtml(){
-    return '<div class="hs-sugbox"><p class="hs-sug-t">이렇게 찾아보세요</p><div class="hs-sugs" role="group" aria-label="추천 검색어">' + hsSugsHtml() + '</div></div>'
+    return '<div class="hs-sugbox"><p class="hs-sug-t">인기 검색어</p><div class="hs-sugs" role="group" aria-label="인기 검색어">' + hsSugsHtml(true) + '</div></div>'
       + '<div class="hs-tip"><p>향수 아카이브와 트렌드 <b>' + TRENDS.length + '건</b>을 한 번에 찾아요.</p>'
       + '<p>브랜드 · 향수명 · 셀럽 · 향조 어느 것으로 검색해도 돼요.</p></div>';
   }
