@@ -1,9 +1,9 @@
 {
  "meta": {
   "project": "SCENTCHAJA(센차자) 향수 아카이브",
-  "version": "4.6",
-  "builtAt": "2026-12-30 (KST)",
-  "count": 319,
+  "version": "4.7",
+  "builtAt": "2027-01-01 (KST)",
+  "count": 320,
   "sources": [
    "projects/sayu/perfumes-detail-data.json (14종)",
    "projects/sayu/perfumes-detail-extra.json (30종)",
@@ -19,7 +19,8 @@
    "projects/scentchaja/.work/update_trends_20261225_1030.py (1종)",
    "projects/scentchaja/.work/update_trends_20261228_1030.py (1종)",
    "projects/scentchaja/.work/update_trends_20261229_1030.py (2종)",
-   "projects/scentchaja/.work/update_trends_20261230_1030.py (1종)"
+   "projects/scentchaja/.work/update_trends_20261230_1030.py (1종)",
+   "projects/scentchaja/.work/update_trends_20270101_1030.py (1종)"
   ],
   "tagBasis": "moods·weight·occ·budget은 수집 데이터 그대로, 나이대(ageGroups)·직업군(occupations)은 향조·무게감·가격대·상황을 규칙으로 파생.",
   "ratingPolicy": "overall.score는 확인된 출처 평점의 단순 평균. 순위는 취향 적합도 기준이며 평점은 구매 참고 지표.",
@@ -179,6 +180,14 @@
     "jhag-notaperfume"
    ],
    "note": "트렌드 정기 업데이트(2026-12-30 10:30)에서 신규 향수 1종 추가(318→319). 줄리엣 해즈 어 건 낫 어 퍼퓸 오 드 퍼퓸(Not A Perfume, 2010·로마노 리치·세탈록스 단일 분자·현대백화점 중동점 팝업 12.28~2027.01.14·50ml 173,000원/100ml 239,000원·Fragrantica 3.75/15,902표·Parfumo 6.7/10·1,529표·overall 3.55·실물 보틀 이미지 375×500)."
+  },
+  "trendUpdate20270101": {
+   "addedAt": "2027-01-01 10:30 (KST)",
+   "added": 1,
+   "ids": [
+    "jomalone-myrrhoud"
+   ],
+   "note": "트렌드 정기 업데이트(2027-01-01 10:30)에서 신규 향수 1종 추가(319→320). 조말론 머르 앤 우드 코롱 인텐스(Myrrh & Oud, 2026·조향 마틸드 비자위·나미비아 옴움비리 미르+전용 우드 블렌드·30/100ml·UK £164/100ml·JP 2027-01-22 30ml ¥17,160/100ml ¥33,000·국내 병행수입 표시가 100ml 325,000원·Fragrantica 4.00/5·2표·overall 4.00·실물 보틀 이미지 375×500)."
   }
  },
  "perfumes": [
@@ -48793,6 +48802,186 @@
    "imageWidth": 375,
    "imageHeight": 500,
    "batch": "trend_update_20261230"
+  },
+  {
+   "id": "jomalone-myrrhoud",
+   "brand": "JO MALONE",
+   "brandKo": "조말론",
+   "name": "MYRRH & OUD COLOGNE INTENSE",
+   "nameKo": "조말론 머르 앤 우드 코롱 인텐스",
+   "alias": "COLOGNE INTENSE · NAMIB DESERT",
+   "concentration": "코롱 인텐스",
+   "gender": "unisex",
+   "family": "우디 앰버 · 스파이시",
+   "launched": 2026,
+   "perfumer": "Mathilde Bijaoui",
+   "image": "assets/perfumes/jomalone-myrrhoud.jpg",
+   "imageSource": "Fragrantica 보틀 이미지(fimgs.net 375×500, 2027-01-01 확인)",
+   "imageWidth": 375,
+   "imageHeight": 500,
+   "sizes": [
+    "30ml",
+    "100ml"
+   ],
+   "priceLines": [
+    "100ml · £164 (조 말론 런던 UK 공식몰, 2026-12-31 확인)",
+    "30ml · £80 · 100ml · £164 (영국 John Lewis, 2026-12-31 확인)",
+    "일본 30ml ¥17,160 · 100ml ¥33,000 (ELC 재팬, 2027-01-22 전국 발매)",
+    "국내 병행수입 유통 표시가 100ml 325,000원 (바이수코, 2027-01-01 확인 · 품절 표시)"
+   ],
+   "price": "325,000원 (100ml)",
+   "priceKrw": "100ml · 325,000원 (국내 병행수입 유통 표시가 · 국내 공식몰 미게시)",
+   "priceBand": "30만~40만 원대(100ml)",
+   "priceVolume": "30~100ml 기준",
+   "priceNote": "조 말론 런던 UK 공식몰 100ml £164(30ml는 John Lewis £80), 일본은 2027-01-22 전국 발매 30ml ¥17,160·100ml ¥33,000(ELC 재팬). 국내 공식몰(jomalone.co.kr)에는 2027-01-01 현재 미게시이며, 국내 병행수입 유통(바이수코)에 100ml 325,000원·품절 표시로 올라와 있습니다. 롯데백화점은 2027 신년 정기세일(1.2~17)에서 조말론 코롱 인텐스 세트를 1월 2일 본점·온라인몰에서 선판매한다고 밝혔지만 보도상 제품명 표기('머드 앤 로드')가 달라 같은 제품인지 확인 전입니다. 2027-01-01 확인·변동될 수 있음.",
+   "longevity": "출시 직후 — 지속력 투표 없음 (Fragrantica 2표)",
+   "longevityBasis": "Fragrantica 평점 4.00/5·2표(2027-01-01 확인)뿐이라 지속력·확산력 투표가 아직 없습니다. 브랜드는 '강력하고 매혹적인 우디 앰버'로 설명합니다.",
+   "sillage": "출시 직후 — 초기 정보 없음 (우디 앰버의 짙은 잔향, 브랜드 설명 기준)",
+   "notes": "인센스 · 사프란 · 나미비아 옴움비리 미르 · 우드(전용 블렌드) · 패추리 · 통카빈",
+   "notesPyramid": {
+    "top": "인센스 · 사프란",
+    "middle": "나미비아 옴움비리 미르",
+    "base": "우드(조 말론 런던 전용 블렌드) · 패추리 · 통카빈"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 스모키한 인센스가 레몬 껍질처럼 살짝 산뜻하게 열리고, 사프란이 따뜻한 스파이시함을 더합니다.",
+    "30분 뒤: 나미비아 옴움비리 미르의 달콤하고 수지감 있는 앰버 향이 중심을 잡고, 통카빈의 아몬드·바닐라가 부드럽게 받칩니다.",
+    "남는 잔향(3시간~): 전용 우드 블렌드와 패추리가 묵직하게 깔리며 스모키한 수지 잔향이 오래 남습니다."
+   ],
+   "season": "가을·겨울 중심 — 사계절 저녁",
+   "dayNight": "저녁·밤 중심 · 낮에도",
+   "style": "코트 · 울니트 · 저녁 모임",
+   "likes": [
+    "머르 앤 통카를 좋아해 더 짙은 버전을 찾는 분",
+    "미르·우드의 스모키한 우디 앰버를 좋아하는 분",
+    "조말론 코롱 인텐스 중 밤에 어울리는 향을 찾는 분"
+   ],
+   "cautions": [
+    "출시 직후라 시향 후기와 지속력 정보가 거의 없습니다(Fragrantica 2표).",
+    "우드와 미르가 중심이라 달콤한 구르망을 기대하면 다를 수 있습니다.",
+    "국내 공식몰에는 아직 없고 국내 정식 가격·명칭이 확정되지 않았습니다."
+   ],
+   "ratings": [
+    {
+     "site": "Fragrantica",
+     "score": 4.0,
+     "count": 2,
+     "unit": "표",
+     "scale": 5,
+     "url": "https://www.fragrantica.com/perfume/Jo-Malone-London/Myrrh-Oud-147249.html",
+     "verified": true,
+     "note": "Fragrantica 평점 4.00/5 · 2표(2027-01-01 확인). 출시 직후 초기 투표라 표본이 매우 적음. 주요 어코드 앰버·웜 스파이시·발사믹·스위트·우드·바닐라·스모키·아로마틱."
+    }
+   ],
+   "reviewSummary": [
+    "Fragrantica 4.00/5(2표) — 출시 직후 초기 투표로 표본이 매우 적어 참고용입니다.",
+    "나미비아 옴움비리 미르에 조 말론 런던 전용 우드 블렌드를 겹친 우디 앰버 향입니다. 인센스와 사프란의 스모키하고 따뜻한 시작, 미르의 수지감, 우드·패추리·통카빈의 깊은 잔향으로 이어집니다.",
+    "머르 앤 통카를 만든 조향사 마틸드 비자위(Mathilde Bijaoui)가 조향했고 글로벌 프래그런스 헤드 셀린 루(Céline Roux)가 완성했습니다. 30ml·100ml 코롱 인텐스로 나옵니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "조 말론 런던 UK 공식몰 — Myrrh & Oud Cologne Intense (100ml £164)",
+     "url": "https://www.jomalone.co.uk/product/25946/150998/colognes/myrrh-oud-cologne-intense",
+     "type": "store",
+     "verified": true,
+     "note": "인센스·미르·전용 우드 블렌드, 100ml £164. 30·100ml 코롱 인텐스. 2026-12-31 확인."
+    },
+    {
+     "label": "Jo Malone London — Making Myrrh & Oud (조향 마틸드 비자위·셀린 루)",
+     "url": "https://www.jomalone.co.uk/our-stories/making-myrrh-and-oud",
+     "type": "info",
+     "verified": true,
+     "note": "2027-01-01 게시. 인센스+사프란 오프닝, 나미비아 옴움비리 미르 하트, 전용 우드 베이스. 2027-01-01 확인."
+    },
+    {
+     "label": "Now Smell This — Jo Malone Myrrh & Oud ~ new fragrance",
+     "url": "https://nstperfume.com/2026/12/31/jo-malone-myrrh-oud-new-fragrance/",
+     "type": "review",
+     "verified": true,
+     "note": "2026-12-31 게시. 코롱 인텐스 컬렉션 신향, 30ml·100ml. 2026-12-31 확인."
+    },
+    {
+     "label": "ELC 재팬 보도자료(산케이 PR TIMES) — ミルラ & ウード コロン インテンス 2027-01-22 전국 발매",
+     "url": "https://www.sankei.com/pressrelease/prtimes/CLD2GVCUQ5LMVHYPVZKTTVKLJY/",
+     "type": "info",
+     "verified": true,
+     "note": "30ml ¥17,160·100ml ¥33,000(세금 포함), 2027-01-22 전국 발매. 2026-12-26."
+    },
+    {
+     "label": "Fashion Press — 조 말론 런던 2027 봄 프레그런스 미르라 & 우드",
+     "url": "https://www.fashion-press.net/news/152902",
+     "type": "info",
+     "verified": true,
+     "note": "30mL 17,160엔·100mL 33,000엔, 2027-01-22. 2026-12-24."
+    },
+    {
+     "label": "바이수코 — 조 말론 머르 앤 우드 코롱 인텐스 100ml (325,000원, 품절 표시)",
+     "url": "https://www.bysuco.com/product/show/3409820",
+     "type": "store",
+     "verified": true,
+     "note": "국내 병행수입 유통 표시가 100ml 325,000원 → 35% 210,000원, SOLD OUT. 2027-01-01 확인."
+    },
+    {
+     "label": "Fragrantica — Myrrh & Oud Jo Malone London",
+     "url": "https://www.fragrantica.com/perfume/Jo-Malone-London/Myrrh-Oud-147249.html",
+     "type": "review",
+     "verified": true,
+     "note": "평점 4.00/5·2표, 2026년 출시, 노트 미르·통카빈·인센스·우드·패추리. 2027-01-01 확인."
+    }
+   ],
+   "overall": {
+    "score": 4.0,
+    "scale": 5,
+    "basis": "확인된 출처 평점 (Fragrantica 4.00 · 2표, 출시 직후 표본 매우 적음)",
+    "sourcesUsed": [
+     "Fragrantica"
+    ],
+    "totalCount": 2
+   },
+   "overallScore": 4.0,
+   "budget": 4,
+   "moods": [
+    "warm",
+    "intense"
+   ],
+   "weight": "heavy",
+   "occ": [
+    "date",
+    "special"
+   ],
+   "avoid": [],
+   "feeling": "스모키한 인센스와 나미비아 미르의 수지감, 전용 우드 블렌드가 겹치는 깊고 따뜻한 우디 앰버.",
+   "moment": "가을·겨울, 저녁·밤, 특별한 자리",
+   "longNote": "출시 직후 — 지속력 후기 없음 (Fragrantica 2표)",
+   "q": "조 말론 머르 앤 우드 코롱 인텐스 Myrrh & Oud Cologne Intense",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "woody",
+    "strong"
+   ],
+   "ageGroups": [
+    "20대 후반~30대",
+    "40대+"
+   ],
+   "occupations": [
+    "오피스·직장인",
+    "크리에이티브·자유직"
+   ],
+   "seasonTags": [
+    "fall",
+    "winter"
+   ],
+   "seasonText": "가을 · 겨울",
+   "dayNightTags": [
+    "night",
+    "day"
+   ],
+   "styleText": "코트 · 울니트 · 저녁 모임",
+   "batch": "trend_update_20270101"
   }
  ]
 }
