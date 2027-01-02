@@ -1,9 +1,9 @@
 {
  "meta": {
   "project": "SCENTCHAJA(센차자) 향수 아카이브",
-  "version": "4.7",
-  "builtAt": "2027-01-01 (KST)",
-  "count": 320,
+  "version": "4.8",
+  "builtAt": "2027-01-02 (KST)",
+  "count": 321,
   "sources": [
    "projects/sayu/perfumes-detail-data.json (14종)",
    "projects/sayu/perfumes-detail-extra.json (30종)",
@@ -20,7 +20,8 @@
    "projects/scentchaja/.work/update_trends_20261228_1030.py (1종)",
    "projects/scentchaja/.work/update_trends_20261229_1030.py (2종)",
    "projects/scentchaja/.work/update_trends_20261230_1030.py (1종)",
-   "projects/scentchaja/.work/update_trends_20270101_1030.py (1종)"
+   "projects/scentchaja/.work/update_trends_20270101_1030.py (1종)",
+   "projects/scentchaja/.work/update_trends_20270102_1030.py (1종)"
   ],
   "tagBasis": "moods·weight·occ·budget은 수집 데이터 그대로, 나이대(ageGroups)·직업군(occupations)은 향조·무게감·가격대·상황을 규칙으로 파생.",
   "ratingPolicy": "overall.score는 확인된 출처 평점의 단순 평균. 순위는 취향 적합도 기준이며 평점은 구매 참고 지표.",
@@ -188,6 +189,14 @@
     "jomalone-myrrhoud"
    ],
    "note": "트렌드 정기 업데이트(2027-01-01 10:30)에서 신규 향수 1종 추가(319→320). 조말론 머르 앤 우드 코롱 인텐스(Myrrh & Oud, 2026·조향 마틸드 비자위·나미비아 옴움비리 미르+전용 우드 블렌드·30/100ml·UK £164/100ml·JP 2027-01-22 30ml ¥17,160/100ml ¥33,000·국내 병행수입 표시가 100ml 325,000원·Fragrantica 4.00/5·2표·overall 4.00·실물 보틀 이미지 375×500)."
+  },
+  "trendUpdate20270102": {
+   "addedAt": "2027-01-02 10:30 (KST)",
+   "added": 1,
+   "ids": [
+    "chloe-nomade-thedegypte"
+   ],
+   "note": "트렌드 정기 업데이트(2027-01-02 10:30)에서 신규 향수 1종 추가(320→321). 끌로에 노마드 테 데집트 오 드 퍼퓸(Nomade Thé d'Égypte, 2027·조향 Mathieu Nardin·히비스커스 차 카르카데·플로럴 앰버·30/50/100ml·프랑스 Marionnaud €93.20·네덜란드 권장가 30ml €81/50ml €113·영국 히스로 면세 50ml £70.56·Fragrantica 3.00/5·3표·overall 3.00·실물 보틀 이미지 375×500)."
   }
  },
  "perfumes": [
@@ -48982,6 +48991,191 @@
    ],
    "styleText": "코트 · 울니트 · 저녁 모임",
    "batch": "trend_update_20270101"
+  },
+  {
+   "id": "chloe-nomade-thedegypte",
+   "brand": "CHLOÉ",
+   "brandKo": "끌로에",
+   "name": "NOMADE THÉ D'ÉGYPTE",
+   "nameKo": "끌로에 노마드 테 데집트 오 드 퍼퓸",
+   "alias": "KARKADÉ · NOMADE ÉGYPTE 4TH CHAPTER",
+   "concentration": "오 드 퍼퓸(EDP)",
+   "gender": "women",
+   "family": "플로럴 앰버 · 히비스커스 티",
+   "launched": 2027,
+   "perfumer": "Mathieu Nardin",
+   "image": "assets/perfumes/chloe-nomade-thedegypte.jpg",
+   "imageSource": "Fragrantica 보틀 이미지(fimgs.net 375×500, 2027-01-02 확인)",
+   "imageWidth": 375,
+   "imageHeight": 500,
+   "sizes": [
+    "30ml",
+    "50ml",
+    "100ml"
+   ],
+   "priceLines": [
+    "30ml · 권장 소비자가 €81 (네덜란드 ParfumWebshop, 2027-01-02 확인)",
+    "50ml · 권장 소비자가 €113 (네덜란드 ParfumWebshop, 2027-01-02 확인)",
+    "프랑스 Marionnaud '신제품(Nouveauté)' €93.20 (2027-01-01 확인 · 용량 표기 미확인)",
+    "영국 히스로 면세점 50ml £70.56 · 75ml £90.76 (World Duty Free, 2026-12-26 확인)",
+    "국내 출시 일정·가격 미공지 (2027-01-02 확인)"
+   ],
+   "price": "€113 (50ml)",
+   "priceKrw": "50ml · €113 · 30ml · €81 (국내 가격 미공지)",
+   "priceBand": "해외 €81~113(30~50ml) · 국내 미공지",
+   "priceVolume": "30~100ml 기준",
+   "priceNote": "프랑스 Marionnaud에 2027-01-01 '신제품(Nouveauté)'으로 €93.20에 올라 있습니다(용량 표기 미확인). 네덜란드 ParfumWebshop은 30ml 권장 소비자가 €81·50ml €113과 100ml 구성을 표시합니다(2027-01-02 확인). 영국 히스로 면세점(World Duty Free)은 50ml £70.56·75ml £90.76. 용량 표기는 매체마다 조금씩 달라(Fragrantica 30·50·100ml, Now Smell This 30·50·75ml, ParfumWebshop 30·50·100ml) 30·50·100ml를 기준으로 적었습니다. 국내(끌로에 코리아·LG생활건강/Coty) 출시 일정·가격은 2027-01-02 현재 공지되지 않았습니다. 확인 시점 가격·변동될 수 있음.",
+   "longevity": "출시 직후 — 지속력 투표 없음 (Fragrantica 3표)",
+   "longevityBasis": "Fragrantica 평점 3.00/5·3표(2027-01-02 확인)뿐이라 지속력·확산력 투표가 아직 없습니다. 브랜드는 '빛나고 감싸는 향(luminous and enveloping)'으로 설명합니다.",
+   "sillage": "출시 직후 — 초기 정보 없음 (플로럴 앰버·키피 잔향, 브랜드 설명 기준)",
+   "notes": "히비스커스 · 그린 만다린 · 베르가못 · 핑크 페퍼 · 네롤리 · 아이리스 · 암브레트 · 키피 · 머스크 · 통카빈",
+   "notesPyramid": {
+    "top": "히비스커스 · 그린 만다린 · 베르가못 · 핑크 페퍼",
+    "middle": "네롤리 · 아이리스 · 암브레트(머스크 말로우)",
+    "base": "키피 · 머스크 · 통카빈"
+   },
+   "scentFlow": [
+    "첫 인상(0~10분): 상큼한 히비스커스에 그린 만다린·베르가못의 시트러스가 맑게 퍼지고, 핑크 페퍼가 살짝 따뜻하게 받칩니다.",
+    "30분 뒤: 네롤리와 아이리스가 부드러운 꽃 중심을 만들고, 암브레트가 포근한 머스크감을 더합니다.",
+    "남는 잔향(3시간~): 키피(수지)와 머스크, 통카빈의 아몬드·바닐라가 어우러진 따뜻한 잔향이 남습니다."
+   ],
+   "season": "봄·가을 중심 — 사계절",
+   "dayNight": "낮 위주 · 저녁에도",
+   "style": "트렌치코트 · 실크 블라우스 · 골드 주얼리",
+   "likes": [
+    "히비스커스·시트러스 계열의 산뜻한 플로럴을 좋아하는 분",
+    "노마드 라인의 키피 잔향을 좋아하는 분",
+    "봄·가을 출근과 외출에 함께 쓸 여성향을 찾는 분"
+   ],
+   "cautions": [
+    "출시 직후라 시향 후기와 지속력 정보가 거의 없습니다(Fragrantica 3표).",
+    "히비스커스·아이리스·머스크 조합이라 취향 차가 있을 수 있습니다.",
+    "국내 출시 일정·가격이 아직 공지되지 않았고, 현재 국내에서는 구하기 어렵습니다."
+   ],
+   "ratings": [
+    {
+     "site": "Fragrantica",
+     "score": 3.0,
+     "count": 3,
+     "unit": "표",
+     "scale": 5,
+     "url": "https://www.fragrantica.com/perfume/Chloe/Nomade-The-d-Egypte-151399.html",
+     "verified": true,
+     "note": "Fragrantica 평점 3.00/5 · 3표(2027-01-02 확인). 출시 직후 초기 투표라 표본이 매우 적음. 주요 어코드 시트러스·머스키·플로럴·아로마틱·바닐라·파우더리·프레시 스파이시·스위트·앰버."
+    }
+   ],
+   "reviewSummary": [
+    "Fragrantica 3.00/5(3표) — 출시 직후 초기 투표로 표본이 매우 적어 참고용입니다.",
+    "이집트 전통 히비스커스 차 '카르카데(karkadé)'에서 영감을 받은 플로럴 앰버 향입니다. 히비스커스·그린 만다린·베르가못·핑크 페퍼의 산뜻한 시작, 네롤리·아이리스·암브레트의 부드러운 꽃 중심, 키피·머스크·통카빈의 따뜻한 잔향으로 이어집니다.",
+    "조향은 마티외 나르댕(Mathieu Nardin)이 맡았고, 노마드 보틀에 히비스커스 차 빛깔의 진홍빛 보랏줄 끈을 둘렀습니다. 노마드의 네 번째 이집트 이야기(뤼미에르·자뎅·뉘 데집트에 이어)입니다."
+   ],
+   "buyLinks": [
+    {
+     "label": "Now Smell This — Chloé Nomade Thé d'Égypte ~ new perfume",
+     "url": "https://nstperfume.com/2027/01/01/chloe-nomade-the-degypte-new-perfume/",
+     "type": "review",
+     "verified": true,
+     "note": "2027-01-01 게시. 조향 마티외 나르댕, 카르카데 히비스커스, 30·50·75ml 오 드 퍼퓸."
+    },
+    {
+     "label": "Fragrantica — Nomade Thé d'Égypte Chloé (평점 3.00·3표)",
+     "url": "https://www.fragrantica.com/perfume/Chloe/Nomade-The-d-Egypte-151399.html",
+     "type": "review",
+     "verified": true,
+     "note": "2027년 출시, 노트·조향·평점. 2027-01-02 확인."
+    },
+    {
+     "label": "Fragrantica 뉴스 — Chloé Nomade Thé d'Égypte Eau de Parfum",
+     "url": "https://www.fragrantica.com/news/Chloe-Nomade-The-d-Egypte-Eau-de-Parfum-26945.html",
+     "type": "info",
+     "verified": true,
+     "note": "2026-12-26. 노마드 이집트 이야기 4번째 챕터, 30·50·100ml, 진홍빛 보랏줄 끈."
+    },
+    {
+     "label": "Marionnaud(프랑스) — CHLOE NOMADE THE D'EGYPTE Eau de parfum (€93.20)",
+     "url": "https://www.marionnaud.fr/parfum/parfum-femme/eau-de-parfum/nomade-the-degypte-eau-de-parfum-chloe/p/BP_104350195",
+     "type": "store",
+     "verified": true,
+     "note": "Nouveauté 등재, €93.20. 2027-01-01 확인."
+    },
+    {
+     "label": "World Duty Free(히스로 공항) — Nomade Thé d'Égypte Eau de Parfum (50ml £70.56)",
+     "url": "https://boutique.heathrow.com/en/nomade-the-d%E2%80%99egypte-eau-de-parfum/world-duty-free_7332820_c.html",
+     "type": "store",
+     "verified": true,
+     "note": "50ml £70.56(10% 할인)·75ml £90.76, In Stock. 2026-12-26 확인."
+    },
+    {
+     "label": "ParfumWebshop.nl — Chloé Nomade Thé d'Égypte Eau de Parfum (30ml €81·50ml €113)",
+     "url": "https://parfumwebshop.nl/chloe-nomade-the-d-egypte-eau-de-parfum",
+     "type": "store",
+     "verified": true,
+     "note": "NIEUW, 30ml 권장가 €81·50ml €113·100ml, 출시 연도 2027. 2027-01-02 확인."
+    },
+    {
+     "label": "I Fragrance — Chloé Celebrates Egyptian Beverage With Nomade Thé D'Égypte",
+     "url": "https://ifragranceofficial.com/chloe-with-nomade-the-degypte-news/",
+     "type": "info",
+     "verified": true,
+     "note": "2026-12-27. 2027년 초 출시 예정, 30·50·75ml, 조향 Mathieu Nardin."
+    }
+   ],
+   "overall": {
+    "score": 3.0,
+    "scale": 5,
+    "basis": "확인된 출처 평점 (Fragrantica 3.00 · 3표, 출시 직후 표본 매우 적음)",
+    "sourcesUsed": [
+     "Fragrantica"
+    ],
+    "totalCount": 3
+   },
+   "overallScore": 3.0,
+   "budget": 3,
+   "moods": [
+    "fresh",
+    "romantic",
+    "calm"
+   ],
+   "weight": "balanced",
+   "occ": [
+    "daily",
+    "work",
+    "date"
+   ],
+   "avoid": [],
+   "feeling": "그린 만다린과 히비스커스가 산뜻하게 열리고, 네롤리·아이리스의 부드러운 꽃과 키피·통카빈의 따뜻한 잔향이 감싸는 플로럴 앰버.",
+   "moment": "봄·가을, 낮과 저녁 외출",
+   "longNote": "출시 직후 — 지속력 후기 없음 (Fragrantica 3표)",
+   "q": "끌로에 노마드 테 데집트 오 드 퍼퓸 Nomade Thé d'Égypte",
+   "verified": {
+    "brand": true,
+    "marketplace": true,
+    "image": true
+   },
+   "traits": [
+    "floral",
+    "fresh"
+   ],
+   "ageGroups": [
+    "20대 후반~30대",
+    "20대 초반"
+   ],
+   "occupations": [
+    "오피스·직장인",
+    "크리에이티브·자유직"
+   ],
+   "seasonTags": [
+    "spring",
+    "fall",
+    "all"
+   ],
+   "seasonText": "봄·가을 중심 — 사계절",
+   "dayNightTags": [
+    "day",
+    "night"
+   ],
+   "styleText": "트렌치코트 · 실크 블라우스 · 골드 주얼리",
+   "batch": "trend_update_20270102"
   }
  ]
 }
